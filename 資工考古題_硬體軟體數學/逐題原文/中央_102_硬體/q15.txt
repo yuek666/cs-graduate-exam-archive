@@ -1,0 +1,11 @@
+The following table shows the information about a machine executing instructions. There are 5 classes of instructions, each of which takes 3~5 steps.
+ 
+| Instruction Class | Fetch | Register Read | ALU | Memory access | Register Write |
+| --- | --- | --- | --- | --- | --- |
+| Load Word (LW) | 2ns | 1ns | 2ns | 3ns | 1ns |
+| Store Word (SW) | 2ns | 1ns | 2ns | 3ns | |
+| R-Format (R) | 2ns | 1ns | 2ns | | 1ns |
+| Branch (B) | 2ns | 1ns | 2ns | | |
+| Jump (J) | 2ns | 1ns | 2ns | | |
+ 
+For a certain program, 25% of the instructions are LW, 10% are SW, 45% are R, 15% are B, 5% are J. Consider the following three cases: (i) If there is no pipelining, the average time required for executing one instruction is L (ns). (ii) If a 5-stage pipeline is adopted, the average time required for executing one instruction in the ideal case is M (ns). (iii) Assume that the destinations of Branch (B) and Jump (J) will not be known until the end of the ALU stage. If every B or J instruction incurs two pipeline bubbles, the average time required for executing one instruction is N (ns). L+M+N=K. Then (a) K<13 (b) 13<=K<14 (c) 14<=K<15 (d) 15<=K<16 (e) 16<=K.

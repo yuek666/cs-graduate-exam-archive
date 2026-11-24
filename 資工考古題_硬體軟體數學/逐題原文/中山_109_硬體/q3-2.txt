@@ -1,0 +1,19 @@
+﻿〔共用題幹〕
+3. (10% total) A old program needs to be parallelized. Then, it can run faster on modern multicore
+processors. In order to execute the program with parallel and serial portions more efficiently, a
+custom heterogeneous processor needs to be designed.
+The processor has one large core which executes code more quickly but takes greater die area on-
+chip, the multiple small cores which execute code more slowly but consume less area, all sharing
+one processor die.
+When program in its parallel portion, all of its threads execute only on small cores.
+When program in its serial portion, the one active thread executes on the large core.
+Performance (execution speed) of a core is proportional to the square root of its area.
+Assume 16 units of die area available. A small core takes I unit of die area. The large core can
+take any number of units of die area n2, where n is the positive number. Area not used by the large
+core will be filled with smaller cores.
+The serial portion is only 10% of total work, and the parallel portion is the remaining 90%.
+
+〔PDF 第 2 頁〕
+3.2 (5%) What would the same program's speedup be if all 16 units of die area were used to build a
+homogeneous system with 16 small cores, the serial portion ran on one of the small cores, and the
+arallel rtion ran on all 16 small cores?

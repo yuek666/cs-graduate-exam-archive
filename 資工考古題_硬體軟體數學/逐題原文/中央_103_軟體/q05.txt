@@ -1,0 +1,10 @@
+5. A tree is a connected undirected graph G=(V,E) which contains no cycles. Many problems can be solved efficiently in trees. For example, it takes super-linear time to solve the maximum matching (a matching is a set of edges without common vertices) problem in general graphs or bipartite graphs. However, in trees, the problem can be solved in linear time. In the input file, each tree is given in several lines. The first line contains an integer n indicating the number of vertices (denoted by numbers 1, 2, ..., n) in the tree. The following n−1 lines contain the edges given by a pair of vertex numbers (recall that each tree with n vertices has exactly n−1 edges), which are separated by a space.
+(1) “Do not assume the input is always valid.” It is a good advice for programmers. For example, consider the following input:
+5
+1 2
+2 3
+1 3
+4 5
+The input indicates that there is a graph with 5 vertices and 4 edges. Note that this graph is not a tree because it is not connected and has a cycle. Design an O(n) time algorithm to detect whether the given input represents a tree. (7 points)
+(2) Argue that the following observation is correct: For each leaf v and the only edge (u,v) incident to it, there exists a maximum matching M⊆E such that (u,v)∈M. (6 points)
+(3) Based on the observation in (2), give an O(n) time algorithm to solve the maximum matching problem in trees. Please describe what data structure is used for storing the given tree, and what mechanisms are used in its implementation to achieve the linear running time. (12 points)

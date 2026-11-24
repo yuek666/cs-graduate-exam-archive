@@ -1,0 +1,94 @@
+﻿〔PDF 第 6 頁〕
+8 · 【 10 points] Suppose we are designinga computingsystemthat aimsto train LLMswith multi-trillion ofparameters. FO 「
+that, let us reviewthe latest system architecture design. NVIDIA recently announced DGXGH200AISupercomputer.
+Accordingto its specifications (shown below), it is capable 0f128 petaFLOPS ofFP8 AI performance with 32 GH200
+superchips and 19.5 TB ofshared memory.
+接次頁
+
+〔PDF 第 7 頁〕
+題號 ·
+311
+國立臺灣大學 113 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統
+題號 : 311
+節次 :
+2
+共 9 頁之第 7 頁
+DGXGH200TechnicaI Specifications
+CPU and GPU
+32 NVIDIA Grace Hopper Superchips
+CPU c02
+2,304ArmtNeoverseV2CoreswithSVE24X128b
+SharedMemory
+19.5TB
+Orm ·
+128petaFLOPSofFP8Atperformance
+Ne 0 lng
+3 OS 卬 singte-port NVID'A ConnectX-7 VPI with 400Gb/s lnfjniBand
+16x dual-port N Ⅵ 0 BlueField'-3 VPI with 200Gb/s lnfiniBand and Ethernet
+NVlDlANVLinkSwitchSystem
+9xLlNVlDlANVLinkSwitches
+Management Network
+HO baseboard management controUer
+(BMC) with R 」 45
+wa
+NVlDlAAlEnterprise(optimizedAlSOftware)
+NViDlA Base Command (orchestration, scheduling, and cluster management)
+DGXOS/Ubuntu/RedHatEnterpriseLinux/Rocky(operatingsystem)
+S 叩 po
+Three-yearbusiness-standardhardwareandsoftwaresupport
+However, to really expioitthe potential ofthe DGX GH200 , we need to understand the system architecture further by
+examiningthe Grace HopperSuperchip. As shown in the figure below, the GH200 chip features up to 480 GB of LPDDR5X CPU
+memory and supports up tO 144 GB ofHBM3e GPU memory, offering up to 624 GB offast-access memoryon a single GPU-
+CPU superchip. The CPU memory and GPU memory are connected via a cache-coherent interconnect (NVLink-C2C) to provide
+a unified, cache-coherent memory address space. The Hopper GPU can transfer data to/from Hopper GPUs on other
+superchips at 900GB/s via 18x NVLink 4 connections. (Note thatthe specificationsfor network and | / 0 in this figure are bi-
+directional bandwidth).
+NVlDlÅGH200 Grace Hopper Superchip
+CPIJ LPDDR5X
+姍 0G5
+t44GB !
+0M30N
+SfidD 9SZ Ⅵ
+paadS-qö!H
+Grace
+Hopper
+18xNVLink4
+0 一
+16xPCle•5
+CPU
+GPIJ
+5 GB
+PUH B H
+CPU LPDDR5X
+80G3
+f G e
+()n comparison, todaVs H100 GPU is a standalone HopperGPU chip which is connectedto a CPU chip via a 16x PCle-5 / 0 bus
+ata bi-directional bandwidth Of 128GB/s.)
+
+〔PDF 第 8 頁〕
+311
+國立臺灣大學 113 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統
+節次 :
+2
+題 · 311
+共 9 頁之第 8 頁
+Forsimplicity, assume that ourtarget LLM uses an FP8to represent each parameter, mo ofthe calculations are matrix_
+vector multiplications performed in FP8, and the arithmetic intensjtyis 1 FLOPs/Bytefor FP8. suppose we use a DG)(GH200
+tO train the LLM, which ofthefoliowing statements is/aretrue?
+(A) lfwe only usethe GPU memoryto store the input data and parameters, thetotal GPU memorycapacity, 144GBx 32 =
+4.6TB, should be enough to run a LLM with ltrillion parameters, butthe performance is limited to 32 x 4900 GB/s * 1
+FLOPS = 5 petaFLOP/s, which is only20% ofthe peak performance ofthe system.
+(B) is possibleto accelerate thetraining process fora 1 · t 「 枇 ion parameter LLM with 2 sets ofDG)< GH200 , but the scalability
+should be poor, according to the | EEE spectru m article shown in a previous question.
+(C) Because the CPU memory is 3N4times largerthan the GPU memory, ifwe modifyoursoftwareto utilize ofthe unified
+memory feature on each GH200 node, we can train a much larger LLM atthe same speed.
+(D) lfwe cannot afford to buya DGX GH200, we can stilltrytotrain a ltrillion parameter LLM with a high-performance
+storage on one GH200 chip as a poor man's solution. We can use a solid-state disk arraytotake advantage ofthe high-
+speed | / 0 bandwidth (256GB/seach direction is notfarfrom the 500GB/s CPU memory bandwidth) and optimizethe
+software tO minimize the performance degradation.
+(E) Speakingofsoftware optimization, cache blockingis importantto accelerate large-scale matrix-vector multiplications, and
+the same concept can be used here.The principle behind cache blocking is to increase the cache block sizeto reducethe
+nu mber Of cache misses
+接次頁

@@ -1,0 +1,255 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大105｜計算機科學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大105｜計算機科學逐題詳解</h1>
+<p>本卷共6題，已逐題分析全部題號。 其中4題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 6 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>A 得前後綴；B 的根有 B、D、G 三子；C 可換 45 或 55；D 唯一，E 有 16 種；F 用 DFS</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>A* 是含零長路徑的可達矩陣；函式求全對最短路；二分圖無奇環；拓撲序取 DFS 反完成序</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>(A) 4、2、9；(B) 9；(C) aₙ=2·4ⁿ，bₙ=4ⁿ</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>420；aₙ=4·8^(n−1)+5·10^(n−1)；對稱 R₂/R₃，反對稱與遞移皆為 R₄/R₅/R₆</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>(A) 三個半長度乘法，Θ(n^(log₂3))；(B) 三項皆錯</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>(A) [[1,1,−1],[2,2,1],[−1,−1,3]]；(B) 51</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 運算式、樹的編碼與最長根葉延遲</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大105計算機科學原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大105計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(17%) Answer each of the following questions.
+
+(A) (2%) Given an infix expression (a+b)/c*(d-e), please write down the corresponding prefix and postfix expressions.
+
+(B) (2%) Given the following binary tree, which corresponds to a Left Child-Right Sibling representation of a general tree. Please draw the input general tree.
+
+    Node   Left   Right
+    A      B      —
+    B      C      D
+    C      —      E
+    D      F      G
+    E      H      —
+    F      —      I
+    G,H,I  —      —
+
+(C) (2%) Given the following binary search tree (BST), please draw ALL possible tree(s) after deleting the node with key 48.
+
+    Node       Left   Right
+    48         37     77
+    37          —     41
+    77         66      —
+    41         38     45
+    38          —     40
+    66         55     70
+    40,45,55,70 —      —
+
+(D) (3%) Assume the pre-order and in-order traversal of a binary tree are ABDECFHGI and EDBAHFCGI, respectively. Please draw the tree, and explain whether or not the tree is unique.
+
+(E) (3%) Assume the pre-order and post-order traversal of a binary tree are ABDECFHGI and EDBHFIGCA, respectively. Please draw the tree, and explain whether or not the tree is unique.
+
+(F) (5%) A clocked tree is a binary tree in which each node nᵢ is associated with a non-negative delay, delay(nᵢ). The path delay from a root to a node is defined as the summation of delay of all nodes along the path. The longestDelay is defined as the longest path delay among all root-to-leaf paths. Please base on the class definition show on the right to write pseudo codes of function:
+
+    void longestDelay(node *root, int AccDelay);
+
+that computes and stores the longest path delay in the variable “MAX”.
+
+    Class definition
+    class node{
+    int delay;
+    treenode *lchild;
+    treenode *rchild;
+    }
+    int MAX;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 轉中序式為前序、後序。(B) 由左子右兄弟編碼還原一般樹。(C) 列出標準刪除 48 的可能 BST。(D) 由前序和中序建樹並判唯一。(E) 改用前序和後序。(F) 撰寫累積非負節點延遲並更新 MAX 的虛擬碼。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 刪除 48 的所有結果按標準前驅／後繼替換法列出，並說明前序加後序的不唯一性。</p>
+<p><strong>答案：</strong> A 得前後綴；B 的根有 B、D、G 三子；C 可換 45 或 55；D 唯一，E 有 16 種；F 用 DFS。</p>
+<p>(A) 乘除同優先且左結合，根是乘法，左樹是 (a+b)/c，右樹是 d−e。前綴為 <code>* / + a b c - d e</code>，後綴為 <code>a b + c / d e - *</code>。</p>
+<p>(B) 左指標到第一個孩子，沿其右指標列出同父的孩子。得到 A 的孩子依序 B,D,G；B 的孩子 C,E；E 的孩子 H；D 的孩子 F,I；其餘為葉。</p>
+<p>(C) 以下以 x(L,R) 表左右子，· 表空。左子樹最大鍵 45 可替根，刪掉原來 41 的右葉，得 <code>45(37(·,41(38(·,40),·)),77(66(55,70),·))</code>。右子樹最小鍵 55 也可替根，刪掉原來 66 的左葉，得 <code>55(37(·,41(38(·,40),45)),77(66(·,70),·))</code>。這是前驅／後繼替換下的兩個結果，若允許重建或旋轉，還能構造其他合法 BST。</p>
+<p>(D) 前序首 A 為根，在中序切出左 EDB、右 HFCGI。左子樹前序 BDE，得到 B 的左子 D，D 的左子 E。右子樹前序 CFHGI，得到 C 的左子 F、右子 G，F 的左子 H，G 的右子 I。整棵為 <code>A(B(D(E,·),·),C(F(H,·),G(·,I)))</code>。標籤相異，每一步的根和切點唯一。</p>
+<p>(E) 前序和後序也容許 (D) 這棵，後序確為 EDBHFIGCA。A 的兩棵子樹由前序的 B 在後序結束位置定界，C 的兩棵子樹同理由 F 定界。B、D、F、G 分別只帶一個孩子，左右放置在兩種走訪都相同，可各自選擇，故共 2⁴=16 棵。</p>
+<p>(F) 非空樹呼叫前令 MAX=0，再呼叫 longestDelay(root,0)。空樹沒有根葉路徑，可由呼叫端回傳空結果或約定 0。</p>
+<pre><code data-language="text">longestDelay(root, AccDelay):
+    if root is null:
+        return
+    total = AccDelay + root.delay
+    if root.lchild is null and root.rchild is null:
+        MAX = max(MAX, total)
+        return
+    longestDelay(root.lchild, total)
+    longestDelay(root.rchild, total)</code></pre>
+<p>參數 AccDelay 含所有嚴格祖先的延遲；更新後就是當前路徑長。每個葉只訪一次，對所有葉取最大。時間 O(n)，遞迴空間 O(h)。</p>
+<h2 id="q02">Q2 閉包、Floyd–Warshall、二分圖與拓撲序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大105計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(17%) Answer each of the following questions.
+
+(A) (3%) Give a definition for the reflexive transitive closure matrix A* of a directed graph G.
+
+(B) (3%) What does the following function compute?
+
+    void Function1(int cost[][MAX_VERTICES],
+                   int distance[][MAX_VERTICES], int n)
+    {
+        /* cost is the adjacency matrix of some directed graph */
+        int i, j, k;
+        for (i=0; i&lt;n; i++)
+            for (j=0; j&lt;n; j++)
+                distance[i][j] = cost[i][j];
+
+        for (k=0; k&lt;n; k++)
+            for (i=0; i&lt;n; i++)
+                for (j=0; j&lt;n; j++)
+                    if (distance[i][k]+distance[k][j]&lt;
+                        distance[i][j])
+                        distance[i][j] =
+                            distance[i][k] + distance[k][j];
+    }
+
+(C) (3%) Prove or disprove that a graph is bipartite only if it contains no cycles of odd length.
+
+(D) (3%) What is a topological sort (or topological ordering) of a directed acyclic graph?
+
+(E) (5%) Describe a linear time O(|V|+|E|) algorithm for the topological sort of a graph G=(V,E) using the depth first search implementation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 定義有向圖反身遞移閉包。(B) 判定題給 cost/distance 函式。(C) 證明二分圖必要條件為無奇環。(D) 定義拓撲排序。(E) 描述 O(|V|+|E|) DFS 作法。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> Floyd–Warshall 原碼需以適當的無邊值、對角初值及無溢位為前提。</p>
+<p><strong>答案：</strong> A* 是含零長路徑的可達矩陣；函式求全對最短路；二分圖無奇環；拓撲序取 DFS 反完成序。</p>
+<p>(A) A*[i,j]=1 當且僅當 i 可到 j，容許 i=j 的長度 0 路徑。n 頂點時等於 I∨A∨A²∨⋯∨A^{n−1}，其中矩陣乘法用 AND／OR；任何可達異點都可去環取至多 n−1 邊的簡單路徑。</p>
+<p>(B) 程式是 Floyd–Warshall。完成 k 那輪後，distance[i,j] 是只允許編號至 k 作為內部點時的最短距離。走經 k 時成本是 distance[i,k]+distance[k,j]，與不走經 k 的舊值取小。需以對角 0、無邊 ∞ 初始化。若 ∞ 用有限整數哨兵，須先檢查兩段可達並避免加法溢位；有限最短路亦要求沒有可經過的負環。時間 Θ(n³)。</p>
+<p>(C) 二分圖每一步必換一側，走完奇數步會落在另一側，所以閉環只能是偶數長。反向也成立：逐分量以 BFS 深度奇偶著色，若有一條邊兩端同色，沿兩端到樹上最低共同祖先再接此邊會形成奇環。</p>
+<p>(D) 拓撲序是所有頂點的一個排列，每條有向邊 u→v 都要求 u 排在 v 之前。</p>
+<p>(E) 令所有點初始白色，對各未訪點 DFS。進入點時塗灰，沿其鄰接串列遞迴白點；碰到灰點代表回邊與有向環，此時沒有拓撲序。處理完所有出邊後塗黑並把該點附加到結果。最後反轉結果。對 DAG 的 u→v，v 要麼是 DFS 子孫，要麼在檢查該邊前已完成，兩者均先於 u 完成。每個頂點及鄰接邊各處理一次，時間 O(|V|+|E|)。</p>
+<h2 id="q03">Q3 Fermat、CRT 與聯立遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大105計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(17%) Answer each of the following questions.
+
+(A) (5%) Let x and y be integers and m be a positive integer, then x is congruent to y modulo m if (x-y) is divisible by m, we denote this fact as x ≡ y mod m. Fermat’s Little Theorem states that if p is prime and z is an integer not divisible by p then z^(p−1) ≡ 1 mod p. Use Fermat’s Little Theorem to compute 3^302 mod 5, 3^302 mod 7, 3^302 mod 11, respectively.
+
+(B) (5%) Use the results in (A) and Chinese Remainder Theorem to find 3^302 mod 385. (Note that 385 = 5·7·11)
+
+(C) (7%) Solve the simultaneous recurrent relations
+
+    aₙ = 3aₙ₋₁ + 2bₙ₋₁
+    bₙ = aₙ₋₁ + 2bₙ₋₁
+    with a₀=2, b₀=1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用費馬小定理算 3^302 模 5、7、11，再用中國剩餘定理求模 385。解 aₙ=3aₙ₋₁+2bₙ₋₁、bₙ=aₙ₋₁+2bₙ₋₁，初值 a₀=2、b₀=1。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (A) 4、2、9；(B) 9；(C) aₙ=2·4ⁿ，bₙ=4ⁿ。</p>
+<p>(A) 302 對 4、6、10 的餘數均為 2，因為 302−2=300，且 3 與各質數互質。費馬小定理將三個冪都化成 3²，所以分別為 4、2、9。(B) 數字 9 同時滿足三個同餘式；5、7、11 兩兩互質，由 CRT 解模 385 唯一，因此標準餘數為 9。(C) 矩陣 M=[[3,2],[1,2]] 乘初向量 (2,1)^T 得 (8,4)^T=4(2,1)^T。初向量本身是特徵值 4 的向量，所以每一步都乘 4，直接得兩序列的閉式。</p>
+<h2 id="q04">Q4 重複排列、生成函數和關係分類</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大105計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(17%) Answer each of the following questions.
+
+(A) (5%) How many different strings can be made by reordering the letters of the word SUCCESS?
+
+(B) (7%) Assume that a sequence {aₙ} satisfies the recurrence relation aₙ = 8aₙ₋₁ + 10^(n−1) and the initial condition a₁ = 9. Use generating functions to find an explicit formula for aₙ.
+
+(C) (5%) Consider the following relations on {1,2,3,4},
+
+    R₁={(1,1),(1,2),(2,1),(2,2),(3,4),(4,1),(4,4)},
+    R₂={(1,1),(1,2),(2,1)},
+    R₃={(1,1),(1,2),(1,4),(2,1),(2,2),(3,3),(4,1),(4,4)},
+    R₄={(2,1),(3,1),(3,2),(4,1),(4,2),(4,3)},
+    R₅={(1,1),(1,2),(1,3),(1,4),(2,2),(2,3),(2,4),(3,3),(3,4),(4,4)},
+    R₆={(3,4)}.
+
+Which of these relations are symmetric? anti-symmetric? transitive?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 重排 SUCCESS 的不同字串數。(B) 以生成函數解 aₙ=8aₙ₋₁+10^(n−1)、a₁=9。(C) 判斷 R₁ 到 R₆ 的對稱、反對稱及遞移性。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 420；aₙ=4·8^(n−1)+5·10^(n−1)；對稱 R₂/R₃，反對稱與遞移皆為 R₄/R₅/R₆。</p>
+<p>(A) 共 7 個字母，S 重複 3 次、C 重複 2 次，U、E 各一。排列數 7!/(3!2!)=420。</p>
+<p>(B) 設 F(x)=Σ_(n≥1) aₙx^(n−1)。從 n=2 起相加得 F−9=8xF+10x/(1−10x)。因此 F=(9−80x)/((1−8x)(1−10x))=4/(1−8x)+5/(1−10x)。取 x^(n−1) 係數得閉式，n=1 時 4+5=9。</p>
+<p>(C) R₁ 缺 (3,4) 的反向，含 (1,2) 與 (2,1) 而不反對稱，並有 3→4→1 卻無 3→1。R₂、R₃ 的非對角配對都有反向，因此對稱，但都含 1↔2 而不反對稱。R₂ 有 2→1→2 卻無 (2,2)；R₃ 有 2→1→4 卻無 (2,4)，故均不遞移。R₄、R₅ 分別是 &gt; 與 ≤，皆反對稱、遞移，且不對稱。R₆ 的唯一邊是 3→4，無反向且無兩步可接，所以反對稱且遞移，不對稱。</p>
+<h2 id="q05">Q5 Karatsuba 乘法與 NP 完全性的判斷</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" alt="清大105計算機科學原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(17%) Answer each of the following questions.
+
+(A) (8%) Let u and v be two n bit numbers, where we assume that n is a power of 2 for simplicity. Clearly, multiplying u and v straightforwardly requires O(n²) steps.
+
+(a) (4%) Please design a divide-and-conquer approach to compute the product of u and v in O(n^(log₂ 3)) time.
+(b) (4%) Explain why the time complexity of your divide-and-conquer approach is O(n^(log₂ 3)).
+
+(B) (9%) Determine whether the following statements are correct or not and also justify your answers. No points are given for answers without justification.
+
+(a) (3%) The Cook’s theorem states that if the SAT (Satisfiability) problem is in NP, then P = NP.
+(b) (3%) If we want to prove that a decision problem X is NP-complete, it is enough to reduce X to the SAT (Satisfiability) problem.
+(c) (3%) For an NP-complete problem, we need to take exponential time to solve this problem for all kinds of inputs.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 給 O(n^(log₂3)) 的 n 位元分治乘法並分析。(B) 判斷 Cook 定理是否說 SAT∈NP 則 P=NP、證明 X 完全是否只需 X 歸約到 SAT、NP 完全問題是否所有輸入都需指數時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (A) 三個半長度乘法，Θ(n^(log₂3))；(B) 三項皆錯。</p>
+<p>(A) 取 m=n/2、B=2ᵐ，拆成 u=u_HB+u_L、v=v_HB+v_L。遞迴算 p=u_Hv_H、q=u_Lv_L、r=(u_H−u_L)(v_L−v_H)。乘法 r 可對差的絕對值遞迴並恢復符號，兩個絕對值都在 m 位元內。中間係數為 p+q+r=u_Hv_L+u_Lv_H，故 uv=pB²+(p+q+r)B+q。1 位元為基底，其他加減、位移、合併共 O(n) 位元操作。遞迴 T(n)=3T(n/2)+Θ(n) 給 Θ(n^(log₂3))。</p>
+<p>(B)(a) Cook–Levin 定理為 SAT 是 NP-complete。SAT 已在 NP，若 SAT 在 P 才能用所有 NP 問題至 SAT 的歸約推出 P=NP。(b) X≤ₚSAT 僅可由 SAT∈NP 推得 X∈NP；還需要 SAT≤ₚX 以證 X 為 NP-hard。(c) NP 完全性不給每個輸入的時間下界，例如帶明顯矛盾的公式可以很快判定。連最壞情況排除多項式時間都相當於 P≠NP，況且排除多項式也不足以推出指數下界。<a href="https://www.cs.toronto.edu/~sacook/homepage/1971.pdf">Cook 原論文</a> <a href="https://www.claymath.org/millennium/p-vs-np/">Clay Mathematics Institute 的問題狀態</a></p>
+<h2 id="q06">Q6 原地 LU 與歐幾里得演算法</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" alt="清大105計算機科學原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15%) Answer each of the following questions.
+
+(A) (10%) The following algorithm takes an n by n matrix A(1:n,1:n) as input, does LU-decomposition and stores the results in the same array A(1:n,1:n), where L is a unit lower triangular matrix (the diagonal elements are all 1s, and the elements above the diagonals are all 0s) and U is an upper triangular matrix (the elements below the diagonals are all 0s). We further assume that a given matrix can be LU-decomposed in our case.
+
+    for i=1,2,…,n−1
+        for k=i+1,…,n
+            t=−A(k,i)/A(i,i);
+            for j=i+1,…,n
+                A(k,j)=A(k,j)+t*A(i,j);
+            endfor
+            A(k,i)=−t;
+        endfor
+    endfor
+
+Given a 3 by 3 matrix as stated below as an input
+
+    A = [ 1   1  −1
+          2   4  −1
+         −1  −3   3 ]
+
+What are the contents of A after implementing the algorithm? (Show integer parts only).
+
+(B) (5%) Let n ≥ m be positive integers and let r be a nonnegative integers. The following algorithm will compute gcd(n,m), the greatest common divisor of n and m.
+
+    while (m&gt;0) do
+    {r = n mod m;   n=m;   m=r;}
+    Return n
+
+Given n=13923 and m=13056 as input, find the output of n.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 對題給 3×3 矩陣執行原地 LU，求覆寫後的 A。(B) 用題給演算法求 gcd(13923,13056)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (A) [[1,1,−1],[2,2,1],[−1,−1,3]]；(B) 51。</p>
+<p>(A) 第一個 pivot 是 1。第 2 列 t=−2，尾部更新 (4,−1)−2(1,−1)=(2,1)，在 A₂₁ 存 2。第 3 列 t=1，尾部成 (−3,3)+(1,−1)=(−2,2)，在 A₃₁ 存 −1。第二 pivot 是 2，第 3 列 t=1，最後元素 2+1·1=3，A₃₂ 存 −1。從嚴格下三角取 L 的乘數並補單位對角，從上三角取 U，兩者相乘還原輸入。(B) 13923=1·13056+867，13056=15·867+51，867=17·51+0，最後非零餘數 51 即輸出。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

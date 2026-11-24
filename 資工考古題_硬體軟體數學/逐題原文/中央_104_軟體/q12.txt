@@ -1,0 +1,13 @@
+12. Consider another recursive function:
+
+g(p,i,j) {
+    if (i == j) return 0;
+    m = ∞;
+    for(k=i; k < j; k++) {
+        q = g(p,i,k) + g(p,k+1,j) + p[i-1,k,j];
+        if (q < m) m = q; }
+    return m;
+}
+
+If the function is called as g(p,1,n) where n is a positive integer and p is a given array of size n, then the time complexity of this function is:
+(A) Θ(n)  (B) Θ(n²)  (C) Θ(((1+√5)/2)ⁿ)  (D) Θ(2ⁿ)  (E) Θ(3ⁿ).

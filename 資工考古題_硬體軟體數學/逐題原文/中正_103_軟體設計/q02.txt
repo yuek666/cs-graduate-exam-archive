@@ -1,0 +1,13 @@
+(10%) The GNU C compiler supports an extension to ANSI C called “statement expressions,” which allows any compound statement to be treated an expression by enclosing it in parentheses. For example, we can write
+ 
+```c
+#define maxint (a, b) ({int a1 = (a), b1 = (b); a1>b1 ? a1 : b1;})
+```
+ 
+Compare this to the more usual C definition
+ 
+```c
+#define max (a, b) ((a) > (b) ? (a) : (b))
+```
+ 
+Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two macros behave differently, which one is probably a better definition, and explain why.

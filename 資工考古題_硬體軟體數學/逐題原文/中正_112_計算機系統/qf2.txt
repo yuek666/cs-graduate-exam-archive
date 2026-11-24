@@ -1,0 +1,15 @@
+﻿2. The following code section is retrieved from Linux kernel code (/mm/filemap.c), and it describes the
+rules of locking order, The main purpose of predefining the lock order is to break which deadlock
+* Lock ordering:
+—h nunap rwsem ( Che)
+—>private lock dirty _ folio)
+—>swap lock
+rwseltl
+(acquired by fs in truncate path)
+—>invalidate lock
+- >mraap lock
+—>i ramap rwsem
+•page table lock or pte lock (various, tnaLn1y in memory. c)
+(filemap fault)
+->invalidate lock
+condition for preventing deadlock? (c)

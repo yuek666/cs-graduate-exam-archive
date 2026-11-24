@@ -1,0 +1,289 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大105｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大105｜計算機系統逐題詳解</h1>
+<p>本卷共12題，已逐題分析全部題號。 其中7題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 12 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>四條 RAW 加一條 WAR；常見 WB 先寫後讀時三條需 forwarding</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>RS 追蹤來源及功能單元，ROB 依序提交；關閉副作用只在較舊乘法完成且已提交後生效</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>A 為 10 MIPS；B 理想 CPI 趨近 1，最大加速比趨近 4</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>(a) 33；(b) 9；(c) 5 個閘延遲</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>依題表順序：down；up、down；down、down</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>六次均 miss；最後 set 2 為 [22,42]，set 3 為 [27,11]</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>(a) 2 秒；(b) Σᵢ(a₁+Σ_{j&lt;i} bⱼ−aᵢ)</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>(a) data；(b) data；(c) heap；(d) stack；(e) data</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>反向頁表每頁框一項；TLB 命中直接輸出 PPN，失誤查頁表再回填</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>以最近 Δ 次參照估計工作集，活動行程總需求超過頁框數時暫停部分行程</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>任意長度的 truncate 搭配頻繁 append，選索引配置</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>尋道與旋轉等待反覆出現；用 I/O 排程及區塊快取改善</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 五級管線的四條 RAW 與轉送路徑</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大105計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) For the following questions we assume that the pipeline contains 5 stages: IF, ID, EX, M, and W and each stage requires one clock cycle. A MIPS-like assembly is used in the representation.
+
+(a) Explains the concept of forwarding in the pipeline design. (4%)
+(b) Identify all of the data dependencies in the following code. Which dependencies are data hazards that will be resolved via forwarding? (4%)
+
+    ADD $2, $5, $4
+    ADD $4, $2, $5
+    SW  $5, 100($2)
+    ADD $3, $2, $4</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 解釋五級 MIPS 管線的 forwarding。(b) 標出四條 ADD/ADD/SW/ADD 間全部資料相依，說明哪些危障由 forwarding 解決。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以依序五級管線及 WB 同拍先寫後讀判定；另列暫存器時序變更的影響。</p>
+<p><strong>答案：</strong> 四條 RAW 加一條 WAR；常見 WB 先寫後讀時三條需 forwarding。</p>
+<p>(a) 前一條指令的結果一旦在管線暫存器就緒，旁路可直接餵給後一條指令的 EX 輸入，而不必先回寫再從暫存器檔讀。控制器比較來源與較舊指令的目的暫存器；有兩個相符來源時以較新結果優先。</p>
+<p>(b) 將指令編為 I₁ 到 I₄。RAW 是 I₁→I₂、I₁→I₃、I₁→I₄ 的 $2，以及 I₂→I₄ 的 $4。I₁ 也先讀取 $4 而 I₂ 後寫同一暫存器，為 WAR 名稱相依，依序讀、寫回時不會觸發 WAR 危障。I₁→I₂ 的結果由 EX/M 轉送；I₁→I₃ 由 M/W 轉送至 EX，供 SW 算有效位址；I₂→I₄ 的 $4 也由 M/W 轉送。I₁→I₄ 的 $2 在第 5 拍恰好 WB 和 ID 同拍，可用先寫後讀的暫存器檔取得。若無此時序，須設 WB→ID 旁路或多等一拍。</p>
+<h2 id="q02">Q2 亂序處理器對關閉乘法器的排序</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大105計算機系統原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大105計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9%) Suppose out of order execution is adopted in a pipeline design. The figure below gives a generic pipeline architectures with out-of-order pipeline design.
+
+(a) Explain the needed work in the reservation station and reorder buffer, respectively, in order to support out of order execution. (4%)
+(b) In order to reduce power usage, we want to power off a floating point unit when it is no longer in used. The following code fragment uses a new instruction called Power-off to attempt to turn off floating point multiplier when it is no longer in used. To deal with out of order executions, what are the work needed for reservation station and reorder buffer to avoid the “Power-off @multiplier” instruction to be moved in front of the set of multiply instructions. (5%)
+
+    mul.d    $f2,  $f4,  $f6
+    mul.d    $f1,  $f3,  $f5
+    mul.d    $f7,  $f1,  $f2
+    Power-Off  @multiplier
+    /* Integer operations in the rest of the assembly code*/
+    ADD $2, $5, $4
+    ...
+    END
+
+Figure: PC, Instruction Cache, Instruction Queue and Decode/Dispatch Unit feed several Reservation Stations and their functional units. Register File and Data Cache connect to the execution paths. The Commit Unit contains a Reorder Buffer and has feedback to Branch Prediction.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 說明 reservation station 與 ROB 的工作。(b) 使 Power-Off @multiplier 不會在三條 mul.d 之前生效，列出兩個結構各須如何支援。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> RS 追蹤來源及功能單元，ROB 依序提交；關閉副作用只在較舊乘法完成且已提交後生效。</p>
+<p>(a) Reservation station 保存等待發出的操作與就緒的運算元，對未就緒的運算元保存產生者標籤。結果廣播可喚醒等待者，來源和功能單元就緒就可亂序開始。ROB 按程式順序配置表項，保存完成、例外或誤判等狀態；只能從頭提交，使例外與回滾保持精確。</p>
+<p>(b) 將 Power-Off 標為有副作用的功能單元控制指令。RS 把它視為乘法器的排序屏障：若尚有較舊乘法未完成或單元未排空，指令不可實際關電，也要阻止跨越屏障的較新乘法提早占用該單元。ROB 只在 Power-Off 到隊首、較舊指令都已提交且單元已排空時發出實際關電訊號。第一、第二個乘法先產生 f2、f1，第三個都要等，然後才允許關閉。整數 ADD 可先執行，但提交仍遵守 ROB 次序。錯誤路徑上尚未提交的 Power-Off 被清除時不應關電。</p>
+<h2 id="q03">Q3 時脈、CPI 及理想加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大105計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) A non-pipelined processor A has an average CPI (Clock Per Instruction) of 4 and has a clock rate of 40MHz.
+
+(a) What is the MIPS (Million Instructions Per Second) rate of processor A (2%)
+(b) If an improved successor, called processor B, of processor A is designed with four-stage pipeline and has the same clock rate, what is the maximum speedup of processor B as compared with processor A? (4%)
+(c) What is the CPI value of processor B? (2%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>A 無管線，平均 CPI 4、40 MHz。求 A 的 MIPS，並求同頻四級管線 B 的最大加速比和 CPI。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> A 為 10 MIPS；B 理想 CPI 趨近 1，最大加速比趨近 4。</p>
+<p>A 每秒 40×10⁶ 拍，除以每條 4 拍得 10×10⁶ 指令／秒。B 無停頓且管線已滿時每拍完成一條，為 40 MIPS、CPI 1。若同一程式有 N 條，A 用 4N 拍，B 理想用 N+3 拍，所以加速比 4N/(N+3)，當 N 很大趨近 4。</p>
+<h2 id="q04">Q4 波紋與兩級 lookahead 的閘延遲</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Denote respectively sᵢ and cᵢ the Sum and CarryOut of a one-bit adder Adder(aᵢ,bᵢ), where aᵢ and bᵢ are input.
+
+(a) For a 16-bit addition, if we use the ripple adder, how many gate delay is required for generating c₁₆ after bits A, B, and c₀ are applied as input? (2%)
+(b) If we use the carry-look-ahead adder, where the 16-bit adder is divided into four 4-bit adders. In each 4-bit adder there is a 4-bit carry-look-ahead circuit. Let pᵢ=aᵢ+bᵢ and gᵢ=aᵢ*bᵢ and assume there is one gate delay for each pᵢ and gᵢ and two gate delays for each carry c₄, c₈, c₁₂, c₁₆ and final three gate delay for s₁₅. How many gate delay is required for generating c₁₆ after A, B, and c₀ are applied as input? (3%)
+(c) Another way to apply look-ahead circuit is to add a second-level look-ahead circuit. With the second-level look-ahead circuit, how many gate delay is required for generating c₁₆ after A, B, and c₀ are applied as input? (3%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>16 位元加法，求由 A、B、c₀ 到 c₁₆ 的最壞閘延遲，分別採 ripple、四個串接的 4-bit CLA、第二級 CLA。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 採 OR/AND 一級與多輸入閘模型；另區分只計 c₀ 路徑的延遲。</p>
+<p><strong>答案：</strong> (a) 33；(b) 9；(c) 5 個閘延遲。</p>
+<p>令 pᵢ=aᵢ∨bᵢ、gᵢ=aᵢ∧bᵢ，兩者於輸入後 1 層就緒。每個 carry 可寫 gᵢ∨(pᵢ∧cᵢ)，在 pᵢ、gᵢ 已就緒後，從輸入進位到輸出進位為 AND 再 OR 兩層。</p>
+<p>(a) 由 A、B、c₀ 同時有效起計，最長路徑由最低位元的 p/g 生成後串過 16 位的兩層，1+2×16=33。若 p/g 已預備且只看 c₀ 的變化，為 32。</p>
+<p>(b) 每組四位展開進位為兩層 AND–OR，但各組共用的入進位仍從前組串來，故 1+4×2=9。題給 s₁₅ 的後續延遲不在 c₁₆ 路徑。</p>
+<p>(c) 每組形成 group P 與 group G，例如 G=g₃∨p₃g₂∨p₃p₂g₁∨p₃p₂p₁g₀，最晚是 p/g 的一層加兩層群組邏輯。第二級將四組的 P、G 與 c₀ 再展開成兩層，因此 1+2+2=5。此計數假定對應的多輸入 AND/OR 都只算一層。</p>
+<h2 id="q05">Q5 相聯度、容量與區塊大小的取捨</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Please fill “?” with the answer of “up” or “down” in the following. For example, when associativity goes up, the access time goes up.
+
+    Design change           Effect on miss rate     Possible effects
+    Associativity (up)      conflict miss   ?       access time  up
+    Cache size (down)       capacity miss   ?       access time  ?
+    Block size (down)       spatial locality ?      miss penalty ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填 up 或 down：相聯度提高對衝突失誤的影響、容量下降對容量失誤及存取時間的影響、區塊縮小對空間區域性與失誤代價的影響。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 依典型設計趨勢，精確失誤率與命中延遲取決於工作負載和實作。</p>
+<p><strong>答案：</strong> 依題表順序：down；up、down；down、down。</p>
+<p>相聯度上升允許更多同組資料共存，典型衝突失誤下降，但比較與選擇成本可能增加。容量下降使工作集較難裝下，容量失誤上升，較小陣列通常也較快。區塊縮小一次帶回較少鄰近資料，對空間區域性的利用下降；要從下層傳的位元組少，失誤代價的傳輸部分下降。總失誤率仍受可存區塊數與實際參照序列影響。</p>
+<h2 id="q06">Q6 四組二路快取的 LRU 逐筆模擬</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(7%) In 2-way cache, there are already 3 numbers in the sequence of 14, 2, 3 in the cache. The following table shows the time sequences when 14, 2, and 3 are inserted into the 2-way cache. Please insert 6 numbers after and show the time sequence using LRU. 6, 10, 22, 42, 11, 27
+
+    After reference   Set 0     Set 1     Set 2     Set 3
+    14                 — —       — —       14 —      — —
+    2                  — —       — —       14 2      — —
+    3                  — —       — —       14 2      3 —</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>初始參照 14、2、3，再依次參照 6、10、22、42、11、27。依圖中 4 組每組 2 路，用 LRU 填出時序。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 六次均 miss；最後 set 2 為 [22,42]，set 3 為 [27,11]。</p>
+<p>由原三筆可辨識索引為區塊號 mod 4，set 0、1 保持空。每組下列兩欄按實體 way 的位置列出，並在需換出時用該組最久未被存取者。</p>
+<pre><code data-language="text">參照    set 2        set 3        換出
+初始    [14,2]       [3,·]        —
+6       [6,2]        [3,·]        14
+10      [6,10]       [3,·]         2
+22      [22,10]      [3,·]         6
+42      [22,42]      [3,·]        10
+11      [22,42]      [3,11]        —（填空槽）
+27      [22,42]      [27,11]       3</code></pre>
+<p>6、10、22、42 均餘 2，交替換掉該組較舊的 way。11、27 餘 3，11 先填空，27 換掉原較舊的 3。</p>
+<h2 id="q07">Q7 SRTF 個例及一般等待時間公式</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Suppose that there are a number of processes, P₁, P₂, …, in a computer. Their arrival times are denoted by a₁, a₂, …; their CPU burst times are denoted by b₁, b₂, …. Processes are scheduled by the Shortest-Remaining-Time-First scheduling algorithm. Suppose that the context switching takes 0 second.
+
+(a) Consider the case with 2 processes where a₁=0, b₁=10, a₂=4, and b₂=2. In this case, what is the total waiting time (over all the processes)? (5%)
+PS: Waiting time of a process is the sum of the periods spent waiting in the ready queue.
+
+(b) Consider the case with n processes. For each process i, aᵢ &lt; aᵢ₊₁ &lt; aᵢ + bᵢ and bᵢ &lt; bᵢ₊₁. Write the total waiting time (over all the processes) in terms of a₁, a₂, …, aₙ and b₁, b₂, …, bₙ. (5%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>切換成本為零。(a) 對 (a₁,b₁)=(0,10)、(a₂,b₂)=(4,2) 求總等待。(b) 若 aᵢ&lt;aᵢ₊₁&lt;aᵢ+bᵢ 且 bᵢ&lt;bᵢ₊₁，求 n 個行程總等待公式。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 2 秒；(b) Σᵢ(a₁+Σ_{j&lt;i} bⱼ−aᵢ)。</p>
+<p>(a) P₁ 先執行 0–4，剩 6 秒。P₂ 到達時只需 2 秒，搶先執行 4–6 後完成；P₁ 再執行 6–12。只有 P₁ 在 4–6 等待，總等 2 秒。</p>
+<p>(b) 依到達順序 b 嚴格遞增，新到行程的原始 burst 大於任何更早行程的剩餘時間，無法搶占。每次完成後，已在等候者中最早到者 burst 最小，故執行順序為 P₁ 到 Pₙ。第 i 個行程完成時間 Cᵢ≥aᵢ+bᵢ&gt;aᵢ₊₁，下一行程在前一個完成前已到，故從 a₁ 起無閒置。Pᵢ 開始於 a₁+Σ_{j&lt;i}bⱼ，減到達時間即等待。加總得 n·a₁−Σᵢaᵢ+Σⱼ(n−j)bⱼ。</p>
+<h2 id="q08">Q8 程序的靜態資料、堆積與堆疊</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大105計算機系統原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大105計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) A process is a program in execution. A process can be further divided into a text section, data section, heap, and process stack. Consider the below program written in C.
+
+    #include &lt;stdio.h&gt;
+    #include &lt;stdlib.h&gt;
+
+    float float_array[10];
+    static double double_array[10];
+    int main(void)
+    {
+        int num;
+        scanf(&quot;%d&quot;,&amp;num);
+        int *int_array = (int*) malloc(num * sizeof(int));
+        // Some lines are removed for space reason.
+        return 0;
+    }
+    void foo1(int n)
+    {
+        n = (n &gt; 0)? 1 : 0;
+        printf(&quot;%d&quot;, n);
+    }
+    void foo2()
+    {
+        static int count = 0;
+        count++;
+        printf(&quot;%d&quot;, count);
+    }
+
+Please fill in the following blanks with text, data, heap, or stack.
+
+(a) The variable array “float_array” is stored in the _____ section.
+(b) The variable array “double_array” is stored in the _____ section.
+(c) The variable array “int_array” is stored in the _____ section.
+(d) The variable “n” is stored in the _____ section.
+(e) The variable “count” is stored in the _____ section.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>按 text、data、heap 或 stack 填 float_array、double_array、int_array 的配置資料、參數 n 與區域靜態 count 所在位置。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 區分局部指標與其 malloc 配置的空間；參數可經 ABI 暫存器傳遞。</p>
+<p><strong>答案：</strong> (a) data；(b) data；(c) heap；(d) stack；(e) data。</p>
+<p>兩個檔案範圍陣列與區域 static count 都有靜態儲存期，零初始化資料在典型目標檔會放 BSS，按題四分法歸 data。malloc 配置的整數元素歸 heap；保存地址的局部指標 int_array 本身是自動變數，按教材模型歸 stack。foo1 的 n 為參數，教材歸 stack，實作可用暫存器傳遞或消除其實體儲存。text 放編譯後的指令。</p>
+<h2 id="q09">Q9 反向頁表與帶 TLB 的地址轉譯</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大105計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%)
+(a) What is Inverted page table? Show its hardware and explain how it works to convert a logical address to a physical address. (3%)
+(b) Show the paging hardware with TLB (translation look-aside buffer), and explain how it works to convert a logical address to a physical address. (3%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 解釋 inverted page table 並畫出地址轉譯硬體。(b) 畫出用 TLB 的分頁硬體並說明如何形成實體位址。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 反向頁表每頁框一項；TLB 命中直接輸出 PPN，失誤查頁表再回填。</p>
+<p>(a) 傳統頁表按每行程的 VPN 找 PPN，反向頁表則全系統每個實體頁框一項，記錄占用它的 ASID/PID、VPN 及狀態。以 (ASID,VPN) 搜尋，通常用雜湊找到候選後再比對，匹配項的索引就是 PPN。共享頁可用另外的對映資料追蹤多個 (ASID,VPN)。</p>
+<pre><code data-language="text">虛擬位址 [VPN | offset]，另取目前 ASID
+            │
+    (ASID,VPN) → 雜湊／比對反向頁表 → 匹配項索引 PPN
+            └──────────────── offset ─────→ [PPN | offset]</code></pre>
+<p>(b) MMU 將虛擬位址分成 VPN、offset。TLB 先比對 ASID、VPN 和有效位。命中時檢查權限，把 PPN 和原 offset 拼接；失誤時走頁表，若有效且駐留則回填 TLB 再繼續。頁不存在或違反權限時依情況觸發缺頁或保護例外。</p>
+<pre><code data-language="text">虛擬位址 [VPN | offset]
+            │         └──────────────→ 與 PPN 拼接
+        ASID,VPN → TLB → 命中：PPN 與權限
+                   └──→ 失誤：頁表走訪 → 回填 TLB／例外</code></pre>
+<h2 id="q10">Q10 Thrashing 與 working set</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大105計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9%)
+(a) What is thrashing? (3%)
+(b) What is working set (WS) concept? (3%)
+(c) Explain how the WS concept could be used to solve the thrashing problem. (3%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 定義 thrashing。(b) 定義 working set。(c) 說明如何用工作集減少抖動。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 以最近 Δ 次參照估計工作集，活動行程總需求超過頁框數時暫停部分行程。</p>
+<p>(a) 當頁框不足，行程頻繁缺頁、換入後很快又換出，CPU 大量等待分頁 I/O，稱 thrashing。(b) 行程 i 的 WSSᵢ(t,Δ) 是截止 t 的近 Δ 次頁面參照所觸及的相異頁數，對應集合稱工作集。(c) 讓可執行行程各保有估計工作集。若 Σᵢ WSSᵢ 超過可用頁框，先降低多工程度，暫停一些行程並釋放它們的頁框，直到可執行者總需求可容納，再視情況恢復。Δ 太短可能漏掉近期仍需的頁，太長可能涵蓋過期的局部性。</p>
+<h2 id="q11">Q11 頻繁 append／truncate 的磁碟配置</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大105計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) Consider the three disk allocation schemes below: “contiguous allocation”, “linked allocation” and “indexed allocation”. Which scheme will you choose if the file operations are mostly consisted of “append” and “truncate”. Explain your answer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>連續、鏈結、索引配置三種方案，若檔案作業主要為附加與截短，選哪種並說明理由。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以 truncate 至任意長度及常見索引表為前提，並比較帶尾指標的鏈結配置。</p>
+<p><strong>答案：</strong> 任意長度的 truncate 搭配頻繁 append，選索引配置。</p>
+<p>索引把邏輯區塊號映到任意物理區塊，append 可分配任一空閒塊並加索引，檔案不必搬移。truncate 可按新長度直接找到新尾端，釋放後方的索引項及資料塊，不必沿保留的前綴逐塊追指標。連續配置可容易縮短，但後方沒空間時擴張要搬移或改用 extent。鏈結配置若快取尾指標則附加也快；要截到任意非零位置，通常仍需找到新尾端的前驅，或額外維護索引。若只做附加和清空且不需任意位置，帶尾指標的鏈結配置也合理。</p>
+<h2 id="q12">Q12 磁碟隨機 I/O 的定位成本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/105/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大105計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9%) Explain why disk has worse I/O performance for random access, and give two solutions that can improve the random access performance of a disk.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解釋機械磁碟的隨機 I/O 為何較慢，並提出兩種改善方法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 尋道與旋轉等待反覆出現；用 I/O 排程及區塊快取改善。</p>
+<p>每筆分散的小存取常要把磁頭移到新磁道，等扇區旋轉到磁頭下，再傳輸資料；循序存取可把定位成本攤在連續許多區塊。第一種改善是將佇列中的請求按磁道重排，如 SCAN，讓相近請求在同一次磁頭移動中處理。第二種是用 RAM 區塊快取服務反覆讀取的熱門隨機區塊，命中可省掉實體 I/O；獨立、只讀一次的請求則難受惠。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,12 @@
+﻿8. (2%) A system has two memory tiers. Tier O is small and low latency. Tier I is large and higher latency. The
+operating system manages pages and can migrate them between tiers. Which policy choice most directly reduces
+migration thrashing (ping pong) while still capturing hot pages?
+(a). Migrate any page to Tier 0 immediately on its first access in Tier 1, because first touch is the earliest indicator
+of hotness.
+(b). Use page faults as the primary hotness signal and migrate pages only when they fault repeatedly, because faults
+capture the most performance critical pages.
+(c). Use hardware accessed bits (and optionally dirty bits) sampled over fixed epochs, apply hysteresis with a
+promotion threshold and a separate demotion threshold, and enforce a minimum residency time before a page
+is eligible to move again.
+(d). Always keep the most recently allocated pages in Tier O, because temporal locality implies newer pages are
+hotter than older pages.

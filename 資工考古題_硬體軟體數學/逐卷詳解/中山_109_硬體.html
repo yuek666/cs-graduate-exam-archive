@@ -1,0 +1,571 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山109｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山109｜硬體逐題詳解</h1>
+<p>本卷共23題，已逐題分析全部題號。 其中17題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>23 個獨立配分原題號。TLB 實際序列、原指令 CPI 與 DRAM bank 時序逐步列出，未明參數分條件。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1.1</td><td>32-bit PA 時 4 GiB；OS 直映窗口 1 GiB</td><td>疑義待確認</td><td><a href="#q1-1">閱讀解析</a></td></tr><tr><td>Q1.2</td><td>3 GiB</td><td>已詳解</td><td><a href="#q1-2">閱讀解析</a></td></tr><tr><td>Q1.3</td><td>3·2¹⁸=786432 頁</td><td>已詳解</td><td><a href="#q1-3">閱讀解析</a></td></tr><tr><td>Q1.4</td><td>只存可映射範圍 3 MiB；完整固定索引表 4 MiB</td><td>疑義待確認</td><td><a href="#q1-4">閱讀解析</a></td></tr><tr><td>Q1.5</td><td>99 張</td><td>已詳解</td><td><a href="#q1-5">閱讀解析</a></td></tr><tr><td>Q2.1</td><td>3.30</td><td>已詳解</td><td><a href="#q2-1">閱讀解析</a></td></tr><tr><td>Q2.2</td><td>3.30</td><td>已詳解</td><td><a href="#q2-2">閱讀解析</a></td></tr><tr><td>Q2.3</td><td>只對替換項加 3 時 2.90；全類加 3 時 3.20</td><td>疑義待確認</td><td><a href="#q2-3">閱讀解析</a></td></tr><tr><td>Q2.4</td><td>3.20</td><td>已詳解</td><td><a href="#q2-4">閱讀解析</a></td></tr><tr><td>Q3.1</td><td>4 單位大核＋12 小核；8 倍</td><td>已詳解</td><td><a href="#q3-1">閱讀解析</a></td></tr><tr><td>Q3.2</td><td>6.4 倍</td><td>已詳解</td><td><a href="#q3-2">閱讀解析</a></td></tr><tr><td>Q4.1</td><td>7/16=43.75%</td><td>已詳解</td><td><a href="#q4-1">閱讀解析</a></td></tr><tr><td>Q4.2</td><td>13→1、4→5、3→2</td><td>已詳解</td><td><a href="#q4-2">閱讀解析</a></td></tr><tr><td>Q4.3</td><td>最低空框優先：14,13,3,2,6,4,15,頁表</td><td>疑義待確認</td><td><a href="#q4-3">閱讀解析</a></td></tr><tr><td>Q5.1</td><td>5 條（單寬、六級末判定）</td><td>已詳解</td><td><a href="#q5-1">閱讀解析</a></td></tr><tr><td>Q5.2</td><td>N(2−A)</td><td>已詳解</td><td><a href="#q5-2">閱讀解析</a></td></tr><tr><td>Q5.3</td><td>每路每週期一條時 2N；總頻寬未定</td><td>疑義待確認</td><td><a href="#q5-3">閱讀解析</a></td></tr><tr><td>Q6</td><td>32 bytes</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>若 closed-row 算 250 且每次先處理 10，為 4 banks；原文未給 cold latency</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8.1</td><td>無法得知實際延遲；排程綁定機型</td><td>已詳解</td><td><a href="#q8-1">閱讀解析</a></td></tr><tr><td>Q8.2</td><td>硬體和功耗成本；時序較難預測</td><td>已詳解</td><td><a href="#q8-2">閱讀解析</a></td></tr><tr><td>Q8.3</td><td>ready-based issue；register renaming</td><td>已詳解</td><td><a href="#q8-3">閱讀解析</a></td></tr><tr><td>Q8.4</td><td>RAW、WAR、WAW；另有控制與記憶體相依</td><td>已詳解</td><td><a href="#q8-4">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q1-1">Q1.1 實體位址容量與直映區</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. ( 10 % total) Assume a 32-bit, byte-addressed machine with virtual addressing. The two high-order
+bits are 11 is treated as unmapped. These addresses are only accessible by the operating system and
+bypass virtual address translation. The answers need tO express as a multiple Of a power Of 2 , or in
+terms OfKB, MB, GB, or TB as appropriate.
+
+〔PDF 第 2 頁〕
+1.1 ( 2 % ) What is the maximum amountofphysical memorythis system can address?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 位元、byte-addressed。虛擬位址最高兩位是 11 的區域僅 OS 可存取，且繞過位址翻譯。 可定址的最大實體記憶體多少？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 虛擬直映窗口的位數與全機實體位址寬度需要分開。</p>
+<p><strong>答案：</strong> 32-bit PA 時 4 GiB；OS 直映窗口 1 GiB。</p>
+<p>如果「32-bit」也給實體位址寬度，則硬體可標出 <code>2³²</code> 個 byte 位址，即 4 GiB。虛擬前綴 <code>11</code> 只界定一個有 <code>2³⁰</code> 個位址的 OS 直映區，未指定其直映函數或 PA 寬度。若假設物理記憶體只能經該區並由低 30 位直接選擇，實體可見上限才是 1 GiB。單憑該保留區不能判定全部可映射實體 RAM 的容量。</p>
+<h2 id="q1-2">Q1.2 單行程可用虛擬位址空間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. ( 10 % total) Assume a 32-bit, byte-addressed machine with virtual addressing. The two high-order
+bits are 11 is treated as unmapped. These addresses are only accessible by the operating system and
+bypass virtual address translation. The answers need tO express as a multiple Of a power Of 2 , or in
+terms OfKB, MB, GB, or TB as appropriate.
+
+〔PDF 第 2 頁〕
+1.2 ( 2 % ) What is the maximum amount of virtual memory any single process on this system can
+address?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 位元、byte-addressed。虛擬位址最高兩位是 11 的區域僅 OS 可存取，且繞過位址翻譯。 單一使用者行程可定址的虛擬記憶體上限？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3 GiB。</p>
+<p>兩高位的 <code>00,01,10</code> 三個前綴各有 <code>2³⁰</code> 個位址，總 <code>3·2³⁰</code> bytes。<code>11</code> 留給 OS，所以一般行程無法使用其 1 GiB。這是可定址範圍，與實際駐留 RAM 大小無關。</p>
+<h2 id="q1-3">Q1.3 每行程的可用 VPN 數量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q1-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. ( 10 % total) Assume a 32-bit, byte-addressed machine with virtual addressing. The two high-order
+bits are 11 is treated as unmapped. These addresses are only accessible by the operating system and
+bypass virtual address translation. The answers need tO express as a multiple Of a power Of 2 , or in
+terms OfKB, MB, GB, or TB as appropriate.
+
+〔PDF 第 2 頁〕
+1.3 ( 2 % ) How many virtual pages are avallable to each process, assuming 4KB pages?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 位元、byte-addressed。虛擬位址最高兩位是 11 的區域僅 OS 可存取，且繞過位址翻譯。 若頁是 4 KiB，每行程有多少虛擬頁？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3·2¹⁸=786432 頁。</p>
+<p>頁內 offset 12 bits，完整 VPN 寬為 <code>32−12=20</code>。兩高位中 <code>11</code> 不提供使用者映射，故保留 <code>3/4</code> 的 VPN，即 <code>3·2¹⁸=786432</code>。</p>
+<h2 id="q1-4">Q1.4 單級頁表的空間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q1-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. ( 10 % total) Assume a 32-bit, byte-addressed machine with virtual addressing. The two high-order
+bits are 11 is treated as unmapped. These addresses are only accessible by the operating system and
+bypass virtual address translation. The answers need tO express as a multiple Of a power Of 2 , or in
+terms OfKB, MB, GB, or TB as appropriate.
+
+〔PDF 第 2 頁〕
+1.4 ( 2 % ) Assume each page table entry is 4 bytes, how much memory would a single-level page table
+require?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 位元、byte-addressed。虛擬位址最高兩位是 11 的區域僅 OS 可存取，且繞過位址翻譯。 每頁 4 KiB，每 PTE 4 bytes，單級頁表要多少記憶體？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 區分只配置有效 VPN 範圍與為完整 20-bit VPN 保留欄位。</p>
+<p><strong>答案：</strong> 只存可映射範圍 3 MiB；完整固定索引表 4 MiB。</p>
+<p>行程的可映射 VPN 從 0 開始連續 <code>3·2¹⁸</code> 個。用邊界檢查排除 <code>11</code> 區時，單級表只需 <code>3·2¹⁸×4=3·2²⁰</code> bytes。若硬體為完整 20-bit VPN 都配置一欄，則 <code>2²⁰×4=4 MiB</code>，其中 1 MiB 對應的區域不需翻譯。</p>
+<h2 id="q1-5">Q1.5 400 KiB 可配置多少二級頁表</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q1-5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+I. (10% total) Assume a 32-bit, byte-addressed machine with virtual addressing. The two high-order
+bits are II is treated as unmapped. These addresses are only accessible by the operating system and
+bypass virtual address translation. The answers need to express as a multiple of a power of 2, or in
+terms ofKB, MB, GB, or TB as appropriate.
+
+〔PDF 第 2 頁〕
+1.5 (2%) Assuming a two-level page table where half the bits of the virtual page number are used to
+index the first level, and the other half are used to index the second level, how many second-level
+page tables can a process use if its total page table size is limited to 400KB?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 位元、byte-addressed。虛擬位址最高兩位是 11 的區域僅 OS 可存取，且繞過位址翻譯。 4 KiB 頁、4 B PTE，兩級各用半數 VPN 位元，頁表總空間 400 KiB。可用多少二級表？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 99 張。</p>
+<p>20 位 VPN 分成 10+10。假設兩級表項皆 4 bytes，完整第一級及每個第二級都是 <code>1024×4=4096</code> bytes。預算扣掉第一級後是 <code>400−4=396 KiB</code>，可配置 <code>396/4=99</code> 張。即使把第一級只配 768 欄壓成 3 KiB，<code>⌊397/4⌋</code> 仍是 99。</p>
+<h2 id="q2-1">Q2.1 指令組成的加權 CPI</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+2. (15% total) The instruction latency for a given CPU is shown in Table 1.
+Table 1.
+Instructions Breakdown Latenc
+load 5% 3 c cles
+add 5 c cles
+divide 8 c cles
+branch 50% 2 c cles
+shift left 15% 5 c cles
+shift ri t I c cles
+
+〔PDF 第 2 頁〕
+2.1 (3%) Calculate the CPI of the given CPU?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>load/add/divide/branch/shift-left/shift-right 的比例為 5/10/10/50/15/10%，週期數為 3/5/8/2/5/1。 求原 CPU CPI。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3.30。</p>
+<p>依題意用無重疊加權模型。每百條指令共 <code>5·3+10·5+10·8+50·2+15·5+10·1=330</code> 週期，平均 <code>330/100=3.30</code>。若另有管線重疊，單條 latency 與 CPI 的關係要另外建模。</p>
+<h2 id="q2-2">Q2.2 等延遲的加法改減法</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2.2 ( 4 % ) Variant 1 : AII add instructions are replaced with corresponding subtract instructions that take
+the same amount oftime. Calculate the CPI ofthe Variant 1 ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>load/add/divide/branch/shift-left/shift-right 的比例為 5/10/10/50/15/10%，週期數為 3/5/8/2/5/1。 所有 add 改為同延遲 sub，求新 CPI。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3.30。</p>
+<p>改寫保留指令數與每條相應週期數。原本每百條 add 的 <code>10×5</code> 週期由同樣 <code>10×5</code> 的 sub 取代，故 <code>330/100=3.30</code>。</p>
+<h2 id="q2-3">Q2.3 以最低延遲操作替換除法</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q2-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2.3 ( 4 % ) Variant 2 : Remove the highest-latency instruction, and replace a11 those instructions with
+additional latency ofthree cycles for the lowest latency mstruction in the mix. Calculate the CPI 0
+the Variant 2 (relative tO the original instruction count)?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>load/add/divide/branch/shift-left/shift-right 的比例為 5/10/10/50/15/10%，週期數為 3/5/8/2/5/1。 移除最高延遲指令，以帶額外三週期的最低延遲指令替換。CPI 相對原指令數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 額外三週期套在替換的指令或整個類別，原句有兩種讀法。</p>
+<p><strong>答案：</strong> 只對替換項加 3 時 2.90；全類加 3 時 3.20。</p>
+<p>最高為 divide 8 cycles，最低為 shift-right 1 cycle。採每條 divide 換成一個 <code>1+3=4</code> cycle 的操作，原 shift-right 仍 1 cycle，總成本 <code>330−10·8+10·4=290</code>，原分母 100 得 2.90。若題意是同時將整類 shift-right 的硬體延遲升為 4，原本 10 條也各多 3，CPI 變 <code>320/100=3.20</code>。</p>
+<h2 id="q2-4">Q2.4 除法加速、分支延遲增加</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q2-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+2. (15% total) The instruction latency for a given CPU is shown in Table 1.
+Table 1.
+Instructions Breakdown Latenc
+load 5% 3 c cles
+add 5 c cles
+divide 8 c cles
+branch 50% 2 c cles
+shift left 15% 5 c cles
+shift ri t I c cles
+
+〔PDF 第 2 頁〕
+2.4 (4%) Variant 3: Reduce the latency for divides by a factor of four, but increase the latencies o
+branches by 50%. Calculate the CPI of the Variant 3?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>load/add/divide/branch/shift-left/shift-right 的比例為 5/10/10/50/15/10%，週期數為 3/5/8/2/5/1。 divide 延遲降為四分之一，branch 延遲增加 50%，求 CPI。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3.20。</p>
+<p>除法由 8 降為 2，CPI 少 <code>0.10(8−2)=0.60</code>。分支由 2 增為 3，CPI 多 <code>0.50(3−2)=0.50</code>。總得 <code>3.30−0.60+0.50=3.20</code>。</p>
+<h2 id="q3-1">Q3.1 異質多核心的最大加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q3-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+3. (10% total) A old program needs to be parallelized. Then, it can run faster on modern multicore
+processors. In order to execute the program with parallel and serial portions more efficiently, a
+custom heterogeneous processor needs to be designed.
+The processor has one large core which executes code more quickly but takes greater die area on-
+chip, the multiple small cores which execute code more slowly but consume less area, all sharing
+one processor die.
+When program in its parallel portion, all of its threads execute only on small cores.
+When program in its serial portion, the one active thread executes on the large core.
+Performance (execution speed) of a core is proportional to the square root of its area.
+Assume 16 units of die area available. A small core takes I unit of die area. The large core can
+take any number of units of die area n2, where n is the positive number. Area not used by the large
+core will be filled with smaller cores.
+The serial portion is only 10% of total work, and the parallel portion is the remaining 90%.
+
+〔PDF 第 2 頁〕
+3.1 (5%) What would be the speed up for the fastest possible execution of the program?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>總面積 16。大核面積 n²、速度 n，只跑 10% 串行工作。每小核面積與速度皆 1，只跑 90% 平行工作。以單小核跑原程式為基準。 求最快配置及加速比。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 4 單位大核＋12 小核；8 倍。</p>
+<p>按理想平行，放寬為連續小核數時時間 <code>T(n)=0.1/n+0.9/(16−n²)</code>，<code>0&lt;n&lt;4</code>。<code>T′(n)=−0.1/n²+1.8n/(16−n²)²</code>。其零點滿足 <code>(16−n²)²=18n³</code>。左側在區間遞減、右側遞增，唯一交於 <code>n=2</code>，且時間由降轉升。此時面積 4，餘 12 個小核，實際整數配置也達到連續下界。時間 <code>0.1/2+0.9/12=0.125</code>，加速比 8。</p>
+<h2 id="q3-2">Q3.2 16 個同型小核心的加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q3-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+3. (10% total) A old program needs to be parallelized. Then, it can run faster on modern multicore
+processors. In order to execute the program with parallel and serial portions more efficiently, a
+custom heterogeneous processor needs to be designed.
+The processor has one large core which executes code more quickly but takes greater die area on-
+chip, the multiple small cores which execute code more slowly but consume less area, all sharing
+one processor die.
+When program in its parallel portion, all of its threads execute only on small cores.
+When program in its serial portion, the one active thread executes on the large core.
+Performance (execution speed) of a core is proportional to the square root of its area.
+Assume 16 units of die area available. A small core takes I unit of die area. The large core can
+take any number of units of die area n2, where n is the positive number. Area not used by the large
+core will be filled with smaller cores.
+The serial portion is only 10% of total work, and the parallel portion is the remaining 90%.
+
+〔PDF 第 2 頁〕
+3.2 (5%) What would the same program&#x27;s speedup be if all 16 units of die area were used to build a
+homogeneous system with 16 small cores, the serial portion ran on one of the small cores, and the
+arallel rtion ran on all 16 small cores?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>總面積 16。大核面積 n²、速度 n，只跑 10% 串行工作。每小核面積與速度皆 1，只跑 90% 平行工作。以單小核跑原程式為基準。 改為 16 個小核心，串行用一核，平行用全部，求加速。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 6.4 倍。</p>
+<p>以原執行時間 1 正規化。串行仍需 0.1，平行用 16 核需 <code>0.9/16=0.05625</code>，總時間 0.15625，依 Amdahl 模型加速 <code>1/0.15625=6.4</code>。</p>
+<h2 id="q4-1">Q4.1 兩層 LRU 下的 TLB 命中率</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+4. (15% total) An 8-bit byte-addressable virtual address space and the physical memory has 128 bytes.
+Each page contains 16 bytes. A simple, one level translation scheme is used and the page table
+resides in physical memory. The initial contents of the frames of the physical memory are shown in
+Table 2.
+Table 2.
+Frame Number Frame Contents
+Em
+Pa e 13
+2 Pa e 5
+3
+4 Em
+5 Pa e O
+6 Em
+7 Pa e Table
+A three-entry translation lookaside buffer (TLB) that uses Least Recently-Used (LRU) replacement is
+added to this system. Initially, this TLB contains the entries for pages O, 2, and 13. (Note: LRU is
+used to select pages for replacement in physical memory.)
+References (to pages): O, 13, 5, 2, 14, 14, 13, 6, 6, 13, 15, 14, 15, 13, 4, 3.
+
+〔PDF 第 3 頁〕
+4.1 (4%) What is the hit rate of the TLB for this sequence of references?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>VA 8 位元，實體記憶體 128 B，頁 16 B。frames 0..7 初為 [空,13,5,2,空,0,空,頁表]。三項 LRU TLB 初含 0,2,13，實體頁也用 LRU。參考 0,13,5,2,14,14,13,6,6,13,15,14,15,13,4,3。 求 TLB 命中率。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 7/16=43.75%。</p>
+<p>按每個原始參考計一次 TLB 查詢。未命中時查頁表，必要時載入頁面，然後將翻譯插成 MRU。淘汰實體頁時須清掉其 TLB 映射。以下 TLB 由最舊至最新排列，初始順序不影響結果，因前兩次先碰 0、13，頁 2 成為最舊。</p>
+<div class="tablewrap"><table><thead><tr><th>次</th><th>頁</th><th>結果</th><th>TLB（LRU→MRU）</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>hit</td><td>2,13,0</td></tr><tr><td>2</td><td>13</td><td>hit</td><td>2,0,13</td></tr><tr><td>3</td><td>5</td><td>miss</td><td>0,13,5</td></tr><tr><td>4</td><td>2</td><td>miss</td><td>13,5,2</td></tr><tr><td>5</td><td>14</td><td>缺頁</td><td>5,2,14</td></tr><tr><td>6</td><td>14</td><td>hit</td><td>5,2,14</td></tr><tr><td>7</td><td>13</td><td>miss</td><td>2,14,13</td></tr><tr><td>8</td><td>6</td><td>缺頁</td><td>14,13,6</td></tr><tr><td>9</td><td>6</td><td>hit</td><td>14,13,6</td></tr><tr><td>10</td><td>13</td><td>hit</td><td>14,6,13</td></tr><tr><td>11</td><td>15</td><td>缺頁</td><td>6,13,15</td></tr><tr><td>12</td><td>14</td><td>miss</td><td>13,15,14</td></tr><tr><td>13</td><td>15</td><td>hit</td><td>13,14,15</td></tr><tr><td>14</td><td>13</td><td>hit</td><td>14,15,13</td></tr><tr><td>15</td><td>4</td><td>缺頁</td><td>15,13,4</td></tr><tr><td>16</td><td>3</td><td>缺頁</td><td>13,4,3</td></tr></tbody></table></div>
+<p>命中位置為 1、2、6、9、10、13、14，共 7 次。缺頁後重啟同一個參考的內部查詢不另當一筆原序列。</p>
+<h2 id="q4-2">Q4.2 序列末端的 TLB 映射</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q4-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+4. (15% total) An 8-bit byte-addressable virtual address space and the physical memory has 128 bytes.
+Each page contains 16 bytes. A simple, one level translation scheme is used and the page table
+resides in physical memory. The initial contents of the frames of the physical memory are shown in
+Table 2.
+Table 2.
+Frame Number Frame Contents
+Em
+Pa e 13
+2 Pa e 5
+3
+4 Em
+5 Pa e O
+6 Em
+7 Pa e Table
+A three-entry translation lookaside buffer (TLB) that uses Least Recently-Used (LRU) replacement is
+added to this system. Initially, this TLB contains the entries for pages O, 2, and 13. (Note: LRU is
+used to select pages for replacement in physical memory.)
+References (to pages): O, 13, 5, 2, 14, 14, 13, 6, 6, 13, 15, 14, 15, 13, 4, 3.
+
+〔PDF 第 3 頁〕
+4.2 (3%) At the end of this sequence, what three entries are contained in the TLB?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>VA 8 位元，實體記憶體 128 B，頁 16 B。frames 0..7 初為 [空,13,5,2,空,0,空,頁表]。三項 LRU TLB 初含 0,2,13，實體頁也用 LRU。參考 0,13,5,2,14,14,13,6,6,13,15,14,15,13,4,3。 求最終三個 TLB entries。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 13→1、4→5、3→2。</p>
+<p>第 14 次結束時 TLB 為 <code>14,15,13</code>（LRU→MRU）。第 15 次取 4 缺頁，取代實體頁 0 所在 frame 5 並逐出 TLB 的 14。第 16 次取 3 缺頁，取代頁 5 所在 frame 2 並逐出 TLB 的 15。最後由舊到新是頁 13、4、3，frame 分別 1、5、2。</p>
+<h2 id="q4-3">Q4.3 實體頁框的最終內容</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q4-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+4. (15% total) An 8-bit byte-addressable virtual address space and the physical memory has 128 bytes.
+Each page contains 16 bytes. A simple, one level translation scheme is used and the page table
+resides in physical memory. The initial contents of the frames of the physical memory are shown in
+Table 2.
+Table 2.
+Frame Number Frame Contents
+Em
+Pa e 13
+2 Pa e 5
+3
+4 Em
+5 Pa e O
+6 Em
+7 Pa e Table
+A three-entry translation lookaside buffer (TLB) that uses Least Recently-Used (LRU) replacement is
+added to this system. Initially, this TLB contains the entries for pages O, 2, and 13. (Note: LRU is
+used to select pages for replacement in physical memory.)
+References (to pages): O, 13, 5, 2, 14, 14, 13, 6, 6, 13, 15, 14, 15, 13, 4, 3.
+
+〔PDF 第 3 頁〕
+4.3 (8%) What are the contents of the 8 physical frames?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>VA 8 位元，實體記憶體 128 B，頁 16 B。frames 0..7 初為 [空,13,5,2,空,0,空,頁表]。三項 LRU TLB 初含 0,2,13，實體頁也用 LRU。參考 0,13,5,2,14,14,13,6,6,13,15,14,15,13,4,3。 列最終 8 個 frames 的內容。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 空框挑選次序未指定，以下採最小編號優先。</p>
+<p><strong>答案：</strong> 最低空框優先：14,13,3,2,6,4,15,頁表。</p>
+<p>採用最小編號空框優先，三次早期缺頁讓 14、6、15 分別進 frame 0、4、6。第 15 次前，頁 0 上次在第 1 次用，最久未用，頁 4 替換它並留在 frame 5。第 16 次前，頁 5 上次在第 3 次用，成為最舊，頁 3 進 frame 2。frame 7 保留頁表。若空框用另一配置，只有 frame 0、4、6 的 <code>14,6,15</code> 分配會排列不同。</p>
+<h2 id="q5-1">Q5.1 錯猜分支浪費的取指</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+5 · ( 15 % total) Assume a machine with a 7-stage pipeline. Assume that branches are resolved in the sixth
+stage. Assume that 20 % Of instructions are branches. Answer the following questions.
+
+〔PDF 第 3 頁〕
+5 , 1 ( 5 % ) How many instructions of wasted work are there per branch msprediction on this machine?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>七級管線，第六級解決分支，分支占 20%。 每錯猜一次會浪費幾條指令？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 5 條（單寬、六級末判定）。</p>
+<p>分支第 1 週期取指，第 6 週期末判定。在其後的第 2 到第 6 週期，每週期已取一條錯路徑指令，共五條。第 7 週期可轉取正確目標。</p>
+<h2 id="q5-2">Q5.2 分支預測的取指總數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+5. (15% total) Assume a machine with a 7-stage pipeline. Assume that branches are resolved in the sixth
+stage. Assume that 20% of instructions are branches. Answer the following questions.
+
+〔PDF 第 3 頁〕
+5.2 (5%) Assume N instructions are on the correct path of a program and assume a branch predictor
+accuracy of A. Write the equation for the number of instructions that are fetched on this machine in
+terms of N and A.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>七級管線，第六級解決分支，分支占 20%。 正確路徑有 N 條，預測準確率 A，求總取指數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> N(2−A)。</p>
+<p>以每個已提交分支計，分支數為 <code>0.2N</code>，其中 <code>0.2N(1−A)</code> 次錯猜。每次在標準單寬時序多取五條，故總取指 <code>N+5·0.2N(1−A)=N(2−A)</code>。這是期望值，忽略開始／結尾截斷與互相覆蓋的錯猜。</p>
+<h2 id="q5-3">Q5.3 兩路同取時的取指數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q5-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+5. (15% total) Assume a machine with a 7-stage pipeline. Assume that branches are resolved in the sixth
+stage. Assume that 20% of instructions are branches. Answer the following questions.
+
+〔PDF 第 3 頁〕
+5.3 (5%) If the machine were modified so that it used the dual path execution (where an equal number o
+instructions are fetched from each of the two branch paths). Assume that branches are resolved before
+new branches are fetched. Write how many instructions would be fetched in this case as a function o
+N.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>七級管線，第六級解決分支，分支占 20%。 改為兩路取相同數目，下一個分支取指前先解決本分支。求總取指數與 N 關係。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 未寫雙路取指的總寬度，以下分別說明兩種頻寬。</p>
+<p><strong>答案：</strong> 每路每週期一條時 2N；總頻寬未定。</p>
+<p>若五個等待週期中每路每週期各取一條，最後錯路徑的五條全丟棄，每個分支都多取 5，故 <code>N+0.2N·5=2N</code>。一般若等待期間每路各取 k 條，總數 <code>N(1+0.2k)</code>。若全機仍只准每週期取一條，又要兩路等量，五個週期最多兩邊各 2 條，最大為 <code>1.4N</code>；多出的一個取指名額不能在兩路分均。等量條件本身沒有規定 k。</p>
+<h2 id="q06">Q6 真 LRU tag store 反推區塊大小</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 10 % total) A byte-addressable system with 16-bit address ships with a three-way set associative,
+write-back cache. The cache implements a frue LRU replacement policy using the mimmum number
+Of replacement policy bits necessary to implement it. The tag store requires a total of 264 bits 0
+storage. What is the block size of the cache?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>16-bit byte address，3-way write-back cache，用最少位元表達 true LRU。tag store 共 264 bits，求 block 大小。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 32 bytes。</p>
+<p>令 index s 位、offset b 位、tag <code>t=16−s−b</code>。每 set 的 3 ways 可有 <code>3!=6</code> 種新舊順序，至少 <code>⌈log₂6⌉=3</code> 位。標準 tag store 含各 way 的 tag、valid、dirty，故 <code>264=2^s[3(t+2)+3]</code>。<code>s≥4</code> 時 264 除以 <code>2^s</code> 非整數。<code>s=0,1,2</code> 會導致 t 分別為 85、41、19，超過 16。故 <code>s=3</code>，每 set 33 bits，<code>t=8,b=16−3−8=5</code>，block 為 <code>2⁵=32 B</code>。</p>
+<h2 id="q07">Q7 FR-FCFS 與 DRAM bank 數量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山109硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+7. ( 10 % total) A byte-addressable processor is connected to a single memory channel that has a single
+rank of DRAM. The physical address space is 32 bits, and the processor uses the followmg mapping
+shown in TabIe 3 , to index the DRAM. Each DRAM row has a certain number ofcolumns, where a
+column has the same size of a cache line. The processor uses 64-byte cache lines. The CoIumns is 6
+bits and the Cache Line Offset is also 6 bits.ln addition, therowsize is 4 KB.
+TabIe 3 Mapping from the physical address to DRAM
+MSB
+LSB
+Rows
+Banks
+CoIumns Cache Line Offset
+試題請隨卷繳回 , 請留意背面是否有題
+
+〔PDF 第 4 頁〕
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+題號 : 434001
+共 3 頁第 3 頁
+Table 4 shows the memory request queue that has 4 pendingmemoryrequest at time
+Assuming that
+Arowbufferhit takes 50 cycles
+Arowbuffer conflicttakes 250 cycles.
+Requests going t0 different banks can be processed by the banks i11 parallel•
+AII the row buffers are closed attimes 0.
+The controller cannot issue two requests at the same time. Each request takes 10 cycles tO process
+SO ittakes 10 cycles betweenissuing tWO separate requeststo the memory•
+The controller employs First Ready-First Come First serve (FR-FCFS) scheduling policy•
+uest ueue at time 0.
+Table 4 · the state ofthe memo
+Re uest
+A oldest
+D oun est
+Ph sical Address
+0x0000 一 4000
+0x0000-1040
+0x0000-3040
+0x0000 一 4a00
+lfit takes 320 cycles tO finish processing all four requests in the memory&#x27; least hOW many banks
+does this rank of DRAM have?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32-bit PA 由高到低是 row、bank、column 6 bits、offset 6 bits。row 4 KiB。A 0x4000、B 0x1040、C 0x3040、D 0x4a00 依到達排序。hit 50、conflict 250 cycles，初始 row buffers 關閉，各 bank 可並行，controller 處理每請求 10 cycles、發出至少間隔 10，FR-FCFS。320 cycles 完成至少需幾個 banks？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷沒有給 closed-row miss 延遲。列出 4-bank 慣例解及另一模型的反例。</p>
+<p><strong>答案：</strong> 若 closed-row 算 250 且每次先處理 10，為 4 banks；原文未給 cold latency。</p>
+<p>忽略低 12 bits 後的 row-bank block id 為 <code>A=4,B=1,C=3,D=4</code>。若有 <code>2^b</code> 個 banks，bank 為 id 的低 b 位，row 由剩餘高位給出。A、D 永遠同一 bank 同一 row。兩 banks 時 B、C 同 bank 卻是不同 row。若所有非 hit 都是 250 cycles，單 bank 必經至少兩次 row conflict，兩 banks 則 B、C 在同一 bank 串行各 250，均超過 320。</p>
+<p>四 banks 時 A、D 在 bank0，B 在 bank1，C 在 bank3。把 controller 的 10 cycles 計作每次派送前的處理，第一輪 A、B、C 各於 <code>t=10,20,30</code> 開始，於 260、270、280 完成。D 待 A 打開同 row，於 <code>260–270</code> 走 controller，<code>270–320</code> 做 row hit，故總時長 320。</p>
+<p>原卷只給 hit 與 conflict，初始 closed row 缺少單獨延遲。如果 closed-row miss 為 40 cycles，兩 banks 也可符合 320。以相同 controller 模型，B 從 20 到 60，C 同 bank 先處理 10 後從 70 到 320 做 conflict；A 從 10 到 50，D 從 60 到 110 做 hit。採 controller 只限制發出間隔而不加每次處理延遲時，時間也會變。4 banks 是上述明示模型的解。</p>
+<h2 id="q8-1">Q8.1 靜態排程的兩個缺點</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q8-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+8. (15% total) Please answer the following questions.
+
+〔PDF 第 4 頁〕
+8.1 (4%) Give two disadvantages of static code scheduling.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>列出兩個靜態程式碼排程的缺點。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 無法得知實際延遲；排程綁定機型。</p>
+<p>第一，編譯時通常不知道哪次記憶體存取會 miss、分支會往哪邊、指標是否別名，保守排序或固定間距可能留下閒置。第二，針對一台機器的管線、運算單元、發射寬度排出的指令序，在另一微架構上不一定有效，常要重新調校或編譯。</p>
+<h2 id="q8-2">Q8.2 動態排程的兩個缺點</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q8-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+8. (15% total) Please answer the following questions.
+
+〔PDF 第 4 頁〕
+8.2 (4%) Give two disadvantages of dynamic code scheduling.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>列出兩個動態程式碼排程的缺點。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 硬體和功耗成本；時序較難預測。</p>
+<p>第一，發射佇列、比較標籤、喚醒／選取、改名表及 ROB 增加面積、電力和驗證複雜度，關鍵路徑也可能限制時脈。第二，同一段程式的發射順序受快取、分支、其他指令的執行狀況影響，執行時間變異增加，最壞時間分析較難。</p>
+<h2 id="q8-3">Q8.3 動態排程用什麼機制改善</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q8-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+8. (15% total) Please answer the following questions.
+
+〔PDF 第 4 頁〕
+8.3 (4%) What are two mechanisms that dynamic code scheduling uses to mitigate the shortcomings o
+static code scheduling, and why does each mechanism help?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>舉兩項動態排程改善靜態排程短處的機制，並各自解釋。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> ready-based issue；register renaming。</p>
+<p>一是發射佇列／reservation station 跟蹤真實 operand ready 和可用功能單元。較早的 load 遇 miss 時，可以選已就緒的獨立較晚指令先執行，適應實際延遲。二是暫存器改名，給各次寫入不同實體暫存器，消除 WAR/WAW 名稱衝突，擴大可動態選發的指令集合。RAW 仍必須等真正來源。</p>
+<h2 id="q8-4">Q8.4 亂序執行需維持的相依</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E7%A1%AC%E9%AB%94/q8-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+8. ( 15 % total) Please answer the followmg questions.
+
+〔PDF 第 4 頁〕
+8.4 3 % What es of de endencies can occur durin out-of-order execution?
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>亂序執行中可能出現哪些相依類型？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> RAW、WAR、WAW；另有控制與記憶體相依。</p>
+<p>RAW 是真資料相依，後指令讀取前指令產出的值。WAR 是反相依，後寫不得蓋掉前讀仍需的舊值。WAW 是輸出相依，兩次寫的最終可見值須符合程式順序。後兩者的暫存器名稱衝突可用改名。load/store 若同址也會有記憶體順序相依，位址待執行才知道時需記憶體相依檢查。分支另造成控制相依。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

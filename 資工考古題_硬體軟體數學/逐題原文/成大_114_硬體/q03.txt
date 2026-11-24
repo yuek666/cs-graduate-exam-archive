@@ -1,0 +1,27 @@
+﻿〔PDF 第 2 頁〕
+3 ) 【 20 % 亅 (file system and synchronization) Consider a diskfile thatstores asetofkey-valuepairs• 'Y =
+READ(x) ” API isproudedto return thevalue y foradesignatedkey x ifthekey-valuepmr (X'Y) is available
+in $. "WRWE(x,y) ” API is to wntetheprovided (x,y) into if (x,y) is absent; otherwise, WRITE(x,y)
+updates the key x with the value Here, READ (•) and WRITE(•) are tndependent processes ()r threads)•
+Please identifr true ( 0 ) or false (><) for the potential designs, as f0110ws , that optmize the read and write
+operations (intems ofaccess latency) overthe le . Assume S be the setofkey-valuepairs storedin .
+
+〔PDF 第 3 頁〕
+編號 : 147
+第 2 頁 , 共 3 頁
+(a) 阝 % 亅 Part1t10n S into anumber ofdisjointblocks (s), i,e., S = U(s). EachbIock s E S serves as afetching
+unitbetweenthememory 「 anddisk subsystems. Given (x,y) e s, we allocate amemoryblock m to store s
+copied from the disk Then, retrieve ( x 」 from and deliverthe resultfor READ(•). For efficiency, the
+keys shall be organlzed in a balanced search tree,for example.
+(b) 阝 % 〕 For WRITE('),update (x,y) m.When m is replaced, shallbe wHttenbackto andthe
+ongmal s may be overwritten.
+(c) 阝 % 亅 We shall additionally create a 10ca1 file index in the file system for locating (x,y) in S. That is,
+helps rapidly identify which of s S storing (), y). shall be replicated in the memory (denoted by ) to
+mimmze thenumberofIO operationsperfonned overthe disksubsystem. * is updatedfornewly arrivals
+, 刃 due to WRITE(•). Consequently, and may be inconsistent.
+(d) 阝 % 亅 Possibly, multiple WRITE(D operations address the identicalkey These WRITE(•) operationsmey
+be concurrently invoked by distinct clients , One potentiallmplementation is that each WRITE(•) successfully
+acquires the locks for accessing both and before the WRITE(•) canproceedtoupdatethe value of
+Once the value is committed, both locks are released. With such an implementation, it is NOT possible to
+infroduce deadlockdue tovarious WRITE(•) operations.
+Part Ⅱ : Computer Organization 50 % 1

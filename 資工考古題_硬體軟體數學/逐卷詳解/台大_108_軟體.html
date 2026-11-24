@@ -1,0 +1,813 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大108｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大108｜軟體逐題詳解</h1>
+<p>本卷共10題，已逐題分析全部題號。 其中9題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>四頁先核圖補記。10 題及全部小問，heap、雙重雜湊、船舶 LCS 與形狀最小成本已重算，Q5、Q8 原題跨頁。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>b₀=1，bₙ=Σᵢ₌₀ⁿ⁻¹ bᵢbₙ₋₁₋ᵢ；C(2n,n)/(n+1)</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td><code>a c b d + * / e a - / c *</code></td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>層序 [4,5,7,9]</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>Floyd build heap，i=⌊n/2⌋ 遞減到 1</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>(a) F、F、按陣列空間慣例 T；(b) Θ(n²)；(c) q1++、q2--、j++</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>(a) (k+i) mod m；(b) 見表；(c) k=16 與 32 步長皆零</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>F、F、F</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>(A,B,C,D)=(1,0,1,2)</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>6 艘，船號 2、3、7、9、10、12</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>28；#1、#4、#7、#5</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 堆疊輸出排列的 Catalan 數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 , ( 10 % ) Let bn be the numberofdifferent permutations obtainable by passing the numbers 1 , 2 , 3 、 n through a stack and deleting in all
+possible ways. (a) Givethe recursiveformula for bn. (b) Give the analytic formula for bn
+( 5 % 》 Conve the expression &quot;(a/(c* (b+d)))/(e-a)*c&quot; into a postfix form.
+( 10 % ) Draw the final min-heap tree afterthe following operations: insert 7 , insert4, insert 3 , insert 1 , delete min, insert 9 , insert 2 , insert 5 ,
+delete min, delete m in.
+( 8 % ) Describe hOW you can construct a heap Of n keys with O(n) complexity. You can simply use n = 15 as an example to explain your
+idea. (You don&#x27;t need tO provethe complexity.)
+( 20 % ) Quicksort is a fast and commonly used compariso n-based sorting a lgorithm. BeIow you can find a version of quicksort algorithm in
+pseudo codeformat.
+QUICKSORT(A,P, r)
+1 if p &lt; 丆
+2
+3
+4
+= PARTITION(A,p,T 、 )
+QUICKSORT(A,p,q 一 1 )
+QUICKSORT(A,q 十 1 , r)
+PARTITION(A,P, r)
+1
+3
+4
+5
+6
+7
+8
+(a) ( 6 % ) True or false:
+for j = p t0 r 一 1
+exchange 一 4 with
+exchange 十 with
+return i 十 1
+The outputofQUICKSORT() above is a non-increasing sorted sequence. ( 2 % )
+( 1 )
+The QUICKSORT() above is a stable sorting algorithm. ( 2 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依序輸入 1 到 n，可交錯 push 與 pop。求不同輸出排列數 bₙ 的 (a) 遞迴、(b) 閉式。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> b₀=1，bₙ=Σᵢ₌₀ⁿ⁻¹ bᵢbₙ₋₁₋ᵢ；C(2n,n)/(n+1)。</p>
+<p>每個合法操作字有 n 個 push、n 個 pop，任何前綴 push 不少於 pop。給定輸出排列，每個所需下一鍵若尚未 push 就依序 push 到它，然後必須 pop，因先 push 更大的鍵會擋住它。因此排列與合法操作字一一對應。以第一次 push 配對的 pop 為界，內部有 i 對，外部有 n−1−i 對，得到遞迴。全部操作字 <code>C(2n,n)</code> 減去某前綴 pop 過多的壞字 <code>C(2n,n−1)</code>（把第一次越界以前的 push/pop 互換），相減為 Catalan 閉式。</p>
+<h2 id="q02">Q2 帶括號的中序轉後序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 2 )
+The QUICKSORT() above is an in-place sorting algorithm. ( 2 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將 (a/(c*(b+d)))/(e-a)*c 轉為 postfix。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> <code>a c b d + * / e a - / c *</code>。</p>
+<p><code>b+d</code> 給 <code>b d +</code>，乘 c 得 <code>c b d + *</code>，作為 a 的除數得 <code>a c b d + * /</code>。右側 <code>e-a</code> 給 <code>e a -</code>。外層 <code>/</code> 和 <code>*</code> 同優先、左結合，先除括號差值，再乘最後的 c。</p>
+<h2 id="q03">Q3 最小堆的混合操作</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+科目
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 1 頁
+ote: NO partial score will be given fO 「 partiallycorrect answerforsubproblems in each problem (orfora single problem without subproblems).
+Unless otherwise noted, 0 nly the final solution is needed ,
+1 , ( 10 % ) Let bn be the numberofdifferent permutations obtainable by passing the numbers 1 , 2 , 3 、 n through a stack and deleting in all
+possible ways. (a) Givethe recursiveformula for bn. (b) Give the analytic formula for bn
+( 5 % 》 Conve the expression &quot;(a/(c* (b+d)))/(e-a)*c&quot; into a postfix form.
+( 10 % ) Draw the final min-heap tree afterthe following operations: insert 7 , insert4, insert 3 , insert 1 , delete min, insert 9 , insert 2 , insert 5 ,
+delete min, delete m in.
+( 8 % ) Describe hOW you can construct a heap Of n keys with O(n) complexity. You can simply use n = 15 as an example to explain your
+idea. (You don&#x27;t need tO provethe complexity.)
+( 20 % ) Quicksort is a fast and commonly used compariso n-based sorting a lgorithm. BeIow you can find a version of quicksort algorithm in
+pseudo codeformat.
+QUICKSORT(A,P, r)
+1 if p &lt; 丆
+2
+3
+4
+= PARTITION(A,p,T 、 )
+QUICKSORT(A,p,q 一 1 )
+QUICKSORT(A,q 十 1 , r)
+PARTITION(A,P, r)
+1
+3
+4
+5
+6
+7
+8
+(a) ( 6 % ) True or false:
+for j = p t0 r 一 1
+exchange 一 4 with
+exchange 十 with
+return i 十 1
+The outputofQUICKSORT() above is a non-increasing sorted sequence. ( 2 % )
+( 1 )
+The QUICKSORT() above is a stable sorting algorithm. ( 2 % )
+( 2 )
+The QUICKSORT() above is an in-place sorting algorithm. ( 2 % )
+( 3 )
+(b) ( 4 % ) The givenversion OfQUlCKSORTabOVe cannot efficiently processthe cases where in the input array there are a large numberof
+repeated elements. Ana lyze the worst-case runni ng time which occurs When all n keys in the in put array A are identical. Please give
+it in big-O notation in terms Of
+(c) ( 10 % ) TO address the previously mentioned problematic case, we will now develop a new pa rtition algorithm PARITITIONTHREE() that
+separates the input keys intO three groups, the ones that are smallerthan, that are identical tO, and that are larger than the pivot
+key x. The return values ql and q2 represent the indices Of the first and the last keys Of the group that equals the pivot key,
+respectively. Fill the bla nks (A), (B), (C) in PARITIONTHREE() below tO complete the implementation, such that QUICKSORTTH REE() runs in
+O(n)-time when the input array has all n elements identical.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>空 min-heap 依序 insert 7,4,3,1、delete min、insert 9,2,5、delete min、delete min。畫最終樹。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 層序 [4,5,7,9]。</p>
+<p>insert 把值放最後並向上交換。delete-min 取根後將尾值放根，反覆和較小子節點交換。每步層序如下。</p>
+<pre><code data-language="text">[7] → [4,7] → [3,7,4] → [1,3,4,7]
+→ [3,7,4] → [3,7,4,9] → [2,3,4,9,7]
+→ [2,3,4,9,7,5] → [3,5,4,9,7] → [4,5,7,9]
+
+       4
+      / \
+     5   7
+    /
+   9</code></pre>
+<h2 id="q04">Q4 由下而上的 O(n) heap 建構</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+科目
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 1 頁
+ote: NO partial score will be given fO 「 partiallycorrect answerforsubproblems in each problem (orfora single problem without subproblems).
+Unless otherwise noted, 0 nly the final solution is needed ,
+1 , ( 10 % ) Let bn be the numberofdifferent permutations obtainable by passing the numbers 1 , 2 , 3 、 n through a stack and deleting in all
+possible ways. (a) Givethe recursiveformula for bn. (b) Give the analytic formula for bn
+( 5 % 》 Conve the expression &quot;(a/(c* (b+d)))/(e-a)*c&quot; into a postfix form.
+( 10 % ) Draw the final min-heap tree afterthe following operations: insert 7 , insert4, insert 3 , insert 1 , delete min, insert 9 , insert 2 , insert 5 ,
+delete min, delete m in.
+( 8 % ) Describe hOW you can construct a heap Of n keys with O(n) complexity. You can simply use n = 15 as an example to explain your
+idea. (You don&#x27;t need tO provethe complexity.)
+( 20 % ) Quicksort is a fast and commonly used compariso n-based sorting a lgorithm. BeIow you can find a version of quicksort algorithm in
+pseudo codeformat.
+QUICKSORT(A,P, r)
+1 if p &lt; 丆
+2
+3
+4
+= PARTITION(A,p,T 、 )
+QUICKSORT(A,p,q 一 1 )
+QUICKSORT(A,q 十 1 , r)
+PARTITION(A,P, r)
+1
+3
+4
+5
+6
+7
+8
+(a) ( 6 % ) True or false:
+for j = p t0 r 一 1
+exchange 一 4 with
+exchange 十 with
+return i 十 1
+The outputofQUICKSORT() above is a non-increasing sorted sequence. ( 2 % )
+( 1 )
+The QUICKSORT() above is a stable sorting algorithm. ( 2 % )
+( 2 )
+The QUICKSORT() above is an in-place sorting algorithm. ( 2 % )
+( 3 )
+(b) ( 4 % ) The givenversion OfQUlCKSORTabOVe cannot efficiently processthe cases where in the input array there are a large numberof
+repeated elements. Ana lyze the worst-case runni ng time which occurs When all n keys in the in put array A are identical. Please give
+it in big-O notation in terms Of
+(c) ( 10 % ) TO address the previously mentioned problematic case, we will now develop a new pa rtition algorithm PARITITIONTHREE() that
+separates the input keys intO three groups, the ones that are smallerthan, that are identical tO, and that are larger than the pivot
+key x. The return values ql and q2 represent the indices Of the first and the last keys Of the group that equals the pivot key,
+respectively. Fill the bla nks (A), (B), (C) in PARITIONTHREE() below tO complete the implementation, such that QUICKSORTTH REE() runs in
+O(n)-time when the input array has all n elements identical.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明如何在 O(n) 建構 n 鍵的 heap，可用 n=15 舉例。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> Floyd build heap，i=⌊n/2⌋ 遞減到 1。</p>
+<p>以 1 起算陣列直接當完整二元樹，子節點索引 <code>2i,2i+1</code>。葉已是堆。由 <code>⌊n/2⌋</code> 到 1，讓該點在子堆中向下沉，min-heap 時與較小子節點比較交換。n=15 時先處理 7,6,5,4，再 3,2，最後 1。每個節點輪到時兩個子樹已是堆。高度至少 h 的節點至多 <code>⌊n/2^h⌋</code> 個，加總所有可下沉高度不超過 <code>Σₕ≥1 n/2^h=n</code>，故線性。</p>
+<h2 id="q05">Q5 Lomuto quicksort 和三向 partition</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大108軟體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+科目
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 1 頁
+ote: NO partial score will be given fO 「 partiallycorrect answerforsubproblems in each problem (orfora single problem without subproblems).
+Unless otherwise noted, 0 nly the final solution is needed ,
+1 , ( 10 % ) Let bn be the numberofdifferent permutations obtainable by passing the numbers 1 , 2 , 3 、 n through a stack and deleting in all
+possible ways. (a) Givethe recursiveformula for bn. (b) Give the analytic formula for bn
+( 5 % 》 Conve the expression &quot;(a/(c* (b+d)))/(e-a)*c&quot; into a postfix form.
+( 10 % ) Draw the final min-heap tree afterthe following operations: insert 7 , insert4, insert 3 , insert 1 , delete min, insert 9 , insert 2 , insert 5 ,
+delete min, delete m in.
+( 8 % ) Describe hOW you can construct a heap Of n keys with O(n) complexity. You can simply use n = 15 as an example to explain your
+idea. (You don&#x27;t need tO provethe complexity.)
+( 20 % ) Quicksort is a fast and commonly used compariso n-based sorting a lgorithm. BeIow you can find a version of quicksort algorithm in
+pseudo codeformat.
+QUICKSORT(A,P, r)
+1 if p &lt; 丆
+2
+3
+4
+= PARTITION(A,p,T 、 )
+QUICKSORT(A,p,q 一 1 )
+QUICKSORT(A,q 十 1 , r)
+PARTITION(A,P, r)
+1
+3
+4
+5
+6
+7
+8
+(a) ( 6 % ) True or false:
+for j = p t0 r 一 1
+exchange 一 4 with
+exchange 十 with
+return i 十 1
+The outputofQUICKSORT() above is a non-increasing sorted sequence. ( 2 % )
+( 1 )
+The QUICKSORT() above is a stable sorting algorithm. ( 2 % )
+( 2 )
+The QUICKSORT() above is an in-place sorting algorithm. ( 2 % )
+( 3 )
+(b) ( 4 % ) The givenversion OfQUlCKSORTabOVe cannot efficiently processthe cases where in the input array there are a large numberof
+repeated elements. Ana lyze the worst-case runni ng time which occurs When all n keys in the in put array A are identical. Please give
+it in big-O notation in terms Of
+(c) ( 10 % ) TO address the previously mentioned problematic case, we will now develop a new pa rtition algorithm PARITITIONTHREE() that
+separates the input keys intO three groups, the ones that are smallerthan, that are identical tO, and that are larger than the pivot
+key x. The return values ql and q2 represent the indices Of the first and the last keys Of the group that equals the pivot key,
+respectively. Fill the bla nks (A), (B), (C) in PARITIONTHREE() below tO complete the implementation, such that QUICKSORTTH REE() runs in
+O(n)-time when the input array has all n elements identical.
+見背面</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 2 頁
+QUICKSORTTHREE( 」 4,p,r)
+1 if p &lt;
+2
+3
+4
+1 2 ) = PARTITIONTHREE(A,p, r)
+QUICKSORTTHREE(A,P, ql 一
+QUICKSORTTHREE(A,q2 十 1 , r)
+PARTITIONTHREE(A,P,T)
+1
+2
+3
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+ql = p
+q2 =
+while 2
+exchange with 叼
+.j = j 十 1
+elseif &gt;
+exchange with 【 q2 亅
+(B)
+return @1 , q2)
+( 13 % ) When implementing a hash table, one ofthe commonly used collision resolution methods is open addressing. Let k be the key,
+and m be the sizeofthe hashtable. Assume eachtableentry can hold one key
+(a) ( 3 % ) The simplest open addressing method is called linear probing, where if a slot is already occupied, the following slots are
+probed&quot; sequentially. Assume an auxiliary hash function ( ) = k mod m. Please give the hash function h(k,i) of linear
+probing with the given auxiliary function, where i is the number oftimes the hash table has been probed with this key (and thus
+startingfrom 0 ).
+(b) ( 5 % ) Linear probing is easy to implement but suffers from the problem of primary clustering. A more complex open addressing
+method which can mitigate this problem is double hashing, using a hash function in the form of h(), i) = (hl(k) 十
+2 ( k ) ) mod m, with two auxiliary hash functions hl(k) and 九 2 ( k ). i is the number of times the hash table has been probed
+with key k. Assume two auxiliary hash functions 1 ( k ) = k mod 16 , 2 ( ) = 1 十 (k mod 15 ) , and = 16. Show the final hash
+table content after inserting all ofthe following keys to an initially empty hash table in the given order: ( 16 , 3 , 35 , 67 , 51 , 1 , 15 , 31 ,
+19 , 1 刀 .
+(c) ( 5 % 》 Prof. Alpha proposes a different double hashing method, using two auxiliary hash functions hl(k) = kmod 16 , 九 2 ( k ) 一
+2(k mo 8 ) , respectively. Assume the table size = 16. Use an example to briefly explain how prof. Alpha&#x27;s method is
+problematic.
+(6%)True orfalse:
+(a) ( 2 % ) The Dijkstra&#x27;s algorithm (single run) solves the single-source shortest path problem with positive, zero, or negative edge
+weights, if there is no negative cycle.
+(b) ( 2 % ) The Bellman-Ford algorithm (single run) solves the all-pairs shortest path problem with non-negative edge weights.
+(c) ( 2 % ) The Floyd-Warshall algorithm (single run) solves the a ll-pairs shortest path with positive, zero, or negative edge weights, even
+if there are negative cycles.
+( 8 % ) Given a directed graph G where vertex u ()n G) has at least one path to any othervertex ()n G), the following pseudocode is designed
+t0 output an acyclicgraph. However, in Lines 8 , 10 , 11 , and 14 , each ofA, B, C, and D should be 0 , 1 , 0r2 · write down the correctvalues of
+A, B, C, and Dsothatthe pseudocode can successfullyoutput anacyclic graph.
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原 Lomuto 用尾元素 pivot，≤x 放左。(a) 判斷輸出是否非遞增、是否穩定、是否就地。(b) n 個元素全相同時時間。(c) 原三向碼的 A 在交換 A[j] 與 A[q1] 後，B 在交換 A[j] 與 A[q2] 後，C 在等值分支，填空。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> in-place 若包含遞迴 stack 的最壞空間，判定需和教材只看分割陣列空間的慣例分開。</p>
+<p><strong>答案：</strong> (a) F、F、按陣列空間慣例 T；(b) Θ(n²)；(c) q1++、q2--、j++。</p>
+<p><strong>(a)</strong> <code>≤x</code> 在左，遞迴後是非遞減，故 (1) 假。(2) 假，例如 <code>[2a,2b,1]</code> 首趟末交換可成 <code>[1,2b,2a]</code>，同鍵相對順序翻轉。(3) partition 只用常數額外陣列空間，因此教材通常稱 in-place。若把原遞迴呼叫堆疊也要求為 O(1)，此程式最壞深度 Θ(n)，不能稱嚴格常數空間。</p>
+<p><strong>(b)</strong> 所有比較 <code>≤x</code> 皆真，pivot 留在 r。每次只去掉一個元素，<code>T(n)=T(n−1)+Θ(n)=Θ(n²)</code>。</p>
+<p><strong>(c)</strong> 不變式 <code>[p,q1)</code> 小於、<code>[q1,j)</code> 等於、<code>[j,q2]</code> 未掃、<code>(q2,r]</code> 大於。小於時換到 q1、填 A=<code>q1=q1+1</code>，原下一行推 j。大於時換到 q2、填 B=<code>q2=q2−1</code>，換回來的元素還未分類，j 不動。等於只填 C=<code>j=j+1</code>。每次縮一格未掃區。全等鍵只走 C，回傳整段 <code>[p,r]</code>，後續兩邊皆空，總 Θ(n)。</p>
+<h2 id="q06">Q6 線性探查與 double hashing</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 2 頁
+QUICKSORTTHREE( 」 4,p,r)
+1 if p &lt;
+2
+3
+4
+1 2 ) = PARTITIONTHREE(A,p, r)
+QUICKSORTTHREE(A,P, ql 一
+QUICKSORTTHREE(A,q2 十 1 , r)
+PARTITIONTHREE(A,P,T)
+1
+2
+3
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+ql = p
+q2 =
+while 2
+exchange with 叼
+.j = j 十 1
+elseif &gt;
+exchange with 【 q2 亅
+(B)
+return @1 , q2)
+( 13 % ) When implementing a hash table, one ofthe commonly used collision resolution methods is open addressing. Let k be the key,
+and m be the sizeofthe hashtable. Assume eachtableentry can hold one key
+(a) ( 3 % ) The simplest open addressing method is called linear probing, where if a slot is already occupied, the following slots are
+probed&quot; sequentially. Assume an auxiliary hash function ( ) = k mod m. Please give the hash function h(k,i) of linear
+probing with the given auxiliary function, where i is the number oftimes the hash table has been probed with this key (and thus
+startingfrom 0 ).
+(b) ( 5 % ) Linear probing is easy to implement but suffers from the problem of primary clustering. A more complex open addressing
+method which can mitigate this problem is double hashing, using a hash function in the form of h(), i) = (hl(k) 十
+2 ( k ) ) mod m, with two auxiliary hash functions hl(k) and 九 2 ( k ). i is the number of times the hash table has been probed
+with key k. Assume two auxiliary hash functions 1 ( k ) = k mod 16 , 2 ( ) = 1 十 (k mod 15 ) , and = 16. Show the final hash
+table content after inserting all ofthe following keys to an initially empty hash table in the given order: ( 16 , 3 , 35 , 67 , 51 , 1 , 15 , 31 ,
+19 , 1 刀 .
+(c) ( 5 % 》 Prof. Alpha proposes a different double hashing method, using two auxiliary hash functions hl(k) = kmod 16 , 九 2 ( k ) 一
+2(k mo 8 ) , respectively. Assume the table size = 16. Use an example to briefly explain how prof. Alpha&#x27;s method is
+problematic.
+(6%)True orfalse:
+(a) ( 2 % ) The Dijkstra&#x27;s algorithm (single run) solves the single-source shortest path problem with positive, zero, or negative edge
+weights, if there is no negative cycle.
+(b) ( 2 % ) The Bellman-Ford algorithm (single run) solves the all-pairs shortest path problem with non-negative edge weights.
+(c) ( 2 % ) The Floyd-Warshall algorithm (single run) solves the a ll-pairs shortest path with positive, zero, or negative edge weights, even
+if there are negative cycles.
+( 8 % ) Given a directed graph G where vertex u ()n G) has at least one path to any othervertex ()n G), the following pseudocode is designed
+t0 output an acyclicgraph. However, in Lines 8 , 10 , 11 , and 14 , each ofA, B, C, and D should be 0 , 1 , 0r2 · write down the correctvalues of
+A, B, C, and Dsothatthe pseudocode can successfullyoutput anacyclic graph.
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) h′(k)=k mod m，給 linear probing 式。(b) m16，h₁=k mod16、h₂=1+k mod15，依 16,3,35,67,51,1,15,31,19,17 插入，求表。(c) 換 h₂=2(k mod8)，舉失敗例。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) (k+i) mod m；(b) 見表；(c) k=16 與 32 步長皆零。</p>
+<p><strong>(a)</strong> <code>h(k,i)=(k mod m+i) mod m</code>，i 從 0 起，最多檢查 m 個位置。</p>
+<p><strong>(b)</strong> 逐鍵探查位置為 <code>16:[0]</code>、<code>3:[3]</code>、<code>35:[3,9]</code>、<code>67:[3,11]</code>、<code>51:[3,10]</code>、<code>1:[1]</code>、<code>15:[15]</code>、<code>31:[15,1,3,5]</code>、<code>19:[3,8]</code>、<code>17:[1,4]</code>。最後如下。</p>
+<pre><code data-language="text">index  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
+key   16  1  -  3 17 31  -  - 19 35 51 67  -  -  - 15</code></pre>
+<p>此 (b) 的 h₂ 也可能偶數，但指定輸入都在循環前找到空格。一般需要 <code>gcd(h₂,m)=1</code> 才走訪整張表。</p>
+<p><strong>(c)</strong> 先放 16 到 index 0，再放 32。兩者 h₁ 皆 0、h₂ 皆 0，32 只反覆探查被佔的 0，即使其他 15 個格空也失敗。其他偶數步長的週期也至多 8。</p>
+<h2 id="q07">Q7 三種最短路演算法的適用範圍</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 2 頁
+QUICKSORTTHREE( 」 4,p,r)
+1 if p &lt;
+2
+3
+4
+1 2 ) = PARTITIONTHREE(A,p, r)
+QUICKSORTTHREE(A,P, ql 一
+QUICKSORTTHREE(A,q2 十 1 , r)
+PARTITIONTHREE(A,P,T)
+1
+2
+3
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+ql = p
+q2 =
+while 2
+exchange with 叼
+.j = j 十 1
+elseif &gt;
+exchange with 【 q2 亅
+(B)
+return @1 , q2)
+( 13 % ) When implementing a hash table, one ofthe commonly used collision resolution methods is open addressing. Let k be the key,
+and m be the sizeofthe hashtable. Assume eachtableentry can hold one key
+(a) ( 3 % ) The simplest open addressing method is called linear probing, where if a slot is already occupied, the following slots are
+probed&quot; sequentially. Assume an auxiliary hash function ( ) = k mod m. Please give the hash function h(k,i) of linear
+probing with the given auxiliary function, where i is the number oftimes the hash table has been probed with this key (and thus
+startingfrom 0 ).
+(b) ( 5 % ) Linear probing is easy to implement but suffers from the problem of primary clustering. A more complex open addressing
+method which can mitigate this problem is double hashing, using a hash function in the form of h(), i) = (hl(k) 十
+2 ( k ) ) mod m, with two auxiliary hash functions hl(k) and 九 2 ( k ). i is the number of times the hash table has been probed
+with key k. Assume two auxiliary hash functions 1 ( k ) = k mod 16 , 2 ( ) = 1 十 (k mod 15 ) , and = 16. Show the final hash
+table content after inserting all ofthe following keys to an initially empty hash table in the given order: ( 16 , 3 , 35 , 67 , 51 , 1 , 15 , 31 ,
+19 , 1 刀 .
+(c) ( 5 % 》 Prof. Alpha proposes a different double hashing method, using two auxiliary hash functions hl(k) = kmod 16 , 九 2 ( k ) 一
+2(k mo 8 ) , respectively. Assume the table size = 16. Use an example to briefly explain how prof. Alpha&#x27;s method is
+problematic.
+(6%)True orfalse:
+(a) ( 2 % ) The Dijkstra&#x27;s algorithm (single run) solves the single-source shortest path problem with positive, zero, or negative edge
+weights, if there is no negative cycle.
+(b) ( 2 % ) The Bellman-Ford algorithm (single run) solves the all-pairs shortest path problem with non-negative edge weights.
+(c) ( 2 % ) The Floyd-Warshall algorithm (single run) solves the a ll-pairs shortest path with positive, zero, or negative edge weights, even
+if there are negative cycles.
+( 8 % ) Given a directed graph G where vertex u ()n G) has at least one path to any othervertex ()n G), the following pseudocode is designed
+t0 output an acyclicgraph. However, in Lines 8 , 10 , 11 , and 14 , each ofA, B, C, and D should be 0 , 1 , 0r2 · write down the correctvalues of
+A, B, C, and Dsothatthe pseudocode can successfullyoutput anacyclic graph.
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 (a) Dijkstra 一次能處理有負邊無負環的單源，(b) Bellman–Ford 一次解非負全點對，(c) Floyd–Warshall 一次可解連負環在內的全點對。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> F、F、F。</p>
+<p>(a) 取 <code>s→a=1,s→b=2,b→a=−2</code>，沒有環，但 Dijkstra 先定 a=1，真值 0。(b) 一次 Bellman–Ford 只固定一個 source，要求全部來源一般要重跑或改用 APSP 演算法。(c) Floyd–Warshall 可容許負邊。若 i 可經負環到 j，重繞使路徑成本無下界，無有限最短距離。可以用負的 <code>D[k,k]</code> 偵測，再另外把受影響點對標 −∞。</p>
+<h2 id="q08">Q8 三色 DFS 刪除有向環</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大108軟體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大108軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+1
+題號 : 413
+共 4 頁之第 2 頁
+QUICKSORTTHREE( 」 4,p,r)
+1 if p &lt;
+2
+3
+4
+1 2 ) = PARTITIONTHREE(A,p, r)
+QUICKSORTTHREE(A,P, ql 一
+QUICKSORTTHREE(A,q2 十 1 , r)
+PARTITIONTHREE(A,P,T)
+1
+2
+3
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+ql = p
+q2 =
+while 2
+exchange with 叼
+.j = j 十 1
+elseif &gt;
+exchange with 【 q2 亅
+(B)
+return @1 , q2)
+( 13 % ) When implementing a hash table, one ofthe commonly used collision resolution methods is open addressing. Let k be the key,
+and m be the sizeofthe hashtable. Assume eachtableentry can hold one key
+(a) ( 3 % ) The simplest open addressing method is called linear probing, where if a slot is already occupied, the following slots are
+probed&quot; sequentially. Assume an auxiliary hash function ( ) = k mod m. Please give the hash function h(k,i) of linear
+probing with the given auxiliary function, where i is the number oftimes the hash table has been probed with this key (and thus
+startingfrom 0 ).
+(b) ( 5 % ) Linear probing is easy to implement but suffers from the problem of primary clustering. A more complex open addressing
+method which can mitigate this problem is double hashing, using a hash function in the form of h(), i) = (hl(k) 十
+2 ( k ) ) mod m, with two auxiliary hash functions hl(k) and 九 2 ( k ). i is the number of times the hash table has been probed
+with key k. Assume two auxiliary hash functions 1 ( k ) = k mod 16 , 2 ( ) = 1 十 (k mod 15 ) , and = 16. Show the final hash
+table content after inserting all ofthe following keys to an initially empty hash table in the given order: ( 16 , 3 , 35 , 67 , 51 , 1 , 15 , 31 ,
+19 , 1 刀 .
+(c) ( 5 % 》 Prof. Alpha proposes a different double hashing method, using two auxiliary hash functions hl(k) = kmod 16 , 九 2 ( k ) 一
+2(k mo 8 ) , respectively. Assume the table size = 16. Use an example to briefly explain how prof. Alpha&#x27;s method is
+problematic.
+(6%)True orfalse:
+(a) ( 2 % ) The Dijkstra&#x27;s algorithm (single run) solves the single-source shortest path problem with positive, zero, or negative edge
+weights, if there is no negative cycle.
+(b) ( 2 % ) The Bellman-Ford algorithm (single run) solves the all-pairs shortest path problem with non-negative edge weights.
+(c) ( 2 % ) The Floyd-Warshall algorithm (single run) solves the a ll-pairs shortest path with positive, zero, or negative edge weights, even
+if there are negative cycles.
+( 8 % ) Given a directed graph G where vertex u ()n G) has at least one path to any othervertex ()n G), the following pseudocode is designed
+t0 output an acyclicgraph. However, in Lines 8 , 10 , 11 , and 14 , each ofA, B, C, and D should be 0 , 1 , 0r2 · write down the correctvalues of
+A, B, C, and Dsothatthe pseudocode can successfullyoutput anacyclic graph.
+接次頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+題號 : 413
+共 4 頁之第 3 頁
+1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+Cyc1e—Remova1 (G,u)
+lnitialize S as a stack
+Labe1 a1 工 vertices in G as Type—O
+Labe1 u as Type—l
+S.push(u)
+whi1e S is not empty
+v = the top vertex Of S / / Comment :
+if v has a Type—A neighbor w in G
+Remove (v,w) from G
+e1se if Ⅴ a Type—B neighbor w in G
+Labe1 w as Type—C
+S.push(w)
+e130
+Labe1 v as Type—D
+S.POP()
+end if
+end while
+output G
+not S.pop() here
+( 10 % 》 At 9am, 14 ships are leaving fO 「 the Other side as shown belOW&#x27; where the English alphabets mean the types Of those ships• For
+safety reasons, each ship can only stOP at a pier havingthe same alphabet&#x27; and&#x27; ifthe routes OftWO ships cross each other&#x27; one ship needs
+tO wait 15 minutes before leaving.
+D F
+index number 1
+A D B D C E B
+nver
+2 3 4 5 6 7 8
+E
+9
+A
+10
+G
+11
+C
+12
+F
+13
+Pler
+14
+(a) ( 4 % ) write down the maximum number Of ships which can leave at 9a m
+(b) ( 6 % ) FoIIowing (a), write down the index numbers (between 1 and 14 ) Of the ships which can leave at 9am•
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原偽碼給 u 能到達全部頂點。全為 Type0，u 為 Type1 並入 stack。頂點 v 有 Type-A 出鄰則刪邊，否則若有 Type-B 出鄰則標它 Type-C 並推入，其他情況把 v 標 Type-D 並彈出。從 0、1、2 選 A,B,C,D。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (A,B,C,D)=(1,0,1,2)。</p>
+<p>Type0 未發現，Type1 在目前 DFS stack，Type2 已完成。從 v 到 Type1 是回到目前路徑中的祖先或自身，因此刪除此 back edge。到 Type0 的邊可擴展 DFS，推入時立刻標 1。沒有未發現或在 stack 的鄰點才標 2 並彈出。保留每條 <code>v→w</code> 時 w 先於 v 完成，因 w 是已完成者或 DFS 後代。若保留圖有環，沿環完成時間會不斷嚴格下降而回到起點，矛盾。刪的只有當下回到已發現祖先的邊，原本從 u 可達的各點仍會發現。</p>
+<h2 id="q09">Q9 不交叉船舶配對與 LCS</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大108軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+413
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+題號 : 413
+共 4 頁之第 3 頁
+1
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+Cyc1e—Remova1 (G,u)
+lnitialize S as a stack
+Labe1 a1 工 vertices in G as Type—O
+Labe1 u as Type—l
+S.push(u)
+whi1e S is not empty
+v = the top vertex Of S / / Comment :
+if v has a Type—A neighbor w in G
+Remove (v,w) from G
+e1se if Ⅴ a Type—B neighbor w in G
+Labe1 w as Type—C
+S.push(w)
+e130
+Labe1 v as Type—D
+S.POP()
+end if
+end while
+output G
+not S.pop() here
+( 10 % 》 At 9am, 14 ships are leaving fO 「 the Other side as shown belOW&#x27; where the English alphabets mean the types Of those ships• For
+safety reasons, each ship can only stOP at a pier havingthe same alphabet&#x27; and&#x27; ifthe routes OftWO ships cross each other&#x27; one ship needs
+tO wait 15 minutes before leaving.
+D F
+index number 1
+A D B D C E B
+nver
+2 3 4 5 6 7 8
+E
+9
+A
+10
+G
+11
+C
+12
+F
+13
+Pler
+14
+(a) ( 4 % ) write down the maximum number Of ships which can leave at 9a m
+(b) ( 6 % ) FoIIowing (a), write down the index numbers (between 1 and 14 ) Of the ships which can leave at 9am•
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>14 個碼頭由左到右 DFADBDCEBEAGCF，船舶由左到右 EFBEGECAEBDABD，船號 1..14。船只配同類碼頭，兩船航線交叉就不能同時出發。求 9 點最大船數及一組船號。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 6 艘，船號 2、3、7、9、10、12。</p>
+<p>假設每個碼頭只接一艘，兩岸的配對索引必須同時遞增，否則直線航線交叉。因此可配類別正是一個 common subsequence。令 <code>L(i,j)</code> 為兩個前綴的 LCS，空前綴是 0。字母相等取 <code>1+L(i−1,j−1)</code>，不等取 <code>max(L(i−1,j),L(i,j−1))</code>。以船為列、碼頭為欄，最後一列從 j=0 到14 為 <code>0,1,1,2,3,4,5,5,5,5,5,6,6,6,6</code>，故上限 6。回溯配對 <code>(船,碼頭)=(2,2),(3,5),(7,7),(9,8),(10,9),(12,11)</code>，類別 <code>FBCEBA</code>，同類且兩邊索引都遞增。</p>
+<h2 id="q10">Q10 圖形替換的前綴成本 DP</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大108軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">413
+科目 · 資料結構與演算法 ( A )
+題號 : 413
+節次 :
+1
+共 4 頁之第 4 頁
+0. ( 10 % ) The go of this problem is to transform the following sequence Of shapes intO another sequence Of shapes SO that the tOtaI cost is
+minimized.
+The rulesoftransformation are shown below. ForexampIe, ifyou dO not replace anything, thetotal cost is 6 + 3 + 2 + 6 + 2 + 6 + 2 + 6 + 3 +
+2 = 38 」 fyou replace the lasttwo shapes (circle and triangle) bythe rule # 3 , thetotal cost is 6 + 3 + 2 + 6 + 2 + 6 + 2 + 6 + 4 37 , Note that
+you can choose notto replace a shape ifthe tOtal costcan be minimized. AISO, a rule oftransformation can be applied more than once.
+shape cost before
+rule of
+COSt after
+transformation
+transformation
+cost transformatron
+囗 ○ &gt;
+9
+6
+7
+( 6 + 3 )
+# 2
+8
+7
+3
+( 6 + 2 )
+5
+2
+4
+( 3 + 2 )
+8
+6
+( 2 + 6 )
+# 5
+11
+8
+( 6 + 3 + 2 )
+# 6
+12
+( 6 + 2 + 6 )
+10
+7
+( 2 + 6 + 2 )
+(a) ( 4 % ) Write down the minimum totalcost after transforming the given sequence.
+(b) ( 6 % ) FoIIowing (a), write down the applied rules Of transformation from left Of the sequence tO right Of the sequence.
+試題隨回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原串 SCTSTSTSCT，S方、C圓、T三角，成本 6/3/2。替換 #1 SC→7、#2 ST→7、#3 CT→4、#4 TS→6、#5 SCT→8、#6 STS→12、#7 TST→7。可不換且規則可重用，求最低成本及由左到右規則。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 28；#1、#4、#7、#5。</p>
+<p>各規則輸出皆非原 S、C、T，所以有效解就是把輸入切成保留單圖或匹配的 2–3 圖區段。令 <code>D(i)</code> 為前 i 圖形最小成本，<code>D(0)=0</code>。枚舉所有可當結尾的區段，取 <code>D(i−段長)+區段成本</code> 最小。依 i=0..10 得 <code>0,6,7,8,13,14,19,20,25,27,28</code>。回溯從尾端切出 8–10 的 SCT、5–7 的 TST、3–4 的 TS、1–2 的 SC。由左至右即 #1、#4、#7、#5，成本 <code>7+6+7+8=28</code>。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

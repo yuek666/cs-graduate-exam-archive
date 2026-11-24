@@ -1,0 +1,45 @@
+﻿2.
+(c) ( 9 % ) Given a directed graph G=(), , you are asked to detenmne ifG contains
+a source vertex. Note that the given graph maycontain directed cycles. As in
+subproblem (b) an O ( 2 + ) time algorithm is not acceptable. Design amore
+effcient algorithm for this problem and analyze the time complexityofyour
+algoHthm.
+A non-detenninistic (ND) algonthm has two phases, the choosing phase and the checking
+phase, for solving a glven problem. The former is for selecting one 丘 om a specific set of
+choices iteration by iteration. The latter is for checking ifall selected choices constltute a
+solution to the problem. lfso, thealgorithm retums SUCCESS; otherwise, FAILURE.1t is
+assumed that ND algorithm always selects choices that lead to the return ofSUCCESS
+unless there are such choices. A problem is called an NP problem if there exists a
+polynonualtime-complexity ND algonthm solving the problem. For example, the famous
+satisfiability (SAT) problemis anNPproblem. 鳩 SATprob1emis to determine ifa
+Boolean formu 】 a ” … h) ofn BooIean vanablesxl, … is satisfiable orunsatisfiable. A
+formula , … n) is satisfiable (resp ” unsatisfiable) ifthere exists an (resp , (o) TRUE-
+FALSEassignmentofthenvariabIestomaketheformulaTRUE. Thef0110wingp01ynomia1
+time-complexity ND gont called ND-SAT, can solve the SAT problem, which is the
+evldencethat the SATproblemis anNPprobIem.
+AIgorithm: ND-SAT
+lnput: aBooleanformulaJ()1 ” … ,xn) ofn vanablesxl, …
+Output: SUCCESS iffis satisfiable; FAILURE otherunse.
+for ~ 1 to do
+choice({TRUE, FALSE}) //Choose TRUE orFALSEto assign
+if - / ( , … ) ==TRUE then //Check if. ” … · ) is satisfiable orunsatisfiable
+return SUCCESS
+return FAILURE
+lnpractice, wecanproveaprObIemtobeanNPproblembyshowingapoIynomiaIt1me-
+compIex1tyNDaIgorithmsolvingtheprobIem. (a)Bythis concept.pleaseprovethattheexact
+coverdecßionproblem (ECDP) is anNP problemby showingapolynomialtime-complexity
+ND algorithmsoIvmgtheECDP(18%). NotethatyoushouIdfollowtheabove-mentionedND
+algorithm definition and the format of the ND-SAT algorithm That is, the ND algorithm
+shouldcontainthe input description,theoutputdescription, the choosingphase, the checking
+phase, and return statements, otherwise, you will lose some points. (b) Furthermore. please
+analyze thetnnecompIexityofyourND algorithminterms ofthebig0 notauonto showthat
+it indeed.has a pol) 0 al time complexity ( 7 % ). The ECDP is defined as follows. Given a
+universal set U = ( ” ” " of elements, andacoIIectionS={S1 ” ..,sn} ofn sets, whereSiis a
+non-empty subsetofU, lSi theECDP is to determine ifthere existsa collectionS*ofsets
+that isanexactcoverofU, whereS*cS. AcoIIectionS*ofsetsis anexactcoverofUifevery
+element " U appears exactly once 0 y one set of S*. For example, suppose
+, 2 , 3 , 4 , 5 , 6 , 71 is a umversal set ofseven elements, and S={A,B,C,DE}is a collection of
+five sets, where 一 4 = 卩 , 2 , 7}, 巪 1 , 4}, c = 卩 , 5 , 6}, andE={4}. Then, S*={A,D,E}CS
+is an exact cover of U. summary the ECDP with the input of U = , 2 , 3 4 , 5 , 6 , and
+S={A={1,2,7}, 召 = 卩 , 4}, c 巪 4 , 5}, D 巪 3 , 5 , 6 卜巪 4 will return SUCCESS, since
+S*={A,D,E}cSis anexactcoverofU.

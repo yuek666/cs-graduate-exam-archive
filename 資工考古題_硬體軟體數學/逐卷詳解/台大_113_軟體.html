@@ -1,0 +1,532 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大113｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大113｜軟體逐題詳解</h1>
+<p>本卷共13題，已逐題分析全部題號。 其中13題提供答案與詳解，0題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>BCE，E採期望Quicksort</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>AD</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>D</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>BD</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>AE；AVL有2種</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>B：n+k−1</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>CDE</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>CDE</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>BCE</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>BCD</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>CE</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>CE；B原印範圍有誤</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>2與Θ(logΔ)；完整ILP</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 輸出最小x個數的演算法</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大113軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 • ( 5 points) Cons1derthefollowingvariationoftheSelectionProblem: GivenasequenceS= ( al , 42 「 一 , )
+Of n distinct integcrs and two positive intcgers c and wherc cach number in s falls betwecn 1 and
+the goal is tO report the smallest numbers in S in asccnding order. This scenario the
+conventional singlc-processor, random acccss machine (RAM) model, with a machine word size of at
+least 卩 og bits. To tackle this problem, five algorithms have been proposed. Please select the correct
+description(s) below
+A. Algorithm A: The gori 皿 initializes empty max-heap and sequentially numbers
+om S. During insertion. if the size of the max-heap æxceeds it , e 0v8 the
+elernent om the heap. Finally, the reznaming numbers the heap are sorted by heapsort
+and reported. lfc n/logn, AlgorithmA r 山 1 0 ) time in theworst e
+B. Algorithm B. Thealgorithminitiallye.onstructs amin-heap and pro ( 玉 to extractthemini_
+mumelement times. lfn: n/logn: AIgorithm B runs O(n) time in theworst
+C. Algorithm 0 The algorithm begins by performmg radix sort, followed by reporting
+the smallest values. Sn2. AIgorithm C runs in 0 ( time in the worst
+D. Algorithm D: The algorithm performs a counting $ 0 by alloeating an array of length
+traversingthroughS andincrementingC[ai] forea , ltfinullyreportsthesmallestß
+byscanningthrough thecounterarray. lfy 2 A1gorithm D runs inO(n) timeinthe worst
+Algorithm E: The algorithm first qmckselect, i.e.. Randomized-Se1ect, to determine
+the z-thsmallestnumberin S. Subscquently, ittraverscs Sforextracting allnumbers smaller
+than or equalto the :c-th smallestnumber. FinaIIy, these nurnbers are so by q 0
+and reported. The timecomplexity ofAIgorithm E O(n+clog,z.) expectation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>給n個相異整數的序列S及正整數x、y，每個數介於1與y，要按遞增順序輸出最小的x個數。使用單處理器RAM模型，machine word至少⌈log y⌉ bits，哪些敘述正確？</p>
+<p>A：從空max heap依序插入各數，大小超過x就刪最大，最後heap sort並輸出。若x≤n/log n，最壞O(n)。</p>
+<p>B：先建立min heap，再extract-min x次。若x≤n/log n，最壞O(n)。</p>
+<p>C：先radix sort，再輸出最小x個。若y≤n²，最壞O(n)。</p>
+<p>D：配置長y的counter陣列C，掃S對C[aᵢ]加1，再掃counter輸出最小x個。若y≤n²，最壞O(n)。</p>
+<p>E：先以Randomized-Select找第x小值，掃S收集不大於此值的數，再Quicksort輸出；期望時間O(n+x log x)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、E（E採通常randomized Quicksort的期望分析）。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>選項</th><th>判斷與時間分析</th></tr></thead><tbody><tr><td>A</td><td>錯。維持大小x的max heap，每個候選數可能花Θ(log x)，總共O(n log x+x log x)。x≤n/log n不會把n log x變成O(n)；例如x≈√n，遞減輸入使幾乎每次插入與刪最大都要log x。</td></tr><tr><td>B</td><td>對。bottom-up Build-Min-Heap花O(n)，再extract-min x次花O(x log n)。x≤n/log n即使總時間O(n)，且取出順序已遞增。</td></tr><tr><td>C</td><td>對。用base n做radix sort，y≤n²只需常數位（含邊界n²仍至多3位），每趟O(n+n)=O(n)，符合RAM word可容納輸入數。</td></tr><tr><td>D</td><td>錯。Counting sort建立／清零與掃描長y陣列需O(y)，總時間O(n+y)；y≤n²只保證O(n²)，不是O(n)。</td></tr><tr><td>E</td><td>對。Randomized-Select期望O(n)，再掃描O(n)收集恰x個數，randomized Quicksort期望O(x log x)。期望線性可加得O(n+x log x)。這是期望界，不是最壞界；若末段刻意採固定壞pivot的Quicksort，則不能無條件保證此期望。</td></tr></tbody></table></div>
+<h2 id="q02">Q2 非完全二元max tree的遞迴合併</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大113軟體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大113軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+2. ( 5 points) A Maximum Binaay (abbreviated MæcBT) is defiued a binary tree that adheres
+to the max heap property without the necessity of following the complete binary tree property. a
+MaxBT. each p consists ofa value (p.data) and 0 links . le andp.right) pointing to the left
+and right children, respectively. A link to nil indicates theabsence offurther children
+Theprovidedpseudocode, aIthoughincomplete,impIementsarecursivefunctionformergingtwoMæcBTs
+i 址 0 asingle MaxBT. Thisfunction t the root ofthe twoMaxBTs ( 00 and 0 ) ” input
+and returns the root nodeofthemerged MaxBT.
+1 : function MergeMaxBinar3nyeesfruot1, 2 )
+2 : , 0 - thenreturn (a) 0 d if
+3 : r00 = then return 一一一一一一 ( - 一一 • end if
+4 ; if ro 。 data&gt; root2.data then
+5 :
+8 ;
+( ) MergeMaxBinaryTrees(
+return
+(g) MergeMaxBinaryTrees(
+end if
+(d)
+(h)
+比 end ti
+Assuming all the blanks in the above function have been appropriately filled ensure its proper 伈 c 一
+tioning, please select thecorrect description(s) below
+A. (b) and (f) arethc same.
+B- (d), and ( 。 ) distinct.
+
+〔PDF 第 2 頁〕
+科 : 資料結構與演算法
+1
+0. ln the casesof(c) and (g), has 0 y one correct answer.
+D. Exchanging the filled content of (h) and (i) leads to acorrect implementation.
+共
+題 : 312
+頁之第頁
+E. The function works correctly even when the two arguments passed into it refer the s.ame
+tree.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>MaxBT是滿足max-heap大小關係、但不要求complete形狀的binary tree；節點p含data、left、right，nil代表沒有孩子。原卷MergeMaxBinaryTrees(root1,root2)的10個空格a至j用以把兩棵MaxBT合成一棵。原碼先分別檢查root1、root2是否nil，再比較root1.data與root2.data，在較大根下遞迴合併一個子樹，最後傳回新根。程式的空格位置完整保留於上方原文。假設空格皆已正確填入，選正確敘述：</p>
+<p>A：b與f相同。B：c、d、e彼此不同。C：c與g各只有唯一正確填法。D：交換h與i的內容仍正確。E：即使兩個argument指向同一棵tree，函式仍能正確運作。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、D。</strong>一組完整合法填法如下；每次固定選left只是其中一種，選right同樣成立。</p>
+<pre><code data-language="text">Merge(root1, root2):
+    if root1==nil: return root2                # a
+    if root2==nil: return root1                # b
+    if root1.data &gt; root2.data:
+        root1.left=Merge(root1.left, root2)    # c,d,e
+        return root1                         # f
+    else:
+        root2.left=Merge(root1, root2.left)    # g,h,i
+        return root2                         # j</code></pre>
+<p>根值較大的那棵保留為根，把另一棵遞迴合併到其一個子樹；沒有complete tree限制，所以不用修復形狀。</p>
+<p>A對，b=f=root1。B錯，c與d必須是同一個子樹link，如root1.left，並非三者相異。C錯，left或right皆可選。D對，遞迴函式對兩個輸入都會比較根值，交換h、i仍得到合法合併。E錯，要求兩棵樹節點互不相交；若兩個argument都是同一個單節點r，else可能使r.left=Merge(r,nil)=r，產生自己指向自己的cycle，已不是tree。</p>
+<h2 id="q03">Q3 動態陣列的攤銷成本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大113軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 5 points) A Dynamic Array (abbreviated as DArray) is a type of array that permits the insertion
+and delction of elcmcnts at the end dynamically adjust its 0. DArray D maintains thrce crucial
+attributes, including the underlying array D.data, the lo c data size D.size, and the actual array
+capacity D.capacity. The invariant D.size D.capacity holds at any given moment. The Insert(),
+operation appendstheelement ctothe end ofD.data. case D.size = D.capacity, it triggers acallto
+Ræize(D) before appendingc, whereResize(D) allocatesanewandlargerarray,movesallthedatato it,
+increases the value of D.capacity, sets up D data, and finally fi•ees the 01d array. wo implementations
+of Res e ( 刀 ) are provided: ResizeA(D) increases D.capacity by a constant (e.g., 10 ) while ResizeB(D)
+doublesD.capacityeach time.
+TO initialize DArray D, we set D.size to 0 , Dcapacity to 1 , 碰 0 te a size 1 array to
+Assuming that both oc g and freeing arrays of length take 0 ( ) time, and movrng a single
+element takes 0 ( 1 ) time, please select the correet descript.ion(s) below.
+A. DArray ot suitable for randomaccass bec 淞 emo may be relocated.
+B. DArray can 0 y be allocated the heap memory dueto dynamic memory natnre
+C. ResizeA(D) is considered, theamortized timecomplenty of Insert(), is 0 ( 1 ).
+Ⅱ ResizeB(D) is considered, the amortized time complcxity of 1nsert(), isO(1).
+E. the Delete(D) operation, if D.size &gt; 0 · D.size is decreased by one. lf, at this stage,
+D.size &lt; (D.capacity/21, wecreatc ancw r d with asize of 「 D.capacity/21, transferthe
+data to set up d the ncw data array for D.data, and subsequently free the old r
+Then, theamortizedtimecomplexityofmixedlnsortandDelctcoperationscanbcO(1),whcre
+Resize(D) can be either ResizcA(D) or ResizeB(D).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Dynamic Array D允許末端insert/delete，維護D.data、D.size、D.capacity且size≤capacity。Insert若已滿就Resize，配置較大陣列、搬移資料、更新指標與capacity，再free舊陣列。ResizeA每次capacity加常數（如10）；ResizeB每次倍增。初始size0、capacity1。配置及釋放長n陣列都花O(n)，搬移一個元素O(1)。單選正確敘述：</p>
+<p>A：因記憶體會重定位，DArray不適合random access。B：因動態記憶體特性，DArray只能配置在heap。C：ResizeA的Insert攤銷O(1)。D：ResizeB的Insert攤銷O(1)。E：Delete先size減1；若size&lt;⌈capacity/2⌉就配置容量⌈capacity/2⌉、搬移並free舊陣列，則混合insert/delete攤銷可為O(1)，無論採ResizeA或B。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D。</strong></p>
+<p>固定每次加10的ResizeA，在n次insert內需搬移約10+20+⋯+n=Θ(n²)個元素，平均每次Θ(n)，C錯。ResizeB每次倍增，歷次分配／釋放及搬移容量為1+2+4+⋯+2^⌈log n⌉=O(n)，加上n次基本寫入，n次總共O(n)，所以D對。</p>
+<p>A錯，當前陣列仍可用D.data[i]在O(1)隨機存取；搬移影響舊pointer是否有效，不改變索引成本。B錯，DArray管理結構本身可放stack或其他儲存區，內部buffer才需可動態分配，不能說整個DArray只能在heap。</p>
+<p>E錯：首先包含ResizeA已足以反駁；而即使倍增，低於1/2即縮為1/2也缺乏足夠遲滯。以偶數容量C、size=C/2為起點，delete一次觸發Θ(C)縮小，insert兩次超過新容量又觸發Θ(C)擴大，再delete一次便回原起點；只4次操作就可重複Θ(C)成本。常見修正是size≤capacity/4才減半，與滿了才倍增留出間隔。</p>
+<h2 id="q04">Q4 雜湊多數值的分治</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大113軟體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大113軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+4 · ( 10 points) Considerahashfunctionhthatmapsnumerouskeysintoanarray,4,indexedfrom0ton—1.
+The concern is that excessive collisions arising om the keys car potentially cause ineÆciency
+withinthehashtable. Thefollowmgpseudocode,whilenOtcomplete,implementsafunctionthatutilizes
+the divide-and-conquer strategyto ideutifr the casewherestrictly more than halfofthe keys e the
+samehash value. Thefunctiontakes the h ctio handthesubarray Awiththe indexrange from
+to h asinput audreturnsthemajorityhashvalueshared byover L ( - 十 1 ) / 2 」 keys. lfthe
+keys stored in the subarray . 9 not have such majonty hash value, the funct.ion t,
+1 : function FindMajorityHashValue(), , h )
+2 :
+3 :
+4 :
+5 :
+6 :
+7 :
+8 :
+if low-high thenreturn 卩 , )) end
+mid 罒 + Ö/2 亅
+M 。 FindMajorityHashValue(), A, , mid)
+M 。 FindMajorityHashVaIue(), mtd+ 1 )
+C 。 CountElement(A,lou, 卩 M 。
+ng CountEIement(A,low, , M 。 )
+9 : end function
+lnthepseudocode. Cou 址 Eleme ( 。 • val) calculatesand returus thecountofkeysinthesub-
+y whosehashedvaluesareequalto thegivenval. Pleaseselectthecorrectdescnption(s)
+接次頁
+
+〔PDF 第 3 頁〕
+題號 ·
+節次 :
+312
+國立臺灣大學 113 學年度碩士班招生考試試題
+科目 · 資料結構與演算法
+1
+題號 : 312
+共頁之第頁
+A. Ⅰ M o &quot; = , M 0 = 一 1 , A “ h maystill have amAiority value.
+B. 卩 o . has maprity h valueand M 0 = 一 1 : the function shouldreturn
+C. I Cou = C 。 冠 , the functionshould return —1.
+D. Suppose that an implementation of CountElement runs within €(C) time, where ~ = 一
+叨十 1. Thctimc complexity of FindMajorityHashValuc can bc 0 10g ,
+E. Suppose that a magicalimplcmcntation ofCountElcment runs within é(2/10gC) time, where
+~ = 一十 1. The time complcxity of FindMajontyHashVaIue be 0(n).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Hash function h把keys映到陣列A的0至n−1索引。FindMajorityHashValue(h,A,low,high)以分治找嚴格超過一半keys共有的hash值，若沒有則回−1。單元素回其hash；分成左右兩半，分別遞迴得MLeft、MRight，再以CountElement對整段計算這兩個候選的出現數。CountElement(A,low,high,val)回傳此段hash等於val的keys數。選正確敘述：</p>
+<p>A：若兩半都回−1，整段仍可能有多數值。B：若整段有多數且MRight=−1，就應回MLeft。C：若CountLeft=CountRight，應回−1。D：若長ℓ的CountElement花Θ(ℓ)，整體可為O(n log n)。E：若神奇的CountElement花Θ(ℓ/log ℓ)，整體可為O(n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、D。</strong>若整段有多數值v，而左右兩半都沒有v作為多數，兩半v的數量各至多一半，相加不可能嚴格超過整段一半。因此整段多數必出現在至少一半傳回的候選值中，A錯、B對。</p>
+<p>合併時可寫：若CountLeft&gt;floor(length/2)，回傳MLeft；否則若CountRight&gt;floor(length/2)，回傳MRight；否則回−1。候選值−1視為沒有候選即可。</p>
+<p>C錯，兩個候選可能相同，例如全部key的hash皆0，兩半都回0，兩次Count完全相等卻確有多數0。不能把count相等直接當作沒有多數。</p>
+<p>D對，每層總掃描Θ(n)，約log n層，T(n)=2T(n/2)+Θ(n)=Θ(n log n)。E錯，若神奇Count成本Θ(m/log m)，第ℓ層成本Θ(n/(log n−ℓ))，由m≥2的層相加為Θ(n log log n)；底層另有Θ(n)。不是O(n)。</p>
+<h2 id="q05">Q5 BST、AVL與紅黑樹的Join</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大113軟體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大113軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+5. ()O points) A Binary search (abbreviated BST) is a tree structure comprised of nodes that
+maintain a specific order among their keys Given a single node aud two BSTs and in which
+l.key &lt; æ.key &lt; r.key for 0d3 ~ ㄥ and the objective is to design a JO ( , , ) function
+that integrates the given input i 0 a unified BST T with the 10d3 Lu{z•} uR. Be aware that AVL
+and Red-Black trees are specific types ofBSTs. Given the constraint that T, , and share the
+same e. they are required tO beeither all BSTs: 1 AVL trees, or 1 Red-Black trees.
+The Join(L,.t,R) function is implemented with the st : ( 1 ) selecting a subtree from either ㄥ or
+where ibtree is definedas potentially beingempty, port10 or the entire tree, ( 2 ) detaching ,
+( 3 ) attaching under the node ( 4 ) attaching the other tree (which does ot contain ) under
+and ( 5 ) re-attachingthetree rooted to the former parent ofTf. The modified tree is then returned
+T. If T&#x27; has 0 former parent the tree rooted is simply returned T. The following figure
+demonstrates an example result of Join ( 1 : 1 , RI ) , where the letters 0. , 21d denote arbitrary
+subtrees. lnside acircle, the value represents the key ofa node.
+A ○
+JOi , R ~
+8
+2
+10
+4
+8
+note that almost steps, except f01 ( 1 ). 五 e been finalized—there could be multiple ways to
+oose in ( 1 ). The tree returned from Join ( ) rnay not be unique. Additioné11y, umlike AVL
+or Red-Black trees, Jo ( ) d08 】 10t perform re-coloring and re-balancing cousider the following
+argumentspassedint0J0in(L2,:t2,R2). Alluilnodes (consideredasleavesinred blacktrees)areomitted
+for
+2
+1
+10
+3
+5
+6
+7
+9
+8
+13
+11
+12
+15
+14
+16
+17
+Please select thecorrect description(s) below
+A. 0 additional balanceis requiredfor 2 and 2 , i.e., both and are BSTss thereare 6
+possible tree shapesthat 00 d be returnedfrom • ㄧ 0 ( 2 , 2 , ).
+
+〔PDF 第 4 頁〕
+題號 ·
+312
+國立臺灣大學 113 學年度碩士班招生考試試題
+題 : 312
+節次 :
+科目 : 資料結構與演算法
+1
+共
+頁之第
+B. If both and 2 are AVL trees observed, among tree shapas returning from
+JOin ( 2 , , R2 ) , there is aunique tree t AVL t
+C. There are multiple ways to a 1 c ㄖ 0r8 to the in 2 to make a red_blacktree.
+D. There exist* a cO 】 or assignme„nt to nodes 2 {T, such that: ( 1 ) both 2 and
+are red-black trees, ( 2 ) ared-blacktree canbe returned from J 。 in ( 2 , , ) , and ( 3 ) the
+node with the key 4 isBLACK.
+E. There ex a unique c010r assignment to all nodes 21J ( that: ( 1 ) both
+and arered-black trees, ( 2 ) ared-blacktreecan be returnedfrom Joi 2 , , ) , and ( 3 )
+the node with thekey 1 is BLACK.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Join(L,x,R)輸入兩棵BST與單一新節點x，滿足L各key&lt;x.key&lt;R各key；L、R及回傳T須同為BST、AVL或紅黑樹。操作依序為：選L或R的一個子樹T&#x27;（可為空、部分或整棵），取下T&#x27;，把它與另一整棵輸入樹分別接在x下，再將x接回T&#x27;原來的parent；若T&#x27;無parent就直接回x。除選T&#x27;外其他步驟已固定，且禁止recolor與rebalance。原圖L₂為根2、孩子1與3，x₂的key4；R₂完整17以下各節點位置依原圖。選正確敘述：</p>
+<p>A：只要求BST時，Join(L₂,x₂,R₂)可回6種形狀。B：L₂、R₂視為AVL時，所有可能結果中恰1種為AVL。C：有多種方式把R₂著色成紅黑樹。D：存在全部節點的著色，使L₂、R₂及Join結果皆為紅黑樹，且key4為黑。E：存在唯一全部節點著色，使上述三棵皆為紅黑樹，且key1為黑。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、E。</strong>依題目限制，只能選取一個子樹、用新節點4串接，再放回原位置，不能rotate或recolor。</p>
+<p><strong>BST形狀：6種。</strong>可選R₂左spine的10、7、5或其最下空子樹，讓4插在選定位置並以L₂為left；也可選L₂右spine的2、3或空子樹，以R₂為right。其中「選整棵L₂」和「選整棵R₂」得到同一棵以4為根的樹，所以4+3−1=6，A對。</p>
+<p><strong>AVL形狀：2種。</strong>選R₂以7為根的子樹，得到4.left=2、4.right=7，再將4接到10.left；或選R₂以5為根的子樹，得到4.left=2、4.right=5，再將4接到7.left。逐點檢查兩者的左右子樹高度差皆≤1。其他四個BST結果至少一點失衡，因此B的「唯一」錯。</p>
+<p><strong>R₂只有1種合法紅黑著色。</strong>採標準root及NIL為黑：黑點{5,7,9,10,11,13,14,16}，紅點{6,8,12,15,17}。可從底層向上用「紅點孩子皆黑、兩子樹black height相同」推得唯一，故C錯。</p>
+<p>L₂有兩種著色：根2黑，孩子1、3同黑或同紅。加入4後可行的紅黑Join恰有兩種：</p>
+<div class="tablewrap"><table><thead><tr><th>選取的R₂子樹</th><th>L₂的1與3</th><th>4的顏色</th></tr></thead><tbody><tr><td>以7為根</td><td>同黑</td><td>紅</td></tr><tr><td>以5為根</td><td>同紅</td><td>紅</td></tr></tbody></table></div>
+<p>兩種都使4的兩個孩子為黑、左右black height相同，且放回R₂後black height不變。4若黑則經過新串接點的黑高多1，無合法結果，D錯。額外要求1為黑只剩第一列，整體著色唯一，E對。這裡是對所有允許形狀與著色的核對，並未使用題目禁止的recolor來補救。</p>
+<h2 id="q06">Q6 矩陣鏈DP中的依賴數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大113軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 5 poi ) Wewanttomultiplyasequenceofmatriæq , … 。 Mn with the minimumnumber ofm
+plications. Since the matrix multiplication is &amp;*sociative: we n the matrixmultiplication
+in possible orders. Let mi,j be the minimum number ofmultiplications to multiply Mi, … we
+c21 derive recumon ofmi,j, where d are the numbers ofrows d columns ofthe mutrix Mi
+respectively.
+= ( &quot; 十 k + +riCkCj)
+iSk&lt;j
+( 1 )
+NOW consider ms.8+k, 1 &lt; s &lt; 十 &lt; For given 8 and let be the number of s that have
+m + the right hand sidc ofEquation 1 , and be the number ofdiffercnt m&#x27;s that 0 at the
+right-hand side OfEquation 1 when = andj = s+k. What theapproximatevalue of 十 ?
+B. 十 k</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>矩陣鏈M₁⋯Mₙ要以最少scalar multiplications計算。mᵢ,ⱼ為Mᵢ⋯Mⱼ的最少成本，rᵢ、cᵢ是Mᵢ的row、column數，遞迴mᵢ,ⱼ=minᵢ≤ₖ&lt;ⱼ(mᵢ,ₖ+mₖ₊₁,ⱼ+rᵢcₖcⱼ)。固定mₛ,ₛ₊ₖ，1&lt;s&lt;s+k&lt;n。x是有此項出現在右式的mᵢ,ⱼ個數；y是計算mₛ,ₛ₊ₖ本身時，右式不同m的個數。單選x+y的近似值：A s·C(n−k,2)；B n+k；C (n−s)(n−s−k)；D C(k,2)+C(n,2)；E C(n−k−s,2)+C(k,2)。組合式的排版依原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，約n+k（精確為n+k−1）。</strong>固定mₛ,ₛ₊ₖ，它可作為mₛ,ⱼ的左子問題，j=s+k+1至n，共n−s−k次；也可作為mᵢ,ₛ₊ₖ的右子問題，i=1至s−1，共s−1次。因此x=n−k−1。</p>
+<p>計算它本身時，split位置有k個，每個取一個left prefix與一個right suffix；這2k個m的索引各不相同，所以y=2k。相加x+y=n+k−1，對應近似n+k。這裡x計「不同DP狀態的式子」，y計「式子內不同的m」，不是指乘法數值。</p>
+<h2 id="q07">Q7 矩陣鏈DP的合法順序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大113軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 , ( 5 po ) When we compute mz,j&#x27;swith Equation 1 , wemust follow orderofi andj 80 that the
+m•s the right-hand side are kno 、 Ⅵ 1 whe.n we comput.e . selec the correct orders in
+the following choices.
+A. decreasing order ofi+j
+B• iucneasing order 0 +j
+increasingorderof(i—j)2
+D. decreasingorderof(i—j)3
+E. increasingorderof l(i+j)(i 一</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用上一題矩陣鏈式，計算mᵢ,ⱼ之前，右式引用的各m必須已知。哪些排序合法？A i+j遞減；B i+j遞增；C (i−j)²遞增；D (i−j)³遞減；E |(i+j)(i−j)|遞增。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C、D、E。</strong>mᵢ,ⱼ只依賴嚴格較短的左右子區間mᵢ,ₖ、mₖ₊₁,ⱼ。</p>
+<p>C的(i−j)²=(j−i)²由小到大，就是長度由小到大。D的(i−j)³=−(j−i)³由大到小，同樣先短後長。E的|(i+j)(i−j)|=j²−i²；左子區間k²−i²與右子區間j²−(k+1)²都小於j²−i²，故依此排序也會先算完所有依賴。</p>
+<p>A依i+j遞減會讓某個left子問題尚未算，B遞增則可能讓right子問題尚未算。例如m₁,₃依賴m₁,₂與m₂,₃，三者的i+j是4、3、5，無論總和單向排序都會漏掉一側。</p>
+<h2 id="q08">Q8 樹高的逐點與後序計算</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大113軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 · ( 5 points) We define the height ofatree to be the maximum number ofedges om the root
+We a 0 define the levelofa node denoted to be the height ofthe subtreerooted at Which
+ofthe following descriptions is co ect ?
+A. lftmsaleaf,thenl(v)=l.
+B. is an internal de 卩 ( ) = max,esl(s): where S is the set ofchildren of
+C. We can compute by starting abreadth-first-search (BFS) 丘 om travcrsingall nodes of
+the subtrce rooted at and computing thc maximum distance to a leafas l(v). Since there
+areno more 1 &quot; v&#x27;s and each BFS t 0 ( &quot; ) time: the total time complexity O(n2)
+D. We can compute the levels for d by adepth-first-search (DFS) starting om the root
+ofT. That is, wecancompute the level ofan internal node afterwecomputethe ~ valuas of
+all d 戺 nof
+E. Since there are ee nodes to visit, the DFS from thc root takes 0 ( time.
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>樹T的height定義為root到leaf的最大edge數；節點v的level l(v)特別定義為以v為根的子樹height。選正確敘述：A v為leaf則l(v)=1。B 內部點l(v)=maxₛ∈S l(s)，S是其孩子集合。C 對每個v用BFS走訪其子樹、找最遠葉距，總時間O(n²)。D 從T根做DFS，孩子的l算完後再算內部點的l，即可算全部。E 只有n個節點，這個DFS需O(n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C、D、E。</strong>高度按edge數，葉節點l(v)=0；內部點l(v)=1+max{l(s)：s為v孩子}，因此A錯、B漏了+1也錯。</p>
+<p>逐點各跑一次BFS，可找到各自子樹最遠葉距；每次至多O(n)、共n次，所以C的O(n²)上界正確，鏈狀樹也達Θ(n²)。更有效的方法是一次postorder DFS，先算孩子再算父親；每條邊只走常數次，合計Θ(n)，D、E正確。根高度與本題特別命名的節點level都不是「從原根走到該點的depth」。</p>
+<h2 id="q09">Q9 換根後的樹高</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大113軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 5 points) We haveahinnrytree Tandforeverynodet&#x27; GT, wewant to compute thenewheight ifwe
+select the new root.
+Wccons1derthccffectofmakingv thenew root. First, thchcightofthcsubtreeofvisstilll(•v). Sccond,
+sincc is now thc new root, it Ⅸ 】 d go up tO its parcnt and thcn to the farthcst . We dcfinc this
+distance T(v).
+A. Thc new trcc aftcr sclcctingancw root a)ways a binary trcc.
+B. The hcight ofthc trcc aftcr makingv thc ncw r00 s max(l(v),r(v)).
+C. We can compute r(•u) for all trcenodc s atop-down manner. Wc assumc that thc value
+Of v&#x27;s parent is knowu, SO 0 y needs tO consider the value of its parent and the ~
+valueofits sibling T, order to compute its own
+D. The r value oftheroot ofT is 1.
+E. can computethe r values for nodes iu 0 ( &quot; ) time</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對binary tree T的每個v，要算以v改作新根後的height。原子樹向下高度仍為l(v)；從v往原父親再到最遠leaf的距離定為r(v)。選正確敘述：A 換根後仍必為binary tree。B 新height=max(l(v),r(v))。C 可top-down算所有r；已知父親的r，只需父親r與兄弟l。D 原root的r=1。E 全部r可O(n)算完。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、E。</strong>令l(v)是原子樹向下最遠距離；r(v)是從v先走向原父親、再走到原子樹外最遠點的距離。新根v到最遠點的距離為max(l(v),r(v))，B對。</p>
+<p>可設r(root)=0。若u是v的孩子，s是u的兄弟，則</p>
+<pre><code data-language="text">r(u)=max(1, 1+r(v), 2+l(s))，沒有s時省略第三項。</code></pre>
+<p>三項分別走到父親、父親的子樹外、兄弟子樹最深處。先postorder算l，再preorder用已知r(v)算孩子r，兩趟皆O(n)，故C、E對，D的root r=1錯。</p>
+<p>A錯：原本有父親及兩孩子的內部點，改作根後會有3個孩子，因此原二元樹換根後一般只是無向樹的另一種定根方式，不保證仍二元。</p>
+<h2 id="q10">Q10 刪數分段的三種正確遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大113軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 5 points) Cousider a sequence ofnumbers @.1 , … , , ) • Now we remove numbers 0 the sequence
+*0th8twehave 十 1 non-emptysegnentsofnumbers. Forexample, conside.r ( 2 , 3 , 8 , 1 , 4 ). lfweremove
+8 then 艹 have 。 segments ( 2 , 3 ) and ( 1 , 4 ).
+NOW we want to minimize the maximnm surn ofnumberx of segment. Let m(l.n,k) be the
+then what the correct recursion for m when 1 Si &lt; n and 0 &lt; k (j 一 / 2 ?
+C. m(i,j,k) = mi ; , 卜 rm m 十 1 , j , 一 1 ) , ; , )
+D. &quot; , ) =mino+w=k•-l,v.wæominjz;i+l(max(m(i,c- 1 , , m ( + 1 ) )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>從(v₁,…,vₙ)移除k個數，留下k+1段非空連續序列。例如(2,3,8,1,4)移除8得(2,3)與(1,4)。目標最小化各段總和的最大值，令答案為m(1,n,k)。當1≤i&lt;j≤n、0&lt;k≤(j−i)/2，哪些遞迴正確？以下min未寫的變數均取整數；Σ保留原界限：</p>
+<p>A：m(i,j,k)=minₓ₌ᵢʲ max(Σᵧ₌ₓʲvᵧ,m(i,x,k−1))。</p>
+<p>B：m(i,j,k)=minₓ₌ᵢ₊₁ʲ⁻¹ max(Σᵧ₌ₓ₊₁ʲvᵧ,m(i,x−1,k−1))。</p>
+<p>C：m(i,j,k)=minₓ₌ᵢ₊₁ʲ⁻¹ max(m(x+1,j,k−1),Σᵧ₌ᵢˣ⁻¹vᵧ)。</p>
+<p>D：m(i,j,k)=minᵤ₊w₌ₖ₋₁,ᵤ,w≥₀ minₓ₌ᵢ₊₁ʲ⁻¹ max(m(i,x−1,u),m(x+1,j,w))。</p>
+<p>E：m(i,j,k)=minᵤ₊w₌ₖ₋₁,ᵤ,w≥₀ minₓ₌ᵢʲ max(m(i,x,u),m(x,j,w))。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、D。</strong>定義m(i,j,0)=Σᵧ₌ᵢʲvᵧ；若無法留下k+1個非空段，設m(i,j,k)=+∞。每個合法刪除位置x都要留下左右非空，因此i&lt;x&lt;j；刪除點不能相鄰，以下透過子問題可行性一併約束。</p>
+<p>B以「最後一個刪除位置」x分類：</p>
+<pre><code data-language="text">m(i,j,k)=min_{i&lt;x&lt;j} max(m(i,x−1,k−1), Σ_{y=x+1}^j v_y)。</code></pre>
+<p>C以「第一個刪除位置」x分類：</p>
+<pre><code data-language="text">m(i,j,k)=min_{i&lt;x&lt;j} max(Σ_{y=i}^{x−1} v_y, m(x+1,j,k−1))。</code></pre>
+<p>D任選一個刪除點x，左右再分別刪u、w個，u+w=k−1：</p>
+<pre><code data-language="text">m(i,j,k)=min_{u,w≥0,u+w=k−1} min_{i&lt;x&lt;j}
+          max(m(i,x−1,u),m(x+1,j,w))。</code></pre>
+<p>每個合法方案都能按上述方式切開，反向把合法子方案接合也得到原方案，故三式都精確。原A／E的索引讓刪除點仍被某一段計入，或讓兩段重疊，沒有正確表達刪除。本題v可有負數，這些DP仍成立；不能另套只對正數成立的貪婪規則。已對8613組小型有負數輸入用列舉刪除位置核對B/C/D。</p>
+<h2 id="q11">Q11 分段DP的邊界與貪婪反例</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大113軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 5 points) 11i 1 ofthe followingdescriptions true for the evio 、 problem?
+A. We can always 伍 optimalsolution that removes one ofthelargest
+B. Wc can always find optimal soluuon that do ot removc 0 罒 ofthe smallest
+0 The initial valuc for m@, 0 ) ·
+D. Thc initial 1u0 for m@, ) 、 vhen k &gt; (i)/2
+E. Thc initial valuo for m i 十 2 , 1 ) , 1 i n— 2 is max(vi,vi+2).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用刪數分段問題，選正確敘述：A 總能找到一個最佳方案，刪掉某個最大的vᵢ。B 總能找到一個最佳方案，不刪某個最小的vᵢ。C 初值m(i,i,0)=vᵢ。D k&gt;(j−i)/2時初值m(i,j,k)=0。E 1≤i≤n−2時m(i,i+2,1)=max(vᵢ,vᵢ₊₂)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C、E。</strong>單元素且不刪除時m(i,i,0)=vᵢ，C正確。長度3且刪1個要留下2個非空段，只能刪中間，所以m(i,i+2,1)=max(vᵢ,vᵢ₊₂)，E正確。</p>
+<p>A反例：(100,1,2)、k=1。最大數100在端點，為保留兩個非空段不能刪，唯一合法刪除是1。B反例：(2,1,3)、k=1，唯一合法方案恰好必須刪最小數1。D錯：不可能的狀態須設+∞才不會被min挑選；設0甚至可能虛構比合法解更好的結果。</p>
+<h2 id="q12">Q12 有依賴任務的平行排程</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大113軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. ( 5 points) Considcr adirectcd acylic graph ( ) 0 tasks whcrc cvcry 吅 dc is atask and cvery
+edge adependency. Ⅱ there is an from a task v tO another task 叨 , that means we need tO finish
+v beforestmtingw. We havepprocessorsofthesamecapabilityandevery p ℃ 08s0r3n , i any task
+in One unit Oftime
+Wedefine aschedulefunction tomap taskv to apositiveintegertimestep ). Siucewehaveouly
+P processoas. SO the system cauonlyprocess at mostptasks inonetime step. A 】 aschedule needs tO
+respect thedependency Of ges
+A. Forevery positive integer (@) p.
+B. lfthereisapath(l&#x27;i„...,t&#x27;ik) inG,t.hens(ViJ) &lt;*@ik)forl&lt;jsk.
+C. The number oftime *teps required is least min(rn/pl,L), where i.q the number oftas
+along the longe•it path in G.
+D. 、 Vit 0 loss ofgenerulity, we can al&#x27;.mvs assume (@) = 1 for without incoming edges.
+E. lfthcnumbcr ofprocessorsis infinite, then we can finish all tasks in time stcps. where is
+thc numberof t ulong the longest path in G.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>DAG G=(V,E)有n個任務，每條v→w表示v須完成後w才可開始。p個同能力處理器各能在1個time unit完成任一任務；schedule s(v)把任務映到正整數time step，須遵守處理器容量與相依性。選正確敘述：</p>
+<p>A：對每個正整數i，|{v:s(v)≤i}|≤p。</p>
+<p>B：若有path(vᵢ₁,…,vᵢₖ)，則對1≤j≤k皆有s(vᵢⱼ)&lt;s(vᵢₖ)。</p>
+<p>C：完成時間至少min(ceil(n/p),L)，L為最長path上的任務個數。</p>
+<p>D：不失一般性，所有沒有incoming edge的v皆可設s(v)=1。</p>
+<p>E：若處理器無限多，可在L個time steps完成所有任務。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案依原印字面：C、E。B的範圍若修正為j&lt;k則也成立。</strong></p>
+<p>A把處理器限制寫成|{v:s(v)≤i}|≤p，這是在限制到時間i為止的累計任務數，錯。正確是每個時間槽|{v:s(v)=i}|≤p。</p>
+<p>B原文對path(vᵢ₁,…,vᵢₖ)要求s(vᵢⱼ)&lt;s(vᵢₖ)，且1≤j≤k；當j=k即要求一個數小於自己，不可能。若改成1≤j&lt;k，便是正確的相依順序條件。</p>
+<p>C正確但不緊。任務總數與最長路各給下界ceil(n/p)、L，因此完成時間至少max(ceil(n/p),L)，當然也至少其min。不能因選項不是最強界就判錯。</p>
+<p>D錯，可能有超過p個indegree0的來源任務，無法全排在1。E正確，無限處理器下令s(v)=1+max{s(u):u→v}，來源為1；按拓樸序計算，最後完成時間恰為含最多任務的path長L。</p>
+<h2 id="q13">Q13 Vertex cover近似比與整數規劃</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94_p06.webp" alt="台大113軟體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. ( 30 points) Avertexcoverofan undirected graph G= ( ) &#x27; v such that if(u.t,)
+then eitheru€ or e V&#x27; ()r both). The sizeofnvertexcover is defined the numberofvertices in
+it. The vertex-cover problem is to find vertex cover ofminimum sizc undirected graph. lt
+has been shown tO bc NP-hard, thus we cannot find a polynomial time algorithm forsolvmg it exactly
+unless NP = P. Fortunately, somc polynormal-time approximation algorithms have bcen proposed for
+solwng the vertcx-cover problem.
+The following two approximation algorithms takc as input 罒 undirccted graph and compute vertex
+covor for lnitially, all cdgcs in 心 0 graph 0 uncovcrcd for both Algorithm VC-Arbitrary and Algo_
+rithm VC-Max-Degrec. 0n8 a vertex is put into thc covcr, all cdges incidcnt on are covcrcd and
+removed.
+Algorithm VC-Arbitrary picks an arbitrary uncovered edge (u,v), puts both and into the cover
+throws 0 alledgesmcident oneitheruorv, andrepeatstheprocessuntil thereareno uncovereded&quot;
+AlgorithmVC-Max-Degreepicks avertexv thatcoversthemost numberofuncoverededges. puts into
+the cover, throws out alledges incident on , andrepeats theprocess untilthere are | 10 uncoverededges
+(a) ( 10 points) Give exarnple for which AIgorithm VC-Arbitrary solution that is
+double the size of minimum-size vertex cover. Give another example for which Algorithm vc—
+Max-Degree will defimtely Y1eld asolution with thesize more than that ofaminimum-size vertex
+covcr no matter how it re s the tie. Each example should contain no more thnn ten vertices.
+You have to justify your solution showing the vertex cover found by the algorithm and its
+minimum-size vcrtex cover.
+(b) ( 10 points) provc or disprove that Algorithm VC-Arbitrary has as•maller ratio bound than A1go-
+rithm VC-Max-Degree. Thc ratio bounds in your proofor disproofshould be tight possible.
+(c) ( 10 points) 玩 the weightcd vertcx-covcr problem, you are given undirectcd graph G = ( )
+and a weight ) for each verte.x , and the objcctive is to find avertex cover (covering
+edges ) ofminimumtotalweight. otherwords. the goal is tofind vertexcoverC ofGsuch
+that c ) isminimpued amongall possiblevertexcoversof G. You arerequiredto formulate
+the weighted vertex cover problem an integer linem prograan
+試题隨卷繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>無向圖G=(V,E)的vertex cover是頂點子集C，使每條邊至少有一端在C；最小vertex cover問題為NP-hard，除非P=NP，否則無法以多項式時間精確解所有輸入。考慮兩種近似法，起初所有邊未覆蓋，選入一點後移除其incident edges：</p>
+<p>VC-Arbitrary每次選任意未覆蓋邊(u,v)，把u、v都選入；VC-Max-Degree每次選能覆蓋最多尚未覆蓋邊的頂點。兩者都做至無邊。</p>
+<p>(a)各給一張至多10個點的圖：第一張讓VC-Arbitrary的結果恰為最佳的2倍；第二張讓VC-Max-Degree不論如何處理tie都比最佳大。列出算法cover、最佳cover並證明。</p>
+<p>(b)證明或反證VC-Arbitrary有比VC-Max-Degree更小的近似比上界；界應盡量緊。</p>
+<p>(c)若每點有權重w(v)，目標改為最小化Σᵥ∈C w(v)，請寫成integer linear program。</p>
+<h3>4. 詳解</h3>
+<p><strong>(a) 兩個至多10點的反例。</strong>VC-Arbitrary可取單一邊{u,v}：算法選兩端大小2，最佳只選u或v大小1，ratio=2。</p>
+<p>對VC-Max-Degree，取7點{z,a₁,a₂,a₃,b₁,b₂,b₃}，邊為z−aᵢ、aᵢ−bᵢ（i=1,2,3）。z的degree3唯一最大，第一步必選z。刪其邊後剩3條互不相交邊aᵢ−bᵢ，無論如何破tie都必須每條選一端，共再選3點，答案大小4。最佳選{a₁,a₂,a₃}大小3；三條aᵢ−bᵢ為matching，任何cover至少3點，所以最佳確為3。</p>
+<p><strong>(b) VC-Arbitrary的最佳通用常數界為2；Max-Degree沒有常數界，最壞為Θ(log Δ)，因此前者的worst-case保證較好。</strong>Δ是圖的最大degree。這並不表示每張圖Arbitrary一定比Max-Degree好。</p>
+<p>Arbitrary每次選的邊在先前兩端刪邊後才出現，故這些邊構成matching M；每個cover必碰到每條matching邊，所以OPT≥|M|，算法選2|M|點，ratio≤2。上述單邊例達2，故界精確。</p>
+<p>Max-Degree把未覆蓋的edge當作universe、每個vertex的incident edges當作一個set，正是unit-cost greedy set cover。每步花費1，均攤給當步新覆蓋的d條邊，每條charge 1/d。對最佳解的一個頂點v，若它還有r條邊未覆蓋，greedy當時能選的最大degree至少r；因此依邊被覆蓋的先後，其charge總和至多1/d(v)+⋯+1=H_d(v)≤H_Δ。把每條邊分配給某個最佳cover頂點後相加，ALG≤H_Δ OPT，其中H_Δ≤ln Δ+1。</p>
+<p>以下下界證明對數階不能改成常數。取A={a₁,…,aₖ}。對每個i=1,…,k，新增floor(k/i)個B側頂點，每個連到A中一組不重疊的i個點（例如按a₁起連續分組，剩餘不足i個的略過）。所有邊只跨A與B。</p>
+<p>在greedy處理完degree&gt;i的B頂點後，每個A頂點至多各接到剩餘i個level的一點，所以degree≤i；level i的B頂點仍各有degree i。因此合法的tie選法可以依i=k,k−1,…,1把B全部選完，共Σᵢ₌₁ᵏfloor(k/i)個。level1包含k條兩兩不相交的邊，故OPT≥k；選全部A也大小k，OPT=k。比值滿足</p>
+<pre><code data-language="text">ALG/OPT=(1/k)Σ floor(k/i) ≥ H_k−1。</code></pre>
+<p>最大degree Δ=k（level k的一點連到全部A）。所以其worst-case比值介於H_Δ−1與H_Δ，對數階及主導係數皆緊；例如k=8時算法可選20點、最佳8點，ratio=2.5，已超過2。這個下界只需一種合法tie順序，因通用保證必須涵蓋所有合法執行；(a)的7點例則較強，所有tie都不最佳。</p>
+<p><strong>(c) Weighted vertex-cover ILP。</strong>對每個v設xᵥ∈{0,1}表示是否選入，求</p>
+<pre><code data-language="text">minimize Σ_{v∈V} w(v)x_v
+subject to x_u+x_v≥1       對每條{u,v}∈E
+           x_v∈{0,1}       對每個v∈V。</code></pre>
+<p>每條邊至少一端選入，恰好就是vertex cover的定義；objective正是總權重。若把binary放寬成0≤x≤1則只是LP relaxation，不能保證得到原問題的整數最佳解。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

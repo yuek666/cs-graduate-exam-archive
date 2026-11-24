@@ -1,0 +1,38 @@
+(15%) Give the output of the following C++ code.
+ 
+```cpp
+#include <iostream>
+using namespace std;
+ 
+class A {
+public:
+    void print1() { cout << "A1" << endl; }
+    virtual void print2() { cout << "A2" << endl; }
+    void test() { print1();
+                  print2(); }
+};
+ 
+class B: public A {
+public:
+    void print1() { cout << "B1" << endl; }
+};
+ 
+class C: public B {
+public:
+    void print2() { cout << "C2" << endl; }
+};
+ 
+int main()
+{
+    A *p1 = new A;
+    B objB;
+    B *p2 = &objB;
+    C objC;
+ 
+    p1->test();
+    (*p2).test();
+    objC.test();
+ 
+    return 0;
+}
+```

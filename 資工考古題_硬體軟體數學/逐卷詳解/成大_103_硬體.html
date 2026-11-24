@@ -1,0 +1,396 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大103｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大103｜硬體逐題詳解</h1>
+<p>本卷共9題，已逐題分析全部題號。 其中2題提供答案與詳解，7題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 9 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>依序為功耗上限、GPU 通用運算、可安全重試指令、寫失誤時配置快取行，以及非均勻記憶體存取。</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>(a) 降約 14.27%。(b) 1.08 V。</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>先載入 B[2]，乘 4 形成 A 的位移，讀 A 的元素，再自 d 減去。</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>原卷缺 8 位，無唯一 binary32 值。若在尾端補八個 0，值為 −3.274180926×10⁻¹⁰。</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>常用五級 IF→ID→EX1→EX2/MEM→WB。若 RF 的 2 ns 是合併讀寫預算，時脈約 333 MHz；若每半拍各需 2 ns，約 250 MHz。</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>LRU：20、18、15。OPT：20、15、11。</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>(a) 3。(b) 2、4、5。(c) 3，選項 2 與其同義。(d) 1。(e) 4。</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>(a) 32 行 NCKU。(b) 1023 行 NCKU。(c) 8 行 x = 15。</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>它是依識別字查詢的過期快取。第 13–21、38、45–51 行須使用同一同步策略，清掃時改用迭代器刪除。</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 五個電腦架構術語的英文解釋</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. [10%] Explain the following term in English. For each term, please use less than 100 words.
+(a) [2%] Power Wall
+(b) [2%] GPGPU
+(c) [2%] Restartable instruction
+(d) [2%] Write-allocate policy
+(e) [2%] NUMA</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>每項用少於 100 個英文字說明 Power Wall、GPGPU、可重新啟動指令、write-allocate 及 NUMA。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 依序為功耗上限、GPU 通用運算、可安全重試指令、寫失誤時配置快取行，以及非均勻記憶體存取。。</p>
+<p>(a) Power Wall. Power density and cooling limits constrain further increases in frequency or hardware activity. Dynamic power grows approximately with switching activity, capacitance, the square of supply voltage, and clock frequency.</p>
+<p>(b) GPGPU. General-purpose computing on GPUs uses their many parallel execution units for non-graphics workloads, such as numerical computing or image processing.</p>
+<p>(c) Restartable instruction. After a recoverable fault is handled, the processor can resume or retry the instruction with architecturally correct effects. It must preserve precise state or record any partial progress needed for correct continuation.</p>
+<p>(d) Write-allocate policy. On a store miss the cache allocates the referenced line, typically fetches its previous contents as needed, and updates the store bytes in that line.</p>
+<p>(e) NUMA. Non-uniform memory access describes a system where accessing local memory generally has lower latency than accessing memory attached to another processor or node.</p>
+<h2 id="q02">Q2 以動態功耗公式比較版本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. [10%] Suppose we have developed new versions of a processor with the following characteristics.
+Version   | Voltage | Clock rate
+Version 1 | 1.2 V   | 810 MHz
+Version 2 | 1 V     | 1 GHz
+(a) [5%] How much has the dynamic power been reduced if the capacitive load does not change?
+(b) [5%] Assuming that the capacitive load of version 2 is 80% the capacitive load of version 1, find the voltage for version 2 if the dynamic power of version 2 is reduced by 20% from version 1.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>版本 1 為 1.2 V、810 MHz，版本 2 為 1 V、1 GHz。求電容相同時的功率降幅，以及電容為舊版 80%、功率也要舊版 80% 時所需新電壓。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 假定兩版本切換活動因子相同。第 (b) 重新把版本 2 的電壓當未知數。</p>
+<p><strong>答案：</strong> (a) 降約 14.27%。(b) 1.08 V。。</p>
+<p>同切換因子下 P∝CV²f。(a) P₂/P₁=(1²·1000)/(1.2²·810)=1000/1166.4≈0.85734，降約 14.27%。(b) 設 0.8=0.8·(V₂/1.2)²·1000/810，約去 0.8，得 V₂=1.2√0.81=1.08 V。</p>
+<h2 id="q03">Q3 把雙重陣列索引翻成 MIPS</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [5%] Translate the following C code to MIPS instructions. Assume that the variables c and d are assigned to registers $s0 and $s1, respectively. Assume that the base address of the arrays A and B are in registers $s6 and $s7, respectively.
+    c = d − A[B[2]];</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將 c=d−A[B[2]] 翻成 MIPS。c、d 在 $s0、$s1，A、B 的基址在 $s6、$s7。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷未說元素型別，採 A、B 為 32 位元整數陣列及零起算。</p>
+<p><strong>答案：</strong> 先載入 B[2]，乘 4 形成 A 的位移，讀 A 的元素，再自 d 減去。。</p>
+<p>按 32 位元整數陣列，每元素 4 bytes。</p>
+<pre><code data-language="mips">lw   $t0, 8($s7)
+sll  $t0, $t0, 2
+addu $t0, $s6, $t0
+lw   $t1, 0($t0)
+subu $s0, $s1, $t1</code></pre>
+<p>B[2] 的位移為 8，sll 把元素索引換成位元組位移。addu 計算有效地址而不引入有號溢位例外。最後 subu 產生 32 位元差；若按題堂慣例要求溢位陷入，可用 sub。</p>
+<h2 id="q04">Q4 24 個原印位元與 IEEE binary32</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. [5%] What decimal number does the following bit pattern represent if it is a floating point number? Use the IEEE 754 standard.
+    101011111011010000000000</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將原印 101011111011010000000000 依 IEEE 754 解讀為十進位浮點數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原印只有 24 位元，非完整 binary32。主解按尾端缺 8 個零，另列前端補零時的不同結果。</p>
+<p><strong>答案：</strong> 原卷缺 8 位，無唯一 binary32 值。若在尾端補八個 0，值為 −3.274180926×10⁻¹⁰。。</p>
+<p>原字串只有 24 位。當它是 binary32 的高 24 位並假設剩餘全零，編碼為 0xAFB40000。符號 1，偏差指數 95，真指數 −32，小數欄 0x340000 對應 13/32，故數值 −(45/32)·2⁻³²。若把原字串當低 24 位、前補零，得到 0x00AFB400，約 +1.613578366×10⁻³⁸，兩種不同。IEEE 754 沒有可直接按這 24 位作為完整格式的標準 binary24。</p>
+<h2 id="q05">Q5 無結構衝突的 load/store 管線</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大103硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. [20%] Assume an instruction pipeline for a high-speed, load/store processor with the following instruction classes
+ALU                 ALUop   Rdst, Rsrc1, Rsrc2
+ALUimmediate        ALUiop  Rdst, Rsrc1, imm
+Load                MEMop   Rdst, n(Rsrc)
+Store               Memop   n(Rsrc2), Rsrc1
+Conditional branch  BRop    Rsrc1, Rsrc2, offset
+Jumps               JMP     Rdst
+
+Each instruction takes one machine word. The only memory-addressing mode supported is base register plus a signed offset. Conditional branches compare the two branch source operand values using the ALU. The branch target address is computed on a separate address generation adder contained in the control unit of the machine. Register file writes occur in the first half of a cycle and register file reads occur in the second half.
+
+The machine uses virtual memory address, with separate instruction and data TLBs. It also has a physical addressed (tagged) direct mapped L1 Icache and a physically addressed set associate L1 Dcache (Accesses that miss in the L1 cache cause the instruction pipeline to stall.) The ALU used during the EX cycle is pipelined and takes one cycle to complete an addition/subtraction/logical operations and two cycles to complete a multiplication. The time taken by the key components (that already includes the pipeline register write time, the interconnect delay, and any necessary multiplexors) is as follows:
+I o D TLB access    1 ns
+Icache access      2 ns
+Instruction decode 1 ns
+Address adder      1 ns
+Dcache access      2 ns
+ALU pipe stage     2 ns
+RegFile read/write 2 ns per 2 port access (e.g. a 2-read and 2-write port RegFile takes 2 ns, a 4-read-4 write port RegFile takes 4 ns, etc.)
+
+Answer the following questions about your pipeline.
+(a) [7%] Draw the shortest possible instruction pipeline (i.e. the pipeline with the fewest stages) while ensuring that there are no structural hazards. For your pipeline, give a name for each stage along with a short description of what activities occur during that stage.
+(b) [3%] What is its clock rate?
+(c) [5%] Give a MIPS instruction example of two different data hazards that can be solved by forwarding (both data hazards should be different in that the forwarding is handled from different pipeline register stages). For each, explain which data are forwarded.
+(d) [5%] Give a MIPS instruction example of two different data hazards that cannot be solved by forwarding. For each, indicate how many stalls are incurred before the hazard is resolved.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>使用題給 I/D TLB、實體快取、ALU 及暫存器延遲，畫一個無結構冒險的短管線，求時脈，並各舉兩個只靠轉送可解與仍要停頓的資料冒險。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 題面缺少最少級數和最快時脈間的優先順序，且 RF 2 ns 的半拍口徑不清。列一個常見五級配置及時間解讀。</p>
+<p><strong>答案：</strong> 常用五級 IF→ID→EX1→EX2/MEM→WB。若 RF 的 2 ns 是合併讀寫預算，時脈約 333 MHz；若每半拍各需 2 ns，約 250 MHz。。</p>
+<p>(a) 一種保留單週期發射、順序 WB 的配置如下。</p>
+<pre><code data-language="text">IF      I-TLB → I-cache，並行形成下一個順序 PC
+ID      解碼 → 讀來源暫存器及形成立即數
+EX1     ALU 第一步，或算有效位址 → D-TLB；分支目標另由加法器產生
+EX2/MEM 乘法第二步，或用實體位址查 D-cache
+WB      寫回通用暫存器</code></pre>
+<p>I-cache／D-cache、I-TLB／D-TLB 分開。EX2 和 D-cache 是不同部件，所有指令固定在 WB 才更新暫存器，因而最多每拍一個結果寫入。RF 具兩讀一寫，靠分時或專用埠允許 ID、WB 同拍。load/store 在 EX1 用 ALU 算位址 2 ns 後再做 D-TLB 1 ns。各級路徑長度約 3,3,3,2,2 ns。若 RF 2 ns 表示一拍內的整體讀寫服務，時脈 1/(3 ns)≈333.3 MHz。若嚴格把 2 ns 當獨立的讀、寫延遲，各自要塞進半拍，則時脈週期至少 4 ns，250 MHz。</p>
+<p>(c) add $t0,$t1,$t2 後立刻 sub $t3,$t0,$t4，可將 EX1 完成的 $t0 由 EX1/EX2 轉到下一拍 EX1。lw $t0,0($s0) 後隔一條不相依指令才用 add $t3,$t0,$t4，資料由 EX2/MEM 結束的暫存器送入下一拍 EX1。</p>
+<p>(d) 相鄰 lw→使用其目的的 add，或相鄰兩拍乘法 mul→使用乘積的 add，生產者皆到 EX2/MEM 末才有值，下一條原本會同拍在 EX1 取用。兩例各停 1 拍，再由 EX2/MEM 的輸出轉送。這些停頓與快取 miss 另計。</p>
+<p>若把「級數最少」照字面置於時脈之前，允許慢時脈時可合成兩級。例如 10 ns 的第一級在前半拍用 4 ns 做 I-TLB、I-cache、解碼，後半拍用 5 ns 依序讀 RF、EX1、D-TLB。第二級在前半拍先做 EX2 或 D-cache（2 ns），再寫 RF（2 ns）。讀寫分半拍，各主要部件無爭用，乘法仍跨兩週期；保留每拍發射且要求乘法用兩級時，兩級已達此下界。此配置只達 100 MHz。題卷的高速情境通常採前述細分方案，所列停頓數只適用五級配置。</p>
+<h2 id="q06">Q6 LRU 與 OPT 的六次逐步模擬</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大103硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. [10%] Consider the following page reference string:
+{1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6}.
+(a) [5%] In the LRU page-replacement algorithm, how many page faults would occur when we have ‘one’, ‘two’, ‘three’ page frames? Please indicate the number of page faults individually.
+Assume that all frames are initially empty, and therefore your first access to each unique page will cause one fault.
+(b) [5%] In the optimal page-replacement algorithm, how many page faults would occur when we have ‘one’, ‘two’, ‘three’ page frames? Please indicate the number of page faults individually.
+Assume that all frames are initially empty, and therefore your first access to each unique page will cause one fault.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對指定的 20 筆頁參考，從空頁框開始，分別在 1、2、3 框下求 LRU 及 OPT 的缺頁數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> LRU：20、18、15。OPT：20、15、11。。</p>
+<p>LRU 每次淘汰最久未使用頁，命中也更新新舊順序。OPT 在缺頁時看參考串未來位置，淘汰下一次使用最遠（未再使用視為無限遠）的頁。下面以 1 起算列出缺頁步驟，可和原序列逐次對照。</p>
+<pre><code data-language="text">頁框    LRU 缺頁位置                        OPT 缺頁位置
+1       1 至 20 全部                         1 至 20 全部
+2       1–10,12–17,19,20                    1–4,6–8,10,12–14,16,17,19,20
+3       1–4,6–10,12–14,16,17,20             1–4,7,8,12,13,16,17,20</code></pre>
+<p>例如 3 框的第 4 步載入 4 前是 {1,2,3}。LRU 淘汰 1，OPT 則看未來，2 在第 5 步、1 在第 6 步、3 在第 12 步，故淘汰 3。</p>
+<h2 id="q07">Q7 死結避免、Peterson 與 multiprogramming</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大103硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. [10%] Choose the correct answers for each of the following 5 questions.
+(a) [2%] The Banker&#x27;s Algorithm is proposed to support the technique of:
+(1) deadlock detection
+(2) deadlock recovery
+(3) deadlock avoidance
+(4) deadlock identification
+(b) [2%] For two processes accessing a shared variable, Peterson&#x27;s algorithm must satisfy:
+(1) semaphores
+(2) mutual exclusion
+(3) synchronization
+(4) progress
+(5) bounded-waiting
+(c) [2%] Indefinite blocking may occur if we add and remove processes from the list associated with a semaphore in ___ order.
+(1) first in, first out
+(2) first in, last out
+(3) last in, first out
+(4) last in, last out
+(d) [2%] A CPU-bound process ____.
+(1) infrequently requests I/O operations and spends more of its time performing computational work
+(2) frequently requests I/O operations and spends more of its time performing computational work
+(3) infrequently requests I/O operations and spends less of its time performing computational work
+(4) frequently requests I/O operations and spends less of its time performing computational work
+(e) [2%] ____ increases CPU utilization by organizing jobs (code and data) so that the CPU always has one to execute.
+(1) Multithreading
+(2) CPU scheduling
+(3) Swapping
+(4) Multiprogramming</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五小題選出銀行家演算法用途、Peterson 臨界區條件、可能無限等待的號誌佇列順序、CPU-bound 的特徵及提高 CPU 利用率的作業組織法。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> (b) 依臨界區的三個標準條件，(c) 的 first-in/last-out 和 last-in/first-out 在堆疊模型同義。</p>
+<p><strong>答案：</strong> (a) 3。(b) 2、4、5。(c) 3，選項 2 與其同義。(d) 1。(e) 4。。</p>
+<p>銀行家在批准資源前測試安全序列，屬於 avoidance。Peterson 在教科書的原子讀寫及順序一致模型下保證 mutual exclusion、progress、bounded waiting，不需要 semaphore。「synchronization」是用途，未列成第四條獨立條件。以 LIFO 喚醒時新等待者可能一直插在舊等待者之前，造成 starvation；first-in/last-out 也是堆疊順序。CPU-bound 大多時間在 CPU 算，少做 I/O。Multiprogramming 把多項工作保持可用，某工作等 I/O 時可切換其他工作。</p>
+<h2 id="q08">Q8 三個 fork 迴圈的輸出</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大103硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. [15%] To create a new process from processes, the multitasking operating systems such as Unix-like systems provide a “fork” system call. The fork function will create a copy of itself to a child process, and then other programs are executed in the child process.
+(a) [5%] In the following example with the fork function, how many lines of “NCKU” will be shown in the console?
+int main(int agrc, char **argv)
+{
+    int i;
+    for (i=0;i&lt;5;i++)
+    {
+        fork();
+    }
+    printf(&quot;NCKU\n&quot;);
+    return 0;
+}
+
+(b) [5%] In the following example with the fork function, how many lines of “NCKU” will be shown in the console?
+int main(int agrc, char **argv)
+{
+    int i;
+    for (i=0;i&lt;10;i++)
+    {
+        printf(&quot;NCKU\n&quot;);
+        fork();
+    }
+    return 0;
+}
+
+(c) [5%] In the following example with the fork function, what content will be printed in the console?
+int main(int agrc, char **argv)
+{
+    int x=0, i=0;
+    for(i=0;i&lt;3;i++)
+    {
+        fork();
+        x=x+5;
+    }
+    printf(&quot;x = %d\n&quot;, x);
+    return 0;
+}</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對三個程式，分別求先 fork 五輪再印、每輪先印再 fork 十輪，以及 fork 三輪且每輪令 x 加 5 的輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 採所有 fork 成功，console 換行立即送出。(b) 若 stdout 全緩衝則可能重複刷出繼承的內容。</p>
+<p><strong>答案：</strong> (a) 32 行 NCKU。(b) 1023 行 NCKU。(c) 8 行 x = 15。。</p>
+<p>每個成功的 fork 讓當前行程數倍增。(a) 五輪後共有 2⁵=32 個，每個印一行。(b) 在第 i 輪 fork 前已有 2ⁱ 個，i=0 到 9，各先印一次，總 1+2+⋯+2⁹=1023。題問 console 時，假定換行會立即刷新；若重導到全緩衝且十行始終沒刷新，每個最終行程可繼承並刷出十行，可能見 1024·10 行。(c) 3 輪後 8 個。每條執行分支都在每輪各執行 x=x+5 一次，子行程繼承先前 x，故各印 15。</p>
+<h2 id="q09">Q9 Java 過期快取的競態與修正</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大103硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大103硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. [15%] The following implementation in Java is created for a specific system utility.
+(a) [7%] Could you figure out what is the system utility that can be provided from ‘Manager’ class? Please also simply discuss its corresponding methodology.
+(b) [8%] Consider ‘Manager’ is used in the multi-threading mode. Is the implementation logically risky? If it is risky, please clearly point out those incorrect methods or lines, and also revise the code (written in Java). If it is not risky, please clarify your answer.
+
+public interface ObjA
+{
+    /*check if the object is expired*/
+    public boolean isExpired();
+    /*return the key in the string type*/
+    public String getIdentifier();
+}
+
+[Original line numbers shown before each line.]
+ 1 public class Manager {
+ 2     private static java.util.HashMap map = new java.util.HashMap();
+ 3     private static Object lock = new Object(); /* This object ‘lock’ can act as a semaphore */
+ 4
+ 5     static { /* The following code will create a background thread invoked periodically */
+ 6         try {
+ 7             Thread th_1 = new Thread(new Runnable() {
+ 8                 int sleepTime = 5000;
+ 9                 public void run() {
+10                     try {
+11                         while (true) { /* Sets up an infinite loop */
+12                             /* An iterator is used to look through all objects */
+13                             java.util.Iterator keys = map.keySet().iterator();
+14                             while (keys.hasNext()) {
+15                                 /* Retrieve each individual key */
+16                                 String key = (String) keys.next();
+17                                 ObjA value = (ObjA) map.get(key);
+18                                 if (value.isExpired()) {
+19                                     map.remove(key);
+20                                 }
+21                             }
+22                             Thread.sleep(sleepTime); /* thread will sleep 5000 ms*/
+23                         }
+24                     } catch (Exception e) {
+25                         e.printStackTrace();
+26                     }
+27                 } /* End of the run method */
+28             }); /* End of the thread code */
+29
+30             th_1.start(); /* Starts the thread */
+31         } catch (Exception e) {
+32             e.printStackTrace();
+33         }
+34     } /* End static block */
+35
+36     /* put object into the map */
+37     public static void putObjA(ObjA object) {
+38         map.put(object.getIdentifier(), object);
+39     }
+40     /* return the object if the key is found in the map */
+41     public static ObjA getObjA(String identifier) {
+42         ObjA obj = null;
+43         /* ‘synchronized(lock)’ can ensure that no more than one thread can lock the object
+44            ‘lock’ simultaneously */
+45         synchronized (lock) {
+46             obj = (ObjA) map.get(identifier);
+47         }
+48         if (obj == null)
+49             return null;
+50         if (obj.isExpired()) {
+51             map.remove(identifier);
+52             return null;
+53         } else {
+54             return obj;
+55         }
+56     }
+57 }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明 Manager 的系統用途及維護方式，再指出多執行緒競態所在的原卷行號，提供 Java 修正。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 採 getIdentifier 固定、isExpired 為快速且執行緒安全的查詢。快取鎖只保護映射及在鎖內的檢查。</p>
+<p><strong>答案：</strong> 它是依識別字查詢的過期快取。第 13–21、38、45–51 行須使用同一同步策略，清掃時改用迭代器刪除。。</p>
+<p>(a) put 依字串鍵保存 ObjA。get 遇到不存在或已過期者回傳 null。背景工作每隔約五秒掃描並移除過期值，因此能及時清理沒有被讀取的舊項目。</p>
+<p>(b) 第 13–21 行未鎖且邊走 keySet 迭代器邊 map.remove，單執行緒也可能 ConcurrentModificationException。第 38 行沒有鎖。第 45–47 行只鎖 get，其他寫者沒有使用同一把鎖，而第 50–51 行在鎖外檢查與刪除。例如讀到舊值後別人寫入新值，舊讀者接著用同鍵刪除就會誤刪新值。下列版本以同一 LOCK 保護整個操作，並在清掃中用迭代器自己的 remove。sleep 放在鎖外，避免暫停所有呼叫者。isExpired 必須能安全查詢，且不在回呼中重入修改這個快取。</p>
+<pre><code data-language="java">import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+public final class Manager {
+    private static final Map&lt;String, ObjA&gt; MAP = new HashMap&lt;&gt;();
+    private static final Object LOCK = new Object();
+
+    static {
+        Thread cleaner = new Thread(Manager::clean, &quot;cache-cleaner&quot;);
+        cleaner.setDaemon(true);
+        cleaner.start();
+    }
+
+    private Manager() {}
+
+    private static void clean() {
+        try {
+            while (true) {
+                synchronized (LOCK) {
+                    Iterator&lt;Map.Entry&lt;String, ObjA&gt;&gt; it =
+                        MAP.entrySet().iterator();
+                    while (it.hasNext()) {
+                        if (it.next().getValue().isExpired()) {
+                            it.remove();
+                        }
+                    }
+                }
+                Thread.sleep(5000);
+            }
+        } catch (InterruptedException interrupted) {
+            Thread.currentThread().interrupt();
+        }
+    }
+
+    public static void putObjA(ObjA object) {
+        synchronized (LOCK) {
+            MAP.put(object.getIdentifier(), object);
+        }
+    }
+
+    public static ObjA getObjA(String identifier) {
+        synchronized (LOCK) {
+            ObjA object = MAP.get(identifier);
+            if (object == null) {
+                return null;
+            }
+            if (object.isExpired()) {
+                MAP.remove(identifier);
+                return null;
+            }
+            return object;
+        }
+    }
+}</code></pre></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

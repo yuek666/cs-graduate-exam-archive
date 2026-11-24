@@ -1,0 +1,72 @@
+(20%) Multiple-choice questions (單選題).
+ 
+1.1. (5%) Consider the following C++ code.
+ 
+```cpp
+#include <iostream>
+using namespace std;
+ 
+class Copied {
+public:
+    int* num;
+    int len;
+ 
+    Copied (int length) {
+        num = new int[100];
+        for (int i = 0; i < 100; i++) num[i] = i;
+        len = 100;
+    }
+ 
+    Copied (const Copied& c) : // Line A
+        num(c.num), len(c.len) { }
+ 
+    virtual Copied operator=(const Copied& c) {return Copied(c);}
+};
+ 
+int main( ) {
+    Copied n1(5);
+    Copied n2(n1);
+    n2.num[0] = 50;
+    cout << "n2.num[0] = " << n2.num[0];
+    cout << ", n1.num[0] = " << n1.num[0];
+    cout << endl;
+}
+```
+ 
+What is printed by the cout statements in main?
+(a) n2.num[0] =50, n1.num[0] = 50
+(b) n2.num[0] = 50, n1.num[0] = 0
+(c) n2.num[0] = 0, n1.num[0] = 50
+(d) n2.num[0] = 0, n1.num[0] = 0
+(e) There is an error because << is not overloaded by the copied class.
+ 
+1.2. (5%) Continue the problem 1.3. Replace the constructor Copied (const Copied& c) at (Line A) above with the code below. With this new constructor, what is printed by the cout statement?
+ 
+```cpp
+Copied (const Copied& c) : len(c.len) {
+    num = new int[len];
+    for (int i = 0; i < len; i++) { num[i] = c.num[i]; }
+}
+```
+ 
+(a) n2.num[0] = 50, n1.num[0] = 50
+(b) n2.num[0] = 50, n1.num[0] = 0
+(c) n2.num[0] = 0, n1.num[0] = 50
+(d) n2.num[0] = 0, n1.num[0] = 0
+(e) n2.num[0] = 50, n1.num[0] = 50
+(f) There is an error because << is not overloaded by the copied class.
+ 
+1.3. (5%) A function prototype does not have to ____.
+(a) include argument names
+(b) end with a semi-colon
+(c) agree with the function header
+(d) match with all calls of the function
+ 
+1.4. (5%) In C++, to exhibit polymorphism it is necessary to ____.
+(a) declare all methods that will exhibit polymorphic behavior as virtual
+(b) access the methods by a pointer or reference
+(c) declare the class as abstract
+(d) declare the class as polymorphic
+(e) (a) and (b)
+(f) (a) and (c)
+(g) (a) and (e)

@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>硬體講義對應考古題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>硬體講義對應考古題詳解</h1>
+<p>本批按H01–H13選取原考古題，提供自行推導的詳解。原題以本機PDF為準；以下中文為題意整理，選項字母沿用原卷。這裡的答案未與學校官方解答或網站付費詳解對照，解題模型與可能影響結論的假設會明列。</p>
+<p><a href="../09_考古題詳解.html">詳解總入口與進度</a> · <a href="02_實際教學.html">硬體課文</a> · <a href="00_範圍與重點.html">硬體範圍</a></p>
+<h2 id="h01">H01 台大115硬體Q12：雙核心效能與能量</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=5">PDF第5頁</a>。對應<a href="02_實際教學.html#h01">H01課文</a>、<a href="02_實際教學.html#h11">H11課文</a>。</p>
+<p><strong>答案：B、C。</strong>採兩個相同核心模型，將C視為每活動核心的等效電容；單核工作時另一核心完全power-gated，總漏電功率平均分屬兩核心。若將原題未另加註的C解讀成整顆處理器的合計電容，能量數值會不同；本解明列所用的逐核心模型。</p>
+<p>總指令10⁹，其中25%串行、75%可平均分到兩核。A單核完成全程需10⁹×1.2/(3×10⁹)=0.4秒；B需10⁹/(2×10⁹)=0.5秒。因此：</p>
+<div class="tablewrap"><table><thead><tr><th>項目</th><th>A</th><th>B</th></tr></thead><tbody><tr><td>串行時間</td><td>0.1000 s</td><td>0.1250 s</td></tr><tr><td>兩核平行時間</td><td>0.1500 s</td><td>0.1875 s</td></tr><tr><td>總時間</td><td>0.2500 s</td><td>0.3125 s</td></tr><tr><td>每活動核心動態功率CV²f</td><td>4.356 W</td><td>1.620 W</td></tr><tr><td>動態能量：P×(串行時間+2×平行時間)</td><td>1.7424 J</td><td>0.8100 J</td></tr><tr><td>漏電能量</td><td>0.1000 J</td><td>0.1000 J</td></tr><tr><td>總能量</td><td>1.8424 J</td><td>0.9100 J</td></tr></tbody></table></div>
+<p>A的漏電＝0.25×0.1＋0.5×0.15＝0.1 J；B＝0.2×0.125＋0.4×0.1875＝0.1 J。不能在單核時仍收取兩核全部漏電，因題目明說另一核心功耗為0。</p>
+<p>逐選項：A錯，串行時間佔0.1/0.25=40%，不是25%；B對，漏電能量同為0.1 J；C對，能量比1.8424/0.91≈2.0246，介於2與2.3；D錯，A的Energy×Delay=0.4606 J·s，B為0.284375，較小的是B；E錯，A實際較快，不能僅看B的CPI較低。</p>
+<p><strong>易錯點：</strong>指令比例、執行時間比例與累計核心活動時間是三個不同量。若不接受兩核心均分漏電的對稱假設，原題僅給總漏電就不足以算單核漏電；上述結論採一般相同核心解讀。</p>
+<h2 id="h02">H02 台大115硬體Q7：ISA與實作取捨</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#h02">H02課文</a>。</p>
+<p><strong>答案：B、D、E。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>選項</th><th>判定</th><th>理由</th></tr></thead><tbody><tr><td>A 增加管線深度主要降低CPI</td><td>錯</td><td>主要可縮短每階邏輯、提高時脈；理想CPI未必下降，hazard還可能提高CPI。</td></tr><tr><td>B 移除byte load/store可能增加程式碼大小</td><td>對</td><td>處理byte可能要word load加shift/mask，寫入還可能需read-modify-write。</td></tr><tr><td>C load/store改成memory-register通常增加指令數</td><td>錯</td><td>讓算術指令直接使用記憶體operand，通常有機會省掉獨立load，並非通常增加。</td></tr><tr><td>D 增加架構暫存器可減少指令數並改善效能</td><td>對</td><td>可減少spill/reload；原句是can，不是保證所有程式都變快。</td></tr><tr><td>E 複雜定址可減少指令數但增加硬體複雜度與週期</td><td>對</td><td>在題目的概括設計取捨下成立；地址計算與控制可能成為較慢路徑。</td></tr></tbody></table></div>
+<p><strong>易錯點：</strong>用CPU time=指令數×CPI×cycle time分開分析。指令數減少與時脈提高並非同義。</p>
+<h2 id="h03">H03 中央115硬體Q2：單週期與多週期</h2>
+<p>原題：<a href="中央/115/中央_115_硬體.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#h03">H03課文</a>。</p>
+<p><strong>答案：A、B、D、E。</strong>這是傳統single-cycle與multi-cycle datapath模型，不是比較單核心／多核心。</p>
+<p>A對：單週期時脈必須容納最慢的有效指令路徑。B對：多週期可在不同週期重用同一ALU，例如先算PC或地址，再做所需運算。C錯：單週期每條指令CPI=1；多週期通常大於1，不能顛倒。D對：單週期控制主要由當前opcode等組合產生；多週期還需記住目前進行到哪一步，故有狀態機。E按題目一般模型為對：浮點等變動／較長延遲操作適合分多週期處理，避免所有簡單指令都被迫使用同樣長週期。</p>
+<p><strong>易錯點：</strong>多週期CPI高不代表較慢。它也可能有更短的cycle time；比較時要算整體執行時間。E是架構概括，並非聲稱所有具體浮點實作一定比較快。</p>
+<h2 id="h04">H04 中央115硬體Q3：兩條ALU指令與forwarding</h2>
+<p>原題：<a href="中央/115/中央_115_硬體.pdf#page=1">PDF第1–2頁</a>。對應<a href="02_實際教學.html#h04">H04課文</a>。</p>
+<p><strong>答案：B、C、E。</strong>程式為<code>add x1,x2,x3</code>，緊接<code>sub x4,x1,x5</code>；採五階IF/ID/EX/MEM/WB。</p>
+<pre><code data-language="text">cycle  1   2   3   4   5   6
+add    IF  ID  EX  MEM WB
+sub        IF  ID  EX  MEM WB</code></pre>
+<p>add在第3週期結束已產生結果，於第4週期由EX/MEM轉送到sub的ALU輸入，所以不需bubble。A錯、B對。</p>
+<p>若無forwarding，add要到第5週期WB寫回；題目允許同週期前半寫、後半讀，sub只能第5週期才在ID取到新x1，相較原本第3週期ID，多停第4、5對應的兩個issue空檔，EX延到第6週期，故C對。D錯：load-use的資料較晚產生，完整forwarding仍可能要stall。E對：sub要讀add尚未寫回的x1，是RAW相依。</p>
+<p><strong>易錯點：</strong>「消除這兩條ALU指令的stall」不等於「消除所有data hazards」。</p>
+<h2 id="h05">H05 台大115硬體Q8：A與B陣列的快取衝突</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#h05">H05課文</a>。</p>
+<p><strong>答案：A、B。</strong>32 KiB direct-mapped、64-byte line、int為4 bytes，A和B各8192個int且相鄰、line-aligned。</p>
+<p>一個陣列大小8192×4=32768 bytes，恰等於cache容量；相同i的A[i]與B[i]地址差32768，因此對應同一set。一次讀A後讀B就會把A的line逐出；後續寫A也可能把B逐出，形成ping-pong衝突。A成立。</p>
+<p>改為同容量2-way時，每組可同時保存當前A、B兩條line，這個程式的兩陣列衝突可排除，B成立；初次讀每條line的compulsory miss仍存在。</p>
+<p>C錯：再插8192個int padding使兩陣列間距變65536，仍是cache容量整數倍，direct-mapped的index仍相同。D錯：原碼只有單層迴圈，沒有兩層可interchange。E錯：預取不能保證消除衝突和全部miss，還可能太早逐出所需資料。</p>
+<p><strong>易錯點：</strong>B說消除conflict misses，不是消除all misses；兩者差很多。</p>
+<h2 id="h06">H06 台大115硬體Q2：process與thread</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#h06">H06課文</a>。</p>
+<p><strong>答案：B、D。</strong></p>
+<p>A錯：每個thread有自己的stack，雖然它們都位於同一process地址空間且可能透過指標相互存取，仍不是共同使用同一份stack。B對：同一process的threads共享data等process資源。C錯：每個thread的PC與register state獨立，否則不能各自執行到不同位置。D對：同process的thread切換通常不需切換地址空間等成本，通常較便宜。E錯：題目所述parent建立child後即繼續是非同步的典型描述；同步合作情境中parent通常等待children完成再繼續。</p>
+<p><strong>易錯點：</strong>「地址空間共享」與「thread執行狀態共享」不能混為一談。</p>
+<h2 id="h07">H07 台大115硬體Q5：SJF、SRTF與EDF的條件</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#h07">H07課文</a>。</p>
+<p><strong>答案：A、C、E。</strong>採單CPU、工作獨立、執行時間已知、忽略切換成本等經典模型。</p>
+<p>A對：全部同時到達時，把較短工作往前交換不會增加平均等待，故非搶占SJF最優。B錯：到達不同時，work-conserving SJF可能被長工作綁住。反例：P1於0到達、長10；P2於1到達、長1。SJF先P1使P2等9，平均4.5；若先空等至1，執行P2後P1，等待分別0與2，平均1。故不能宣稱一般情況最優。</p>
+<p>C對：可搶占且無切換成本時，SRTF在已釋放工作中選剩餘最短者，可最小化平均flow/等待時間。D錯：非搶占EDF不具相同保證。反例：P1(r=0,p=3,d=5)、P2(r=1,p=1,d=2)，不空等的EDF先跑P1會令P2逾期；先等至1跑P2到2，再跑P1到5則可行。</p>
+<p>E對：在單CPU、可搶占的經典獨立工作模型，若存在可行排程，EDF也可排成可行；這項結論不能直接套到多CPU或非搶占題。</p>
+<h2 id="h08">H08 清大108計算機系統Q3：semaphore程式</h2>
+<p>原題：<a href="清大/108/清大_108_計算機系統.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#h08">H08課文</a>。</p>
+<p><strong>(a) mutex答案：L初始化1，acquire呼叫wait，release呼叫signal。</strong></p>
+<pre><code data-language="text">semaphore L(1)
+acquire(L): wait(L)
+release(L): signal(L)</code></pre>
+<p>唯一permit代表同時只有一方取得使用權。若初始化0，第一個acquire即等待，無人能進去再release；若初始化2，就可能兩方同時進critical section。</p>
+<p><strong>(b) precedence答案：x初始化0，P1在S1之後signal，P2在S2之前wait。</strong></p>
+<pre><code data-language="text">semaphore x(0)
+P1: S1; signal(x)
+P2: wait(x); S2</code></pre>
+<p>P2先跑會被阻塞，P1完成S1才釋放permit；P1先跑則permit保留，P2之後可通過。兩種先後都保證S1先於S2。不能把signal放S1之前，否則P2可能在S1尚未完成就通過。</p>
+<h2 id="h09">H09 台大115硬體Q3：virtual memory判斷</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#h09">H09課文</a>。</p>
+<p><strong>答案：A、B、C、D、E。</strong></p>
+<p>A對：pure demand paging可在尚無程式頁載入時開始，第一次instruction fetch便fault。B對：OPT要知道未來最晚才會再用哪頁，一般線上執行無法獲得完整未來，通常用來當比較基準。C對：stack property使k個frames中的集合包含於k+1個frames的集合，增加frames不會反而增加fault，故無Belady anomaly。D對：所有working sets總需求超出frames，可能反覆缺頁而thrash。E按題目「generally」的比較成立：local replacement減少別的process直接搶走本process frames的干擾，但限制全域調配彈性，可能犧牲整體吞吐。</p>
+<p><strong>易錯點：</strong>D說may，不是保證一定thrash；E是一般取捨，不是每個工作負載嚴格吞吐不等式。</p>
+<h2 id="h10">H10 陽明交大115硬體Q26–28：inode定位</h2>
+<p>原題：<a href="陽明交大/115/陽明交大_115_硬體.pdf#page=10">PDF第10–11頁</a>。對應<a href="02_實際教學.html#h10">H10課文</a>。</p>
+<p><strong>答案：Q26 B（80）、Q27 C（IB1）、Q28 A（sector 32）。</strong></p>
+<p>題目有5個inode blocks，各4 KiB，一個inode 256 bytes，所以每IB能存4096/256=16個inode，總數5×16=80。一般空檔可用inode而不占data block，因此Q26看inode數，不是24個data blocks。若另要求每檔至少一個data block，才會有另一個24的限制，但原題沒有此條件。</p>
+<p>inode從0起編號：IB0含0–15，IB1含16–31，因此inode16位於IB1。inode table從12 KiB起，inode16地址＝12×1024+16×256=16384 bytes。sector大小512，sector index＝16384/512=32。</p>
+<p><strong>易錯點：</strong>IB1的index是1，不是「第1個」IB0；sector也是從0起編。頁碼包含PDF封面。</p>
+<h2 id="h11">H11 台大115硬體Q12：平行比例與加速上界</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=5">PDF第5頁</a>。本題與H01為同一原題，不重複計為兩題。</p>
+<p>完整數值解答見<a href="03_考古題詳解.html#h01">H01詳解</a>。從H11角度看：時間比例為0.25+0.75/2=0.625，理想兩核speedup=1.6。實際串行時間佔0.25/0.625=40%，所以Q12(A)錯。這題可先學平行部分如何分配，再學功率積分；尚未涵蓋MESI，coherence題將另行補充。</p>
+<h2 id="h12">H12 台大115硬體Q9：LLM量化與快取容量</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#h12">H12課文</a>。</p>
+<p><strong>答案：B、C、D。</strong>採題目容量換算、權重流量主導且其他成本近似不變的模型。</p>
+<p>4096×4096個FP16權重占33554432 bytes=32 MiB，已等於題設32 MB等級L3，並非還能comfortably留下其他資料，因此A錯。INT4每權重0.5 byte，FP16為2 bytes，所以權重流量理想減為1/4，B對。activation x有4096個float，若float為題意32-bit則占16384 bytes=16 KiB，小於32 KiB L1；原句說can remain且配適當存取，C對。</p>
+<p>memory-bound且權重傳輸主導時，FP16→INT8使主要流量減半，吞吐可約倍增，D的approximately成立；若反量化或其他運算成為瓶頸便不再有這個比例。7B參數INT4約3.5 GB，遠大於32 MB L3，E錯。</p>
+<p><strong>易錯點：</strong>MB/MiB的細節不會救回A：若嚴格32 MB是32,000,000 bytes，矩陣甚至略超容量；若用32 MiB，也恰滿，沒有題述的額外餘裕。</p>
+<h2 id="h13">H13 台大115硬體Q4：保護與安全</h2>
+<p>原題：<a href="台大/115/台大_115_硬體.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#h13">H13課文</a>。</p>
+<p><strong>答案：A、B、E。</strong></p>
+<p>A對：user/kernel mode區分限制特權硬體操作。B對：地址空間隔離有助阻止不同process未授權存取。C錯：mandatory access control的政策不是由每個檔案owner任意變更，原句混成discretionary access control式描述。D錯：sandbox沒有「一定在main執行完才加上不可移除限制」的通用定義，可在啟動前或執行期間按機制設定；也不能一概宣稱所有sandbox皆不可移除。E對：資料靜態加密有助保護儲存資料的隱私，但不能取代存取權限與金鑰管理。</p>
+<p><strong>易錯點：</strong>本題的helps、can help只主張有助保護，不是在保證絕對安全。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

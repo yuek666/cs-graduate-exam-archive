@@ -1,0 +1,28 @@
+﻿〔PDF 第 4 頁〕
+7.
+( 30 points) S i mple Reader-Writer Spin lock: consider the following s imple Reader_writer spinlock
+implemented using atomic operations. Assumption: atomic sub(addr, val) atomically subtracts val from
+*addr and returns the old value (before subtraction) , atom ic add performs atomic addition.
+a. Pro 、 re that MutuaI ExcIusion holds between a writer and a Reader.
+b. Prove that multiple Readers can enter the critical section simultaneously (Concurrency).
+#define MAXVAL 0x40000000
+void init spinlock(int* lock) { *lock = MAXVAL;}
+void writer_lock(int* lock)
+while (l){
+
+〔PDF 第 5 頁〕
+系所組別 : 資訊工程學系
+int OIdVaI = atomic sub(lock, MAXVAL);
+if(oIdVal = = MAXVAL) return; / / Successfully acquired lock
+else atomic add(lock, MAXVAL); / / Failed, rollback
+void reader lock(int* lock)
+while (l) {
+int oIdVaI = atomic sub(lock, l);
+if(oldVal > 0 ) return; / / Successfully acquired lock
+else atomic add(lock,l); / / Failed, rollback
+本科目共 3 頁
+第 3 頁
+void reader unlock(int* lock)
+void writer un lock(int* lock)
+atomic add(lock, I);
+atomic_add(lock, MAXVAL);

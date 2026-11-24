@@ -1,0 +1,34 @@
+﻿〔PDF 第 5 頁〕
+14. ( 5 po ) Let G be an nxngrid graph, with each undirectededge having acertain weight. specifically,
+the vertices ofG can be labeled @, 力 where 1 i,j There is edgebetween (i,j) and ( , if
+and only li—kl+ lj -4 = 1. suppose we want to compute the e ofaminimum cut that separates
+( 1 , 1 ) and , ) , The value of a cut is defined the sum of weights to all edges crossing the cut.
+Four students proposed different ideas for solving this tæsk. Let us examine their approaches and select
+all correct statement(s) below.
+(A) Student A: So ” , 0 · i ” i 、 , ” 0 " t ” " 0 " tt 0 " gh " 0 2 " edges. Si ” 00th0 , 0 · 02 " " 一 1 ) 22
+edges in G, we can desi 1 a brute force algorithm that enumerates at most 1 ( 2 : ) subsets of
+ges and check: if the removal of those edges separates ( 1 , 1 ) and , ) · Any such subset leads
+t0 a candidate for the minimum cut.
+(B) Student B: For some minimum cut, the crossing edges must form a monotomc path om , 1 ) to
+( 1 , ). ln other words, those ges form a path ofexactly 2 一 2 edges om (), 1 ) to ( 1 , . Thus,
+we can solve this problem via dynanuc programming.
+(C) Student C: Why don't we simply computes a maximum ßow and then turning it to a minimum
+cut? First, construct a flow network by letting ( 1 , 1 ) be the source and ( be the sink. For each
+undirected edge connecting (i,j) and ( , , create two directed edges in opposite directions, both
+
+〔PDF 第 6 頁〕
+295
+國立臺灣大學 114 學年度碩士班招生考試試題
+科目 : 資料結構與演算法
+1
+題號 : 295
+共 7 頁之第 L 頁
+with capacities equal to that edge's weight. By using Dimtz's (Dinic's) algorithm, the maximum
+flo 、 丘 0 , ( 1 , 1 ) to , can be computed in 0(n6). Using the M 一 0 ” Min_cut Theorem, the
+returned maximum flow 、 equals the value of the minimum cut.
+(D) Student D: To separate ( 1 , 1 ) and @, , fo 「 me ” i m , ” cut, the crossing edges must form a
+shortest path from the s h 、 border ws : = , 1 ) 丨 1 < i , , 力 | 1 j < to
+the north-east border Ⅳ : = 巜 | 1 i < n} u{(l,j) | 1 < j " 卜 Thus, we can run the
+BeIIman-Ford algo ” thm that seeks for any shortest path 0 · a vertex in to a ” y in
+Ⅳ . Finally, the length of the shortest path is the value of the minimum cut.
+(E) None of the above choices.

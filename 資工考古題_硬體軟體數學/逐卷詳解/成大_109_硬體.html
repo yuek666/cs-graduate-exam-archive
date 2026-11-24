@@ -1,0 +1,201 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大109｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大109｜硬體逐題詳解</h1>
+<p>本卷共5題，已逐題分析全部題號。 其中4題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>兩張示意圖。OpenMP C17 程式已編譯，主機 fallback 輸出58 64／139 154，環境無GPU target device。讀者鎖拼字差異依原圖保留。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>亂序核心與 warp 並行；附圖</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>不同裝置協作／同操作分配多資料</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>OpenMP target C；主機實測58 64／139 154</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>原鎖名有誤；改同鎖後讀者優先</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>雙重快取；mmap共頁、direct I/O；附圖</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 CPU 與 GPU 架構和管線</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大109硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. L20 % Please briefly show and discuss the architectures and pipelines for CPU and GPU.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>簡要畫出並討論 CPU 與 GPU 的架構及管線。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 典型高效能 CPU 著重降低少量指令串的延遲，GPU 著重多個資料元素的總吞吐量。</p>
+<p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E6%88%90%E5%A4%A7109_CPU_GPU.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E6%88%90%E5%A4%A7109_CPU_GPU.svg" alt="CPU 指令管線與 GPU warp 排程比較" loading="lazy"></a></p>
+<ul>
+<li><strong>CPU。</strong> 一顆晶片常有數個複雜核心。取指可由分支預測帶動，接著解碼、暫存器重新命名、發射、執行和寫回。亂序執行讓無依賴指令先做，重排序緩衝區以程式順序提交，維持精確例外。私有 L1/L2 與共享末級快取可降低記憶體延遲。CPU 也能以 SIMD 或多核心平行處理。</li>
+<li><strong>GPU。</strong> kernel 的執行緒區塊分到多個 SM 或 CU，warp 或 wavefront 由排程器發射到多條運算通道。大量可執行 warp 能在部分 warp 等記憶體時接手。暫存器、共享記憶體與各層快取供重用資料，連續且適當對齊的全域存取有助合併交易。warp 遇分歧分支時，部分通道可能在各分支路徑暫時閒置。GPU 也有取指、發射、執行、存取和寫回管線，實際級數依微架構。</li>
+</ul>
+<h2 id="q02">Q2 異質運算與資料平行</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大109硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. 卩 0 % What are (a) heterogeneous computing and (b) data parallel computing?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>分別定義 (a) 異質運算與 (b) 資料平行運算。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 異質運算以不同類型的運算裝置合作。(b) 資料平行將相同操作分配到多份資料。</p>
+<ol>
+<li><strong>(a)</strong> 例如 CPU 設定工作、負責控制流程與結果處理，GPU 執行大量矩陣乘加。程式要安排輸入資料如何交給 GPU，以及何時同步取回結果。裝置可有不同指令集、記憶體特性與效率。</li>
+<li><strong>(b)</strong> 例如對每個 <code>i</code> 各自做 <code>C[i]=A[i]+B[i]</code>。操作相同而索引不同，可派給 SIMD 通道、GPU 執行緒或多核心。與任務平行的差異在於後者可把不同操作分給不同執行單元。</li>
+</ol>
+<h2 id="q03">Q3 GPU 加速矩陣乘法 C 程式</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大109硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [20%] Consider two matrices A and B, where A and B are by MXN and NxP, respectively. Please illustrate
+a C program (extended by some GPU programming framework that you are familiar with) to
+perform the matrix multiplication of A and B, resulting in a matrix C by MxP, with CPU accelerated
+by GPU.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>給兩個矩陣 A（M×N）和 B（N×P）。用熟悉的 GPU 程式框架擴充 C，寫出由 GPU 加速的 A×B，結果 C 為 M×P。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 一個平行迭代計算一個 <code>C[i,j]</code>，執行 <code>Σₖ A[i,k]B[k,j]</code>，其中 <code>0≤k&lt;N</code>。以下 OpenMP target 版本以 row-major 儲存。<code>collapse(2)</code> 把 <code>M×P</code> 個輸出迭代交給 teams 和 threads，輸出位置彼此獨立，不需鎖。<code>map(to:)</code> 送入 A 和 B，<code>map(from:)</code> 帶回 C，離開同步 target 區塊就可在主機使用 C。有 GPU 及支援其裝置後端的編譯器與 runtime 時，target 區段可交由 GPU。 <a href="https://www.openmp.org/updates/openmp-accelerator-support-gpus/">OpenMP GPU offload 說明</a></p>
+<pre><code data-language="c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;math.h&gt;
+#include &lt;omp.h&gt;
+
+/* Row-major A[M*N], B[N*P], C[M*P]; positive dimensions, disjoint buffers. */
+int matmul_target(int M, int N, int P,
+                  const float *A, const float *B, float *C) {
+    size_t na = (size_t)M * N;
+    size_t nb = (size_t)N * P;
+    size_t nc = (size_t)M * P;
+    int has_device = omp_get_num_devices() &gt; 0;
+    int ran_on_initial = 1;
+
+    #pragma omp target teams distribute parallel for collapse(2) \
+        map(to:A[0:na], B[0:nb]) map(from:C[0:nc], ran_on_initial) \
+        if(has_device)
+    for (int i = 0; i &lt; M; ++i) {
+        for (int j = 0; j &lt; P; ++j) {
+            float sum = 0.0f;
+            for (int k = 0; k &lt; N; ++k)
+                sum += A[(size_t)i*N+k] * B[(size_t)k*P+j];
+            C[(size_t)i*P+j] = sum;
+            if (i == 0 &amp;&amp; j == 0)
+                ran_on_initial = omp_is_initial_device();
+        }
+    }
+    /* The target construct is synchronous here: C is ready after it ends. */
+    return !ran_on_initial;
+}
+
+int main(void) {
+    const int M = 2, N = 3, P = 2;
+    const float A[6] = {1,2,3,4,5,6};
+    const float B[6] = {7,8,9,10,11,12};
+    const float expected[4] = {58,64,139,154};
+    float C[4];
+    int used_device = matmul_target(M,N,P,A,B,C);
+    printf(&quot;Execution: %s; available devices: %d\n&quot;,
+           used_device ? &quot;target device&quot; : &quot;host fallback&quot;,
+           omp_get_num_devices());
+    for (int i = 0; i &lt; M; ++i) {
+        for (int j = 0; j &lt; P; ++j) {
+            size_t index = (size_t)i*P+j;
+            if (fabsf(C[index] - expected[index]) &gt; 1e-4f) return 1;
+            printf(&quot;%.0f%s&quot;, C[index], j+1==P ? &quot;\n&quot; : &quot; &quot;);
+        }
+    }
+    return 0;
+}</code></pre>
+<p>本機以 <code>gcc -std=c17 -O2 -Wall -Wextra -Werror -fopenmp</code> 編譯成功，偵測到 0 個 target devices，實際以主機 fallback 得到 <code>[[58,64],[139,154]]</code>。這驗證索引、矩形尺寸和數值；GPU 路徑及加速比尚未實測。主機到裝置的資料搬移和啟動都有成本，小矩陣未必較快。</p>
+<h2 id="q04">Q4 讀者與寫者同步</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大109硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+4. [20%] Synchronization is an important mechanism to control concurrent accesses to critical sections by
+multiple processes/threads. Please answer the following questions based on the semaphore-based
+software functions listed below, where the functions can be used by multiple threads to make sure
+that no thread could read or write the shared data while another thread is writing to it.
+semaphore wmut=l;
+semaphore rmut=l ;
+void writer ( )
+wait (wmut) ;
+// Write things on the shared data.
+signal (wmut) ;
+void reader ( )
+wait (rmut) ;
+rcount+=l ;
+if (rcount
+wait (wrnnt) ;
+signal (rmut) ;
+// Read things from the shared data.
+wait (rmut) ;
+rcount ——1 ;
+if (rcount
+signal (wmnt) ;
+signal (rmut) ;
+
+〔PDF 第 2 頁〕
+M : 204 109
+Ffi :
+: 0210 , :
+(l) [5%] Is the above pseudo code representing the optimal solution to the readers-writers
+problems? Why?
+(2) [5%] Assume that there are three threads, a reader RI, a writer WI, and a reader R2, about to
+entering the critical sections as the above order. What is the actual sequence of the three threads
+entering the critical sections?
+(3) [5%] What is the special hardware instruction(s) used to implement the semaphores?
+(4) [5%] Sometimes, some embedded platforms may not have the special hardware instruction(s)
+support. In this case, what kind of the software implementation can be used to ensure that the
+lock operations, such as wait() and signal() semaphore operations, are performed atomically?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>根據跨頁的讀者／寫者 semaphore 虛擬碼回答。(1) 是否為最佳解？為什麼？(2) R1、W1、R2 依序準備進入臨界區，實際順序為何？(3) 用哪些特殊硬體指令實作 semaphore？(4) 嵌入式平台沒有這些指令時，可用什麼軟體做法使 wait() 和 signal() 具原子性？原卷宣告及寫者用 wmut，讀者兩處印作 wmnt。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 放大原卷確認讀者用 <code>wmnt</code>，宣告與寫者用 <code>wmut</code>。若照印刷字面，<code>wmnt</code> 未宣告，或若是另一把鎖，便無法排除讀寫同時進入。以下將讀者兩處 <code>wmnt</code> 改成 <code>wmut</code> 分析。第 (2) 小題的到達順序也不足以唯一決定進入順序。</p>
+<ol>
+<li><strong>(1)</strong> 這是讀者優先解。<code>rmut</code> 保護 <code>rcount</code>，第一個讀者把計數從 0 加到 1 並取得 <code>wmut</code>。中間讀者可加入，最後一位把計數減至 0 才釋放 <code>wmut</code>。寫者自己持有 <code>wmut</code>，因此同一時間只有一個寫者，且沒有讀者和它同時讀寫共享資料。連續有讀者加入時，寫者可能無限期等待，所以不能保證公平或無飢餓。「最佳」還要先定義是吞吐、最大等待時間或其他目標。</li>
+<li><strong>(2)</strong> 若 R1 已進入讀區，<code>rcount=1</code>，<code>wmut</code> 由讀者群持有。W1 在 <code>wait(wmut)</code> 等待。若 R2 在 R1 離開之前到，<code>rcount</code> 變 2，R2 不必再次取得 <code>wmut</code>，進入順序為 <strong>R1、R2、W1</strong>。若 R1 先退出並讓 W1 取得 <code>wmut</code>，R2 成為新的第一位讀者，得等 W1 完成，進入順序可為 <strong>R1、W1、R2</strong>。</li>
+<li><strong>(3)</strong> 典型硬體原子操作有 test-and-set、compare-and-swap、atomic exchange 或 LL/SC。它們可保護 semaphore 的計數與佇列操作，或實作計數快路徑。阻塞型 semaphore 還須配合排程器將等待者睡眠和喚醒，且不可在「登記等待」與「睡眠」之間漏掉喚醒。</li>
+<li><strong>(4)</strong> 單處理器核心可以在很短的計數與等待佇列更新區間遮蔽本地中斷或禁止搶占，完成後恢復，必要時由排程器阻塞等待者。SMP 上其他核心仍能執行。若題意要純軟體的互斥法，可舉兩方 Peterson 或多方 Lamport bakery，前提是採用其要求的不可分割讀寫及記憶體順序，再用該互斥區保護 semaphore 狀態。普通 C 共享變數未經同步的存取不能直接提供這些前提。</li>
+</ol>
+<h2 id="q05">Q5 檔案快取與雙重快取</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 30 % 〕 File systems have software caches to accelerate accesses to the frequently used data. Please answer
+the following questions related to file system designs.
+( 1) 卩 0 % What kinds of caches, besides processor caches, may be used while performing file data
+reads from the disk into a user-space application? ln what situation are the file data writes not
+being buffered in the above software caches?
+( 2 ) 卩 0 % What is the name ofthe virtual-memorytechnique used to cache bothprocess pages and
+file contents? On such a system, whatwill happen ifprocesses are reading large files and
+storing the file data into their heap memory?
+( 3 ) 阝 % What isthe situation used to describe the file data being buffered twice in different
+caches?
+( 4 ) 阝 % 亅 What is the technique that is used to avoid the file data being cached twice? P1ease also
+draw the block diagram for the file I/O using the technique.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>就檔案系統回答。(1) 從磁碟把資料讀進使用者應用程式時，除處理器快取外可能用哪些快取？什麼情況寫入不經這些軟體緩衝？(2) 同時管理行程頁與檔案內容的虛擬記憶體技術稱為什麼？大檔讀進 heap 時會怎樣？(3) 同一資料被兩種快取各緩衝一次的現象叫什麼？(4) 用什麼技術可避免，並畫檔案 I/O 方塊圖。</p>
+<h3>4. 詳解</h3>
+<p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E6%88%90%E5%A4%A7109_FileIO.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E6%88%90%E5%A4%A7109_FileIO.svg" alt="普通讀取、記憶體映射與直接 I/O 的路徑" loading="lazy"></a></p>
+<ol>
+<li><strong>(1) 快取層次。</strong> 使用者程式可能有應用層資料快取或 <code>stdio</code> 緩衝，核心通常有檔案 page cache，舊式架構也有獨立 block buffer cache。磁碟控制器自己的快取屬硬體。關閉 <code>stdio</code> 緩衝可跳過該使用者層；支援的直接 I/O（如符合對齊限制的 Linux <code>O_DIRECT</code>）可繞過一般核心 page-cache 資料路徑。<code>fflush()</code> 將使用者緩衝送往核心，<code>O_SYNC</code> 約束寫入完成時機，兩者和繞過核心快取是不同問題。 <a href="https://www.man7.org/linux/man-pages/man2/open.2.html">Linux open(2)</a></li>
+<li><strong>(2) 統一頁面快取。</strong> Unified buffer cache 或統一的 VM/page-cache 管理讓檔案頁面和行程頁面由 VM 機制統籌，檔案映射與一般檔案讀取也可使用同一份檔案頁。若 <code>read()</code> 把大檔內容複製到 heap，已讀資料可同時在檔案頁與行程匿名頁各有一份，增加記憶體壓力。核心可回收乾淨的檔案頁，因此實際常駐量不必恰為兩倍。</li>
+<li><strong>(3) 雙重快取。</strong> 同一段檔案內容在兩個快取或緩衝各有一份。舊架構可發生在獨立的 block buffer cache 與 VM page cache 間；使用者程式把檔案內容另外留在自己的快取時，也可與核心頁面快取重複。</li>
+<li><strong>(4) 記憶體映射。</strong> 如圖中間路徑，<code>mmap()</code> 建立虛擬位址映射，缺頁時讀入或找到核心的檔案頁，行程的頁表指向同一組實體頁。應用直接存取映射位址可省去 <code>read()</code> 到獨立 heap 緩衝的拷貝。<code>MAP_SHARED</code> 的更新可讓其他共享映射看見並回寫檔案；<code>MAP_PRIVATE</code> 寫入時可能以 copy-on-write 另建私有頁。若應用需要自己的 buffer pool，也可用圖底部的直接 I/O 路徑，在支援的檔案系統上避免再留一般核心 page-cache 資料副本。 <a href="https://www.man7.org/linux/man-pages/man2/mmap.2.html">Linux mmap(2)</a> <a href="https://www.man7.org/linux/man-pages/man2/open.2.html">Linux open(2)</a></li>
+</ol></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

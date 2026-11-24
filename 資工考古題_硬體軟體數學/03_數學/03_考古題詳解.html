@@ -1,0 +1,135 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>數學講義對應考古題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>數學講義對應考古題詳解</h1>
+<p>本批依M01–M13選取原題，提供自行推導的答案與完整方法。原題以連結PDF為準；中文為題意整理，並非官方解答。文末另列台大115原卷三個疑義題，清楚區分可確定的結論與補條件後的條件式答案。</p>
+<p><a href="../09_考古題詳解.html">詳解總入口與進度</a> · <a href="02_實際教學.html">數學課文</a> · <a href="00_範圍與重點.html">數學範圍</a></p>
+<h2 id="m01">M01 清大109計算機科學Q1：否定量詞敘述</h2>
+<p>原卷主檔在軟體：<a href="../02_軟體/清大/109/清大_109_計算機科學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m01">M01課文</a>。</p>
+<p><strong>答案：依序填∀、∀、∃、xyⁿz∉L。</strong>以原題的限制量詞寫成：</p>
+<pre><code data-language="text">∀ integer m,
+  ∃ w∈L with |w|≥m,
+    ∀ decompositions xyz=w,
+      ∃ n such that xy^n z∉L.</code></pre>
+<p>原句先說存在某個m，使所有足夠長的w都存在一種分解，對每個n都仍在L。逐層否定就是：任給m，都找得到某個足夠長w，讓所有分解都至少有某個n失敗。</p>
+<p>若不用限制量詞，最後一層可寫∀x,y,z [xyz=w ⇒ ∃n(xyⁿz∉L)]。不存在分解等其他定義問題不需額外改寫；這裡僅對原式做邏輯否定。</p>
+<p><strong>易錯點：</strong>不要自行補上常見pumping lemma中的|y|&gt;0、|xy|≤m等原式沒有列出的條件。題目要求原敘述的否定，不是重寫另一個定理。</p>
+<h2 id="m02">M02 清大108計算機科學Q2：關係數量</h2>
+<p>原卷主檔在軟體：<a href="../02_軟體/清大/108/清大_108_計算機科學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m02">M02課文</a>。</p>
+<p><strong>(A) 同時reflexive與symmetric：2^[n(n−1)/2]。</strong></p>
+<p>reflexive固定所有n個對角(a,a)必須出現。對每一對不同元素{a,b}，symmetric要求(a,b)、(b,a)一起出現或一起不出現，共兩選擇。這樣的無序對有C(n,2)，故2^C(n,2)。</p>
+<p><strong>(B) neither reflexive nor irreflexive：(2ⁿ−2)×2^[n(n−1)]。</strong></p>
+<p>不reflexive表示對角不能全選；不irreflexive表示對角不能全不選，因此對角2ⁿ種配置扣掉2種。非對角有n(n−1)個有序位置，完全自由，共2^[n(n−1)]種，乘起來即答案。n=0或1時沒有「部分但非全」對角配置，實際答案為0；n≥1的公式直接給出n=1為0，空集n=0另處理。</p>
+<p><strong>易錯點：</strong>(B)並沒有symmetric限制，不能沿用(A)的C(n,2)個自由選擇。</p>
+<h2 id="m03">M03 台大115數學Q1、Q2、Q5：計數與模運算</h2>
+<p>原題均在<a href="台大/115/台大_115_數學.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#m03">M03課文</a>，Q2與Q5也用到M06。</p>
+<p><strong>Q1答案：n²+(n+1)²=2n²+2n+1。</strong></p>
+<p>每次可往四個對角方向移動，或原地不動。若真正移動k次，兩座標都在−k到k之間，且皆與k同奇偶；各有k+1種可能，兩座標方向可獨立選，因此有(k+1)²個位置。相同奇偶的較小k集合包含在較大k集合中。對n步，只需合併k=n與k=n−1兩個不同奇偶的最大集合，兩者不交，因此總數(n+1)²+n²。n=0亦得到1。不要把5ⁿ條路徑當作不同終點，許多路徑會抵達同一位置。</p>
+<p><strong>Q2答案：9。</strong></p>
+<p>A是從5元素集合到6元素集合的所有函數，因此|A|=6⁵=7776。再從A到9元素集合的函數數N=9^7776。模11時，9、9²、9³、9⁴、9⁵的餘數依序9、4、3、5、1，週期5。7776≡1 mod5，故N≡9 mod11。</p>
+<p><strong>Q5答案：7。</strong></p>
+<p>原條件是x₁+…+x₁₂≤6、各xᵢ非負。加slack variable x₁₃=6−Σxᵢ後，得到13個非負整數和為6，N=C(18,12)=C(18,6)=18564。18564=11×1687+7，因此餘數7。若漏掉≤而當=6，就會算成C(17,11)，是不同題目。</p>
+<h2 id="m04">M04 清大108計算機科學Q1：生成函數解遞迴</h2>
+<p>原卷主檔在軟體：<a href="../02_軟體/清大/108/清大_108_計算機科學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m04">M04課文</a>。</p>
+<p><strong>(A)答案：aₙ=(1+39·3ⁿ−32·2ⁿ−2n²−20n)/8。</strong></p>
+<p>原式aₙ=4aₙ₋₁−3aₙ₋₂+2ⁿ+n+3，初值a₀=1、a₁=4。令G(x)=Σₙ≥₀aₙxⁿ。將n≥2的式子乘xⁿ加總，左邊為：</p>
+<pre><code data-language="text">(G−1−4x) − 4x(G−1) + 3x²G
+  = (1−4x+3x²)G − 1
+
+Σ[n≥2](2^n+n+3)x^n
+  = (1/(1−2x)−1−2x)
+    + (x/(1−x)²−x) + (3/(1−x)−3−3x)</code></pre>
+<p>整理並做partial fractions得到：</p>
+<pre><code data-language="text">G(x) = 19/[8(1−x)] − 7/[4(1−x)²] − 1/[2(1−x)³]
+       − 4/(1−2x) + 39/[8(1−3x)]</code></pre>
+<p>利用(1−x)⁻²的xⁿ係數為n+1、(1−x)⁻³的xⁿ係數為C(n+2,2)，得到19/8−(7/4)(n+1)−(1/2)C(n+2,2)−4·2ⁿ+(39/8)3ⁿ，化簡即上方通項。n=0,1,2得到1、4、22，代原遞迴也成立。</p>
+<p><strong>(B)答案：20412。</strong></p>
+<p>求x¹⁰在x⁴/(1−3x)³的係數，等同求x⁶在(1−3x)⁻³的係數。依廣義二項級數為C(6+2,2)3⁶=28×729=20412。外面的x⁴只改變所需次數，不是再乘4。</p>
+<h2 id="m05">M05 清大109計算機科學Q5：握手定理</h2>
+<p>原卷主檔在軟體：<a href="../02_軟體/清大/109/清大_109_計算機科學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m05">M05課文</a>。</p>
+<p><strong>答案：26條邊。</strong>12個頂點中4個degree為3，其餘8個degree為5，度數和4×3+8×5=52。無向圖每條邊貢獻兩個端點度數，因此2|E|=52，得|E|=26。</p>
+<p><strong>易錯點：</strong>不是每個degree為3的點產生3條「獨立新邊」；同一條邊在兩端會被重複算，所以最後除2。</p>
+<h2 id="m06">M06 清大109計算機科學Q3：Euclidean algorithm</h2>
+<p>原卷主檔在軟體：<a href="../02_軟體/清大/109/清大_109_計算機科學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m06">M06課文</a>。</p>
+<p><strong>答案：gcd(167076,1928737)=1。</strong>依題意列歐幾里得過程：</p>
+<pre><code data-language="text">1928737 = 11×167076 + 90901
+167076  = 1×90901 + 76175
+90901   = 1×76175 + 14726
+76175   = 5×14726 + 2545
+14726   = 5×2545 + 2001
+2545    = 1×2001 + 544
+2001    = 3×544 + 369
+544     = 1×369 + 175
+369     = 2×175 + 19
+175     = 9×19 + 4
+19      = 4×4 + 3
+4       = 1×3 + 1
+3       = 3×1 + 0</code></pre>
+<p>每步使用gcd(a,b)=gcd(b,a mod b)，答案保持不變，最後非零餘數1即為gcd。只寫1而沒有過程，未完整回應題目要求使用Euclidean algorithm。</p>
+<h2 id="m07">M07 中山115數學B1：五次擲骰和為15</h2>
+<p>原題：<a href="中山/115/中山_115_數學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m07">M07課文</a>。</p>
+<p><strong>答案：217/2592。</strong>採題意公平骰的獨立五次擲出，共6⁵=7776個等可能有序結果。</p>
+<p>令每次點數xᵢ∈{1,…,6}，總和15。換yᵢ=xᵢ−1後，Σyᵢ=10、0≤yᵢ≤5。不設上界的非負解有C(14,4)=1001；指定某個yᵢ≥6時，扣6後剩和4，共C(8,4)=70種，5個位置共350。兩個位置同時≥6至少和12，超過10，因此沒有交集需加回。</p>
+<p>有利結果1001−350=651，機率651/7776=217/2592。亦可取生成函數(x+x²+…+x⁶)⁵的x¹⁵係數，再除以6⁵。</p>
+<p><strong>易錯點：</strong>點數和的可能值並非等可能；不能把15當成某一種和後，用1除以可能和的種類數。</p>
+<h2 id="m08">M08 中央115數學Q1：行列式性質</h2>
+<p>原題：<a href="中央/115/中央_115_數學.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#m08">M08課文</a>。</p>
+<p><strong>答案：a、c、d。</strong></p>
+<p>a對：det(A)≠0代表方陣滿秩，n個rows獨立且張成Rⁿ。b錯：對n×n矩陣，det(cA)=cⁿdet(A)，不是一般的c det(A)；反例n=2、A=I、c=2，左4右2。c對：rank&lt;n表示rows相依，det=0。d對：三角矩陣det等於對角元素乘積。e錯：AB=BA不讓det變可加；取A=B=I₂，det(A+B)=4，det(A)+det(B)=2。</p>
+<p><strong>易錯點：</strong>det(AB)=det(A)det(B)是乘法性，不是加法性。</p>
+<h2 id="m09">M09 中央115數學Q2：basis與span</h2>
+<p>原題：<a href="中央/115/中央_115_數學.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#m09">M09課文</a>。</p>
+<p><strong>答案：a、c。</strong></p>
+<p>a對：線性獨立集合可擴充為一組basis；有限維時可逐一加入尚未被span的向量直到張成。c對：有限維空間任兩basis的元素數相同，即dimension。</p>
+<p>b與e錯：span不保證獨立，例如R²中的{(1,0),(0,1),(1,1)}張成R²卻有冗餘。d錯：basis不唯一，R²的標準基底與{(1,1),(1,−1)}都是基底。若考慮一般無限維V，a採通常線性代數的基底擴充定理；本課以有限維建構理解其原理。</p>
+<h2 id="m10">M10 台大115數學Q7：矩陣2004次方</h2>
+<p>原題：<a href="台大/115/台大_115_數學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m10">M10課文</a>。</p>
+<p><strong>答案：2。</strong>原矩陣A=[[4,3],[1,2]]，A²⁰⁰⁴=[[a,b],[c,d]]，求(a+b+c+d)/5²⁰⁰⁴。</p>
+<p>令e=[1,1]ᵀ。觀察eᵀA=[5,5]=5eᵀ，即eᵀ是特徵值5的left eigenvector。因此eᵀAⁿ=5ⁿeᵀ，四個元素和eᵀAⁿe=5ⁿeᵀe=2·5ⁿ，除掉5ⁿ得2。</p>
+<p><strong>易錯點：</strong>Ae=[7,3]ᵀ，不是5e；本題用的是left eigenvector，不能把矩陣左右乘的位置交換。也不需要真的計算2004次乘法。</p>
+<h2 id="m11">M11 台大115數學Q8：minimum-norm least-squares</h2>
+<p>原題：<a href="台大/115/台大_115_數學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m11">M11課文</a>。</p>
+<p><strong>答案：x=[1/4,1/4]ᵀ。</strong>A的兩欄均為[1,1,0]ᵀ，b=[1,0,1]ᵀ。</p>
+<p>令s=x₁+x₂，則Ax=[s,s,0]ᵀ，平方殘差為(s−1)²+s²+1=2s²−2s+2。對s微分得4s−2=0，所以所有least-squares解都滿足s=1/2。</p>
+<p>接著在x₁+x₂=1/2下最小化x₁²+x₂²。令x₂=1/2−x₁，完成平方得2(x₁−1/4)²+1/8，最小發生在x₁=x₂=1/4。殘差最小值是3/2，而解向量平方範數是1/8，兩個量不同。</p>
+<p><strong>易錯點：</strong>AᵀA=[[2,2],[2,2]]不可逆，不能直接寫(AᵀA)⁻¹Aᵀb。這題還有minimum-norm要求，不能只給任意x₁+x₂=1/2的解。</p>
+<h2 id="m12">M12 台大115數學Q9、Q10：核範數與相對平滑</h2>
+<p>原題均在<a href="台大/115/台大_115_數學.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#m12">M12課文</a>。</p>
+<p><strong>Q9答案：X=−c v₁v₁*；最小值為−cλ₁。</strong>原卷λ₁&gt;λ₂&gt;…&gt;λₙ，A為PSD、v₁為單位特徵向量，*為共軛轉置。</p>
+<p>由operator/nuclear norm對偶不等式，|trace(AX)|≤||A||₂||X||*≤λ₁c，故trace(AX)≥−λ₁c。取X=−cv₁v₁*，它是Hermitian、唯一非零奇異值為c，所以可行；trace(AX)=−c v₁*Av₁=−cλ₁，達到下界。</p>
+<p><strong>易錯點：</strong>題目只要求X為Hermitian，沒有要求X為PSD，因此可取負半定矩陣。若擅自加上X≥0，就會把不同的最佳化問題算成0。</p>
+<p><strong>Q10答案：L=α+β。</strong>這個最小全域常數與正向量a₁、a₂的具體數值無關，但其每個分量嚴格為正的條件很重要。</p>
+<pre><code data-language="text">H_f = α a₁a₁ᵀ/(a₁ᵀx)² + β a₂a₂ᵀ/(a₂ᵀx)²
+H_g = diag(1/x[i]²)</code></pre>
+<p>先證L=α+β足夠。對任意方向z，令pᵢ=a₁[i]x[i]/(a₁ᵀx)，它們非負且和為1。由加權Cauchy–Schwarz：</p>
+<pre><code data-language="text">(a₁ᵀz / a₁ᵀx)²
+  = (Σ pᵢ z[i]/x[i])²
+  ≤ Σ pᵢ (z[i]/x[i])²
+  ≤ Σ (z[i]/x[i])².</code></pre>
+<p>a₂同理，因此zᵀH_f z≤(α+β)zᵀH_g z，得到(α+β)H_g−H_f為PSD。</p>
+<p>再證更小不行。令D=diag(x[i])，PSD條件等價於L I≥αppᵀ+βqqᵀ，其中qᵢ=a₂[i]x[i]/(a₂ᵀx)。讓simplex內的x趨近某個頂點eⱼ；因a₁、a₂分量嚴格正，p與q皆趨近eⱼ，右矩陣最大特徵值趨近α+β。任取L&lt;α+β，總可在仍嚴格正的simplex內找到足夠靠近頂點的x使PSD失敗。邊界本身不在定義域，不影響這個supremum論證。</p>
+<h2 id="m13">M13 成大115數學Q5：電子鎖Moore machine</h2>
+<p>原題：<a href="成大/115/成大_115_數學.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#m13">M13課文</a>。以下轉移表等價於狀態圖；作答畫圓Sᵢ、箭頭標輸入0/1，初始箭頭指S0，Unlock狀態畫雙圈。只有Unlock狀態輸出1，其他輸出0。</p>
+<p><strong>(a) Standard協定：六個狀態的一個正確構造。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>狀態</th><th>意義</th><th>讀0</th><th>讀1</th></tr></thead><tbody><tr><td>S0</td><td>初始，尚未讀header</td><td>S5</td><td>S1</td></tr><tr><td>S1</td><td>header已讀第一個1</td><td>S5</td><td>S2</td></tr><tr><td>S2</td><td>header11合法，當前尾端非0</td><td>S3</td><td>S2</td></tr><tr><td>S3</td><td>合法header後尾端恰一個0</td><td>S4</td><td>S2</td></tr><tr><td>S4</td><td>Unlock，尾端至少兩個0</td><td>S4</td><td>S2</td></tr><tr><td>S5</td><td>Permanent Lockout</td><td>S5</td><td>S5</td></tr></tbody></table></div>
+<p>前兩個bit不是11即進S5永不返回。合法後只需追蹤尾端0的數量是否為0、1、至少2；S4再讀0仍以00結尾，仍解鎖，再讀1才重新上鎖。例1100到S4；11001回S2；開頭10則永久鎖定。</p>
+<p><strong>(b) Strict Rhythm協定：六狀態構造。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>狀態</th><th>意義</th><th>讀0</th><th>讀1</th></tr></thead><tbody><tr><td>S0</td><td>初始</td><td>S5</td><td>S1</td></tr><tr><td>S1</td><td>已讀header第一個1</td><td>S5</td><td>S2</td></tr><tr><td>S2</td><td>header合法，下一個data期待0</td><td>S3</td><td>S5</td></tr><tr><td>S3</td><td>已讀0，下一個1延續節奏或0解鎖</td><td>S4</td><td>S2</td></tr><tr><td>S4</td><td>Unlock，只准本次解鎖</td><td>S5</td><td>S5</td></tr><tr><td>S5</td><td>Permanent Lockout</td><td>S5</td><td>S5</td></tr></tbody></table></div>
+<p>依題目明寫的0,1,0,1,…，合法header後從期待0開始。S3遇1表示交替繼續，遇0則是明定的00解鎖指令，不當成節奏錯誤。解鎖後任何輸入立即永久鎖定。例110100可解鎖，1101001則隨後鎖死；111在header後出現錯誤1，直接鎖死。</p>
+<p><strong>易錯點：</strong>不能將(a)的Unlock做成吸收狀態，也不能將(b)的Unlock做成仍可重新上鎖繼續監控的普通狀態。</p>
+<h2 id="source-ambiguities">原卷疑義與更正 台大115數學Q3、Q4及Q6</h2>
+<p>Q3、Q4仍缺少可唯一決定遞迴的第三個初值；Q6在2026-11-01回補原文時重新放大核讀，確認第二式有λ，已更正舊版漏讀，不再列為原卷疑義。</p>
+<p><strong>Q3與Q4：<a href="台大/115/台大_115_數學.pdf#page=1">PDF第1頁</a>。</strong>原式aₙ=6aₙ₋₁−11aₙ₋₂+6aₙ₋₃，但第三個初值在目前影像讀為再一次a₁=2，與前面的a₁重複；缺a₂就不能唯一決定三階遞迴。</p>
+<p>設缺少的a₂=t，特徵方程(r−1)(r−2)(r−3)=0，所有符合已知a₀=1、a₁=2的解為：</p>
+<pre><code data-language="text">c = (t−4)/2
+a_n = c + (1−2c)2^n + c3^n
+G(x) = c/(1−x) + (1−2c)/(1−2x) + c/(1−3x)</code></pre>
+<p><strong>若第三個初值原意為a₂=2</strong>，則c=−1，Q3變為aₙ=−1+3·2ⁿ−3ⁿ，Q4變為G(x)=−1/(1−x)+3/(1−2x)−1/(1−3x)。這是條件式答案，不是宣稱原卷已給出該初值。</p>
+<p><strong>Q6：<a href="台大/115/台大_115_數學.pdf#page=2">PDF第2頁</a>。</strong>原式為x₁+2x₂−2x₃=0、2x₁−x₂+λx₃=0、3x₁+x₂+x₃=0。</p>
+<p><strong>答案：λ=3。</strong>係數矩陣A=[[1,2,−2],[2,−1,λ],[3,1,1]]的det為(−1−λ)−2(2−3λ)−2(2+3)=5λ−15。齊次方程有非零解恰在det=0，故λ=3。代入可取非零解x=(−4,7,5)ᵀ，三式依序為−4+14−10=0、−8−7+15=0、−12+7+5=0。舊版把λ漏讀為2，該敘述已移除。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

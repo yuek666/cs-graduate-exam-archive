@@ -1,0 +1,17 @@
+﻿〔PDF 第 5 頁〕
+7. (2%) You are implementing a very simple file system without journaling. Creating a new file involves allocating
+one data block, writing the data, initializing the inode, and adding a directory entry that points to that inodes Writes
+can be reordered by caches unless explicitly flushed. wrhich sequence best preserves crash consistency, meaning
+that after a crash you will not end up with a directory entry that references an uninitialized inode or an inode that
+references garbage data (you may still allow space leaks)?
+(a). Persist the directory entry first, then persist the inode, then write the data block, because the name must exist
+before the file content is visible.
+Persist the inode first, then persist the directory entry, then persist the data block, because the inode can be
+updated later to fix any inconsistency,
+
+〔PDF 第 6 頁〕
+* : 138
+(c). Persist the data block first, then persist the initialized inode that points to it, then persist the directory entry,
+because reachability should be created only after targets are durable.
+(d). Persist the data block and inode in any order, because once the directory entry is durable it guarantees both
+metadata and data consistency.

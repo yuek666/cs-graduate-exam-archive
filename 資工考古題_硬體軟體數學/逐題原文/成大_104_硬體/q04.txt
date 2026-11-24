@@ -1,0 +1,32 @@
+4. [10%] Refer to the above table and Figure 1. The right side of the above table is the assembled instructions of the MIPS instructions in the left side. The starting address of the loop is 40000₁₀ in memory. What are the value of (1), (2), (3) and (4)? Express your answers in decimal numbers.
+
+MIPS instructions          | Address | Corresponding Assembled Instruction
+Loop: sll $t1, $s3, 2      | 40000   | 0 0 19 9 4 0
+   (1) add $t1, $t1, $s6   | 40004   | 0 9 22 9 0 (4)
+       lw $t0, 0($t1)      | 40008   | (3) 9 8 0
+       bne $t0, $s5, Exit  | 40012   | 5 8 21 (1)
+       addi $s3, $s3, 1    | 40016   | 8 19 19 1
+       j Loop             | 40020   | 2 (2)
+Exit:                     | 40024   | .....
+
+Figure 1. Tables for MIPS Instruction Encoding
+[Table transcription. Values before each label are the decimal value of the bit field; blank entries are omitted.]
+op(31:26)
+0 R-format; 1 Bltz/gez; 2 jump; 3 jump & link; 4 branch eq; 5 branch ne; 6 blez; 7 bgtz
+8 add immediate; 9 addiu; 10 set less than imm.; 11 set less than imm. unsigned; 12 andi; 13 ori; 14 xori; 15 load upper immediate
+16 TLB; 17 FlPt
+32 load byte; 33 load half; 34 lwl; 35 load word; 36 load byte unsigned; 37 load half unsigned; 38 lwr
+40 store byte; 41 store half; 42 swl; 43 store word; 46 swr
+48 load linked word; 49 lwc1
+56 store cond. word; 57 swc1
+
+op(31:26)=010000 (TLB), rs(25:21)
+0 mfc0; 2 cfc0; 4 mtc0; 6 ctc0
+
+op(31:26)=000000 (R-format), funct(5:0)
+0 shift left logical; 2 shift right logical; 3 sra; 4 sllv; 6 srlv; 7 srav
+8 jump register; 9 jalr; 12 syscall; 13 break
+16 mfhi; 17 mthi; 18 mflo; 19 mtlo
+24 mult; 25 multu; 26 div; 27 divu
+32 add; 33 addu; 34 subtract; 35 subu; 36 and; 37 or; 38 xor; 39 not or (nor)
+42 set l.t.; 43 set l.t. unsigned

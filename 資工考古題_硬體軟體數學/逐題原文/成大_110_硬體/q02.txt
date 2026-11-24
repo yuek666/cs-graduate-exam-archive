@@ -1,0 +1,38 @@
+﻿2.丨5昈石 〕 Considerakey-va/ue(KOstOrage.AKVpairstoredinthestOrageconsistSOfaconstantlengthOfan
+alphabeticalstringasakey, and itsassociatedvalue issimplyavariab1e-1engthbitstringTheKV
+storageprovidesPUT(x,v) APIstoapplications,where storesakey-
+value pair inthestoragewiththedesignatedkeyx andvaluev,andGET(x) retumsthevaluev,
+giventhequeriedkey x, previouslystoredintheKVstore.Additionally,SCAN(x1,x2) 0 玒釭 ed
+bytheKVstorageretumsalistofKVpairssuchthatthekeysoftheretrieveddataitemsarenoless
+thanx1andnogreaterthanx2.LettheKVstoragebeoperatedinacomputersystemequippedwith
+sizesofx volatilememoryspaceandofy perslstentstorage,where x 《
+Notably,applicationsmayintr0ducetwotypes0fworkloadpattemstotheKVstorage.Therandom
+accesspattemdenoteskeysgeneratedbyGET(.),puT(.) andscAN(.)
+, , access represents the scenario that data items are addressed with increasing ()r decreasing)
+keys.SeCOndly,GET(.),PUT(.) andSCAN(.) operationscanbeperformedconcurrentlyonthe
+fiybytheKVstore.mrdly,thetotalst0ragesizeofKVpairsstoredinthesystemmaybegreater
+thanx, the availablevolatile memory space as aforementioned. Finally, the KV 0 , a may |
+anytimeandsupporttherecoveryforcommittedptyr(.) operations
+Please discuss designs and implementations ofoperating systems | 0 provide such a KV 0 ge
+sewice, considenng tO optimize the performance metrics in terms of delays and throughputs
+manipulating GET(.), PUT(.) and SCAN(.) operatlons. You shall stateclearly subjectto 0
+following techniques in order.
+(1)
+丨 5 % ]I m510 indexing
+( 2 )
+[5%]In-diskindexing
+( 3 )
+[5 caching
+( 4 )
+阝 % 亅 Paging
+阝 %]BatchedVO
+( 5 )
+( 6 )
+阝 Multithreading and thread scheduling
+( 7 )
+阝 % 〕 SharedmemOryandconsistency
+( 8 )
+阝昫 c u od g
+( 9 )
+[5 % 1 File system block layout
+00 ) [5%JFilesystemcompaction

@@ -1,0 +1,24 @@
+5. [20%] Assume an instruction pipeline for a high-speed, load/store processor with the following instruction classes
+ALU                 ALUop   Rdst, Rsrc1, Rsrc2
+ALUimmediate        ALUiop  Rdst, Rsrc1, imm
+Load                MEMop   Rdst, n(Rsrc)
+Store               Memop   n(Rsrc2), Rsrc1
+Conditional branch  BRop    Rsrc1, Rsrc2, offset
+Jumps               JMP     Rdst
+
+Each instruction takes one machine word. The only memory-addressing mode supported is base register plus a signed offset. Conditional branches compare the two branch source operand values using the ALU. The branch target address is computed on a separate address generation adder contained in the control unit of the machine. Register file writes occur in the first half of a cycle and register file reads occur in the second half.
+
+The machine uses virtual memory address, with separate instruction and data TLBs. It also has a physical addressed (tagged) direct mapped L1 Icache and a physically addressed set associate L1 Dcache (Accesses that miss in the L1 cache cause the instruction pipeline to stall.) The ALU used during the EX cycle is pipelined and takes one cycle to complete an addition/subtraction/logical operations and two cycles to complete a multiplication. The time taken by the key components (that already includes the pipeline register write time, the interconnect delay, and any necessary multiplexors) is as follows:
+I o D TLB access    1 ns
+Icache access      2 ns
+Instruction decode 1 ns
+Address adder      1 ns
+Dcache access      2 ns
+ALU pipe stage     2 ns
+RegFile read/write 2 ns per 2 port access (e.g. a 2-read and 2-write port RegFile takes 2 ns, a 4-read-4 write port RegFile takes 4 ns, etc.)
+
+Answer the following questions about your pipeline.
+(a) [7%] Draw the shortest possible instruction pipeline (i.e. the pipeline with the fewest stages) while ensuring that there are no structural hazards. For your pipeline, give a name for each stage along with a short description of what activities occur during that stage.
+(b) [3%] What is its clock rate?
+(c) [5%] Give a MIPS instruction example of two different data hazards that can be solved by forwarding (both data hazards should be different in that the forwarding is handled from different pipeline register stages). For each, explain which data are forwarded.
+(d) [5%] Give a MIPS instruction example of two different data hazards that cannot be solved by forwarding. For each, indicate how many stalls are incurred before the hazard is resolved.

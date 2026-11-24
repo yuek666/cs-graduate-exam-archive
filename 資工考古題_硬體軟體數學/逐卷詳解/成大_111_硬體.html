@@ -1,0 +1,263 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大111｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大111｜硬體逐題詳解</h1>
+<p>本卷共4題，已逐題分析全部題號。 其中2題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>保留4大題原號，Q1十判斷與Q4全部(a)–(j)逐項詳解。Q2給定trace自相矛盾、completion/forwarding時序列條件表；Q4(h)的d是swap容量，不能冒充實體RAM。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>F T T F F F T F T T</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>trace矛盾；WB表8/11/14/15/16及7/9/12/13/14</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>10%；40%；30%</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>十小問見解；h缺實體RAM容量</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 十項計組判斷</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. [20%lDeterminewhethereachofthef0110wingstatementsistrue(T)orfalse(F)?
+a.
+[2%JWhenacomputerhaslowutilization,theyuselittlepower.
+b.
+[2%JConsiderthef0110wingperformancemeasurementofaprogram,ComputerAhashigherMIPS,
+butComputerBisfaster
+Computer B
+Measuremcnt ComputerA
+lnstruction count 10 billion
+8 billion
+4GHz
+Clockrate
+4GHz
+1.2
+CPI
+[2%]Supposetheprogramcounter(PC)isataddress0x00000600.Itispossibletousconesingle
+branch-on-equal (beq) MIPS instruction t0 get t0 address 0x00020000 ,
+d.
+[2%]InIEEE754singleprecisionfloating-p0intformat,thesmallestnormalizedpositivenumberis
+0000 0001 0000 0000 0000 800 800 000 ,
+卩 % 亅 The IFFE 754 binary representation 0f -0 , 75 is 10111 Ⅱ 1g0000000000000000g000
+[2%JComparedwithPhysicallyIndexedPhysicallyTagged(VIPT)eache,themainadvantageof
+Virtually lndexed Physically Tagged (VIPT) cache is that it has lower a miss rate•
+卩% 亅 Afully-assoeiativecachedoesnothaveconflietmisses.
+g.
+h.
+卩 % 亅 GPUreliesondeeplypipelinedarchitecturet0hidelonglatenCY0fDRAMaccesslatency.
+卩 % 亅 GiventheRooflinemOdelinFigure 1 , Kern 』 1 ismemoryband 、 vidth-limited•
+卩 % 卩 t is possible that TLB misses and page fault does not occur.
+321
+2
+Ari 「 , 八 OP , 10
+Figure l.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>十項判斷T/F，每項2%。</p>
+<p>(a)電腦低utilization時耗電很少。(b)同程式A的MIPS較高、B卻較快：A為10 billion instructions、4GHz、CPI1.0；B為8 billion、4GHz、CPI1.2。(c)PC=0x00000600，可用單一MIPS beq到0x00020000。(d)Binary32最小normalized正數是題印00000001000000000000000000000000₂。(e)−0.75的binary32是題印10111111000000000000000000000000₂。</p>
+<p>(f)相較physically indexed/physically tagged，VIPT主要優點為更低miss rate；原第一個縮寫亦誤印VIPT。(g)Fully associative沒有conflict misses。(h)GPU靠deep pipeline隱藏長DRAM latency。(i)原Roofline圖的Kernel1是memory bandwidth limited，圖中AI約0.5、attained約1GFLOP/s，memory roof在該AI約8、compute roof16。(j)可能有TLB miss卻沒有page fault。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a F、b T、c T、d F、e F、f F、g T、h F、i T、j T。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>小題</th><th>推導</th></tr></thead><tbody><tr><td>a F</td><td>低utilization不保證低絕對功耗；idle/static power與常開元件仍可占相當比例，不能把功耗直接當利用率線性歸零</td></tr><tr><td>b T</td><td>A時間10×10⁹×1/(4×10⁹)=2.5s，B為8×10⁹×1.2/(4×10⁹)=2.4s，B較快；A MIPS=4000、B約3333.33，說明MIPS不能跨不同instruction counts直接判快</td></tr><tr><td>c T</td><td>beq offset=(0x20000−(0x600+4))/4=32383=0x7E7F，在signed16-bit範圍內，條件成立即可單條跳到</td></tr><tr><td>d F</td><td>最小normal正數為0x00800000，即2⁻¹²⁶；題印0x01000000是2⁻¹²⁵，非最小</td></tr><tr><td>e F</td><td>−0.75=−1.1₂×2⁻¹，sign1、biased exponent126、fraction0x400000，完整0xBF400000；題印0xBF000000是−0.5</td></tr><tr><td>f F</td><td>VIPT可讓cache index與TLB lookup重疊、降低hit latency，並非主要靠降低miss rate；原題第一個PIPT全名與縮寫誤寫需依全名辨識</td></tr><tr><td>g T</td><td>同容量模型fully associative允許任一block放任一line，無set映射衝突；仍有compulsory與capacity misses</td></tr><tr><td>h F</td><td>GPU主要以大量resident warps與快速排程切換隱藏memory latency，不是單靠增加pipeline深度</td></tr><tr><td>i T</td><td>Kernel1的AI約0.5，對應memory roof8GFLOP/s低於compute roof16，理論上限在bandwidth一側；實測點低於roof不表示已達滿頻寬</td></tr><tr><td>j T</td><td>TLB miss可由有效resident PTE補回而無page fault；兩者也都可能不發生，均與原句possible相容</td></tr></tbody></table></div>
+<p>GPU機制參照<a href="https://developer.nvidia.com/blog/?p=45713">NVIDIA作者對memory latency hiding的說明</a>。其他數值已由word-offset與binary32編碼核算，不把clock frequency或MIPS單一數值當所有效能的充分判準。</p>
+<h2 id="q02">Q2 Predict-taken管線表與原Trace矛盾</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大111硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大111硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+2. [15%]Assumethatthef0110wingMIPScodeisexecutedonapipehnedprocessorwitha5-stagepipeline
+andapredict-takenbranchpredictor.
+
+〔PDF 第 3 頁〕
+: 28
+國立成功大學 111 學年度碩士班招生考試試題
+系所 : 電機資訊學院一資訊聯招
+考試科目 : 計算機組織與系統
+第 2 頁 , 共 4 頁
+Labell
+: Labe12 :
+ADD R2, RI , R3
+BEQ R2
+, RO, Labe12
+LW R3
+BEQ R3, RO, L Ⅱ
+ADDRl,R3,Rl
+SW RI,
+0 ( R2 )
+考試日期 : 02 】 9 , 節次 ;
+# not taken 0 e , n taken
+# taken
+Theactualexecutionorderofinstructionissho 、 vnasfollo 、
+ADDR2,Rl,R3
+BEQR2,RO,Labe12
+LW R3, 0 ( R2 )
+BEQR3,R0,Labe11
+BEQ R2,R0, Labc12
+SW RI, 0 ( R2 )
+#nottaken
+# taken
+# taken
+a.
+b.
+阝 % 亅 AssumeNOforwardingandtherearenodelayslots.ThebranchresultisdeterminedattheEX
+stage. 0ny0羾覀s 、 versheet,drawthefollowingtableandindicatethecycleatwhicheachinstruction
+iscompleted,assumingthefirstinstructioniscompletedatcycles (Hint:Drawthepipelineexecution
+diagram forthis code)
+Execut10n Order
+ADD R2, RI, R3
+BEQ R2, RO, Label
+LW R3, 0 ( R2 )
+BEQ R3, RO, Labell
+BEQ R2, RO, Labe12
+SW , 0 ( R2 )
+COmpletedatcycle?
+[10%]AssumeFULLforwardingandtherearen0delays10ts. Thebranchresultisdeterminedatthe
+ll)stage.()nyouranswersheet,drawthefollowingtableandindicatethecycleatwhicheachinstruction
+iscompleted,assumingthefirstinstructioniscompletedatcycle5(Hint:Drawthepipelmeexecution
+diagramforthiscode)
+Execution Order
+ADD R2, RI R3
+BEQ ,
+R0,Label
+LW R3
+, 0 ( R2 )
+BEQ R3,
+RO, Labell
+BEQ R2, RO, Labe12
+, 0 ( R2 )
+SW RI
+Completedatcycle?
+5</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五級MIPS、predict-taken、無delay slots。原碼依序ADD R2,R1,R3；Label1的BEQ R2,R0,Label2；LW R3,0(R2)；BEQ R3,R0,Label1；ADD R1,R3,R1；Label2的SW R1,0(R2)。題目指定actual trace為ADD；BEQ R2不跳；LW；BEQ R3跳；BEQ R2跳；SW。</p>
+<p>(a)無forwarding，branch在EX決定，填六個dynamic instructions各在哪cycle完成，第一ADD已給5。(b)Full forwarding，branch在ID決定，同樣填表。原文沒有另說completion是否以WB末級或architectural side effect計；完整題幹跨PDF第2、3頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原碼無法產生題給完整dynamic trace；若把該trace當外部指定，採下列標準時序，可填(a)8/11/14/15/16、(b)7/9/12/13/14（均以WB末級記完成）。</strong>Store真正memory side effect較末級早一cycle，另列。</p>
+<p>原始ADD只在開始寫R2；第一次<code>BEQ R2,R0,Label2</code>不跳後，LW只寫R3，接著另一BEQ回Label1，期間R2未改。第二次同一BEQ不可能從不跳變成跳。因此給定的「先not-taken、後taken」與程式語意矛盾，與初值怎麼選無關。</p>
+<p>為提供題目想考的timing，以下仍依六個指定指令算，假設五級IF/ID/EX/MEM/WB、WB前半寫後半可ID讀；predict-taken另有足夠的target供應讓正確預測的target可於下一cycle fetch；mispredict在resolution後下一cycle改取正確路徑。ID的full forwarding只用<strong>前cycle已產生</strong>的結果，不把EX/MEM結果假設同cycle瞬間回到ID。</p>
+<div class="tablewrap"><table><thead><tr><th>指定dynamic指令</th><th>(a)無forward，ID區間</th><th>EX</th><th>WB末級</th><th>(b)Full forward，ID區間</th><th>EX</th><th>WB末級</th></tr></thead><tbody><tr><td>ADD R2,R1,R3</td><td>2</td><td>3</td><td>5</td><td>2</td><td>3</td><td>5</td></tr><tr><td>BEQ R2,R0,Label2，不跳</td><td>3–5</td><td>6</td><td>8</td><td>3–4</td><td>5</td><td>7</td></tr><tr><td>LW R3,0(R2)</td><td>8</td><td>9</td><td>11</td><td>6</td><td>7</td><td>9</td></tr><tr><td>BEQ R3,R0,Label1，跳</td><td>9–11</td><td>12</td><td>14</td><td>7–9</td><td>10</td><td>12</td></tr><tr><td>BEQ R2,R0,Label2，跳</td><td>12</td><td>13</td><td>15</td><td>10</td><td>11</td><td>13</td></tr><tr><td>SW R1,0(R2)</td><td>13</td><td>14</td><td>16</td><td>11</td><td>12</td><td>14</td></tr></tbody></table></div>
+<p>(a) consumer須等ADD/LW的WB；第一branch在EX6才發現誤判，所以正確LW從IF7開始。(b)第一branch在ID4取得ADD結果並修正預測，LW IF5；load結果要到MEM8結束才產生，consumer branch最早ID9比較，需兩次load-to-ID等待。</p>
+<p>若「完成」是architectural effect，(a)各branch可在EX6/12/13決定，SW在MEM15完成；(b)各branch在ID4/9/10決定，SW在MEM13完成。若課程另准MEM→ID同cycle長組合路徑、或target需等decode，時程亦需重排。<strong>以上給可重現的條件表，未將未指定的微架構時序或不可能trace當唯一官方答案。</strong>逐cycle模擬已核對兩組表。</p>
+<h2 id="q03">Q3 三種Cache的逐筆LRU追蹤</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大111硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [15%] Cache are important to providing high-performance memory hierarchy to processors. Below is a
+list Of 32-bit memory address reference, given as word address
+3, 180, 2, 43, 191, 88, 190, 14, 181, 88
+Answer the following questions.
+a. [50/01 Using the above sequence of reference. Assume the cache is direct-mapped with 1 -word block and
+has a total size of 8 words. Complete the following table by identifying whether each reference is hit or
+miss. What is the hit rate?
+43 191 88 190 14 181 88
+Addr. 3 180 2
+WM Miss Miss (1) (2)
+b. [5%] Using the above sequence of reference. Assume the cache is two-way set associative with two-
+word block. and a total size of 8 words, used LRU replacement. Complete the following table by
+identifying whether each reference is hit or miss. What is the hit rate?
+43 191 88 190 14 181 88
+Addr. 3 180 2
+WM Miss Miss (1) (2) (3)
+c. [5%] Using the above sequence of reference. Assume a fully associate cache with two-word blocks and
+a total size Of 8 words. Use LRU replacement. Complete the following table by identifying whether
+each reference is hit or miss. What is the hit rate?
+2 43 191 88 190 14 181 88
+Addr. 3 180
+WM Miss Miss (l) (2)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>給32-bit addresses，但數值以word address列：3,180,2,43,191,88,190,14,181,88。各cache從空開始，填每筆hit/miss及hit rate，前兩筆Miss已給。</p>
+<p>(a)Direct-mapped，1-word block、總8words。(b)2-way set associative，2-word block、總8words、LRU。(c)Fully associative，2-word block、總8words、LRU。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)10%、(b)40%、(c)30%。</strong>所有地址是word address，第7筆為190，三種cache各自從空開始；不是每一筆都清空。</p>
+<div class="tablewrap"><table><thead><tr><th>word地址</th><th>3</th><th>180</th><th>2</th><th>43</th><th>191</th><th>88</th><th>190</th><th>14</th><th>181</th><th>88</th></tr></thead><tbody><tr><td>(a)1-word、8-line direct</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>M</td><td>H</td></tr><tr><td>(b)2-word、2-way、2sets</td><td>M</td><td>M</td><td>H</td><td>M</td><td>M</td><td>M</td><td>H</td><td>M</td><td>H</td><td>H</td></tr><tr><td>(c)2-word、4-line fully</td><td>M</td><td>M</td><td>H</td><td>M</td><td>M</td><td>M</td><td>H</td><td>M</td><td>M</td><td>H</td></tr></tbody></table></div>
+<p>八個填格(1)..(8)就是各列第3至10筆：(a)M,M,M,M,M,M,M,H；(b)H,M,M,M,H,M,H,H；(c)H,M,M,M,H,M,M,H。</p>
+<p>(a) index=address mod8；只有最後88可命中，因其他競爭未再覆蓋它的line。(b)/(c) block number=⌊address/2⌋，得到1,90,1,21,95,44,95,7,90,44。2-way的set=block mod2，偶數blocks90、44獲另一set保護，因此最後181所在block90與88所在44均保留；fully LRU則在讀44時已全域淘汰90，回讀181 miss。</p>
+<p><strong>Fully associative的放置自由度較大，不表示固定採LRU時，每條序列必勝過另一set-partitioned LRU。</strong>這裡差別是替換選擇，並非fully cache突然出現conflict misses。已列完整狀態並逐筆模擬核對。</p>
+<h2 id="q04">Q4 I/O服務、Swap與Working-set容量前提</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大111硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大111硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+4. [50%] For a computer system, its main job is input/output (1/0) and processing. In some cases, the main
+job is VO, and the processing is merely identical. Please answer the following questions related to 1/0
+subsystems Of an operating system (OS).
+a. [5%] OS (especially device drivers) interacts with device controllers to perform VO operations. What
+kinds ofcommands and data to a device controller can be issued in a device driver to accomplish an 1/0
+transfer? Hint: The commands are Often issued in the forms ofprocessor instructions through special or
+standard 1/0 instr•uctions.
+b. [5%] A special-purpose processor, called a direct-memory-access (DMA) controller, is often used to
+offload the burden Of a central processing unit (CPU) for handling 1/0 operations. In such a computer
+system, the 1/0 operations can handle by CPU or DMA. Please specify which method (CPU-based or
+DMA-based) is suitable for latency-oriented VO (for small-size data) and explain your answer.
+c. [5%] When a DMA controller is used to transfer data, it is often the case that the source and destination
+addresses of the transfer should be specified in physical memory addresses. Nevertheless, in a system
+with the virtual memory support, the mapping from virtual to physical addresses would be time-
+consuming jobs. What is the hardware device that can be used to help facilitate the mapping process?
+d. [6%] OS provides many services to enhance 1/0 performance. The descriptions of the three services are
+listed below. Please write down the name Of the service (technique) based On its description.
+
+〔PDF 第 5 頁〕
+編號 : 200
+國立成功大學 111 學年度碩士班招生考試試
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 計算機組織與系統
+第 4 頁 , 共 4 頁
+考試日期 : | 9 , 節次 : 1
+i. [20/o]Amem01Y areathatstoresdatawhilethedataarebeingtransferredfromanapphcationtoa
+device.
+[2%lAregionoffastmemorythatholdscopiesofdata, andaccesstothecopyismoreefficient
+thanaccesstotheoriginaldata.
+iii. [2%lAmemoryareathath01dsoutputforanI/Odevicethatcannotacceptinterleaveddatastreams
+Hint•SuchanI/Odevicecouldserveonejobatatime
+e. [4%]AsynchronousI/OcangreatlYimproveI/Othroughputinacomputer.Whichtechnique(s)(ofthe
+three services/techniques mentionedinthe abovequesuon) canbeadoptedto implementanefficient
+asynchronousI/Ooperauon?Fxplainyouranswer.
+[5%]Aswapspaceisoftencreatedbyusingdiskspaceasanextensionofmainmemory.lnpractice,a
+swap space can craved 丘 om 止 tWO approaches: a file system Or a separate disk Which
+approachcanbeusedwhentheimplementationefficiencyisdesired?Explainyouranswer.
+g. 阝 % 〕 Whatphenomenonwi11 occurifacomputersystemis assigned 、 、 ithafixedswapspaceandthe
+degreeofmultiprogrammingisincreasing(byintr0ducingnewprocessestothesystem)?Explainyour
+[5%]Continuewiththeabovequestion.Theworking-setmodelisproposedasameasuretopreventthe
+abovephenomenonfromhappening.Wesupposeasystemwiththreeprocesses,A,B,andC,andtheir
+working-set sizes (WSS) WSS(a)&#x27; WSS(b)&#x27; and WSS(c)&#x27; respectively• AISO&#x27; we suppose the swap-
+spaces1ze0fd.Inwhatsituationwi110Ssuspendaprocesst0improvethesystemperformance?Please
+use amathematicalformulatodefinethe situation 、 viththerelationshiP0fWSS(a)&#x27;WSS(b)&#x27; WSS(c)&#x27;
+andd.
+阝 % schedulingofdisk I/O requests inagoodorderwould improvel/Oefficiency• Givena
+multiprogramming enuronment with concurrent I/O, 、 vhich disk scheduling family (among FCFS&#x27;
+SCAN,andLOOKfamilies)willperformbetter?Explainyouranswer.
+阝 %lContinuewiththeabovequestion.\%enthediskqueuesizeissettoone, 、 vhichdiskscheduling
+family 、 villperformbetter?Explainyouranswer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>I/O與OS共50%，原題(a)–(j)全作答，跨PDF第4、5頁。</p>
+<p>(a)Device driver為完成I/O可對controller發哪些commands與data？提示可用special或standard I/O instructions。(b)小量、重latency的I/O，CPU-based或DMA-based較適合？解釋。(c)DMA常需physical source/destination addresses；virtual memory的位址轉換費時，哪個hardware device可幫忙？</p>
+<p>(d)依定義寫三服務名稱：i應用程式與device傳輸中的data暫存memory；ii較快memory存data copies；iii為不能接受interleaved streams、一次只能服務一job的device保留output。(e)上述三者哪些可用於高效率asynchronous I/O？說明。</p>
+<p>(f)Swap可放filesystem中的檔案或獨立disk partition，重效率時用哪種？為何？(g)固定swap space而不斷增加multiprogramming，會出現什麼現象？為何？(h)三process A/B/C各有WSS，原文明定d為swap-space大小；問何時OS suspend process以改善效能，要求用WSS(A/B/C)與d寫公式。(i)多process concurrent I/O，FCFS/SCAN/LOOK家族哪個較好，為何？(j)若disk queue size=1，哪家族較好？為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)–(j)均給下列答案；(h)把d定為swap-space大小，無法僅用d寫出working-set超出實體RAM的正確判準。</strong>不能把disk swap容量偷換成physical frame capacity。</p>
+<p>(a) Driver可發<strong>control</strong>（啟停、模式／裝置命令）、查<strong>status</strong>（ready/busy/error/completion）、做<strong>data-in</strong>與<strong>data-out</strong>。以special port I/O instructions或MMIO load/store讀寫controller registers，視ISA與裝置介面而定；DMA另設定buffer位址、長度與方向後啟動。</p>
+<p>(b) 小量且重單次latency時，通常<strong>CPU programmed I/O</strong>較適合：DMA需建立descriptor、映射／同步buffer、啟動與完成通知，setup成本未必能由小量傳輸攤平。大block或CPU需做其他工作時，DMA較能提高吞吐／減CPU占用；不是任何硬體上小量CPU都必然贏。</p>
+<p>(c) 若問device DMA地址轉換，答案為<strong>IOMMU</strong>，其IOTLB可快取translation；若問CPU程式virtual→physical則是MMU/TLB。Driver通常還須pin／映射buffer，使用DMA API取得device可用bus address，不是把任意user pointer交給裝置就會自動轉。<a href="https://www.kernel.org/doc/html/latest/core-api/dma-api-howto.html">Linux DMA原作者文件</a>說明三種address spaces與IOMMU的角色。</p>
+<p>(d) i <strong>Buffering</strong>：傳輸中的暫存區；ii <strong>Caching</strong>：保留原資料的較快copy供重用；iii <strong>Spooling</strong>：暫排不能交錯工作的device輸出，典型printer一次印一job。</p>
+<p>(e) <strong>Buffering</strong>是非同步I/O的重要基礎，讓呼叫者返回後資料仍保有正確生命期，並可double buffering重疊準備與裝置傳送；<strong>spooling</strong>可把output jobs入列後讓application先繼續。Caching可讓部分read由快取完成、減少裝置I/O，但不單憑有cache就成非同步API，仍需完成通知與一致性／ownership規則。</p>
+<p>(f) 傳統教材以<strong>獨立swap partition</strong>偏重runtime效率：可直接定位disk blocks，減少一般檔案層配置與碎片管理；swap file則配置／調整較彈性。這是經典模型的比較，不能推成所有現代filesystem上的swap file必定有相同額外開銷。</p>
+<p>(g) 不斷增加active processes，若其aggregate working sets超過可用RAM，可能造成<strong>thrashing</strong>：頻繁page faults與換入換出，CPU大部分時間等I/O。固定swap也可能最後耗盡、使配置失敗；增加multiprogramming本身不保證立刻thrash，關鍵仍是實體memory壓力。</p>
+<p>(h) 令<strong>M為可分配實體frames總數</strong>，三process的WSS也以frames計，需求D=WSS(A)+WSS(B)+WSS(C)。標準暫停／降低multiprogramming的判準為<strong>D&gt;M</strong>；暫停後讓active集合滿足ΣWSS≤M。題目d明說是swap size，並未給M；同樣D與d，在RAM充足或不足兩台機器上會有不同結果，所以單憑D&gt;d不能作正確thrashing判斷。若原文將d誤寫、其實想指實體frames，才可用D&gt;d。</p>
+<p>(i) 對有許多等待requests的旋轉disk，<strong>LOOK／SCAN家族</strong>常能減少FCFS來回長seek；LOOK只走到該方向最後一個request就回頭，避免SCAN走到disk端點的額外移動，因此是合理代表答案。實際平均等待、fairness與seek總量依分布和方向，不能宣稱所有workloads都唯一LOOK最優。</p>
+<p>(j) Queue size=1時只有一個pending request，沒有重排序的選擇，FCFS/LOOK可直接服務同一筆，核心傳輸／seek相同；<strong>FCFS最簡單、排程管理開銷小</strong>。若某SCAN實作仍固定掃到端點，可能額外慢，但不是單靠queue=1就能得到一般SCAN吞吐優勢。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,689 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大111｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大111｜軟體逐題詳解</h1>
+<p>本卷共17題，已逐題分析全部題號。 其中15題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>17個原題號，全部小問與跨頁圖/程式均保留。Q5未給B-tree degree與Q17 minimum approximation wording各列條件疑義；原題先寫局部核圖補記，再提供17題翻譯與解析。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>top=tmp→prev；new→prev=top</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>A</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>A；根[50,65,80]</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>AE</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>t2根50；t3單葉，階數未定</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>Patricia完整links/壓縮trie見表</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>ABD</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>52,1,20,35,82</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>i++；return i；左右區間</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>C；C：3</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>B18；D24；A18</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>A A A A，最緊界</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>Θ(√n log²n)</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>2.85，root k4；純key比較2.35</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>O(V+E)二分檢測，強連通前提</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>(−2,−4,0,0,−1)</td><td>已詳解</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>H_d標準保證；非統一常數minimum</td><td>疑義待確認</td><td><a href="#q17">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Prefix轉Postfix之Stack鏈結補碼</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大111軟體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大111軟體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p05.webp" alt="成大111軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+1) [4%lTbefollowingCprogramconvertsapreorderexpressiont0itspostorderformForexample,
+&quot;+AB*ABC&quot;isconvertedto&quot;AB+AB+C+&quot;withtheprogram.Pleasefillinthemissingpartsofthe
+programinClanguage.
+# | ude io 上 &gt;
+#include&lt;stdlib.h&gt;
+0 0 MAX INPUT | 00000
+typedefstruct _Stack no (
+struct Stack_node *prev;
+}Stack-node,
+typedefstruct _Stack{
+Stack_node*top;
+k ;
+Stack*new stack(){
+Stack*stk=malloc(sizeof(Stack));
+return stk;
+charStack-pop(Stack*stk){
+eharvalue=stk&gt;top-&gt;val;
+Stack node *tmp stk-&gt;top;
+/ &quot; TODO &quot; /
+free(tmp);
+returnvalue;
+V0idStack_push(Stack•stk,charvalue){
+S n 0 •new n 01 m ( , i ( S ck 」 , 0 ) ) ;
+new node-&gt;val—value
+/ ” TODO &quot; /
+stk&gt;top=new node•
+
+〔PDF 第 4 頁〕
+: 201
+國立成功大學 111 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第頁 , 共 16 頁
+return;
+intStack-is-empty(Stack*stk){
+returnstkDtop—NULL;
+voidpre_to_post(char*);
+voidpost to_pre(char*);
+int ma 可 )
+charinput[MAX_INPIJTJ
+fi ( ” &quot; , input);
+pre—to-post(input);
+return 0 ;
+void p - C9- pos | &#x27; i 叩 )
+Stack •stk = new stack();
+( int 沁 0 ; 叫 i 〕 ; i 只
+h ( i 叩 i 以
+Stack-push(stk. input[ 刂 );
+break;
+default:
+printf(&quot;%C&quot;, input 〔 刂);
+whiIe(!Stack_is_empty(stk)&amp;&amp;stk-&gt;top-&gt;val—&#x27;A){
+char - Stack—pop(stk);
+printf(&quot;%c&quot;, Stack__pop(stk));
+if(!Stack is-emptY(stk))Stack—push(stk,&#x27;A);
+考鉽日期 : 0219 , 節次 : 2
+
+〔PDF 第 5 頁〕
+號 : 201
+國立成功大學 ll 1 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第 4 頁 , 共 16 頁
+p ㄅ ;
+考試日期 : 0219 , 節次 : 2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原C程式用linked stack將prefix expression轉postfix，例如題印<code>+AB++ABC</code>→<code>AB+AB+C+</code>。請填兩個缺碼：(A)在Stack_pop保存value與tmp=top之後、free(tmp)之前；(B)在Stack_push配置new_node並存val之後、top=new_node之前。Node有char val與prev，stack有top，新stack的top=NULL。後續原碼逐字掃描operator入stack、operand直接輸出，以&#x27;A&#x27;作已完成一個operand的marker。完整程式跨PDF第3至5頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(A)<code>stk-&gt;top = tmp-&gt;prev;</code>；(B)<code>new_node-&gt;prev = stk-&gt;top;</code>。</strong>Pop必先保存舊top的val與node，再讓top退回prev，最後free舊node；若free後才讀tmp-&gt;prev會use-after-free。Push先使新node指向原top，再讓top改新node，否則會斷鏈或self-loop。</p>
+<p>程式由左至右讀prefix：operator入stack；讀到operand便輸出，marker&#x27;A&#x27;表示上一層operator已有一個完成operand。若top是marker，當前operand已補成右子式，連續pop marker及operator並輸出，可向上完成多層子式。每個node push/pop常數次，長度n的有效輸入為O(n)時間、最壞O(n)額外stack。</p>
+<p>原例<code>+AB++ABC</code>實際是兩個完整prefix expressions串接，輸出亦為<code>AB+AB+C+</code>兩個postfix expressions串接；它不是單一full binary expression。兩個填空仍正確，且已編譯程式得到原例輸出。另一個單一expression <code>*+AB-CD</code>亦核得<code>AB+CD-*</code>。原始unbounded scanf與未驗證malformed input屬介面限制，若作一般工具需限制輸入長度與檢查stack狀態，不能把題目範例當任意字串都合法的保證。</p>
+<h2 id="q02">Q2 Union by Height保留原樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p05.webp" alt="成大111軟體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大111軟體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大111軟體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+2 ) [2%lWerelyonthetreedatastructuretorepresentaset0felements.Twoelementsareinthesamesetif
+theysharethecommonrootGiventwosetsasfollows,whichistrueifweunionthetwosets?Assume
+theunionfollowstheheightunionrule.
+
+〔PDF 第 6 頁〕
+號 : 2
+國立成功大學 Ⅲ 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第 5 頁 , 共 16 頁
+考鉽 8 期 : m19 , 節次 : 2
+(B)
+2
+3
+12
+7
+5
+
+〔PDF 第 7 頁〕
+號 : 201
+國立成功大學 111 學年度碩士班招生考試試題
+系所 : 電機資訊學院 · 資訊聯招
+考試科目 : 程式設計
+第 6 頁 , 共 16 頁
+考鉽日期 : | 9 , 節次 : 2
+2
+3
+10
+(E)None.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以樹root相同表示屬同一集合，依height union合併原兩樹，選正確圖。左root1，children a/2/3，a再接4/5；右root6，children7/b/8，7接9/10，9接12，8接11。</p>
+<p>(A)將root1接到6且其餘邊不變。(B)保留1另樹、把a接到b。(C)把6接到1。(D)把1與a均接為6的直接children。(E)皆非。圖與選項跨PDF第5至7頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A。</strong>左root1樹高2：1→a→4/5；右root6樹高3：6→7→9→12。Height union把較矮樹的<strong>root1接到root6</strong>，其他parent關係不變，合併高度仍3。</p>
+<p>A正是root6新增子1，1仍保有a/2/3。B把a拆下接內部b且未合併root1，錯；C把高的6接低的1而增高，違反height union；D把a由1拆成6的直接子，並非單純root連接，也不是題給操作。Union by height不等於為了美觀任意重排所有節點。</p>
+<h2 id="q03">Q3 紅黑插入62與2-3-4對應</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大111軟體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大111軟體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p09.webp" alt="成大111軟體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 7 頁〕
+3 ) 丨 2 。 , 3 % | Youa given ered | ack eein 小 0f0 Ⅱ 0 ng , 、 、 小 0r0 小 edarkco | orednodesarerednod .
+Weinsertthedataitem&quot;62&quot;intothetree.(i)Whichofthef0110 、 vingsisuue?(ii)Pleaseillustrateits2-3-
+4treecounterpmrepresentauonafter62isinserted
+
+〔PDF 第 8 頁〕
+: 201
+國立成功大學 111 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊招
+考試科目 : 程式設計
+第 7 頁 , 共 16 頁
+10
+考試 a 期 : 819 , 節次 : 2
+
+〔PDF 第 9 頁〕
+號 : 201
+國立成功大學 Ⅲ 學年度碩士班招生考試試題
+系所 : 電機資訊學院 • 資訊聯招
+考試科目 : 程式設計
+第 8 頁 , 共 16 頁
+10
+試日期 : 02 | 9 , 節次 : 2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原紅黑樹的深色nodes代表red。根50 black，左10 black、右80 red；80左65 black、右90 black；65左60 red、右70 red。插入62。</p>
+<p>(i)從原圖A–D選正確結果；各候選樹完整保留於原頁影像。(ii)畫出插入後的2-3-4 tree counterpart。題與選項跨PDF第7至9頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(i)A；(ii)根為[50,65,80]，四個子node依序[10]、[60,62]、[70]、[90]。</strong>本題深色是red，不能沿一般黑色印刷直覺看反。</p>
+<p>62先作60的右紅子。父60與叔70皆red，將60/70染black、65染red；此時65與父80同red，對祖父50為RL：先右旋80，再左旋50，65染black、50染red。結果：</p>
+<pre><code data-language="text">             65B
+          /       \
+        50R       80R
+       /   \     /   \
+     10B   60B  70B  90B
+             \
+             62R</code></pre>
+<p>每個black node與其red children合併為一個2-3-4 node，故：</p>
+<pre><code data-language="text">           [50 | 65 | 80]
+          /     |     |    \
+       [10] [60 | 62] [70] [90]</code></pre>
+<p>四個葉node keys分別落在&lt;50、50..65、65..80、&gt;80四區，搜尋次序與black heights一致。已用標準RB插入helper驗證原樹及最終所有不變量。</p>
+<h2 id="q04">Q4 Bloom Filter查詢8與9</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p09.webp" alt="成大111軟體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 ) 14%lYouaregivenaBloomfilter 、 viththethreehashfunctionsasfollows,wheremodfl.)returnsthe
+fractionalpartofafloatingpointnumber.
+fl(x) =fl 。 。 r ( m 。 d 八 x , 0 1 ) , 16 )
+f2(x) = floor(modf(x , 0 4 ) , 16 )
+丆 3 ( x ) =fl 。 or odf ( x , 043 ) , 16 )
+Whichofthef0110 、 &amp;ingsis(are)true?
+(A)Sisnotin
+(B)8maybein
+(C)8isin
+(D)9isnotin
+(E)9maybein
+(F)9isin</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>16-bit Bloom filter的index0..15之值為[0,1,1,0,0,1,0,0,0,1,0,0,1,1,0,0]。三hash為f₁(x)=floor(modf(.31x)×16)、f₂=.24、f₃=.13；modf取小數部分。哪些正確？</p>
+<p>(A)8不在。(B)8可能在。(C)8在。(D)9不在。(E)9可能在。(F)9在。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：AE。</strong>以原給小數的精確分數計算，避免把modf誤作整數餘數。</p>
+<div class="tablewrap"><table><thead><tr><th>x</th><th>f₁=floor(frac(.31x)×16)</th><th>f₂=.24</th><th>f₃=.13</th><th>對應bits</th><th>結論</th></tr></thead><tbody><tr><td>8</td><td>7</td><td>14</td><td>0</td><td>0,0,0</td><td>確定不在，A</td></tr><tr><td>9</td><td>12</td><td>2</td><td>2</td><td>1,1,1</td><td>可能在，E</td></tr></tbody></table></div>
+<p>例如8×.31=2.48，fraction .48×16=7.68取floor7。9的第二與第三hash雖相同slot2，仍照該bit查詢，不必強迫三hash互異。只要有一個0便排除membership；全1可能來自其他keys的碰撞，無法因此確定9已插入，所以C/F類確定在的敘述不成立。</p>
+<h2 id="q05">Q5 B-tree刪除與未給Minimum Degree</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=9">PDF第9頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p09.webp" alt="成大111軟體原卷第9頁" loading="lazy"></a></p>
+<p>原卷PDF第10頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p10.webp" alt="成大111軟體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 9 頁〕
+5 ) 卩 % | AB $ 0 、 Ⅶ inthefollowin We 『 0 0 小 eda i 70 , | 0 , 8a395 orde 「 ov eB
+What is 1h0 resultant ofB-tree a 八 del 0 ?
+
+〔PDF 第 10 頁〕
+: 201
+國立成功大學 Ⅲ 學年度碵士班招生考試試題
+系所 : 電機資阠學院資訊聯招
+考試科目 : 程式設計
+第 9 頁 , 共 16 頁
+10
+20
+50
+60
+80
+70
+90
+考日期 : | 9 , 節次 : 2
+95</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原B-tree根含50、80，三個葉nodes依序[10,20]、[60,70]、[90,95]，底下空pointers畫成方格。依序刪70、10、60、95，畫最後B-tree。原文未另給order或minimum degree，圖在下一原頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：採minimum degree t=2（非根至少1key）的通常小階版本，最後為根[50]、兩葉[20]與[80,90]；但原題未給t，t=3也容許原樹且會得到單葉[20,50,80,90]。</strong>因此圖形答案需列明階數。</p>
+<p>t=2依序：</p>
+<div class="tablewrap"><table><thead><tr><th>刪除後</th><th>根</th><th>依序葉nodes</th></tr></thead><tbody><tr><td>70</td><td>[50,80]</td><td>[10,20]；[60]；[90,95]</td></tr><tr><td>10</td><td>[50,80]</td><td>[20]；[60]；[90,95]</td></tr><tr><td>60</td><td>[50,90]</td><td>[20]；[80]；[95]</td></tr><tr><td>95</td><td>[50]</td><td>[20]；[80,90]</td></tr></tbody></table></div>
+<p>刪60前，中葉只有1key，先由有2keys的右兄弟借：80從parent降到中葉，90升到parent，再移除60。刪95時左右相鄰均只有1key，合併[80]+parent90+[95]，刪95後留下[80,90]。</p>
+<p>若t=3，原三葉各2keys正好達最低；刪70先把中／右與separator80合成一葉，之後借鍵、刪除、root收縮，最終所有剩餘keys可放同一個最多5keys的root葉，為[20,50,80,90]。已對t2/t3各四次刪除驗證key集合、每node上下界與所有葉同深。<strong>題目只畫每node兩格，不能在未定義order時把它當成全局最大容量的明示。</strong></p>
+<h2 id="q06">Q6 Patricia逐次插入與Compressed Trie</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p10.webp" alt="成大111軟體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 ) 12%,3%lYouaregivenaPatriciaasfollo 、 、$飞vein$配1吅|, 00 , g00Md000 | inorderintothePatrieia•(i)
+Please , ow 0 resultant patricia a10 「 0 four ta items 2r0 | led , (ii) a also depictits compressed binary
+0 counterpalt.
+1000
+810</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>給原Patricia：head key1000、bit index0，其down link指0010/index1；0010的0-link self、1-link回head。依序插入1001、1100、0000、0001。</p>
+<p>(i)畫最後Patricia。(ii)再畫對應的compressed binary trie。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：以下bit索引從MSB=1至LSB=4，head1000的索引0承接原圖。</strong>每次先搜尋得到候選key，取與新key的第一個相異bit，再沿原path插入該bit-index node。</p>
+<p>1001與1000首差bit4，插node1001；1100與1000首差bit2，插在右分支較上方；0000與0010首差bit3；0001與0000首差bit4。最終links如下，0-child/1-child依該node的bit決定；head只用其起始down link。</p>
+<div class="tablewrap"><table><thead><tr><th>儲存key</th><th>bit</th><th>0-child</th><th>1-child</th></tr></thead><tbody><tr><td>1000（head）</td><td>0</td><td>0010（起始down）</td><td>未使用</td></tr><tr><td>0010</td><td>1</td><td>0000</td><td>1100</td></tr><tr><td>0000</td><td>3</td><td>0001</td><td>0010（回指）</td></tr><tr><td>0001</td><td>4</td><td>0000（回指）</td><td>0001（self）</td></tr><tr><td>1100</td><td>2</td><td>1001</td><td>1100（self）</td></tr><tr><td>1001</td><td>4</td><td>1000（回head）</td><td>1001（self）</td></tr></tbody></table></div>
+<p>查詢只在child的bit大於parent時繼續，否則停止並比完整key；不能把回指當成無限遞迴的child。對應獨立儲存葉keys的compressed binary trie：</p>
+<pre><code data-language="text">                    test bit1
+                 0 /         \ 1
+            test bit3      test bit2
+           0 /     \ 1    0 /       \ 1
+       test bit4   0010  test bit4   1100
+      0 /   \ 1          0 /   \ 1
+     0000   0001         1000   1001</code></pre>
+<p>單一路徑上的非分支bits可記在compressed edge label，不需要各建node。已核對全部16個4-bit查詢，6個keys恰為present，其餘停於候選key但完整比較不符。</p>
+<h2 id="q07">Q7 DFS可能的Discovery Orders</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=10">PDF第10頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p10.webp" alt="成大111軟體原卷第10頁" loading="lazy"></a></p>
+<p>原卷PDF第11頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p11.webp" alt="成大111軟體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 10 頁〕
+7 ) 12%lConsiderthegraphasf0110ws.TheDFStraversa1isperformed,startingfromnode l• 0 小 0p0 【 0
+3qu0n03 止 0 a Ⅶ 仆 』 ?
+2
+5
+3
+1
+6
+4
+8
+
+〔PDF 第 11 頁〕
+號 : 201
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+考日期 : 819 , 節次 : 2
+第 10 頁 , 共 16 頁
+(A) | 7 9 2 4 6 3 5 8
+(B) 1 3 6 4 2 5 9 8
+(C) 1 7 8 3 5 6 4 2 9
+(D) 1 8 2 4 6 3 5 9 7
+(E) | 2 5 6 4 2 9 7 8</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對原無向圖從1做DFS，哪些是可能的discovery sequences？圖邊1–3、1–7、1–8、2–4、2–5、2–8、2–9、3–5、3–6、4–6、7–9。原1–7線與6外框相切，不是穿過6中心。</p>
+<p>(A)1,7,9,2,4,6,3,5,8。(B)1,3,6,4,2,5,9,7,8。(C)1,7,8,3,5,6,4,2,9。(D)1,8,2,4,6,3,5,9,7。(E)1,2,5,6,4,2,9,7,8。圖與選項跨兩原頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：ABD。</strong>圖的1–7邊與6的外框相切，未穿過6中心，不能誤拆成1–6–7。DFS每次必先走完目前stack top仍未訪問的鄰點，才能退回祖先。</p>
+<div class="tablewrap"><table><thead><tr><th>選項</th><th>判斷與一個符合的走法</th></tr></thead><tbody><tr><td>A</td><td>可：1→7→9→2→4→6→3→5；5已無新鄰點後退回2，接8</td></tr><tr><td>B</td><td>可：1→3→6→4→2→5；退回2接9→7；再退回2接8</td></tr><tr><td>C</td><td>不可：1→7後，7的9尚未訪問，不能跳離7回1再進8</td></tr><tr><td>D</td><td>可：1→8→2→4→6→3→5；退回2接9→7</td></tr><tr><td>E</td><td>不可：第二點2與1不鄰接，且2重複、3缺漏</td></tr></tbody></table></div>
+<p>上表箭頭只表示向新vertex遞迴，退stack時不在discovery order再列一遍舊點。已以「未訪問neighbor未耗盡不可pop」條件逐序列核驗。</p>
+<h2 id="q08">Q8 Mod17與Linear Probing五填格</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p11.webp" alt="成大111軟體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 ) 丨 4 % 111 心 following is a hash b | 0 with linearprobing. Assume 小 0 hash n on is f(x) - x mod 17 for indexing
+ehashtab D 豳 ms23 , 52 , ll, L50 , 99 , 65 , 20 , 35 , 34 d82 ein din | 0 eh ” ht , b ord
+measefillthefiveblanksinthetable.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>空hash table採linear probing，h(x)=x mod17。依序插23,52,11,1,50,99,65,20,35,34,82。原表已列slot0=34、6=23、11=11、14=99、15=65、16=50；請填(A)–(E)，分別為slots1、2、3、4、5的值。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(A)52、(B)1、(C)20、(D)35、(E)82。</strong>從空表依題給次序插入，slots0..16最後為：</p>
+<pre><code data-language="text">index:  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16
+value: 34 52  1 20 35 82 23  –  –  –  – 11  –  – 99 65 50</code></pre>
+<p>52先到1；後來key1也hash1，往2。35 hash1，遇1/2/3皆滿才到4。82 hash14，依序試14→15→16→0→1→2→3→4→5，落5。Wrap-around不可從16停止或直接覆蓋原slot。</p>
+<h2 id="q09">Q9 Lomuto Quicksort四段缺碼</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=11">PDF第11頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=12">PDF第12頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p11.webp" alt="成大111軟體原卷第11頁" loading="lazy"></a></p>
+<p>原卷PDF第12頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p12.webp" alt="成大111軟體原卷第12頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 11 頁〕
+9 ) 卩 % , 1 , 1 % , l%l 。 following 0 proglum implements Quick sort•Please fillthe fou ㄇ i parts 0fthe
+P 丨 og
+intPartition(int &#x27; 跡 , int 0 叽 end){
+intpivot-arrlend];
+i front -1 ;
+for(intj=front,j&lt;end;j**){
+if(arrLil &lt; pivot)
+
+〔PDF 第 12 頁〕
+考試斗目 : 程式設計
+第 11 頁 , 共 16 頁
+$ p ( &amp; 可刂 , &amp;arr[endl);
+V01dQuickSort(int*arr,intfront,intend){
+i 「 0 &lt;end ) (
+intpivot-Partition(arr,front,end);
+QuickSort(—C—);
+考試 a 期 : 0219 , 節次 : 2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填原C quicksort四個缺碼。Partition(arr,front,end)取pivot=arr[end]、i=front−1；j從front到end−1，若arr[j]&lt;pivot，先做缺碼(A)，再已有swap(arr[i],arr[j])。Loop後已印i++、swap(arr[i],arr[end])，再執行缺碼(B)。QuickSort在front&lt;end時以Partition的return作pivot index，兩次遞迴argument lists為缺碼(C)、(D)。題目跨PDF第11、12頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(A)<code>i++</code>；(B)<code>return i</code>；(C)<code>arr, front, pivot-1</code>；(D)<code>arr, pivot+1, end</code>。</strong>原碼在loop後已經有<code>i++</code>，最後swap用的是arr[i]，B不能再return i+1。</p>
+<p>以下為補齊後可直接使用的三個C函式，swap亦完整提供：</p>
+<pre><code data-language="c">void swap(int *a, int *b) {
+    int tmp = *a;
+    *a = *b;
+    *b = tmp;
+}
+int Partition(int *arr, int front, int end) {
+    int pivot = arr[end];
+    int i = front - 1;
+    for (int j = front; j &lt; end; j++) {
+        if (arr[j] &lt; pivot) {
+            i++;
+            swap(&amp;arr[i], &amp;arr[j]);
+        }
+    }
+    i++;
+    swap(&amp;arr[i], &amp;arr[end]);
+    return i;
+}
+void QuickSort(int *arr, int front, int end) {
+    if (front &lt; end) {
+        int pivot = Partition(arr, front, end);
+        QuickSort(arr, front, pivot - 1);
+        QuickSort(arr, pivot + 1, end);
+    }
+}</code></pre>
+<p>Loop invariant為arr[front..i]都&lt;pivot，arr[i+1..j−1]都≥pivot。Loop結束先i++，再把pivot放到更新後的index i；左右遞迴都排除它，確保區間嚴格縮小。已實際gcc編譯並驗證空陣列、單項、反序、全等、負數與重複值等7組輸入。</p>
+<h2 id="q10">Q10 Postorder鏡像與最右葉</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=12">PDF第12頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=13">PDF第13頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第12頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p12.webp" alt="成大111軟體原卷第12頁" loading="lazy"></a></p>
+<p>原卷PDF第13頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p13.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p13.webp" alt="成大111軟體原卷第13頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 12 頁〕
+10)[2%,2%lThef0110wingdatastructurerepresentsabina1Ytree,anditcontainsafunctionnamed
+&quot;unknown&quot;
+心 node{
+data;
+s , node *left, *right;
+void unkno 、 vn(struct node*p) (
+structnode*q;
+1f(p»left!-NULL)unknown(P1eft);
+if(p•right!-NULL)unknown(p-&gt;right);
+q=p&gt;lefi;
+p-&gt;left=p-&gt;right;
+p-&gt;Tight-q;
+(i)Whieh0ftheorderdoesthefunctionperfom?
+(A)preorder
+(B)inorder
+(C) postorder
+
+〔PDF 第 13 頁〕
+: 201
+國立成功大學 111 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第頁 , 共 16 頁
+(D)levelorder
+(E) None of 山 0 above.
+考試期 : 19 , 節次 : 2
+(ii)Youaregiventhefollowinginput.Oncetheunkno 、 vn(r)isperformed,whatisthevalueoftherightmost
+leafnode?
+(A)7
+(B)6
+(C)3
+(D)2
+( E ) Non ¢ 0f1 0
+13
+3
+: 0
+6
+2
+4
+5</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原unknown(p)先遞迴非空left，再遞迴非空right，最後交換p的left與right。</p>
+<p>(i)何種次序？(A)Preorder。(B)Inorder。(C)Postorder。(D)Level order。(E)皆非。</p>
+<p>(ii)原樹根20；左18（左13且13右葉3；右12有左6右7）；右15（左10有左2右4；右11有左5右9）。執行unknown(root)後，最右leaf的值？(A)7。(B)6。(C)3。(D)2。(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(i)C，postorder；(ii)C，值3。</strong>程式先unknown(left)、再unknown(right)，最後才交換本node的兩個children，處理本node的動作在左右完成之後，因此是postorder。</p>
+<p>每node均交換left/right，所以整棵樹成鏡像。原最左側leaf是3：20→18→13後，13雖無左子但有右葉3。鏡像後它在20→右18→右13→左3，仍是整棵樹最右邊的leaf。<strong>「最右葉」不等於只沿right pointers走到NULL時停的node</strong>，該做法在13只有左子3時會停在非葉13。</p>
+<p>任意非NULL node只呼叫一次，時間Θ(n)、遞迴stack O(h)。原函式沒有p==NULL的起始guard，須假設輸入root非空，或額外先檢查。</p>
+<h2 id="q11">Q11 Min-heap連續兩次Extract再Insert</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=13">PDF第13頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=14">PDF第14頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第13頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p13.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p13.webp" alt="成大111軟體原卷第13頁" loading="lazy"></a></p>
+<p>原卷PDF第14頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p14.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p14.webp" alt="成大111軟體原卷第14頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 13 頁〕
+11)[2%,2%,2%lAj0bpriorityqueueisimplementedusingaMin-Heapinwhichalowerkeyvalue
+representsahigherpriority.Thej0bsareenteredandstoredintheMin-Heapasshowninthef0110wing
+array Q.
+index 0 1 2 3 4 5 6 7 8 9 加 | 1 12 13 14 15 16
+keyvalue 一 8 10 12 24 】 5 13 20 | 8 26
+(i)[Step1]Nextj0bisextraetedfromthej0bqueueforexecution.Whatisthevalueof Q[4] inthe
+remauungjobqueue?
+(A) 15
+(B) 18
+(C) 20
+(D) 26
+(E)Noneoftheabove
+
+〔PDF 第 14 頁〕
+e: 201
+: 0219 &#x27; EM : 2
+(ii) [Step 2] After Step (l) is executed, next job is extracted from the job queue for execution. What is the
+value Of Q[5] in the remaining job queue?
+(A) 13
+(B) 15
+(C) 18
+(D) 24
+(E) None Of the above
+(iii) [Step 3] After step (2) is executed, a new job with priority 11 is inserted in to the job queue. W&#x27;hat is the
+value of Q[9] in the remaining job queue?
+(A) 18
+(B) 20
+(C) 24
+(D) 26
+(E) None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Min-heap的較小key代表較高job優先權。Q的index0不用，Q1..10為[6,8,10,12,24,15,13,20,18,26]，三步連續做。</p>
+<p>(i)Extract下一job後，Q[4]？(A)15。(B)18。(C)20。(D)26。(E)皆非。</p>
+<p>(ii)再extract下一job後，Q[5]？(A)13。(B)15。(C)18。(D)24。(E)皆非。</p>
+<p>(iii)再插入key11的新job，Q[9]？(A)18。(B)20。(C)24。(D)26。(E)皆非。題跨PDF第13、14頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(i)B：18；(ii)D：24；(iii)A：18。</strong>Q採1-based indexing，index0未用，各步接續前一步，不重新回原heap。</p>
+<div class="tablewrap"><table><thead><tr><th>狀態</th><th>Q[1]到最後有效index</th></tr></thead><tbody><tr><td>原始</td><td>6,8,10,12,24,15,13,20,18,26</td></tr><tr><td>Step1 extract6</td><td>8,12,10,18,24,15,13,20,26</td></tr><tr><td>Step2 extract8</td><td>10,12,13,18,24,15,26,20</td></tr><tr><td>Step3 insert11</td><td>10,11,13,12,24,15,26,20,18</td></tr></tbody></table></div>
+<p>第一次以26補根，依序與8、12、18交換，故Q4=18。第二次末尾26補根，與10、13交換，Q5仍24。11插index9，沿9→4→2上浮，原18移到9、12移到4，根10不動，故Q9=18。</p>
+<h2 id="q12">Q12 Fibonacci Heap補碼與攤銷成本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=14">PDF第14頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=15">PDF第15頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=16">PDF第16頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第14頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p14.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p14.webp" alt="成大111軟體原卷第14頁" loading="lazy"></a></p>
+<p>原卷PDF第15頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p15.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p15.webp" alt="成大111軟體原卷第15頁" loading="lazy"></a></p>
+<p>原卷PDF第16頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" alt="成大111軟體原卷第16頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 14 頁〕
+12) (2%, 2%, 2%, 20/01 Consider the two missing parts for the decrease key operation in F-heap.
+DecreaseKey(H.x, k) {
+if k &gt; x.key return &quot;error&quot;
+x.key k
+y X.P //note: X.P represents the parent node of x
+if y NIL and (1) {
+CASCADING - CUT(H, y)
+ifx.key &lt; H.min_key
+Hemin = x
+x.p= (2)
+xxnark = FALSE
+
+〔PDF 第 15 頁〕
+編號 : 201
+國立成功大學 111 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第 14 頁 , 共 16 頁
+CASCADING 一 ( H , y) {
+Z¯Y•P
+ifz NIL
+ify.mark — FALSE
+y.mark—TRUE
+CUT(), y,z)
+CASCADING—CUT(H,z)
+(i)wmichofthefollowingfor ( 1 ) istrue?
+(A) x.key &lt;y.key
+(B) x.key&gt;y.key
+(C) x.key ~ y.key
+(D) x.key k
+(ii)Whichofthef0110 、 vingsistruefor ( 2 ) ?
+(A) Ⅳ
+(B) y
+(C) x
+(D)Noneoftheabove
+(1ii)WhatistheamortizedtimecomplexitY0ffunctionP.gggasgKÉY?
+(A) 0(1)
+(B) 00D
+( 0 ) 0 ( n)
+(D) O()g n2)
+(iv)1&#x27;%atisthetimecomplexityofinsertingnodeint0F-heap?
+(A) 0(1)
+考試 E 期 : 0219 , 節次 : 2
+
+〔PDF 第 16 頁〕
+號 : 201
+系所 : 電機資訊學院 - 資訊聯招
+考斌期 : 0219 , 節次 : 2
+考試科目 : 程式設計
+第 15 頁 , 共 16 頁
+(B) 0 (n)
+(C) 0 )
+(D) 0 2 )
+part 演算法 ( 50 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Fibonacci heap的DecreaseKey先拒絕k&gt;x.key，再設x.key=k、y=x.parent。若y≠NIL且條件(1)成立，CUT(H,x,y)、CASCADING-CUT(H,y)；最後更新H.min。原CUT示意將x.parent設(2)、mark設FALSE。Cascade在parent存在時，未mark者先mark，已mark者切下並向上遞迴。</p>
+<p>(i)(1)何者？(A)x.key&lt;y.key。(B)&gt;。(C)≥。(D)≤。</p>
+<p>(ii)(2)何者？(A)NIL。(B)y。(C)x。(D)皆非。</p>
+<p>(iii)DecreaseKey攤銷時間？(A)O(1)。(B)O(n)。(C)O(lg n)。(D)O(lg n²)。</p>
+<p>(iv)Insert時間？四選項同前。完整偽碼與選項跨PDF第14至16頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(i)A：x.key&lt;y.key；(ii)A：NIL；(iii)A：O(1)攤銷；(iv)A：O(1)。</strong>後兩問採通常單選題要求的最緊標準界；O(log n)/O(n)可為較鬆上界，不是本題要辨認的精確性能。</p>
+<p>Min-heap在減少x.key後，只有x.key&lt;parent.key才破壞heap order，需要CUT；相等仍合法。CUT後x變root，故parent=NIL，mark清FALSE，再對原parent做cascading cut。</p>
+<p>用potential Φ=t+2m，t為root數、m為marked非根數。若一次decrease-key觸發c次cuts，實際O(c+1)；除最後可能新mark的一點外，cascade中的marked nodes被切下並unmark，使ΔΦ≤c−2(c−1)+2=4−c，攤銷O(1)。一次操作本身可有長cascade，不是worst-case O(1)。Insert只把新singleton接root list、更新min，實際及攤銷均O(1)。</p>
+<p>原CUT偽碼只印parent/mark兩步，是省略鏈結操作的示意；完整實作還必須由y的child circular list摘x、減y.degree並加入H.root list，否則僅填NIL不能形成可用heap。這些必要操作未被原來兩填格取代。</p>
+<h2 id="q13">Q13 平方根臨界遞迴的對數平方</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=16">PDF第16頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第16頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" alt="成大111軟體原卷第16頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13)(10%)Grveasymptotictightbound(O)for ) where &quot; ) = 2T(å)+filog(n)•(Assumethat
+T(n) isaconstantforsufficientlysmall ㄦ )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求T(n)=2T(n/4)+√n log n的asymptotic tight bound Θ。足夠小n時T為常數。原式是分母4及√n。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：Θ(√n·log²n)。</strong>a=2、b=4，n^log₄2=√n，f(n)=√n log n正位在臨界冪次再乘log，因此累積多一個log。</p>
+<p>直接遞迴樹：第i層有2ⁱ個大小n/4ⁱ的問題，該層非遞迴成本為2ⁱ√(n/4ⁱ)log(n/4ⁱ)=√n(log n−i log4)。深度L=log₄n，前L層求和為√n×Θ(L log n)=Θ(√n log²n)；葉成本Θ(√n)，不改主項。</p>
+<p>原式分母4、根號n均已核圖，不能錯讀成2T(n/2)+nlogn，雖兩者都有log²，前方n冪次完全不同。</p>
+<h2 id="q14">Q14 Optimal BST含Dummy搜尋成本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=16">PDF第16頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第16頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" alt="成大111軟體原卷第16頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14)(10%)Givenasequence K =(k1,k2,k3,k4,ks) offivedistinctkeysinsortedorder(sothat kl &lt;k2
+k2 &lt;k4&lt;k5)andsixdummykeys do , dl , d2 , d3 , d4 , representingvaluesnotin K , we 、 ℃ a
+probability Pi for ki andaprobability for di.Determinethecost0fanoptimalbinawsearchtree
+for K 、 、 iththefollowingprobabilities:
+0 』 8 0 5 05 0 012
+0 』 4 0 」 0 8 01 0 』 6 0J2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五個互異有序keys k₁&lt;k₂&lt;k₃&lt;k₄&lt;k₅，六個dummy keys d₀至d₅表示不在K的值。成功機率p₁..p₅=[.08,.15,.05,.10,.12]，失敗機率q₀..q₅=[.04,.10,.08,.10,.06,.12]。求optimal BST的cost。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：標準CLRS成本e[1,5]=57/20=2.85，唯一最優root為k₄。</strong>p總和0.5、q總和0.5，已核原表，不將p₂=.15錯讀.05。</p>
+<p>令e[i,i−1]=qᵢ₋₁，w[i,j]=Σᵣ₌ᵢʲpᵣ+Σᵣ₌ᵢ₋₁ʲqᵣ；遞推<code>e[i,j]=min_(i≤r≤j){e[i,r−1]+e[r+1,j]+w[i,j]}</code>。完整非空區間成本：</p>
+<div class="tablewrap"><table><thead><tr><th>i\j</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>1</td><td>0.36</td><td>0.89</td><td>1.37</td><td>1.98</td><td>2.85</td></tr><tr><td>2</td><td>—</td><td>0.51</td><td>0.99</td><td>1.57</td><td>2.35</td></tr><tr><td>3</td><td>—</td><td>—</td><td>0.41</td><td>0.86</td><td>1.52</td></tr><tr><td>4</td><td>—</td><td>—</td><td>—</td><td>0.42</td><td>1.04</td></tr><tr><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0.48</td></tr></tbody></table></div>
+<pre><code data-language="text">              k4
+            /    \
+          k2      k5
+         /  \    /  \
+       k1   k3  d4  d5
+      / \  / \
+     d0 d1 d2 d3</code></pre>
+<p>以root層數1計，successful部分=.08×3+.15×2+.05×3+.10×1+.12×2=<strong>1.03</strong>；dummy部分=(.04+.10+.08+.10)×4+(.06+.12)×3=<strong>1.82</strong>，合2.85。已以exact fractions及全部42種BST形狀枚舉核對，最佳唯一。</p>
+<p>若另採「只計實際key comparisons，不為最後dummy另加一次」的成本，所有樹都減Σq=.5，最佳樹不變、成本為2.35。此處依題型常用含dummy的e定義給2.85，並把計量方式列清楚。</p>
+<h2 id="q15">Q15 強連通有向圖的Odd Cycle線性判定</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=16">PDF第16頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第16頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" alt="成大111軟體原卷第16頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15)(10%)Givenadirectedandstronglyconnectedgraph G (V,E),pleasedesignanalgorithmt0
+determine 、 vhetheritcontainsa(directed)cycleofoddlength.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>G=(V,E)為有向且strongly connected graph，設計算法判定是否含奇數長度的有向cycle。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：把有向邊視作兩端必須異色的限制，做二分著色；若失敗，原強連通有向圖含奇數長有向cycle。時間O(V+E)。</strong>不能對任意非強連通digraph直接套此結論。</p>
+<p>從任一r，沿outgoing edges做BFS/DFS，設color[r]=0，首次遇v便令color[v]=1−color[u]。若某edge u→v兩端同色，回傳「有odd cycle」；若全部edges跨色，回傳「沒有」。強連通保證一次搜尋可到所有點；self-loop立即衝突。</p>
+<p>正確性：若全部edges跨色，每走一edge翻色，回起點的cycle長必偶。反向若發現同色edge u→v，搜尋樹給r→u、r→v的有向paths Pᵤ、Pᵥ，長度同奇偶。強連通給v→r的有向path Q。閉walk Pᵤ+(u,v)+Q與Pᵥ+Q的長度奇偶相反，所以至少一個odd。任一closed directed walk可分解為simple directed cycles，奇長總和必至少含一條odd cycle，證畢。</p>
+<p>若沒有強連通，acyclic orientation的triangle可使無向底圖非二分卻沒有任何有向cycle，反例說明此前提必要。已枚舉4點全部4,096張loopless digraph，其中1,606張強連通，二分判定與直接枚舉odd directed cycles全部一致。</p>
+<h2 id="q16">Q16 Difference Constraints的可行證書</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=16">PDF第16頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第16頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p16.webp" alt="成大111軟體原卷第16頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16)(10%)Findafeasiblesolutionordeteminethatnofeasibles01utionexistsforthefollowingsystemof
+difference constraints:
+VI VI VI &lt; 一 VI VI VI</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對以下difference constraints，找一組可行解或證不存在：x₁−x₃≤1、x₂−x₃≤−4、x₄−x₅≤2、x₃−x₄≤7、x₅−x₁≤5、x₄−x₂≤10、x₁−x₂≤2、x₅−x₃≤−1。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：一組解為(x₁,x₂,x₃,x₄,x₅)=(-2,-4,0,0,-1)。</strong>每個xᵥ−xᵤ≤w建立u→v權w，加super-source零邊到各變數，以Bellman–Ford檢查負環並取距離。此例沒有導致不可行的負環，所得距離即上述向量。</p>
+<div class="tablewrap"><table><thead><tr><th>原限制</th><th>代入左側</th><th>上界</th></tr></thead><tbody><tr><td>x₁−x₃</td><td>−2</td><td>1</td></tr><tr><td>x₂−x₃</td><td>−4</td><td>−4</td></tr><tr><td>x₄−x₅</td><td>1</td><td>2</td></tr><tr><td>x₃−x₄</td><td>0</td><td>7</td></tr><tr><td>x₅−x₁</td><td>1</td><td>5</td></tr><tr><td>x₄−x₂</td><td>4</td><td>10</td></tr><tr><td>x₁−x₂</td><td>2</td><td>2</td></tr><tr><td>x₅−x₃</td><td>−1</td><td>−1</td></tr></tbody></table></div>
+<p>八條均滿足，所以這個witness本身已完整證明可行，不只給演算法名稱。所有變數同加任意常數仍可行，解不唯一。</p>
+<h2 id="q17">Q17 Greedy Set Cover的Harmonic保證與最小δ</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=17">PDF第17頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第17頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p17.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p17.webp" alt="成大111軟體原卷第17頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17)(10%)Givenafiniteset X andafamily ofsubsetsof X suchthateveryelement0fX belongstoat
+leastonesubsetin F,theset-eoveringproblemist0findaminimum-sizesubset CCF whosemembers
+coverallof X: X = Use(S.Thefollowingalgorithmisa ö-approximationalgorithmtofindasetcover
+( satisfying ( 1 where ( &#x27; isanoptimalsolution.PIeasecomputetheminimumvalueof
+GREEDY-SET-COVER(), F)
+2
+3
+4
+5
+6
+7
+= 0
+while U 0
+selectan SeF thatmaximizes lSnUl</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>有限集合X與subset family F，X每個element至少在一個F集合中。Set covering求最少sets的子family C⊆F，使其聯集=X。Greedy開始U=X、C=∅；U非空時選令|S∩U|最大的S∈F，再U←U−S、C←C∪{S}，最後return C。題目稱它為δ-approximation，要求|C|≤δ|C*|，C*為最佳解，請計算minimum δ。原文未給固定|X|或最大set size的數值。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：標準可證保證為δ=H_d=Σᵢ₌₁ᵈ1/i，d=max_(S∈F)|S|，亦≤H_|X|≤ln|X|+1；但原題「minimum δ」未指定size參數或要求精確worst case，不能把此上界冒稱嚴格最小值。若求對所有大小通用的固定常數δ，則不存在。</strong></p>
+<p>Harmonic證明：每次greedy用一個set新覆蓋k個elements，向這些elements各收1/k，總收費恰為|C_greedy|。固定任一set S，|S|=s，按其elements首次被覆蓋的順序看；當還有r個S-elements未覆蓋，greedy本可選S，故實選set至少新覆蓋r個，每元素費≤1/r。於是S中elements總收費≤1/s+1/(s−1)+…+1=H_s≤H_d。</p>
+<p>令C*為最佳cover，全部elements可由其sets覆蓋，總收費≤Σ_(S∈C*)元素收費(S)≤|C*|H_d。故<strong>|C_greedy|≤H_d|C*|</strong>。這是通常題庫想要的harmonic approximation公式。</p>
+<p>為何無size-independent常數？取r≥2，兩個不相交大集合A、B，各分塊Aᵢ、Bᵢ，|Aᵢ|=|Bᵢ|=2ⁱ⁻¹，i1至r。Family包含A、B及Rᵢ=Aᵢ∪Bᵢ。Greedy必先選Rᵣ：其2ʳ新elements比A或B的2ʳ−1多；剩下每輪同理選Rᵣ₋₁直到R₁，共r個sets。OPT只需A、B兩個，ratio=r/2，可任意大。此構造各步strict最大，不依賴tie-breaking，已核至r8。</p>
+<p>另「H_|X|是保證」與「對固定|X|的嚴格最小worst-case ratio」不同；<a href="https://www.sciencedirect.com/science/article/pii/S0196677497908877">Slavík的原始分析</a>對unweighted greedy已有比經典H_|X|更精細的界。因此此題可給上面完整標準保證與證明，但不偽稱已算出未定義條件下的精確minimum常數。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

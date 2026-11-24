@@ -1,0 +1,155 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山105｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山105｜硬體逐題詳解</h1>
+<p>本卷共5題，已逐題分析全部題號。 其中4題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 5 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>SIMD 操作多個資料 lane；SIMT 排程同組執行緒；VLIW 靜態多發出；superscalar 增發出寬度，superpipeline 細分階段</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>提高容量或相聯度；小型 L1 或較低相聯度；加 L2 或 critical-word-first；區塊大小有區域性與可容納區塊數的取捨</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>200 ps、5 GHz；lw 與 add 都 1000 ps；理想吞吐 5×10⁹ 指令／秒</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>TLB 全相聯、資料快取直接映射；頁 4 KiB、區塊 64 B、快取 16 KiB、實體記憶體上限 4 GiB；PIPT</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>SPEC 用幾何平均；縱軸對數，直線是指數成長；製程與 ILP 加速，功耗與 ILP 瓶頸使成長減慢</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 SIMD、SIMT、VLIW、超純量及深管線</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山105硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20%) SIMD, SIMT, VLIW, Superscalar, Superpipeline
+
+1.1 (4%) Explain the major features of single instruction multiple data (SIMD) processor. In other words, point out the major differences between SIMD CPU and conventional CPU. Give a practical example of SIMD instructions, CPU, or computer.
+1.2 (4%) Compare the differences of thread and process. Is context switching the change of threads or the change of process?
+1.3 (4%) Explain the major features of single instruction multiple threads (SIMT) processor. Give a practical example of SIMT computer.
+1.4 (4%) Explain the major features of very long instruction word (VLIW) processor. Which processor category does VLIW belong to, static multiple issue or dynamic multiple issue?
+1.5 (4%) What is a superscalar processor? What is a superpipeline processor?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(1.1) 解釋 SIMD 並與一般純量 CPU 比較及舉例。(1.2) 比較執行緒、行程和切換。(1.3) 解釋 SIMT 並舉例。(1.4) VLIW 的特性及發出類別？(1.5) 說明 superscalar 與 superpipeline。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> SIMD 操作多個資料 lane；SIMT 排程同組執行緒；VLIW 靜態多發出；superscalar 增發出寬度，superpipeline 細分階段。</p>
+<p>1.1 SIMD 以一條指令對多個資料元素做同一運算。例如 128-bit SSE 的 ADDPS 會一次對四對 32-bit 浮點數分別相加。純量指令一次對一組運算元算出一個結果；同一 CPU 也可同時支援純量與向量指令。</p>
+<p>1.2 行程有其位址空間、開啟檔案等資源。執行緒是行程中的執行流，各自有 PC、暫存器與堆疊，同一行程的執行緒共用位址空間。上下文切換可發生在同一行程的兩個執行緒，也可切到另一行程的執行緒；後者通常另換位址空間。</p>
+<p>1.3 SIMT 以各自有邏輯執行狀態的執行緒來寫程式，硬體把一組執行緒排在一起發出同一指令。分支分歧時，不同路徑可用各自的活躍遮罩執行，降低 lane 利用率。實例是 NVIDIA CUDA GPU 的 warp。<a href="https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html">CUDA SIMT 說明</a></p>
+<p>1.4 VLIW 由編譯器把彼此獨立、可於同一拍發出的運算填入一個長指令字的不同欄位，各欄對應功能單元。發出組合在編譯時決定，屬靜態多發出。</p>
+<p>1.5 Superscalar 以多個發出槽與功能單元，每拍可執行多條指令，通常由硬體檢查資源和相依。Superpipeline 把一個階段切成更多較短的級，目標是縮短時脈週期。前者增加每拍可發出的指令數，後者增加單位時間的拍數。</p>
+<h2 id="q02">Q2 快取的命中率、命中時間與未命中代價</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山105硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20%) Cache
+
+2.1 (4%) Give two methods to reduce cache miss rate.
+2.2 (4%) Give two methods to reduce cache hit time.
+2.3 (4%) Give two methods to reduce cache miss penalty.
+2.4 (4%) For the following Figure 1, explain the reason why the miss rate goes down as the block size increases to a certain level, and explain the reason why the miss rate goes up if the block size is too large relative to the cache size.
+
+Figure 1: Miss rate against block size 16, 32, 64, 128, 256, for cache capacities 4K, 16K, 64K, and 256K. The 4K and 16K curves first drop and then rise.
+
+2.5 (4%) Explain the differences of write-allocate and no-write-allocate during cache write miss.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(2.1–2.3) 各列兩種降低失誤率、命中時間、失誤代價的方法。(2.4) 解釋區塊大小與失誤率先降後升。(2.5) 比較寫入未命中是否配置。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 提高容量或相聯度；小型 L1 或較低相聯度；加 L2 或 critical-word-first；區塊大小有區域性與可容納區塊數的取捨。</p>
+<p>2.1 增大快取容量，讓更多工作集可駐留以減少容量失誤；提高相聯度，讓相同 index 的不同位址能共存以減少衝突失誤。</p>
+<p>2.2 使用較小的 L1，縮短陣列與位元線的存取時間；降低相聯度，減少需比較的標籤及命中後的多工選擇。兩者都可能增加失誤率，應比較整體平均存取時間。</p>
+<p>2.3 用較快的 L2 命中取代較慢的主記憶體存取；使用 critical-word-first，在所需字傳回後即可讓 CPU 繼續，其餘字再補齊。</p>
+<p>2.4 略大的區塊一次取回相鄰位址，後續利用空間區域性，可減少首次觸及相鄰位置的失誤。固定容量下區塊過大時，區塊數 C/B 變少，較少彼此遠離的熱區能同時駐留，且無用資料可能擠走有用資料，容量及衝突失誤可能上升。</p>
+<p>2.5 Write-allocate 在寫入 miss 時先取得並配置該區塊，再更新所需位元組，讓後續存取可命中。No-write-allocate 則讓此寫入直接到下層，不在本級新配區塊。兩者決定 miss 時是否配置，和命中時採 write-back 或 write-through 是不同的決策。</p>
+<h2 id="q03">Q3 五級管線的時脈、延遲與吞吐</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山105硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20%) The execution of an instruction can be divided into five parts: instruction fetch (IF), register read (RR), ALU operation (EX), data access (MEM), and register write (RW). The following Table 1 shows the execution time of each part for several types of instructions, assuming that the multiplexors, and control unit have no delay.
+
+    Instruction class             IF      RR      EX      MEM     RW
+    Load word (lw)                200 ps  100 ps  200 ps  200 ps  100 ps
+    Store word (sw)               200 ps  100 ps  200 ps  200 ps   —
+    R-format (add, sub, AND,
+              OR, slt)            200 ps  100 ps  200 ps   —      100 ps
+    Branch (beq)                  200 ps  100 ps  200 ps   —       —
+
+If instructions are to be executed in a pipelined CPU with five pipeline stages, IF, RR, EX, MEM, RW where the pipeline stages execute the corresponding operations mentioned above.
+
+3.1 (4%) What is the cycle time of the pipelined CPU? What is the maximum working frequency?
+3.2 (4%) What is the latency of executing the load-word instruction (lw) in the pipelined CPU?
+3.3 (4%) What is the latency of executing the add instruction (add) in the pipelined CPU?
+3.4 (4%) What is the maximum throughput of the pipelined CPU?
+3.5 (4%) Propose a design method to increase the throughput performance of the pipelined CPU.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依題列 IF、RR、EX、MEM、RW 延遲，求時脈與最高頻率、lw 與 add 的延遲、最高吞吐，並提出提升吞吐量的設計。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 固定五級、忽略管線暫存器開銷與停頓，add 的延遲以暫存器寫回完成為準。</p>
+<p><strong>答案：</strong> 200 ps、5 GHz；lw 與 add 都 1000 ps；理想吞吐 5×10⁹ 指令／秒。</p>
+<p>3.1 固定時脈必容納最慢的一級。IF、EX、MEM 各 200 ps，RR、RW 各 100 ps，忽略管線暫存器開銷，週期 200 ps，最高頻率 1/(200×10⁻¹²)=5 GHz。</p>
+<p>3.2 lw 的五個階段都使用，從 IF 起到 RW 結束為 5×200=1000 ps。</p>
+<p>3.3 add 仍依序經 IF、RR、EX、MEM、RW；MEM 只傳遞結果，並未省掉該拍，所以寫回也在第五拍末。其 ALU 結果在第三拍末即有 600 ps 的轉送延遲，與完成寫回是不同量。</p>
+<p>3.4 無停頓且填滿後，每 200 ps 完成一條，穩態 5×10⁹ 指令／秒。連續 n 條約需 (n+4) 拍。</p>
+<p>3.5 例如改為雙發出並提供足夠功能單元、暫存器埠及指令頻寬，讓兩條無相依指令同拍進入，理想達 2 IPC；實際仍受資料相依、記憶體與分支限制。另一作法是同時縮短所有 200 ps 的瓶頸階段，以提高時脈。</p>
+<h2 id="q04">Q4 TLB 與實體定址快取欄位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山105硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20%) Memory Hierarchy
+
+The following Figure 2 shows the process of going from a virtual address to a data item in cache. Answer the following questions based on this figure.
+
+4.1 (4%) What is the purpose of the translation lookaside buffer (TLB)?
+4.2 (4%) Is the TLB direct mapped, set associative, or full associative? Is the data cache, direct mapped, set associative, or fully associative?
+4.3 (4%) What is the page size? What is the block size of the data cache?
+4.4 (4%) What is the size of the data cache (excluding the tags)? What is the maximum size of physical memory supported in this memory system?
+4.5 (4%) Is the cache virtually addressed or a physically addressed?
+
+Figure 2: A 32-bit virtual address has a 20-bit virtual page number and 12-bit page offset. The TLB compares the virtual page number to all tags and supplies a 20-bit physical page number. The physical address is split into an 18-bit tag, 8-bit cache index, 4-bit block offset, and 2-bit byte offset. Each output data word is 32 bits.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依圖解釋 TLB 目的，判斷 TLB 與資料快取相聯方式，求頁面、區塊及快取容量、最大實體記憶體，再判斷快取使用虛擬或實體位址。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> TLB 全相聯、資料快取直接映射；頁 4 KiB、區塊 64 B、快取 16 KiB、實體記憶體上限 4 GiB；PIPT。</p>
+<p>4.1 TLB 快取虛擬頁號到實體頁號與相關旗標，命中可跳過頁表查詢，頁內偏移保持不變。</p>
+<p>4.2 圖中 VPN 同時與所有 TLB tag 比對，因此是全相聯。資料快取用 index 選一列，只比較該列的一個 tag，因此為直接映射。</p>
+<p>4.3 12-bit 頁偏移給 2¹² B=4 KiB。快取區塊內有 4-bit word offset，所以有 16 個字；2-bit byte offset 表示每字 4 B，故區塊為 64 B。</p>
+<p>4.4 8-bit index 選 256 列，資料容量 256×64=16384 B=16 KiB。實體頁號 20 位元，接 12 位元頁內偏移得 32 位元實體位址，所以最大 2³² B=4 GiB。</p>
+<p>4.5 資料快取用轉譯後的實體位址比對 tag，index 也是實體位址的位元 13..6，其中 13..12 來自實體頁號。故為 physically indexed, physically tagged，不能只靠未轉譯的頁內偏移決定 index。</p>
+<h2 id="q05">Q5 SPEC 平均、對數成長及分支效能</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山105硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20%) Answer the following questions.
+
+5.1 (4%) What are the differences of arithmetic mean and geometric mean? Is geometric mean or arithmetic mean used by SPECINT2006 to summarize the speed measurements for several benchmark programs?
+
+5.2 The following Figure 3 shows the growth in processor performance since mid-1980s. Answer the following questions.
+
+5.2.1 (4%) Is the vertical axis of Figure 3 linear scale or log-scale? What is the growth rate, linear or exponential, if it is a straight line in a particular time interval in Figure 3?
+5.2.2 (4%) Give two possible reasons for the large performance growth rate from 1986 to 2002.
+5.2.3 (4%) Give two possible reasons to explain why the growth rate slows down after 2002.
+
+Figure 3: The horizontal axis is year from 1978 to 2012. The vertical axis is Performance (vs. VAX-11/780), marked 1, 10, 100, 1000, 10000, 100000. The plotted trend segments are annotated 25%/year, 52%/year, and 22%/year.
+
+5.3 (4%) Give two design methods to increase the performance of executing conditional branch instructions.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(5.1) 比較算術和幾何平均，SPECINT2006 用何者？(5.2) 判斷效能圖縱軸及直線所代表的成長，再各給兩項加速與減速原因。(5.3) 提兩項改善條件分支效能的設計。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> SPEC 用幾何平均；縱軸對數，直線是指數成長；製程與 ILP 加速，功耗與 ILP 瓶頸使成長減慢。</p>
+<p>5.1 算術平均為 Σxᵢ/n，適合加總型量；對正數，幾何平均為 (Πxᵢ)^(1/n)，亦即 exp(Σln xᵢ/n)，適合彙整乘法尺度上的比值。SPECint2006 把各基準程式的參考時間除以受測時間得到 ratio，再取幾何平均。逐項更換同一組參考時間會讓各受測系統的總分乘上相同因子。<a href="https://www.spec.org/cpu2006/Docs/runrules.html">SPEC CPU2006 Run and Reporting Rules</a></p>
+<p>5.2.1 縱軸等距刻度為 1、10、100、1000 等，是對數軸。若在區間畫出直線 log₁₀P=a+bt，則 P=10ᵃ·(10ᵇ)ᵗ，表示固定倍數的指數成長。</p>
+<p>5.2.2 1986–2002 的兩項可能原因是製程微縮使邏輯切換更快、時脈提高，以及管線、超純量和亂序執行等機制提升單執行緒的指令級平行度。</p>
+<p>5.2.3 之後兩項主要限制是電壓下降趕不上微縮而出現功耗與散熱牆，以及單一執行流可擷取的 ILP 漸有限，依賴、快取失誤和分支錯判成本限制 IPC 的成長。</p>
+<p>5.3 可用動態分支預測器降低方向錯判率，搭配 BTB 提前供應預測目標；也可將條件比較與目標位址計算移至較早階段，讓錯判後少清除幾級指令。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,184 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大110｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大110｜硬體逐題詳解</h1>
+<p>本卷共2題，已逐題分析全部題號。 其中1題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>2原大題，Q1八小問、Q2十小問逐項完整作答；2內容頁先核圖補記。SIMD與M26 blocking程式實際編譯、N1..67及非零初始C比對原碼，組語確認mulpd/addpd；128KiB/26皆明列容量與映射/line條件。KV提供一致LSM/WAL/MVCC方案與故障復原時序，非官方唯一答案。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>八問：mul.d/add.d；SIMD完整碼；128KiB/26需模型；M26尾塊完整</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>十問LSM/WAL/MVCC；記憶體預算、range scan、持久ack與復原時序</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 矩陣運算、浮點、SIMD與Blocking全部八問</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大110硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大110硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+1. 阝 0 % 〕 CO 0 | ution neural networks (CNNS) have been widely adopted in many d , re application
+dOmains.Nevertheless,asCNNsmcurhighcomputationoverheadandlargememoryf00tprint,itis
+important task customize the designs Of embedded processors SO tO meet 0 timing
+constrains required by target p | ic 砳 0 AmOngother types ofcomputations, matrix operations 0
+time-consuming n i0 in CNNS are important targets fOr hardware and software
+0 imi &quot; on 0 facilitate 0 CNN computations on such platforms. Gi 、 , 01 0 p | C 0 f0 「 0
+convolution oper i02 , there are 0 N-by-N matrices (), B, and C), and they keep double-
+precision noating-point numbers (each numberls eight bytes). Please answerthe following qu | 心
+relatedtoprocessordesrgnsandsoftwareoptimizations.
+for(intx=O;X&lt;N;++X)
+fOr(inty=O;Y&lt;N;++Y)
+for(intz=O;Z&lt;N;z++)
+(1) L5%]PleasewritedowntheMIPSassemblycodefortheCstatement(a).NOTE:Assumethat
+thevariables,C[x+y*NJ,A[x+z*N],B[z+y*N],havealreadybeenloadedintotheCPUregisters,
+Sf4,Sf6,andSt8,respectivelY.
+( 2 ) 阝 Whichdatapath(s)ofthetargetCPU should beoptimized ifwewanttoacceleratethe
+computationspeedofaboveoperations?
+( 3 ) 【 5 sometimes,embeddedprocessorsmaynot ve 0 hardwaresupportoffloating-point
+operations.()nsuchembeddedplatforms,thefloatlng-pointoperationscouldbeemulatedbya
+software implementation ofthe floating-point operations ()s library rou 0 「 by integer
+operatiOnS. What is the technique Of 0 fioating-point emulatton 、 Yith integer operations?
+( 4 ) 阝 %)Continuewiththeabovequestion.Whichoneofthetwoemulationtechniquesisbetterfor
+computation effciency?
+( 5 ) 卩 0 昫 On a single-core embedded processor, which type of instructions is 0 n supported by
+the embedded processorto advantage ofthe data-level parallelism found the above
+example code? Please ri 帊止 0 above code int0 the version with such type ofinstructions.
+( 6 ) [5%]WhenNis64,whatisthesmallestL1 datacachesize,whichcanaccommodatethedata
+ofallthreematricesandprovidenocachecont1icts?NOTE:Thecacheshouldbesizedinpo 、 vers
+of
+( 7 ) [5%JUsually,toensurethematrixelementscanfitinthecacheenj0Yingspatialandtemporal
+locality, it is a common ac t0 w the code int0 the blocked version so that the
+computations are done within submatrices. P | 0 0 determine 0 maximum matrix size, M, so
+thatthethreesubmatricescanfitina16KBdatacache.
+
+〔PDF 第 3 頁〕
+: 2m
+國立成功大學 110 學年度碩士班招生考試試
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 計算機組織與系統
+第 2 頁 , 共 2 頁
+考斌日期 : 0R2 , 節次 : |
+( 8 ) 卩 0 % 〕 Co i 吅 0 、 vith 1h0 above question. please rewrite the above c co i 0 the 吅 d
+version with the calculated M.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>CNN矩陣運算使用三個N×N double陣列，每元素8B，原碼依x/y/z迴圈做C[x+yN]+=A[x+zN]*B[z+yN]。(1)已將三個運算元分別載入$f4/$f6/$f8，寫statement的MIPS assembly。(2)應優化哪些CPU datapaths？(3)無硬體浮點時，以整數運算模擬浮點的技術為何？(4)相較軟體浮點函式庫，兩種技術何者計算效率較好？(5)單核心embedded常用哪類指令利用data-level parallelism，並改寫程式。(6)N=64，能容納三矩陣且無cache conflict的最小二次方L1容量？(7)16KiB data cache可容納三個子矩陣，最大tile邊長M？(8)依算得M改寫blocked版本。第(8)續下一頁；原題未給cache相聯度/line/base及精度需求。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：八小問均給推導/程式；(4)精度需求、(6)cache無衝突及(7)實際line占用未定，數值須按下列條件解讀。</strong>原資料為double、column-major：C[x+yN]+=A[x+zN]·B[z+yN]，A/B/C視為互不重疊，C可有原值。</p>
+<p><strong>(1) MIPS assembly。</strong>已給$f4=C、$f6=A、$f8=B；取一個未被使用的double暫存器組$f10作暫存：</p>
+<pre><code data-language="asm">mul.d $f10, $f6, $f8
+add.d $f4,  $f4, $f10</code></pre>
+<p>這完成暫存器中的statement。若要寫回C，還需原題未給的地址暫存器及s.d；不能憑空指定地址。FMA若目標支援可減一條指令，但一次捨入與原乘後加兩次捨入可能不同，原基本MIPS解答採上述兩條。</p>
+<p><strong>(2) 應優化的datapaths。</strong>算術核心為double乘法及加法，可改善FP multiplier/adder的吞吐量、pipeline及forwarding；目標允許改變捨入時可考慮FMA。資料面須配合load/store bandwidth、cache與prefetch，否則FP管線會等資料。沿連續x方向的double SIMD也能增加每條指令完成的元素數。只加快整數加法器不能直接消除這裡的double計算成本。</p>
+<p><strong>(3) 整數運算替代浮點的技術。</strong>通常預期是<strong>fixed-point arithmetic</strong>：選scale S=2ᶠ，以整數X≈Sx儲存實數；加法在共同scale下作整數加法，乘法需較寬中間值，再捨入除以S回到同scale。必須先分析範圍、精度、溢位、飽和或wrap政策。</p>
+<p>它不同於完整IEEE soft-float：後者用整數處理sign/exponent/significand，做對齊、規格化、捨入及特殊值，以模擬原浮點語意。直接把double位元reinterpret成int再做普通乘加，不是上述任一種正確方法。</p>
+<p><strong>(4) 哪個較有效率。</strong>在範圍已知、可接受量化誤差且有合適整數乘法器時，fixed-point常比完整soft-float library更省指令與能源。若必須保留double的動態範圍、NaN/∞、subnormal及正確捨入，則fixed-point不等價，不能只說「一定較快又完全一樣」。題目未給這些精度與硬體成本條件，所以只給有條件比較，不聲稱普遍速度倍數。</p>
+<p><strong>(5) Data-level parallelism：SIMD。</strong>column-major的A[x+zN]與C[x+yN]沿x連續，B[z+yN]則broadcast。以下GNU C++以2個double的128-bit向量表示；目標須支援double SIMD且編譯器已啟用相應ISA。未指定embedded SIMD ISA，故不捏造其組語opcode。</p>
+<pre><code data-language="cpp">#include &lt;cstring&gt;
+using V2 = double __attribute__((vector_size(16)));
+
+void matrix_simd(int N, const double* A, const double* B, double* C) {
+    for (int y = 0; y &lt; N; ++y) {
+        for (int z = 0; z &lt; N; ++z) {
+            V2 bv = {B[z + y*N], B[z + y*N]};
+            int x = 0;
+            for (; x + 1 &lt; N; x += 2) {
+                V2 av, cv;
+                std::memcpy(&amp;av, A + x + z*N, sizeof av);
+                std::memcpy(&amp;cv, C + x + y*N, sizeof cv);
+                cv = cv + av * bv;
+                std::memcpy(C + x + y*N, &amp;cv, sizeof cv);
+            }
+            for (; x &lt; N; ++x)
+                C[x + y*N] += A[x + z*N] * B[z + y*N];
+        }
+    }
+}</code></pre>
+<p>memcpy避免未對齊及型別別名問題，可由編譯器降成向量load/store；尾端不足兩個double走scalar。每個C元素仍按z遞增累加；為維持原乘後加語意，驗證時停用FMA contraction。不能改成float或漏掉奇數N的最後一列。</p>
+<p><strong>(6) N=64的最小二次方容量。</strong>每矩陣64²·8=32KiB，三者<strong>96KiB</strong>；可容納資料的最小power-of-two cache為<strong>128KiB</strong>。但容量足夠不等於沒有conflict。若完全相聯且不混入其他資料，128KiB足夠；若direct-mapped，三個base相差128KiB，它們對應的各行仍可能映到同一set而互踢。原未給associativity、base alignment或line size，所以128KiB是容量答案，不是任意配置下的無衝突保證。</p>
+<p><strong>(7) 16KiB可容納的最大理想tile邊長。</strong>三個M×M double tiles需24M²B，24M²≤16384，故<strong>M≤⌊√(16384/24)⌋=26</strong>。M26需16,224B，M27需17,496B。原未要求M是二次方；若實作另要求，才改取16。</p>
+<p>這仍是純資料量口徑。若不pack而保留原矩陣stride，cache按整條line載入，可能超過。例N64、64B line、tile由列首起，M26每欄208B占4lines，26欄三矩陣共3·26·256=19,968B，已超16KiB。需packing、計入line footprint或實務取較小M，還須留空間給其他工作資料。</p>
+<p><strong>(8) 以計得M=26改寫blocked版本。</strong>下式正確計算原+=結果，對所有N處理邊界；它不宣稱在未定cache映射與line條件下必然達成理想零衝突。</p>
+<pre><code data-language="cpp">#include &lt;algorithm&gt;
+
+void matrix_blocked(int N, const double* A, const double* B, double* C) {
+    constexpr int M = 26;
+    for (int yy = 0; yy &lt; N; yy += M)
+        for (int xx = 0; xx &lt; N; xx += M)
+            for (int zz = 0; zz &lt; N; zz += M)
+                for (int y = yy; y &lt; std::min(yy + M, N); ++y)
+                    for (int z = zz; z &lt; std::min(zz + M, N); ++z)
+                        for (int x = xx; x &lt; std::min(xx + M, N); ++x)
+                            C[x + y*N] += A[x + z*N] * B[z + y*N];
+}</code></pre>
+<p>兩份程式已實際C++編譯，以N=1..67、不同整數值的double矩陣及非零初始C，比對原x/y/z迴圈，全部一致。這驗證數值與邊界正確性，並非硬體cache效能實測。</p>
+<h2 id="q02">Q2 可復原KV儲存系統全部十問</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大110硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2.丨5昈石 〕 Considerakey-va/ue(KOstOrage.AKVpairstoredinthestOrageconsistSOfaconstantlengthOfan
+alphabeticalstringasakey, and itsassociatedvalue issimplyavariab1e-1engthbitstringTheKV
+storageprovidesPUT(x,v) APIstoapplications,where storesakey-
+value pair inthestoragewiththedesignatedkeyx andvaluev,andGET(x) retumsthevaluev,
+giventhequeriedkey x, previouslystoredintheKVstore.Additionally,SCAN(x1,x2) 0 玒釭 ed
+bytheKVstorageretumsalistofKVpairssuchthatthekeysoftheretrieveddataitemsarenoless
+thanx1andnogreaterthanx2.LettheKVstoragebeoperatedinacomputersystemequippedwith
+sizesofx volatilememoryspaceandofy perslstentstorage,where x 《
+Notably,applicationsmayintr0ducetwotypes0fworkloadpattemstotheKVstorage.Therandom
+accesspattemdenoteskeysgeneratedbyGET(.),puT(.) andscAN(.)
+, , access represents the scenario that data items are addressed with increasing ()r decreasing)
+keys.SeCOndly,GET(.),PUT(.) andSCAN(.) operationscanbeperformedconcurrentlyonthe
+fiybytheKVstore.mrdly,thetotalst0ragesizeofKVpairsstoredinthesystemmaybegreater
+thanx, the availablevolatile memory space as aforementioned. Finally, the KV 0 , a may |
+anytimeandsupporttherecoveryforcommittedptyr(.) operations
+Please discuss designs and implementations ofoperating systems | 0 provide such a KV 0 ge
+sewice, considenng tO optimize the performance metrics in terms of delays and throughputs
+manipulating GET(.), PUT(.) and SCAN(.) operatlons. You shall stateclearly subjectto 0
+following techniques in order.
+(1)
+丨 5 % ]I m510 indexing
+( 2 )
+[5%]In-diskindexing
+( 3 )
+[5 caching
+( 4 )
+阝 % 亅 Paging
+阝 %]BatchedVO
+( 5 )
+( 6 )
+阝 Multithreading and thread scheduling
+( 7 )
+阝 % 〕 SharedmemOryandconsistency
+( 8 )
+阝昫 c u od g
+( 9 )
+[5 % 1 File system block layout
+00 ) [5%JFilesystemcompaction</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>設計KV儲存：key為固定長度字母字串，value為可變長bitstring。PUT(x,v)儲存、GET(x)取值，SCAN(x₁,x₂)回傳key含兩端的區間。RAM容量x遠小於持久儲存y，總資料可超x；有隨機及遞增/遞減順序存取，GET/PUT/SCAN可並行，系統可隨時故障且要復原已提交PUT。為降低延遲、提高吞吐量，依序討論：(1)記憶體索引。(2)磁碟索引。(3)快取。(4)分頁。(5)批次I/O。(6)多執行緒與排程。(7)共享記憶體及一致性。(8)編碼/解碼。(9)檔案系統block配置。(10)檔案系統compaction。各小問5分。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：以下給一套完整可行的LSM＋WAL＋MVCC設計；本題為開放設計題，沒有唯一資料結構。</strong>key固定長度按明確的字典序比較、value為可變長bitstring，資料可超RAM，GET/PUT/含兩端的SCAN可並行。選擇線性化PUT及每次SCAN固定snapshot作一致性契約。</p>
+<p><strong>(1) In-memory indexing。</strong>以有序skip list或平衡樹作active memtable，存(key,sequence,value或tombstone)。PUT先進WAL，再發布到memtable；GET查最新可見版本，SCAN可由lower_bound(x₁)向右迭代至x₂。RAM不足時把memtable凍結成immutable並非同步flush，另開新的active；限制active、immutable、索引、cache及in-flight I/O的<strong>總預算≤x</strong>，寫入追不上flush時做backpressure。單用hash雖有平均快的點查詢，無法直接提供有效率的有序SCAN。</p>
+<p><strong>(2) In-disk indexing。</strong>持久層用按key/sequence排序的SSTables，分層管理，磁碟保存完整資料與block index，RAM只留可容納的fence/index摘要。GET先查新版本，再依候選key range、Bloom filter、block索引減少隨機I/O；Bloom只能排除「一定沒有」，命中仍須查真值。SCAN對重疊範圍建立多路有序iterator，同key只輸出snapshot下最新可見版本，並抑制tombstone。可用read amplification換寫入順序化，讀多工作負載則可改B⁺tree，須明說取捨。</p>
+<p><strong>(3) Caching。</strong>用有上限的block cache存解碼後或壓縮block，熱索引/filters可另有預算；CLOCK/LRU近似管理，pin住正在讀的block，完成後再允許回收。長SCAN採低優先admission或旁路，避免一次掃描洗掉熱門GET資料。dirty memtable/WAL生命週期與可丟棄read cache分開：前者不能當普通cache任意淘汰。衡量hit rate與實際省下的I/O，不只看快取占用率。</p>
+<p><strong>(4) Paging。</strong>以固定頁/block作緩衝與I/O單位，明確決定採buffered I/O還是對齊的direct I/O。前者要把OS page cache的壓力算進整體RAM預算；後者由服務自己管理buffer pool，並處理對齊、pin及完成事件。限制待處理buffers，避免資料量&gt;x時把整個資料庫映成活躍匿名記憶體而thrashing。範圍掃描預讀後續block，隨機GET避免過度預讀；page fault不是資料庫transaction commit。</p>
+<p><strong>(5) Batched I/O。</strong>把多筆PUT編成連續WAL batch，以一次持久化屏障group commit，再逐筆回覆；每筆分攤sync成本下降，但須設定最大batch bytes及等待時間以控制尾延遲。多個相鄰GET/SCAN block也可合併讀，flush/compaction連續寫SST。<strong>write()回傳或只進RAM不等於durable</strong>，durability模式中必須確認WAL及提交資訊持久化後才ack。</p>
+<p><strong>(6) Multithreading與scheduling。</strong>前台workers處理GET/SCAN與編碼，獨立WAL writer協調順序及group commit；背景flush及compaction pool限速。不要讓慢I/O持有全域索引鎖，使用非同步完成或讓等待執行緒睡眠。把短GET與長SCAN分開排程或給I/O配額，避免長掃描拖垮p99 latency；背景工作仍要有保底帶寬，否則immutable/level0堆積，最終會迫使前台停寫。工作佇列有上限，必要時節流，不能用無限增thread假裝解決磁碟瓶頸。</p>
+<p><strong>(7) Shared memory與consistency。</strong>序號由單一WAL writer或受鎖的sequencer分配；先形成完整log/commit record並持久化，再在同步保護下發布memtable版本及lastCommitted，最後回覆PUT。GET/SCAN開始時取得已發布的snapshot序號q，只看sequence≤q的最新版本。跨memtable與SST的version set以原子發布、reference count或epoch保護，掃描期間不刪掉仍被使用的舊檔。這避免掃描到一半突然混入較新的PUT而得到不一致範圍。</p>
+<p>快照序號提供某時點視圖，但不代表持久化保證；持久性仍由WAL負責。作為相關概念的原始實作參考，<a href="https://github.com/meta/rocksdb/wiki/Snapshot">RocksDB Snapshot文件</a>說明snapshot與sequence number/可見性；此處的完整提交協定是本題所提出的設計，不宣稱它是該產品逐行實作。</p>
+<p><strong>(8) Encoding/Decoding。</strong>記錄明訂version、固定key bytes、sequence、record type、value的<strong>bit length</strong>、payload byte length及checksum。value不是保證整byte長，最後一byte未用位元的規則要固定；解碼先驗長度及checksum，再取需要的bits。key可做prefix compression，但block須有restart points以支援隨機定位；整數用明定endianness，byte序或collation須與SCAN比較一致。壓縮能省I/O但增加CPU，依測得的壓縮率與瓶頸決定，不對高熵值強制做無效壓縮。checksum偵測損毀，不代替WAL提交原子性。</p>
+<p><strong>(9) File-system block layout。</strong>SST以相鄰的排序data blocks、索引/filter blocks及footer組成，偏好連續extents與大塊I/O；WAL獨立append，MANIFEST記錄目前有效SST集合、key ranges與checkpoint。flush順序為：寫新SST並同步其內容與必要目錄項→持久化新的MANIFEST版本→發布version→舊WAL才可回收。不能讓manifest先指向尚未持久化的新檔，也不能先刪唯一WAL副本。若用新檔加rename切換manifest，須同時考慮目錄項持久化；<a href="https://www.man7.org/linux/man-pages/man2/fsync.2.html">fsync原始man page</a>明確指出同步檔案不一定同步其父目錄項，目錄可能另需fsync。這是Linux式設計範例，其他平台應使用對應durability API。</p>
+<p><strong>(10) File-system compaction。</strong>就KV內容而言，背景merge相鄰層的排序SST，合併同key版本，僅在不影響仍活躍snapshot時刪除舊版本；tombstone亦必須確認較舊層沒有會再冒出的值才可丟棄。新輸出持久化且manifest完成切換後，等舊reader釋放才刪舊檔。保留compaction所需暫存磁碟空間並限速，控制write amplification。若本小問另指檔案系統defragmentation，則可在背景重排extents改善順序I/O；它與LSM移除過時KV記錄的compaction不是同一件事。<a href="https://github.com/google/leveldb/blob/main/doc/impl.html">LevelDB原始設計說明</a>提供WAL/memtable、排序檔、manifest及compaction的實作參考；本答案不採用其中版本特定的檔案大小門檻。</p>
+<p>最後以故障時序檢查這套方案是否真的符合題目：</p>
+<div class="tablewrap"><table><thead><tr><th>故障位置</th><th>重啟處理與保證</th></tr></thead><tbody><tr><td>WAL記錄不完整或commit未持久化</td><td>用長度/checksum及完整提交標記忽略尾端未完成批次；不曾ack成功。</td></tr><tr><td>WAL已commit並sync，memtable尚未發布或尚未ack</td><td>重放可恢復這筆；客戶端若沒收到回覆，結果屬不確定，重試可配request id去重。</td></tr><tr><td>PUT已ack，尚未flush SST</td><td>由持久化WAL恢復，不能遺失已確認的PUT。</td></tr><tr><td>新SST已寫但manifest未切換</td><td>仍用舊version與WAL，未被引用的新檔可稍後清理。</td></tr><tr><td>manifest切換已持久化</td><td>由新SST恢復，再重放checkpoint後的已提交WAL；序號使重放冪等，最後才回收舊檔。</td></tr></tbody></table></div>
+<p>這些步驟共同涵蓋random/sequential存取、資料超RAM、併發與已提交資料復原；每項最佳化皆受所選一致性與持久性契約約束。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

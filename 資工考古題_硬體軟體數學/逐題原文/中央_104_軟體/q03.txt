@@ -1,0 +1,23 @@
+3. A linear list is being maintained circularly in an array with front and rear set up as for circular queues, by the following functions (for adding and deleting an element from the queue).
+
+template <class KeyType>
+void Queue<KeyType>::Add(const KeyType& x)
+// add x to the circular queue
+{
+    int k = (rear+1) % MaxSize;
+    if (front == k) QueueFull();
+    else queue[rear=k] = x;
+}
+
+template <class KeyType>
+KeyType* Queue<KeyType>::Delete(KeyType& x)
+// remove front element from queue
+{
+    if (front == rear) { QueueEmpty(); return 0; }
+    x = queue[(++front)%= MaxSize];
+    return &x;
+}
+
+Assume that one such queue was created, and five elements were already added into the queue, as shown in Figure below. How many more elements can be added into the queue before the queue is full?
+[Figure transcription: The ring has eight cells. Five cells along the clockwise arc from top right to bottom left are shaded. The front arrow points near the first shaded cell, and the rear arrow points near the neighboring empty cell beyond the last shaded cell.]
+(A) 0  (B) 1  (C) 2  (D) 3  (E) 4

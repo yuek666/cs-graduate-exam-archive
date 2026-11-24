@@ -1,0 +1,16 @@
+(5 points) The transitive closure R* of a relation R can be calculated by Warshall’s algorithm. The pseudocode of Warshall’s algorithm is below.
+ 
+```text
+1  Procedure Warshall(M_R: n×n zero-one matrix of R)
+2  W := M_R
+3  for k := 1 to n
+4  begin
+5      for i := 1 to n
+6      begin
+7          for j := 1 to n
+8              w_ij := w_ij ∨ (w_ik ∧ w_kj)
+9      end
+10 end {W=[w_ij] is M_R*, the 0-1 matrix of R*}
+```
+ 
+Based on the pseudocode, if M_R=[[0,1,0,0,0],[0,0,0,1,0],[1,0,0,0,1],[0,0,0,1,0],[0,0,1,0,1]], what is [w₃₁ w₃₂ w₃₃ w₃₄ w₃₅] after the execution of the loop of k:=3? (You can get the points only if all five entries are correctly answered.)

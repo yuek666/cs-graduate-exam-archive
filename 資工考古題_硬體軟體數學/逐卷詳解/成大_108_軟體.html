@@ -1,0 +1,213 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大108｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大108｜軟體逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中5題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>兩頁先核圖補記。8 題逐小問解答，兩條 AOE 關鍵路徑、贏敗者樹及 BFS 父節點可逐步核對。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>一般情形 (1) 錯、(2) 錯、(3) 錯</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>總工期 19；關鍵活動 1、3、4、6、8、9、11；關鍵路徑 0→1→4→7→8 與 0→3→5→7→8</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>首個輸出 1；更新後贏者 3；合併時間 Θ(k+n log k)（k≥2）</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>證明目標判定問題在 NP，再從已知 NP-complete 問題作多項式時間多對一歸約</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>先讀邊數或至多</td><td>V</td><td>條邊；</td><td>E</td><td>≥</td><td>V</td><td>時直接判有環，否則 DFS</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>(a) 錯、(b) 錯、(c) 對、(d) 錯、(e) 拓樸排序成功時對</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>Θ(log n)</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>樹邊 0–1、0–2、0–3、2–4、2–5、2–6、4–7</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 DFS、MST 與靜態雜湊是非</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(1)• Let G be a graph with e edges and v veflices. IfG is represented by adjacency matrix,
+DFS requires O(e2) time. ( 4 % )
+( 2 ) The path om vertex u tO vertex v on a minimal cost spanning tree Of undirected
+graph Gis also ashortest path 丘 om ut0 ( 4 % )
+( 3 ) ln static hashing, the worst-case number Of comparisons needed for a successful
+search is O(n) for openaddressing. The number could be reducedto O(log n) by using
+chaining method. ( 4 % )
+( 18 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷真偽並修正錯誤。(1) e 邊、v 點的圖以鄰接矩陣表示時，DFS 要 O(e²)。(2) 無向圖最小生成樹的 u→v 路徑也是原圖最短路徑。(3) 靜態雜湊的開放定址成功搜尋最壞 O(n)，改用 chaining 可降到 O(log n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> Q1(1) 的 O(e²) 在連通圖上確實是寬鬆上界，題目給的是一般圖。</p>
+<p><strong>答案：</strong> 一般情形 (1) 錯、(2) 錯、(3) 錯。</p>
+<p>(1) DFS 走訪全圖時每點掃描一整列，Θ(v²)。一般圖可只有一條邊與任意多孤立點，e² 無法上界 v²。若另知連通，e≥v−1，O(e²) 會是一個成立但較弱的上界。</p>
+<p>(2) 三角形 u–w=2、w–v=2、u–v=3，MST 選兩條權重 2 的邊，u 至 v 的樹路成本 4，圖上直接邊成本 3。</p>
+<p>(3) 開放定址可掃過 Θ(n) 個佔用格；普通 chaining 可把 n 個鍵都映到同一串列，成功搜尋尾端也是 Θ(n)。桶內改用平衡搜尋樹才可保證對長桶的 O(log n) 搜尋。</p>
+<h2 id="q02">Q2 AOE 最早、最晚與兩條關鍵路徑</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Consider the following AOE network: (18%)
+27 =
+alo= I
+start &#x27;Vö a2Z4
+v8 finish
+a3=7
+a6=4 a12 = 3
+(1) Obtain e(i) and I(i) for all activity i. (7%)
+(2) List all critical activities. (7%)
+(3) List all critical paths. (4%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在圖示 AOE 網路中，(1) 求每個活動 a₁ 至 a₁₂ 的最早與最晚開始時間 e(i)、l(i)；(2) 列出所有關鍵活動；(3) 列出所有關鍵路徑。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 總工期 19；關鍵活動 1、3、4、6、8、9、11；關鍵路徑 0→1→4→7→8 與 0→3→5→7→8。</p>
+<p>由源點 E₀=0 向前，Eᵥ=max(Eᵤ+w)。依 V0 至 V8 得 E=(0,9,4,7,11,11,16,18,19)。令 L₈=19，反向做 Lᵤ=min(Lᵥ−w)，得 L=(0,9,9,7,11,11,18,18,19)。邊 u→v 的 e=Eᵤ、l=Lᵥ−w。</p>
+<div class="tablewrap"><table><thead><tr><th>活動</th><th>e</th><th>l</th><th>鬆弛</th></tr></thead><tbody><tr><td>a₁</td><td>0</td><td>0</td><td>0</td></tr><tr><td>a₂</td><td>0</td><td>5</td><td>5</td></tr><tr><td>a₃</td><td>0</td><td>0</td><td>0</td></tr><tr><td>a₄</td><td>9</td><td>9</td><td>0</td></tr><tr><td>a₅</td><td>4</td><td>9</td><td>5</td></tr><tr><td>a₆</td><td>7</td><td>7</td><td>0</td></tr><tr><td>a₇</td><td>11</td><td>13</td><td>2</td></tr><tr><td>a₈</td><td>11</td><td>11</td><td>0</td></tr><tr><td>a₉</td><td>11</td><td>11</td><td>0</td></tr><tr><td>a₁₀</td><td>16</td><td>18</td><td>2</td></tr><tr><td>a₁₁</td><td>18</td><td>18</td><td>0</td></tr><tr><td>a₁₂</td><td>11</td><td>16</td><td>5</td></tr></tbody></table></div>
+<p>零鬆弛邊從起點分兩支到 V7，再共用 a₁₁ 到 V8；兩支權重分別 9+2+7+1 和 7+4+7+1，皆 19。</p>
+<h2 id="q03">Q3 八路 winner tree 與 loser tree</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大108軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Given the following 8 runs: (20%)
+(1) Draw the corresponding winner tree. (5%)
+(2) Draw the restructured winner tree after one record has been output. (5%)
+(3) Draw the loser tree based on the answer of question (2). (5%)
+(4) Derive the total required time to merge n records through a winner tree with k runs.
+(5%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>八個排序 runs 分別為 (5,13,22)、(8,18,30)、(23,27,38)、(1,15,19)、(4,10,24)、(3,20,32)、(16,17,35)、(11,21,25)。(1) 畫 winner tree；(2) 輸出一筆後更新樹；(3) 用更新後的資料畫 loser tree；(4) 推導 k 路合併 n 筆的時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 首個輸出 1；更新後贏者 3；合併時間 Θ(k+n log k)（k≥2）。</p>
+<p>(1) 以每一路最前面的鍵為葉，從底層開始每場較小者晉級。</p>
+<pre><code data-language="text">                  1
+         1                 3
+    5         1       3         11
+  5   8    23   1   4   3    16    11</code></pre>
+<p>(2) 取出 run 4 的 1，以同一路的 15 取代，沿該葉至根重比三場。更新後 winner tree 為</p>
+<pre><code data-language="text">                  3
+         5                 3
+    5        15       3         11
+  5   8    23  15   4   3    16    11</code></pre>
+<p>(3) 同一競賽中，每一內部節點改存該場敗者，總冠軍另存於頂端。</p>
+<pre><code data-language="text">        overall winner: 3 (run 6)
+                  5
+        15                11
+    8        23       4         16
+  5   8    23  15   4   3    16    11</code></pre>
+<p>(4) 初建 k 葉的樹用 k−1 次比賽；非二次冪時可補 +∞ 至下一個二次冪。每輸出一筆只重比由該葉到根的 O(log k) 層，空 run 也用 +∞。典型固定滿樹每次重比高度層，故 Θ(k+n log k)；若 k=1 只需順序複製 Θ(n)。</p>
+<h2 id="q04">Q4 NP-complete 證明流程</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) How can we prove the given problem is NP-comp1ete?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>如何證明給定問題是 NP-complete？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 證明目標判定問題在 NP，再從已知 NP-complete 問題作多項式時間多對一歸約。</p>
+<p>令目標為 B。先給 B 的 yes 憑證與多項式驗證演算法，保證有憑證當且僅當是 yes。再取已知 NP-complete 的 A，構造多項式時間映射 f，逐向證明 x∈A 當且僅當 f(x)∈B。方向 A≤p B 保證 B 至少和 A 一樣難；只證 B≤p A 無法建立 NP-hard。若原問題是最佳化，通常先寫出帶門檻的判定版，再證該版 NP-complete。</p>
+<h2 id="q05">Q5 只用 O(|V|) 時間判斷無向環</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (10%) Give an algorithm that determines whether or not a given undirected
+graph G=(V,E) contains a cycle. Your algorithm should run in O(V) time,
+independent of &#x27;El.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>設計一個判斷無向圖 G=(V,E) 是否含環的演算法，執行時間必須是 O(|V|)，不受 |E| 影響。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> O(|V|) 需要可提前停止的邊序列／鄰接串列或已知邊數；單靠鄰接矩陣不保證。</p>
+<p><strong>答案：</strong> 先讀邊數或至多 |V| 條邊；|E|≥|V| 時直接判有環，否則 DFS。</p>
+<p>若 |V|=0 則無環。非空無向森林有 |E|=|V|−c，c 是連通分量數，故只要看見 |V| 條不同邊就可回傳有環。邊數未知但可串流時，讀到第 |V| 條即停止；若先 EOF，把已讀邊建成鄰接串列。接著從每個未拜訪點跑 DFS；在無向簡單圖，看到已拜訪且不是父親的鄰點代表有環，否則圖是一組樹。平行邊版本跳過父邊的 ID 而非父點，自環直接判環。稀疏分支的建表加 DFS 只需 O(V+E)=O(V)。若輸入只允許查無預處理的鄰接矩陣，尋找足夠邊本身可能要 Ω(V²)，故表示法是必要前提。</p>
+<h2 id="q06">Q6 背包、DFS 與最長簡單路徑是非</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (10%) True or false, please explain your answer.
+(a) (2%) 0-1 knapsack problem can be solved by greedy strategy.
+(b) (2%) In an undirected graph, we can apply the Depth-First-Search
+algorithm (DFS) to get tree edges and cross edges.
+(c) (2%) Based on the top-down approach, we can use the memorization to
+reduce the time.
+(d) (2%) Unweighted longest simple path problem has the optimal
+sub-structure.
+(e) (2%) If we first apply the topology sort to a directed graph and then run the
+DFS algorithm on this graph, no back edges can be obtained.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷並說明：(a) 0–1 背包可由 greedy 解；(b) 無向圖 DFS 得樹邊與交叉邊；(c) top-down 可透過 memoization 減時；(d) 無權最長簡單路徑有以端點區間切分的最優子結構；(e) 對有向圖先拓樸排序再 DFS 不會得到 back edge。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> Q6(e) 只有成功取得拓樸順序的有向圖才有此結論。</p>
+<p><strong>答案：</strong> (a) 錯、(b) 錯、(c) 對、(d) 錯、(e) 拓樸排序成功時對。</p>
+<p>(a) 容量 4，物品 (重,值) 為 (3,5)、(2,3)、(2,3)。按價值或價重比優先都先取第一件，只得 5；選兩件重 2 得 6。</p>
+<p>(b) 無向圖 DFS 的非樹邊連接祖先與後代，按 DFS 標法為 back edge。若兩點屬於不同 DFS 子樹，先探索的一側本會循邊發現另一側，所以不會有交叉邊。</p>
+<p>(c) 有重疊子問題時，快取已求出的狀態，例如 Fibonacci 由指數重算降至 O(n)。</p>
+<p>(d) 無向三角形 s,x,t 中，最長 s→t 簡單路可取 s→x→t。它的前段 s→x 長 1；獨立的 s→x 最長路可走 s→t→x，長 2，替換後會重複 t。若把已用點集合納入狀態，可建立不同的子問題定義。</p>
+<p>(e) 拓樸排序能完成表示圖是 DAG，DFS back edge 若存在會與樹路組成有向環，因此不可能。有環時拓樸排序本身無法成功。</p>
+<h2 id="q07">Q7 Master 定理與縮小到三分之二</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (10%) Use Master theorem to solve the recurrence T(n) T(2n/3) + I.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用 Master 定理求 T(n)=T(2n/3)+1 的漸近時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> Θ(log n)。</p>
+<p>在 T(n)=aT(n/b)+f(n) 中，a=1、b=3/2、f(n)=Θ(1)，臨界項 n^(log_b a)=1，同階情形給 Θ(log n)。逐層展開也可見每次多 1，直到 (2/3)ᵏn 到常數，層數約 log₍₃⁄₂₎n。</p>
+<h2 id="q08">Q8 從 0 開始的 BFS 生成樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大108軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8.
+( 10 % ) How canweprove the yvenproblemis NP-complete?
+( 10 % ) Give algonthm that determines whether or not a given undirected
+graph G=(V,E) contains a cycle. Your algorithm should run in O(V) time,
+independent Of lEl.
+( 10 % ) True orfalse, please explainyour answer.
+(a) ( 2 % ) 0 一 1 knapsack problem canbe solvedby greedy sfrategy.
+(b) ( 2 % ) 玩 an undirected graph, we can apply the Depth-First-Search
+algonthm (DFS) tO gettree edges and cross edges.
+(c) ( 2 % ) Based on the top-down approach, we c 1 use the memorization tO
+reduce thetime.
+(d) ( 2 % ) Unweighted longest simple path problem has the optimal
+sub-structure.
+(e) ( 2 % ) lfwe first apply the topology SO tO a directed graph ld then run the
+DFS algonthm onthis graph, no back edges canbe obtained.
+( 10 % ) Use Mastertheorem to solve the recurrence T(n) = T ( 2 / 3 ) + 1.
+( 10 % ) Write the breadth first spannlng tree starting atnode 0 (visitthe smaller
+number first).
+0
+4
+1
+2
+5
+6
+3</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在題圖以節點 0 為根做廣度優先搜尋，同層候選依掃到的鄰點編號由小到大加入佇列。寫出生成樹。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 樹邊 0–1、0–2、0–3、2–4、2–5、2–6、4–7。</p>
+<p>0 先加入 1、2、3。1 沒有新點；2 依序加入 4、5、6。3 看到 6 已加入，所以不另設父親。4 先發現 7，之後 5 看到 7 也已加入。將 visited 設在入列時，可確保每個非根頂點只選到一個父親。</p>
+<pre><code data-language="text">0
+├─ 1
+├─ 2
+│  ├─ 4
+│  │  └─ 7
+│  ├─ 5
+│  └─ 6
+└─ 3</code></pre>
+<p>發現順序為 0,1,2,3,4,5,6,7。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

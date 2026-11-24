@@ -1,0 +1,12 @@
+(8 pt) Consider a CPU that supports the “TestAndSet” instruction. An engineer uses the instruction to solve the critical section problem, and his solution is shown below. A correct solution must satisfy three conditions, i.e., mutual exclusion, progress, and bounded waiting. Please prove or disprove the correctness of his solution.
+
+    while (TRUE) {
+        while ( TestAndSet (&lock))
+        ;   // do nothing
+
+        //   critical section
+
+        lock = FALSE;
+
+        //   remainder section
+    }

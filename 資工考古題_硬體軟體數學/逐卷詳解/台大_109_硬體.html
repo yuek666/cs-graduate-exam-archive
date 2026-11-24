@@ -1,0 +1,444 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大109｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大109｜硬體逐題詳解</h1>
+<p>本卷共5題，已逐題分析全部題號。 其中3題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>5原大題含CNN(a)–(j)及OS(a)–(j)全三段，4原頁先補記。C/blocked/完整x64 assembly實際編譯531案例逐bits一致；DM三布局M1/4/8 trace與Belady反例核算。原CNN題跨3頁完整附回，快取比率/roofline明列分母與bus交通假設；collector給10秒window最小值及bounded-delay watermark，未假稱無界網路可全域準時排序。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>十小問完整；C/blocked/x64 531cases；DM布局／roofline條件化</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>十項含Belady9→10、RR反例與2PL deadlock</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>spare重映射vs順移保locality；LBA排程影響</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>prepaging恢復working-set；控制phase與cache pollution</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>application-window min＋timer／printer；無界delay不可能保全域最早</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Convolution的程式、Pipeline、Cache與Roofline</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大109硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大109硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+406
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Part | : Computer Architecture
+題號 : 406
+共 4 頁之第 1 頁
+( 50 points) The convolutional layer is the core building block of a Co , 0 / &quot; o , / NeuraI Ⅳ wo (CNN), which is W1dely used in
+today&#x27;s machine learningmethods tO classify images and recogmze speeches. For example, the figurebelow shows a CNN which
+contains tWO convolutionallayers. The first convolutional layer applies 4 learnable filters (orkernels) to theinput lmage and
+produces 4 featuremaps.
+Feature maps
+0 p
+Convoiutions
+Subsampling
+Convolutions
+Subsampiing FuIIy connected
+A typica! CNN architecture ( om Wikipedia)
+AIthough the above example uses 2-dimensionaI convolutions, let us start with 1 -dimensional convolution here for simplicity.
+The convolution Of two l-dimensional finite sequences is defined by as the following:
+m——M
+where the symbOI *denotes a convolution operator,fis theinput sequence, andgis the convolutionkernel ofsize ( 2 + 丿 ).
+Suppose the input sequencefin our case study contains Ⅳ data points, and each data point is represented by a 32-bit floating-point
+number. The convolutionkernel gis also composed by 32-bit floating-point numbers.
+PIease answer the following questions:
+(a) 〔 5 points] Please write a C code tO implement the convolution function in ourcase study. Please make sure that your code is
+comprehensive with sufficient comments.
+(b) points] Please convert your C code tO an assembly code. NO optimization is needed here. You can use any instruction set
+architecture, but please make sure that your code is comprehensive with sufflcient comments.
+(c) 阝 points] Suppose that 、 have a simple 5-stage pipelined processor here. The pipeline stages are IF (instruction fetch), ID
+(instruction decode/reglster), EX (execution), MEM (memory), andWB (write-back), as shown in the figurebelow. The
+pipeline is in-order issue and in-order execution with ideal one cycle-per-instruction (CPl).lt executes a branch instruction in
+the EX stage. lt can detect hazards, but does not support forwarding between pipeline stages.
+
+〔PDF 第 2 頁〕
+題號 ·
+406
+科目 : 計算機結構與作業系統 ( B )
+題 • 406
+共 4 頁之第 2 頁
+節次 :
+2
+0
+P18s0 an 0 e hazardsintheassemblycode whichmaycausetheptpelineto stall, assuming all theinstructions and data
+areintheinstruction and data caches and d0 not cause stalls in the lF and MEM stages•
+(d) 阝 points] TO improve thepipelineperformanceinthepreviousquesuon, wewould liket0 reducethe impactofcontrol
+b &quot; p c 0 t0 theprocessorpipeline• Pleasedescribe howthis canbedone andhowitaffectsthe
+pe 0m1 1c0.
+( 0 ) [5 points] TO furtherimprovethepipelineperformanceintheprevious question, wewould hketoreducethe impact ofdata
+hazardsbyunrollingthe op. Pleasedescribehowthis canbedone andhow it affectstheperformance.
+(f) [5 points] Now,Iet us takethe datamemorymto consideration.Assume eachmemory accesstakes 10 cycles, d 伍 ereis a
+p ord ca speed up thememoryaccess forreused data• lfanaccess hits 0 data cach% thentheprocessor
+wouldnotstall. Supposethedatacacheis adirect-mapped cachewhichhas 16blocks and eachblockhas 16 b Estimate
+the datacachemissrates forM=1, , and &amp;
+(g) [5 points] Can “ b c 刃 &#x27; be t0 reduce the cachemsses inthepreuous question? lfyes,pleaserewritethe codewith
+bloe g and estimate theperformancebenefitofblocking.
+) [5 pomts] Supposewewantt0 applythe same convolution kemel t0 manymdependentmput sequences, canwetake
+adv geof &quot; gt0 increasethe pe ce ? Pleasedescribehow suchmultithreadingcan be done, orwhyit
+cannotbedone.
+(i) 〔 5 points] Supposewewant t0 applydifferent convolutionkemels t0 onemputsequence, canwetake advantageofa
+&quot; ort0 mcreasetheperformance? Please descTibehow suchmultiprocessingcanbe done, orwhyit cannotbedone.
+) [5 points] Letus esumatethe processorperformancewith arooflinemodelshown inthe figureblow. lfyou know the
+arithmeticintensityofacomputingkemel, 0 youknow 0 attainableperformancewould notbehigherthan theroofline.
+ForexampIe, Kemel 1 in the figure can attam no morethan 8 GFLOPS (Floating-P0int OP 0 Per Second), and Kemel 2
+can attendup t0 16 GFLOPS
+接次頁
+
+〔PDF 第 3 頁〕
+題號
+406
+科目 : 計算機結構與作業系統 ( B )
+題號 : 406
+節次 :
+2
+共 4 頁之第 3 頁
+9u08S d01 9 élqeu!euv
+Npeak fl, ting-point perform nce
+4 · 0
+(Corrputati n
+—;--Ban widt —i-rmjted
+: limitåd)
+Arithmetic lntensity: FLOPs/Byte RatiO
+P10 e calculatethe anthmeticintensityofthe convolutionkemel and estimatethe attainableperformancein casethereis no
+datacache. | 1 , discuss whatwouldhappento 0 attainableperformanceofourconvolutionkernel whenadata cacheis
+addedto theprocessor. Furthermore, discuss whatwould happento theroofl 0 d e attainableperformance ofour
+convolutionkemel ifa vector is added t0 theprocessortoprovide4 times ofattainable perfomance.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>CNN背景：convolution layer用learnable kernels產生feature maps。此題簡化成1D，(f*g)[n]=Σm=−M..M f[n−m]g[m]，input長N、kernel長2M+1，皆float32。(a)完整有註解C；(b)轉任ISA有註解assembly；(c)5-stage IF/ID/EX/MEM/WB、in-order、ideal CPI1、branch EX、detect hazard但無forwarding，cache hits無IF/MEM stalls，分析hazards；(d)加branch prediction如何減control hazards及影響；(e)unrolling如何減data hazards及影響；(f)memory access10cycles、hits不stall，DM cache16blocks×16B，估M1/4/8 miss rates；(g)blocking能否減miss，改code並估benefit；(h)同kernel用於多independent sequences能否multithreading；(i)多kernels用於同input能否multiprocessor；(j)roofline計無cache arithmetic intensity及attainable performance，加cache／4倍vector unit後如何變。圖BW16GB/s、peak16GF/s；整題跨3頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)–(j)全部有解；(f)/(g)數值依N、Address Mapping與Write Policy，以下給可重現模型，不能視為無條件唯一百分比。</strong>採<strong>valid convolution</strong>：N個float32輸入、K=2M+1個kernel elements，0≤M≤(N−1)/2，輸出L=N−2M個float32。Kernel g[m]以array g[m+M]儲存；第n個有效位置的f index為n−m，保留原convolution的翻轉方向。</p>
+<p><strong>(a)完整C。</strong>各arrays長度須足夠、output不與f/g重疊；無有效output時直接return。令n從M到N−M−1，確保每次0≤n−m&lt;N；local s累加後才寫一次output。</p>
+<pre><code data-language="c">void conv(const float *f,const float *g,float *y,int N,int M){
+ if(N&lt;=0||M&lt;0||M&gt;(N-1)/2)return;
+ for(int n=M;n&lt;N-M;++n){float s=0;for(int m=-M;m&lt;=M;++m)s+=f[n-m]*g[m+M];y[n-M]=s;}
+}</code></pre>
+<p><strong>(b)完整Assembly。</strong>選擇本地已實際編譯驗證的<strong>Windows x64 ABI、GNU AT&amp;T syntax、SSE float32</strong>版本。Entry的f/g/y/N分別在RCX/RDX/R8/R9D，第5參數M在40(%rsp)。R10D=n、R11D=m、XMM4保存M的bits、XMM0=s；所有使用的registers皆caller-saved，leaf function不呼叫別人。AT&amp;T operand順序為source,destination，<code>cltq</code>把32-bit index sign-extend到RAX供addressing。</p>
+<pre><code data-language="asm">.text
+.globl conv_asm
+conv_asm:
+    testl %r9d,%r9d
+    jle Done
+    movl 40(%rsp),%eax
+    testl %eax,%eax
+    js Done
+    movl %r9d,%r11d
+    decl %r11d
+    sarl $1,%r11d
+    cmpl %r11d,%eax
+    jg Done
+    movd %eax,%xmm4
+    movl %eax,%r10d
+Outer:
+    xorps %xmm0,%xmm0
+    movd %xmm4,%r11d
+    negl %r11d
+Tap:
+    movl %r10d,%eax
+    subl %r11d,%eax
+    cltq
+    movss (%rcx,%rax,4),%xmm1
+    movd %xmm4,%eax
+    addl %r11d,%eax
+    cltq
+    movss (%rdx,%rax,4),%xmm2
+    mulss %xmm2,%xmm1
+    addss %xmm1,%xmm0
+    incl %r11d
+    movd %xmm4,%eax
+    cmpl %eax,%r11d
+    jle Tap
+    movd %xmm4,%eax
+    negl %eax
+    addl %r10d,%eax
+    cltq
+    movss %xmm0,(%r8,%rax,4)
+    incl %r10d
+    movd %xmm4,%eax
+    negl %eax
+    addl %r9d,%eax
+    cmpl %eax,%r10d
+    jl Outer
+Done:
+    ret</code></pre>
+<p>Guard與(a)一致；Tap載入f[n−m]、g[m+M]，mulss後addss；m增1直至M，寫y[n−M]再跑下一n。已與C及(g)分塊版，以N1..67、所有有效M≤8共531組逐float bits對照一致。這是實際x64執行驗證，沒有宣稱x64硬體就是題目的簡化五stage CPU。</p>
+<p><strong>(c)五Stage抽象模型的Hazards。</strong>依題給IF/ID/EX/MEM/WB、in-order、無forwarding、branch於EX resolved且cache皆hit，分析這段程式的相依，不把真實x64 latency硬套成一cycle。主要RAW包括address-index arithmetic→load、兩float loads→multiply、multiply→accumulate、前輪sum→下一輪accumulate、m更新→compare／branch，以及最後sum→store。Classic WB前半寫／ID後半讀模型下，緊鄰producer/consumer需2stall；中隔一個獨立instruction通常需1stall；有足夠獨立工作可填空。具體例如load ft2→fmul及fmul→fadd若抽象為相鄰指令，就要等producer WB；本assembly的movd/address計算可填掉部分間隔，不能把每條dependency都再加2而重複計數。</p>
+<p>有detect就interlock保正確，無forwarding仍會等。EX才決定branch，若無predictor而等待解析，理想需空等約2個front-end cycles；若先猜錯而取指則flush兩個較年輕stages。順序單發射／單WB模型不會因register重用就額外產生WAR/WAW stalls；圖中instruction/data memories分開，也沒有必然IF/MEM單port衝突。浮點若另有multi-cycle unit，其latency／ports須新增假設，題目未給，故不虛構整段唯一cycle數。</p>
+<p><strong>(d)Branch Prediction。</strong>在IF用BHT（例如2-bit saturating counters）猜方向，配BTB提早取得taken target，正確時可連續取指；EX確認猜錯時flush，重定PC並更新predictor。內圈大部分taken、每輪末一次not-taken，predict-taken或2-bit通常有高正確率。若branch fraction f_b、錯率p、每錯罰2cycles，control增量約2f_b p CPI，代替每branch都等2cycles的2f_b；冷啟動、短loop與BTB miss另計。預測不能消除RAW，也不會提高單發射理想上限。</p>
+<p><strong>(e)Unrolling與Scheduling。</strong>可同時展開4個不同output n,n+1,n+2,n+3，各有獨立s0..s3，先交錯其loads／products，再各自累加；在無forwarding時用其他output的工作填前一結果等WB的空槽，同時攤薄loop branch與index更新。每個output仍依m由−M到M累加，可維持浮點順序。若只把同一sum的tap複製多次而不重排獨立工作，真實sum recurrence仍在；拆成多accumulators最後相加雖可快，浮點rounding可能改變。Code size、register pressure與spill可能反而加慢，尾端不足4個須單獨處理。</p>
+<p><strong>(f)Miss Rate。</strong>16lines×16B共256B，可放64個float words，direct-mapped。只有M不夠決定衝突：f/g/y即使總working set放得下，也可能映到相同set互踢。以下明示一個實驗：<strong>N1024、cold cache、16-byte blocks、f=0x100000、g=0x200000、y=0x300000、write-allocate/write-back</strong>；每tap先讀f後讀g，sum與scalars留register，每output寫y一次，只統計這三arrays，忽略code／stack／speculation。Miss rate分母含loads及stores，dirty evictions另列，不當成額外CPU references。</p>
+<div class="tablewrap"><table><thead><tr><th>M</th><th>K</th><th>原版references</th><th>原版misses</th><th>原版miss rate</th></tr></thead><tbody><tr><td>1</td><td>3</td><td>7154</td><td>2406</td><td>33.6315%</td></tr><tr><td>4</td><td>9</td><td>19304</td><td>3731</td><td>19.3276%</td></tr><tr><td>8</td><td>17</td><td>35280</td><td>6326</td><td>17.9308%</td></tr></tbody></table></div>
+<p>只把g/y換到0x200040/0x300080，其他完全相同，misses便成993/2713/5700，miss rates為13.8803%/14.0541%/16.1565%，已足證原條件沒有唯一值。這是address trace simulator結果，不是聲稱量到某實體CPU cache。</p>
+<p>若忽略conflict、邊界、cold-start且input充分stream reuse，約每4個outputs新增1個input line與1個output line，misses約L/2、kernel冷載另加ceil(K/4)，references=L(2K+1)，故漸近miss rate約1/[2(2K+1)]，三M為7.1429%/2.6316%/1.4286%；這是理想重用模型，不等於上述direct-mapped實測。只計load miss rate或採no-write-allocate又會改分子／分母，須另算。</p>
+<p><strong>(g)可以Blocking，並保留同一Output的累加順序。</strong>每次8個outputs，把g一個coefficient取出後用於8個accumulators，再換下一tap；不足8的尾塊只處理count個。</p>
+<pre><code data-language="c">void conv_blocked(const float *f,const float *g,float *y,int N,int M){
+ if(N&lt;=0||M&lt;0||M&gt;(N-1)/2)return;
+ for(int start=M;start&lt;N-M;){int count=N-M-start;if(count&gt;8)count=8;float s[8]={0};
+  for(int m=-M;m&lt;=M;++m){float w=g[m+M];for(int t=0;t&lt;count;++t)s[t]+=f[start+t-m]*w;}
+  for(int t=0;t&lt;count;++t)y[start+t-M]=s[t];
+  start+=count;
+ }
+}</code></pre>
+<p>此版本可與(a)組成同一C檔；三arrays同樣不可overlap。Active input約B+2M、kernel K、outputs B，容量粗估2B+4M+1 words；B8時三M為21/33/49words，均≤64，但direct mapping仍有conflicts，不能由這個容量式保證全hit。上面的simulator進一步假設8個s留register，不把編譯器可能spill的local array存取藏進結果。</p>
+<p>在(f)第一組同set布局，分塊結果為：</p>
+<div class="tablewrap"><table><thead><tr><th>M</th><th>分塊references</th><th>分塊misses</th><th>miss rate</th><th>比原版少miss</th></tr></thead><tbody><tr><td>1</td><td>4472</td><td>653</td><td>14.6020%</td><td>1753</td></tr><tr><td>4</td><td>11303</td><td>901</td><td>7.9713%</td><td>2830</td></tr><tr><td>8</td><td>20286</td><td>1396</td><td>6.8816%</td><td>4930</td></tr></tbody></table></div>
+<p>如果每miss共需10cycles而正常MEM1cycle，額外stall按9cycles估，單是少miss可省15777/25470/44370cycles；若題意的10是額外penalty，則改乘10。這只是memory-stall savings，整體時間還有instruction／pipeline與dirty writeback成本，不能直接宣稱等比speedup。第一布局dirty eviction writebacks原1007/1005/1001次、分塊241/243/245次，也可減bus流量。第二布局M1分塊miss<strong>數量</strong>993→673雖減，rate卻13.8803%→15.0492%上升，因references同時大減；應比較總成本，不能只比百分比。</p>
+<p><strong>(h)Same Kernel、多Independent Inputs用Multithreading。</strong>以work queue把不同input sequences分派worker，每個worker有private accumulator與output，kernel唯讀可共用；接收／排程與計算可overlap。多core時可真正parallel，單core的fine-grained／SMT可遮住memory stalls，但不保證compute-bound時加速；過多threads會搶cache／bandwidth。避免每tap lock及相鄰outputs的false sharing，完成後join或barrier。</p>
+<p><strong>(i)Different Kernels、Same Input用Multiprocessor。</strong>每core處理一或數個kernels，所有core共讀f、各寫獨立feature-map arrays，數學上無output相依，可parallel。Read-only f可由shared LLC／各private caches重用；瓶頸可能轉到memory bandwidth、NUMA placement或task大小。若要同一output由多core各算部分tap，再reduction，需額外同步及可能浮點順序差異；按kernel分工通常較直接。</p>
+<p><strong>(j)Roofline。</strong>原圖在I1/8時P2、I1/2時P8，得memory BW=16GB/s；水平compute roof為16GFLOP/s，ridge I=1。以(a)/(b)的register sum、每tap兩次4B讀、每output一次4B寫為no-cache模型，executed FLOPs/output=2K，bytes/output=8K+4，故I=2K/(8K+4)。</p>
+<div class="tablewrap"><table><thead><tr><th>M</th><th>K</th><th>no-cache I(FLOP/B)</th><th>min(16,16I) GFLOP/s</th></tr></thead><tbody><tr><td>1</td><td>3</td><td>3/14</td><td>24/7≈3.4286</td></tr><tr><td>4</td><td>9</td><td>9/38</td><td>72/19≈3.7895</td></tr><tr><td>8</td><td>17</td><td>17/70</td><td>136/35≈3.8857</td></tr></tbody></table></div>
+<p>加cache可減off-chip bytes，使以同一memory界面定義的I向右移，performance上限因而提高；不應一面用CPU cache references算I、一面乘DRAM BW。極佳reuse、N≫M且每input讀一次／每output寫一次、忽略write-allocate額外讀取時I≈K/4，三M理想上限12/16/16GF。若有額外RFO與writeback，或衝突反覆載入，I較低；例如input4B＋RFO4B＋writeback4B時約K/6，而非K/4。</p>
+<p>Vector unit若把compute peak提高4倍到64GF而memory BW不變，斜線不變、水平roof升到64、ridge移至I4。No-cache仍memory-bound，上表三者上限不變，不能保證4倍。前述理想I=K/4的cache模型則上限12/36/64GF；實際需足夠data reuse、vectorizable工作與無其他瓶頸。Roofline是上界，不是測得保證效能。</p>
+<h2 id="q02">Q2 OS十項敘述逐一判斷</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 109 學年度碩士班招生考試試題
+406
+題號 ·
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Part Operating System
+題號 : 406
+共 4 頁之第 4 頁
+NOTE that in the question, it is intended tO provide redundant or miss certain assumption tO disguise you• Please make
+ur own assumption if necessary tO answer the questions-
+( 20 points) For each ofthefollowing statement$ answer Yes ifit isTRUE ora briefdescription on whyit iswrong•
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+(g)
+(h)
+(i)
+【 2 pointsl The more threading, the more performa nce•
+【 2 points] The moreframes, the less pagefault rates•
+丨 2 pointsl The biggertime quantum,the less averageturnaround time•
+丨 2 points] M ultiprocessor system increases throughput.
+丨 2 points] Firmware can be executed faster in RAM•
+【 2 points] ModuIarity is one Ofthe reasonsto support process cooperation•
+丨 2 points] Asafe state is not a deadlocked state•
+【 2 points] UNIX Semantics: Writesto an open file by a user are visible immediatelyto Other userswho havethisfile open•
+【 2 points] A real-time scheduler schedulestasks accordingto their prionty in a fastest manner•
+丨 2 points 亅 Thetwo-phase locking protocol ensures conflictserializability and prevents deadlock•
+( 5 points) Whatis thedifferentbetween sector sparing and sector slipping? HOWis disk schedulingaffected?
+(10points)Fortheworking-setm0deI usedtopreventthrashingwhilekeepmgthedegree ofmultiprogramming as
+possible,what otherapplicationcanbe also effective usingthemodel?Andhow?
+· ( 15 po ) Please write(pseudo) codes with commentsto implement acollectorfornetworkpacketstransmitted anytime 丘 om
+many othernodeswithtimestamp at transmisston, SO thattheearliest transmittedpacketreceived (notinthe sameorderof
+transmission) every 10 seconds is printedouton monitoronthe goal t0 getthemostcredits• N0te thatthe earlierprinted
+timestamp getsthemore credits• Hint: ls network delaybounded?Asynchronous/synchronous Ob0thmi t ·
+試題隨回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>OS明示某些assumptions故意缺少，必要時可自訂。逐項True則Yes、錯須理由：(a)越多threads越快；(b)越多frames fault rate越低；(c)quantum越大平均turnaround越低；(d)multiprocessor增throughput；(e)firmware在RAM可更快；(f)modularity是process cooperation理由；(g)safe state不是deadlocked；(h)UNIX semantics對open file的writes立即對其他open users可見；(i)realtime只按priority盡快schedule；(j)2PL保conflict serializability且防deadlock。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：以下按原題允許自訂必要假設，將普遍命題與「可以」分清。</strong>所有(a)–(j)均有理由。</p>
+<div class="tablewrap"><table><thead><tr><th>小題</th><th>判定</th><th>理由／反例</th></tr></thead><tbody><tr><td>(a)more threads→more performance</td><td>不保證</td><td>Serial部分、context switching、locks、cache及BW競爭均可能使增加threads反而慢。</td></tr><tr><td>(b)more frames→less fault rate</td><td>不普遍</td><td>FIFO有Belady anomaly，sequence 1,2,3,4,1,2,5,1,2,3,4,5在3frames9faults、4frames10；LRU／OPT的stack property才保證不增加，亦未必嚴格減少。</td></tr><tr><td>(c)larger quantum→lower mean turnaround</td><td>不保證</td><td>P1 burst10、P2 burst1同時到、P1先，無switch成本；RR q1完成P2於2、P1於11，平均6.5；q10完成於10/11，平均10.5反較差。</td></tr><tr><td>(d)multiprocessor increases throughput</td><td>在可平行且資源足夠時可以</td><td>Independent jobs可分core；若完全serial或共用瓶頸，無普遍單調保證，需計同步overhead。</td></tr><tr><td>(e)firmware can execute faster in RAM</td><td>Yes，可以</td><td>當原ROM／flash較慢且可把可執行code shadow到RAM，可能較快；不是所有XIP／cache系統都必改善。</td></tr><tr><td>(f)modularity支持process cooperation</td><td>Yes</td><td>拆成各自process的模組可透過IPC合作，兼顧分工／隔離；須設計訊息與同步。</td></tr><tr><td>(g)safe state不是deadlocked state</td><td>Yes</td><td>Safe sequence提供讓processes依序完成的可能；已deadlock的等待集合不能有這種全完成序列。Unsafe不等於已deadlocked。</td></tr><tr><td>(h)UNIX writes立即對其他opens可見</td><td>Yes，採共同本機檔案與completed write語意</td><td>成功write後，後續讀該範圍應見修改；不等於磁碟已持久化，也不含仍留user-space stdio buffer尚未write的資料。Distributed caching另有模型。</td></tr><tr><td>(i)realtime只按priority盡快排</td><td>敘述不足／不正確</td><td>核心是滿足deadline及可預測時限，priority須依任務與排程模型設定，單純fastest不能保證timeliness。</td></tr><tr><td>(j)2PL保conflict serializable且防deadlock</td><td>合取敘述False</td><td>完整遵守growing／shrinking phases可保conflict serializability，但T1持A等B、T2持B等A仍可deadlock；需額外lock ordering／偵測回復等機制。</td></tr></tbody></table></div>
+<p>FIFO數值已模擬核對。以上不把safe／unsafe與deadlock混為一談，也不把thread數、core數、quantum大小當成無條件越大越好。</p>
+<h2 id="q03">Q3 Sector Sparing與Sector Slipping</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 109 學年度碩士班招生考試試題
+406
+題號 ·
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Part Operating System
+題號 : 406
+共 4 頁之第 4 頁
+NOTE that in the question, it is intended tO provide redundant or miss certain assumption tO disguise you• Please make
+ur own assumption if necessary tO answer the questions-
+( 20 points) For each ofthefollowing statement$ answer Yes ifit isTRUE ora briefdescription on whyit iswrong•
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+(g)
+(h)
+(i)
+【 2 pointsl The more threading, the more performa nce•
+【 2 points] The moreframes, the less pagefault rates•
+丨 2 pointsl The biggertime quantum,the less averageturnaround time•
+丨 2 points] M ultiprocessor system increases throughput.
+丨 2 points] Firmware can be executed faster in RAM•
+【 2 points] ModuIarity is one Ofthe reasonsto support process cooperation•
+丨 2 points] Asafe state is not a deadlocked state•
+【 2 points] UNIX Semantics: Writesto an open file by a user are visible immediatelyto Other userswho havethisfile open•
+【 2 points] A real-time scheduler schedulestasks accordingto their prionty in a fastest manner•
+丨 2 points 亅 Thetwo-phase locking protocol ensures conflictserializability and prevents deadlock•
+( 5 points) Whatis thedifferentbetween sector sparing and sector slipping? HOWis disk schedulingaffected?
+(10points)Fortheworking-setm0deI usedtopreventthrashingwhilekeepmgthedegree ofmultiprogramming as
+possible,what otherapplicationcanbe also effective usingthemodel?Andhow?
+· ( 15 po ) Please write(pseudo) codes with commentsto implement acollectorfornetworkpacketstransmitted anytime 丘 om
+many othernodeswithtimestamp at transmisston, SO thattheearliest transmittedpacketreceived (notinthe sameorderof
+transmission) every 10 seconds is printedouton monitoronthe goal t0 getthemostcredits• N0te thatthe earlierprinted
+timestamp getsthemore credits• Hint: ls network delaybounded?Asynchronous/synchronous Ob0thmi t ·
+試題隨回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較sector sparing及sector slipping，有何不同？如何影響disk scheduling？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：Sparing用Spare Sector重新映射；Slipping跳過壞sector並順移後續配置。</strong>Sparing記錄bad sector→spare映射，若spare在遠處，一串連續logical sectors的實體讀取會突然跳位置，增加seek／rotation；使用同track／同cylinder spare可減影響。</p>
+<p>Slipping把壞sector略過，後面logical sectors順延至下個good physical sector，最後以spare吸收一格，因此較保留連續logical blocks的physical順序與sequential locality；發生在已有資料時可能須搬動與更新mapping，成本較高。</p>
+<p>OS若只見LBA，這些remaps常由controller隱藏，無法直接照原physical距離精準排程；sparing造成的非連續性可能削弱LBA相近的效益，slipping通常較維持順序。兩者不會讓OS scheduler本身變成另一個演算法，但會改變同一logical request order的實際service time。</p>
+<h2 id="q04">Q4 Working-Set模型的其他應用</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 109 學年度碩士班招生考試試題
+406
+題號 ·
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Part Operating System
+題號 : 406
+共 4 頁之第 4 頁
+NOTE that in the question, it is intended tO provide redundant or miss certain assumption tO disguise you• Please make
+ur own assumption if necessary tO answer the questions-
+( 20 points) For each ofthefollowing statement$ answer Yes ifit isTRUE ora briefdescription on whyit iswrong•
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+(g)
+(h)
+(i)
+【 2 pointsl The more threading, the more performa nce•
+【 2 points] The moreframes, the less pagefault rates•
+丨 2 pointsl The biggertime quantum,the less averageturnaround time•
+丨 2 points] M ultiprocessor system increases throughput.
+丨 2 points] Firmware can be executed faster in RAM•
+【 2 points] ModuIarity is one Ofthe reasonsto support process cooperation•
+丨 2 points] Asafe state is not a deadlocked state•
+【 2 points] UNIX Semantics: Writesto an open file by a user are visible immediatelyto Other userswho havethisfile open•
+【 2 points] A real-time scheduler schedulestasks accordingto their prionty in a fastest manner•
+丨 2 points 亅 Thetwo-phase locking protocol ensures conflictserializability and prevents deadlock•
+( 5 points) Whatis thedifferentbetween sector sparing and sector slipping? HOWis disk schedulingaffected?
+(10points)Fortheworking-setm0deI usedtopreventthrashingwhilekeepmgthedegree ofmultiprogramming as
+possible,what otherapplicationcanbe also effective usingthemodel?Andhow?
+· ( 15 po ) Please write(pseudo) codes with commentsto implement acollectorfornetworkpacketstransmitted anytime 丘 om
+many othernodeswithtimestamp at transmisston, SO thattheearliest transmittedpacketreceived (notinthe sameorderof
+transmission) every 10 seconds is printedouton monitoronthe goal t0 getthemostcredits• N0te thatthe earlierprinted
+timestamp getsthemore credits• Hint: ls network delaybounded?Asynchronous/synchronous Ob0thmi t ·
+試題隨回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Working-set模型用於避免thrashing並盡量維持multiprogramming degree；還可有效用於何種其他application，如何用？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：可用於Prepaging／Prefetch及Cache Placement；以Prepaging為具體例。</strong>定W(t,Δ)為最近Δ個memory references曾碰的page集合。除用Σ|W|與frames比較來控制multiprogramming外，process被swap out／暫停時可記錄當前W；恢復執行前先將其中高可信、尚不在RAM的pages一批載入，減少重啟時一頁一fault的burst與I/O latency。</p>
+<p>做法：維護reference-bit／sampling近似W→暫停時保存recent set及頻率→恢復時依可用frames與I/O budget選最近／高頻subset→批次prefetch→保留demand paging作miss fallback。若程式已換phase，舊W可能不再有效，故需age／更新或停止無效prefetch，避免污染cache與浪費BW。</p>
+<p>同理可把working-set估計用於NUMA頁面placement或database buffer-cache admission：把重複共用資料放接近使用core的memory，並以實際recent footprint決定保留與預取量。這是對應模型的應用推論，並非宣稱只要記住過去就能準確預知所有future references；Δ太小會漏locality、太大會保留過時資料。</p>
+<h2 id="q05">Q5 每10秒輸出最早Timestamp的Collector</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 109 學年度碩士班招生考試試題
+406
+題號 ·
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Part Operating System
+題號 : 406
+共 4 頁之第 4 頁
+NOTE that in the question, it is intended tO provide redundant or miss certain assumption tO disguise you• Please make
+ur own assumption if necessary tO answer the questions-
+( 20 points) For each ofthefollowing statement$ answer Yes ifit isTRUE ora briefdescription on whyit iswrong•
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+(g)
+(h)
+(i)
+【 2 pointsl The more threading, the more performa nce•
+【 2 points] The moreframes, the less pagefault rates•
+丨 2 pointsl The biggertime quantum,the less averageturnaround time•
+丨 2 points] M ultiprocessor system increases throughput.
+丨 2 points] Firmware can be executed faster in RAM•
+【 2 points] ModuIarity is one Ofthe reasonsto support process cooperation•
+丨 2 points] Asafe state is not a deadlocked state•
+【 2 points] UNIX Semantics: Writesto an open file by a user are visible immediatelyto Other userswho havethisfile open•
+【 2 points] A real-time scheduler schedulestasks accordingto their prionty in a fastest manner•
+丨 2 points 亅 Thetwo-phase locking protocol ensures conflictserializability and prevents deadlock•
+( 5 points) Whatis thedifferentbetween sector sparing and sector slipping? HOWis disk schedulingaffected?
+(10points)Fortheworking-setm0deI usedtopreventthrashingwhilekeepmgthedegree ofmultiprogramming as
+possible,what otherapplicationcanbe also effective usingthemodel?Andhow?
+· ( 15 po ) Please write(pseudo) codes with commentsto implement acollectorfornetworkpacketstransmitted anytime 丘 om
+many othernodeswithtimestamp at transmisston, SO thattheearliest transmittedpacketreceived (notinthe sameorderof
+transmission) every 10 seconds is printedouton monitoronthe goal t0 getthemostcredits• N0te thatthe earlierprinted
+timestamp getsthemore credits• Hint: ls network delaybounded?Asynchronous/synchronous Ob0thmi t ·
+試題隨回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>寫有comments的collector pseudo code。多nodes隨時傳packets，附transmission timestamp，接收順序可能不同；每10seconds印出最早傳送的received packet以獲最高credits，timestamp越早分越高。Hint：network delay是否有界？可能要同時用asynchronous／synchronous I/O。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：需區分「該10秒已收到的最早」與「所有已傳出但可能未收到的最早」；原題Hint正是Network Delay Bound。</strong>以下先給完整可執行邏輯的pseudo code，採application receive-time windows [t₀+10k,t₀+10(k+1))，每window只輸出其中transmit timestamp最小的一封。Receive time定義為serialized handler實際接納packet的monotonic time，避免把尚未dispatch的NIC-arrival誤當已處理。Timestamp跨nodes可比較，另假設有同步clock或已標準化的共同時間尺度；否則數值排序不一定等於真實傳送先後。</p>
+<pre><code data-language="text">best = NONE
+next_tick = monotonic_clock() + 10 seconds
+start asynchronous receive; register packet handler
+start timer for next_tick
+
+on_packet(packet):
+    serialize this callback with timer callback
+    receive_time = monotonic_clock()  # application在此接納，與timer用同一clock
+    # 先關閉已過期window；邊界相等的packet屬下一window
+    while receive_time &gt;= next_tick:
+        enqueue_for_printer(best)     # NONE 表示該window沒有packet
+        best = NONE
+        next_tick += 10 seconds
+    if best is NONE or (packet.transmit_time, packet.id) &lt;
+                       (best.transmit_time, best.id):
+        best = packet                # 同timestamp用id確定tie
+
+on_timer(now):
+    serialize this callback with packet callback
+    while now &gt;= next_tick:
+        enqueue_for_printer(best)
+        best = NONE
+        next_tick += 10 seconds
+    arm timer at absolute next_tick
+
+printer_worker:
+    forever:
+        result = wait_dequeue()
+        if result is not NONE: print_and_flush(result)
+        else: print_and_flush(&quot;no packet in this window&quot;)</code></pre>
+<p>這裡以同一event loop或mutex讓packet/timer更新原子化，event依接收時間序處理；不能讓一個blocking recv無限等而錯過10秒tick。Callback只排出結果，可能阻塞的monitor I/O放到printer worker。用monotonic absolute deadlines避免每次print完才sleep10所造成的drift；若OS／printer本身無bounded latency，只能保證每10秒產生列印工作，不能憑空保證螢幕實際顯示的hard deadline。</p>
+<p><strong>正確性。</strong>每次packet進入後，best保持該window已處理packets的最小(timestamp,id)；window結束時輸出best便最優，O(1)每packet、O(1)選擇狀態，不需為單一minimum排序全部packets。未同步接收隊列／timer時，必須先依receive timestamp合併事件，避免late callback把前window資料錯放到下個window。此版本不反覆輸出同一packet；若題意是「全部未輸出backlog中每10秒取一封」，改用min-heap，arrival時push、tick時pop一次，O(log q)而保留其他pending packets。</p>
+<p><strong>無Delay Bound，不能保證全體真實最早已到。</strong>假設collector在某tick必須決定：execution E1中已收到的p就是最早；E2在該tick之前完全相同，但某node更早傳出的q仍在網路中、任意晚才到。Collector觀察無法區分兩者，若輸出p，在E2就不是全體最早。等更久亦無有限時間保證；因此固定10秒輸出與對無界delay的全域event-time完整排序不能同時無條件達成。</p>
+<p><strong>有最大Delay Δ與Clock Error ε時。</strong>Collector time t可用保守watermark w=t−Δ−ε；假設無loss、傳輸／接收處理成本已包含在界內，timestamp≤w的packets應已收到。用min-heap先收所有arrivals，只輸出低於watermark的最小者；或對event-time window [a,a+10)，等到a+10+Δ+ε再finalize。若跨nodes時計誤差的界是兩端各ε，需改成對應的combined bound（例如2ε），不能少算。這換取完整性但增加latency；若題目堅持原clock tick不可延後，就只能承諾「已收到」範圍內的minimum，不能聲稱網路中沒有更早封包。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

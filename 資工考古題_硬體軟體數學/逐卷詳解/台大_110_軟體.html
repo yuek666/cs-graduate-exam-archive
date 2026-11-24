@@ -1,0 +1,799 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大110｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大110｜軟體逐題詳解</h1>
+<p>本卷共20題，已逐題分析全部題號。 其中18題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>原卷20個選擇空格分成13個羅馬題組，本頁保留Q1–20與共用題幹。4頁先核圖補記；Q1 CAN/guaranteed與Q13 single/double未定另列。MST/flow、完整DFA還原及reduction含可檢查的證書。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>保證worst預期D；原CAN含C1</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>A：6moves</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>A：Θ(MN)</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>C：7(3,3)</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>A：7(1,1)</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>B：divide/conquer</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>B：stack，共用碼前頁</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>A：queue</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>C：abc−d*+</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>A：+a*−dbc</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>C：14hex</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>D：index0，probe mod10</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>singly錯B；doubly錯BD</td><td>疑義待確認</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>B：weight7第六納入</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>D：I，第六含起點</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>D：19，flow/cut證書</td><td>已詳解</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>B：π7=5</td><td>已詳解</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>D：7A，唯一AABAAABAAC</td><td>已詳解</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>A：C1+C3</td><td>已詳解</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>C：3754；3417尚缺slack337</td><td>已詳解</td><td><a href="#q20">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Quicksort的Can與保證Worst case</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 , 1 , 1 , 7
+(a) The maximum LENGTH of snake sequence is
+(B) 7
+(b) Time complexity of above solution is
+A) 0 × Ⅳ ) (B 0(1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>何時CAN發生quicksort worst case？C1總取leftmost/rightmost作pivot；C2取leftmost且array已依相同順序sorted；C3取leftmost且array reverse sorted。選(A)C1、(B)C2、(C)C1/C2、(D)C2/C3。原CAN與選項缺完整三者的問題保留。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若問保證造成worst-case的具體sorted inputs，預期D（C2、C3）；按原CAN字面，C1也可能發生，沒有完整列C1/C2/C3的選項。</strong></p>
+<p>C2的leftmost pivot遇same-order sorted array，每次取最小；C3遇reverse-order sorted array，每次取最大，依通常partition皆可產生n−1與0的極不平衡遞迴，T(n)=Θ(n²)。</p>
+<p>C1只規定策略總取leftmost或rightmost，未規定input，所以不保證每個input最壞；但<strong>can</strong>當然包含上述sorted例子。原選項A C1、B C2、C C1+C2、D C2+C3，若要勾所有可能成立的條件，缺三者全選。詳解明列預期D的guaranteed解讀，不默默把CAN改為WILL。</p>
+<h2 id="q02">Q2 Snake sequence最長移動長度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+397
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+節次 :
+1
+題號 : 397
+共 4 頁之第 / 頁
+本試卷共 20 題選擇題 , 作答於答案卡 。 每題答對 5 分 , 不答零分 , 答錯倒扣 2 , 5 分 。
+Ⅰ When CAN the worst case ofQuicks01t occur?
+( 1 )
+CI: Quick Sort where leftmost ()r rightmost) element is always chosen a.s pivot
+C2: leftmost element is chosen as pivot and array is already sorted in SAME order
+C3: leftmost element is chosen as pivot and array is already sorted in REVERSE order
+(A) CI
+(B) 02
+(C C1andC2 (D) C2 andC3
+Ⅱ A typical dynamic programming example is the snake sequence. Given a grid of numbers, find
+rnaxnnum length snake sequence and prmt it. A snake sequence is made up ofadjacent, numbers in
+the grid such that for each number, the numbel&#x27; on the right or the number below it is 十 1 or 一 1 its
+Ⅶ h 】 For example, if you are at location ( y) in the grid, you can either move right i.e. ( 乂十 1 ,
+y) if that number is 士 1 or move down i.e. (), y+l) if that number is 土 1. The length of a snake
+sequence is defined as the numbel Of moves. Given the following glid (A matrix with M rows and
+」 丶 c.olumns
+9 , 6 , 5 : 2
+8 , 7 , 6 : 5
+7 , 3 , 6
+1 , 1 , 1 , 7
+(a) The maximum LENGTH of snake sequence is
+(B) 7
+(b) Time complexity of above solution is
+A) 0 × Ⅳ ) (B 0(1
+( 2 )
+( 3 )
+(C) 0 ( )
+(D) 4
+D O(M)
+(c) The last number of the maximum-length snake sequence is
+(A) 9 ( )
+B 6 ( 3 , 2 )
+(C) 7 ( 3 , 3 )
+D) 1 ( 2 , 3 )
+(E) 7 ( 0 , 2
+(d) The third number of the maximum-length snake sequence is
+( 5 )
+(A) 7 ( 1 , 1 )
+B) 7 ( 0 , 2 )
+(C) 3 1 , 2
+(D) 6 ( 2 , 1 )
+(E) 8 ( 0 , 1 )
+III For questions with sequences, we constantly split, the problem into a number of sub-problems that
+are smaller instances 0f the same problem and we try to solve the smaller problems recursively. We
+called this type Of algorithm
+( 6 )
+(A) Dynamic B) Divide and (C) Greedy al- (D) Quicksort
+programmmg
+conque.r
+gonthms
+IV There is a large enough array 、 V1th indlces p and which 。 丶 。 initralized by 0 , and functions )
+and 9 ( ) are defined as follows Array 一 4 and indices p and q can only be accessed in the ftnctions
+and ( )
+, 一 4 囫
+見背</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Snake sequence共用grid為[[9,6,5,2],[8,7,6,5],[7,3,1,6],[1,1,1,7]]，每步只能right/down，鄰值必為目前±1。Length定義為moves數。求最大length：(A)6、(B)7、(C)5、(D)4。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，6 moves。</strong>一條最長路徑（x為column、y為row）為(0,0)9→(0,1)8→(1,1)7→(2,1)6→(3,1)5→(3,2)6→(3,3)7。</p>
+<p>共7個numbers、6次moves，題目明訂length用moves，所以不選7。對每格定義L(x,y)為從此出發最長moves；合法right/down鄰點要數值差絕對值1，L=max(0,1+合法鄰點L)。由右下往左上DP，max L=6；已完整核對全16個起點，達此最大值的path唯一。</p>
+<h2 id="q03">Q3 Snake DP的時間複雜度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+397
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+節次 :
+1
+題號 : 397
+共 4 頁之第 / 頁
+本試卷共 20 題選擇題 , 作答於答案卡 。 每題答對 5 分 , 不答零分 , 答錯倒扣 2 , 5 分 。
+Ⅰ When CAN the worst case ofQuicks01t occur?
+( 1 )
+CI: Quick Sort where leftmost ()r rightmost) element is always chosen a.s pivot
+C2: leftmost element is chosen as pivot and array is already sorted in SAME order
+C3: leftmost element is chosen as pivot and array is already sorted in REVERSE order
+(A) CI
+(B) 02
+(C C1andC2 (D) C2 andC3
+Ⅱ A typical dynamic programming example is the snake sequence. Given a grid of numbers, find
+rnaxnnum length snake sequence and prmt it. A snake sequence is made up ofadjacent, numbers in
+the grid such that for each number, the numbel&#x27; on the right or the number below it is 十 1 or 一 1 its
+Ⅶ h 】 For example, if you are at location ( y) in the grid, you can either move right i.e. ( 乂十 1 ,
+y) if that number is 士 1 or move down i.e. (), y+l) if that number is 土 1. The length of a snake
+sequence is defined as the numbel Of moves. Given the following glid (A matrix with M rows and
+」 丶 c.olumns
+9 , 6 , 5 : 2
+8 , 7 , 6 : 5
+7 , 3 , 6
+1 , 1 , 1 , 7
+(a) The maximum LENGTH of snake sequence is
+(B) 7
+(b) Time complexity of above solution is
+A) 0 × Ⅳ ) (B 0(1
+( 2 )
+( 3 )
+(C) 0 ( )
+(D) 4
+D O(M)
+(c) The last number of the maximum-length snake sequence is
+(A) 9 ( )
+B 6 ( 3 , 2 )
+(C) 7 ( 3 , 3 )
+D) 1 ( 2 , 3 )
+(E) 7 ( 0 , 2
+(d) The third number of the maximum-length snake sequence is
+( 5 )
+(A) 7 ( 1 , 1 )
+B) 7 ( 0 , 2 )
+(C) 3 1 , 2
+(D) 6 ( 2 , 1 )
+(E) 8 ( 0 , 1 )
+III For questions with sequences, we constantly split, the problem into a number of sub-problems that
+are smaller instances 0f the same problem and we try to solve the smaller problems recursively. We
+called this type Of algorithm
+( 6 )
+(A) Dynamic B) Divide and (C) Greedy al- (D) Quicksort
+programmmg
+conque.r
+gonthms
+IV There is a large enough array 、 V1th indlces p and which 。 丶 。 initralized by 0 , and functions )
+and 9 ( ) are defined as follows Array 一 4 and indices p and q can only be accessed in the ftnctions
+and ( )
+, 一 4 囫
+見背</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿前述snake sequence問題，M rows/N columns的DP時間複雜度？(A)O(MN)、(B)O(M²)、(C)O(N²)、(D)O(M)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，O(MN)。</strong>每格只看right與down最多兩個successors，各次比較、取max為O(1)，共M·N個states，因此總時間Θ(MN)。</p>
+<p>若保存L與next pointer，space O(MN)，沿next回溯輸出path另外花O(path length)。只求長度可用rolling rows縮space，但不改題問的time；不能用無memoization的所有paths暴力展開當DP成本。</p>
+<h2 id="q04">Q4 最長Snake的最後數字與座標</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+397
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+節次 :
+1
+題號 : 397
+共 4 頁之第 / 頁
+本試卷共 20 題選擇題 , 作答於答案卡 。 每題答對 5 分 , 不答零分 , 答錯倒扣 2 , 5 分 。
+Ⅰ When CAN the worst case ofQuicks01t occur?
+( 1 )
+CI: Quick Sort where leftmost ()r rightmost) element is always chosen a.s pivot
+C2: leftmost element is chosen as pivot and array is already sorted in SAME order
+C3: leftmost element is chosen as pivot and array is already sorted in REVERSE order
+(A) CI
+(B) 02
+(C C1andC2 (D) C2 andC3
+Ⅱ A typical dynamic programming example is the snake sequence. Given a grid of numbers, find
+rnaxnnum length snake sequence and prmt it. A snake sequence is made up ofadjacent, numbers in
+the grid such that for each number, the numbel&#x27; on the right or the number below it is 十 1 or 一 1 its
+Ⅶ h 】 For example, if you are at location ( y) in the grid, you can either move right i.e. ( 乂十 1 ,
+y) if that number is 士 1 or move down i.e. (), y+l) if that number is 土 1. The length of a snake
+sequence is defined as the numbel Of moves. Given the following glid (A matrix with M rows and
+」 丶 c.olumns
+9 , 6 , 5 : 2
+8 , 7 , 6 : 5
+7 , 3 , 6
+1 , 1 , 1 , 7
+(a) The maximum LENGTH of snake sequence is
+(B) 7
+(b) Time complexity of above solution is
+A) 0 × Ⅳ ) (B 0(1
+( 2 )
+( 3 )
+(C) 0 ( )
+(D) 4
+D O(M)
+(c) The last number of the maximum-length snake sequence is
+(A) 9 ( )
+B 6 ( 3 , 2 )
+(C) 7 ( 3 , 3 )
+D) 1 ( 2 , 3 )
+(E) 7 ( 0 , 2
+(d) The third number of the maximum-length snake sequence is
+( 5 )
+(A) 7 ( 1 , 1 )
+B) 7 ( 0 , 2 )
+(C) 3 1 , 2
+(D) 6 ( 2 , 1 )
+(E) 8 ( 0 , 1 )
+III For questions with sequences, we constantly split, the problem into a number of sub-problems that
+are smaller instances 0f the same problem and we try to solve the smaller problems recursively. We
+called this type Of algorithm
+( 6 )
+(A) Dynamic B) Divide and (C) Greedy al- (D) Quicksort
+programmmg
+conque.r
+gonthms
+IV There is a large enough array 、 V1th indlces p and which 。 丶 。 initralized by 0 , and functions )
+and 9 ( ) are defined as follows Array 一 4 and indices p and q can only be accessed in the ftnctions
+and ( )
+, 一 4 囫
+見背</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>前述max-length snake的最後number是哪個，(x,y)為column,row？(A)9(0,0)、(B)6(3,2)、(C)7(3,3)、(D)1(2,3)、(E)7(0,2)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，7，座標(3,3)。</strong>最長路徑依序9→8→7→6→5→6→7，最後從(3,2)的6往下到(3,3)的7，再無right/down可走。</p>
+<p>選項B的6(3,2)可再延長一步，故非maximal end。左側7(0,2)雖也可由9→8抵達，卻接不出長路徑，不能只看value7就忽略coordinate。DP與所有起點path核對均得到同一終點。</p>
+<h2 id="q05">Q5 最長Snake的第三個數字</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 5 )
+(A) 7 ( 1 , 1 )
+B) 7 ( 0 , 2 )
+(C) 3 1 , 2
+(D) 6 ( 2 , 1 )
+(E) 8 ( 0 , 1 )
+III For questions with sequences, we constantly split, the problem into a number of sub-problems that
+are smaller instances 0f the same problem and we try to solve the smaller problems recursively. We
+called this type Of algorithm</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>前述max-length snake的第三個number？(A)7(1,1)、(B)7(0,2)、(C)3(1,2)、(D)6(2,1)、(E)8(0,1)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，7，座標(1,1)。</strong>從起點9(0,0)走到8(0,1)後，第三格走右為7(1,1)，才可接6(2,1)、5(3,1)、6(3,2)、7(3,3)。</p>
+<p>若第三格往下選7(0,2)，其right是3、down是1，皆不差1，立刻停止，不能達6 moves。第三個number不是第三次move後的格子，兩種編號差一。</p>
+<h2 id="q06">Q6 將同型較小問題遞迴求解</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+397
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+節次 :
+1
+題號 : 397
+共 4 頁之第 / 頁
+本試卷共 20 題選擇題 , 作答於答案卡 。 每題答對 5 分 , 不答零分 , 答錯倒扣 2 , 5 分 。
+Ⅰ When CAN the worst case ofQuicks01t occur?
+( 1 )
+CI: Quick Sort where leftmost ()r rightmost) element is always chosen a.s pivot
+C2: leftmost element is chosen as pivot and array is already sorted in SAME order
+C3: leftmost element is chosen as pivot and array is already sorted in REVERSE order
+(A) CI
+(B) 02
+(C C1andC2 (D) C2 andC3
+Ⅱ A typical dynamic programming example is the snake sequence. Given a grid of numbers, find
+rnaxnnum length snake sequence and prmt it. A snake sequence is made up ofadjacent, numbers in
+the grid such that for each number, the numbel&#x27; on the right or the number below it is 十 1 or 一 1 its
+Ⅶ h 】 For example, if you are at location ( y) in the grid, you can either move right i.e. ( 乂十 1 ,
+y) if that number is 士 1 or move down i.e. (), y+l) if that number is 土 1. The length of a snake
+sequence is defined as the numbel Of moves. Given the following glid (A matrix with M rows and
+」 丶 c.olumns
+9 , 6 , 5 : 2
+8 , 7 , 6 : 5
+7 , 3 , 6
+1 , 1 , 1 , 7
+(a) The maximum LENGTH of snake sequence is
+(B) 7
+(b) Time complexity of above solution is
+A) 0 × Ⅳ ) (B 0(1
+( 2 )
+( 3 )
+(C) 0 ( )
+(D) 4
+D O(M)
+(c) The last number of the maximum-length snake sequence is
+(A) 9 ( )
+B 6 ( 3 , 2 )
+(C) 7 ( 3 , 3 )
+D) 1 ( 2 , 3 )
+(E) 7 ( 0 , 2
+(d) The third number of the maximum-length snake sequence is
+( 5 )
+(A) 7 ( 1 , 1 )
+B) 7 ( 0 , 2 )
+(C) 3 1 , 2
+(D) 6 ( 2 , 1 )
+(E) 8 ( 0 , 1 )
+III For questions with sequences, we constantly split, the problem into a number of sub-problems that
+are smaller instances 0f the same problem and we try to solve the smaller problems recursively. We
+called this type Of algorithm
+( 6 )
+(A) Dynamic B) Divide and (C) Greedy al- (D) Quicksort
+programmmg
+conque.r
+gonthms
+IV There is a large enough array 、 V1th indlces p and which 。 丶 。 initralized by 0 , and functions )
+and 9 ( ) are defined as follows Array 一 4 and indices p and q can only be accessed in the ftnctions
+and ( )
+, 一 4 囫
+見背</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將問題不斷分成較小的同型subproblems並遞迴解，稱哪類algorithm？(A)DP、(B)Divide and conquer、(C)Greedy、(D)Quicksort。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，Divide and conquer。</strong>將原問題分成較小的同型instances，遞迴conquer，再視問題合併，正是divide-and-conquer的一般描述。</p>
+<p>Dynamic programming還特別利用overlapping subproblems的解重用；greedy依局部選擇；Quicksort則只是divide-and-conquer的一個具體algorithm，不能取代題目所問的類型名稱。</p>
+<h2 id="q07">Q7 共用Array程式實作Stack</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大110軟體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+397
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+節次 :
+1
+題號 : 397
+共 4 頁之第 / 頁
+本試卷共 20 題選擇題 , 作答於答案卡 。 每題答對 5 分 , 不答零分 , 答錯倒扣 2 , 5 分 。
+Ⅰ When CAN the worst case ofQuicks01t occur?
+( 1 )
+CI: Quick Sort where leftmost ()r rightmost) element is always chosen a.s pivot
+C2: leftmost element is chosen as pivot and array is already sorted in SAME order
+C3: leftmost element is chosen as pivot and array is already sorted in REVERSE order
+(A) CI
+(B) 02
+(C C1andC2 (D) C2 andC3
+Ⅱ A typical dynamic programming example is the snake sequence. Given a grid of numbers, find
+rnaxnnum length snake sequence and prmt it. A snake sequence is made up ofadjacent, numbers in
+the grid such that for each number, the numbel&#x27; on the right or the number below it is 十 1 or 一 1 its
+Ⅶ h 】 For example, if you are at location ( y) in the grid, you can either move right i.e. ( 乂十 1 ,
+y) if that number is 士 1 or move down i.e. (), y+l) if that number is 土 1. The length of a snake
+sequence is defined as the numbel Of moves. Given the following glid (A matrix with M rows and
+」 丶 c.olumns
+9 , 6 , 5 : 2
+8 , 7 , 6 : 5
+7 , 3 , 6
+1 , 1 , 1 , 7
+(a) The maximum LENGTH of snake sequence is
+(B) 7
+(b) Time complexity of above solution is
+A) 0 × Ⅳ ) (B 0(1
+( 2 )
+( 3 )
+(C) 0 ( )
+(D) 4
+D O(M)
+(c) The last number of the maximum-length snake sequence is
+(A) 9 ( )
+B 6 ( 3 , 2 )
+(C) 7 ( 3 , 3 )
+D) 1 ( 2 , 3 )
+(E) 7 ( 0 , 2
+(d) The third number of the maximum-length snake sequence is
+( 5 )
+(A) 7 ( 1 , 1 )
+B) 7 ( 0 , 2 )
+(C) 3 1 , 2
+(D) 6 ( 2 , 1 )
+(E) 8 ( 0 , 1 )
+III For questions with sequences, we constantly split, the problem into a number of sub-problems that
+are smaller instances 0f the same problem and we try to solve the smaller problems recursively. We
+called this type Of algorithm
+( 6 )
+(A) Dynamic B) Divide and (C) Greedy al- (D) Quicksort
+programmmg
+conque.r
+gonthms
+IV There is a large enough array 、 V1th indlces p and which 。 丶 。 initralized by 0 , and functions )
+and 9 ( ) are defined as follows Array 一 4 and indices p and q can only be accessed in the ftnctions
+and ( )
+, 一 4 囫
+見背</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+397
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+1
+(a) Which data structure is operated by thosefunctions?
+(A) Queue
+(B Stack (C) Hash
+(b) lffunctions f(a:) and ( ) are changed as following:
+· p 一 p 十 1
+Whieh data structure is operated by those functions?
+(A Queue
+(B) stack
+(C) Hash
+V There is a bmary tree stored in an array as:
+題號 : 397
+共 4 頁之第 2 頁
+(D) Heap
+( 8 )
+(D) Heap
+in which T[i] is the parent 0fT[2 十 1 〕 and 712 十 2], where i is index and null means there isno
+element the slot.
+(a) What is its postorder traversal.result?
+(b) What is its BFS traversal result?
+(A) +a * dbc (B) a + b
+( 9 )
+一 C* d (C) abc 一 d * 十
+( 10 )
+一 c * d (C) abc 一 d * 十
+—bcd
+bcd
+VI There are 10 hexadecimal data, 53 , 3B, 66 , 43 , 60 , 5B. 7C, 14 , 30 , 37 , inserted in the given order
+into an empty hash table. The table is implemented usmg a circular array 0f 10 slots, and one slot
+can only have one item. The hash function for the table is h(k) = k mod 9 ·
+(a) Which data is the first one that occurs a collision?
+(A) 43
+B 5B
+C) 14
+( 11 )
+D) 37
+(b) If the hash table uses linear probing to resolve collisions and has no resizing mechanism, which
+position in the array is 37 inserted?
+(A) 3
+(B 8
+( 12 )
+C 4
+(D 0
+VII There is a linked-list W1th &quot; elements, which are , , … , l. Let ( &quot; ) be the time complexlty of
+msertmganewelement + 1 t0 thetailofthelist, andg(n) bethatofdeletingthelast elementæn. If
+there is only 0 e pointer point,ed to the head Of the list, we k1iOW tO access the list is tnne-consummg,
+and functions f(n) and g(n) are denoted fl(n) and 91 ( n ) in this case. TO improve it, we may
+also add another pointer pointed tO the tail 0f it, so the functions &quot; ) and 9 ( ) become 2 ( ) and
+( 13 )
+92 ( n ). 、 Ⅵ lich Ofthe followingoption is false ifn becomes large.
+(A)
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Array A足夠大，p/q初始0且只可由f/g存取。f(x)：p←p+1，A[p]←x；g()：x←A[p]，p←p−1，return x。是哪個data structure？(A)Queue、(B)Stack、(C)Hash、(D)Heap。Code在第1頁，問句在第2頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，Stack。</strong>f(x)先p←p+1、A[p]←x，將新element放到top；g讀A[p]再p←p−1，取的恰是最近一次尚未取走的element，符合LIFO。</p>
+<p>例如f(a)、f(b)、g()先回b，再g()回a。q此版本沒參與操作，不因題幹另有q就變queue。採題意array足夠大且不在empty時pop；原code沒有額外寫underflow guard。</p>
+<h2 id="q08">Q8 修改後雙Index程式實作Queue</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 8 )
+(D) Heap
+in which T[i] is the parent 0fT[2 十 1 〕 and 712 十 2], where i is index and null means there isno
+element the slot.
+(a) What is its postorder traversal.result?
+(b) What is its BFS traversal result?
+(A) +a * dbc (B) a + b</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>改f(x)為A[q]←x、q←q+1；g()為x←A[p]、p←p+1、return x。是哪個data structure？(A)Queue、(B)Stack、(C)Hash、(D)Heap。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，Queue。</strong>f(x)在A[q]放值再q++，q是下一個入列位置；g()讀A[p]再p++，p是下一個出列位置，兩者獨立往前，符合FIFO。</p>
+<p>例如f(a)、f(b)放A[0]/A[1]，第一次g回a、第二次回b。原題假設array夠大，因此此題不用加circular wrap或resize，也不把單純p/q稱為hash buckets。</p>
+<h2 id="q09">Q9 Array binary tree的Postorder</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 9 )
+一 C* d (C) abc 一 d * 十</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Binary tree以T=[+,a,*,null,null,−,d,null,null,null,null,b,c]存array，T[i]的children為T[2i+1]/T[2i+2]。其postorder是哪個？(A)+a*−dbc、(B)a+b−c*d、(C)abc−d*+、(D)+a*−bcd。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，a b c − d * +。</strong>Root為+，left child a，right child *；*的left是−、right是d；−的兩children為b、c。</p>
+<p>Postorder先left再right最後root：先a；右subtree先b,c,−，再d，最後*；全樹最後+。Null slots不輸出。相對應expression為a+((b−c)*d)，不能把array中所有非null直接讀過就當postorder。</p>
+<h2 id="q10">Q10 同一Binary tree的BFS</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 10 )
+一 c * d (C) abc 一 d * 十
+—bcd
+bcd
+VI There are 10 hexadecimal data, 53 , 3B, 66 , 43 , 60 , 5B. 7C, 14 , 30 , 37 , inserted in the given order
+into an empty hash table. The table is implemented usmg a circular array 0f 10 slots, and one slot
+can only have one item. The hash function for the table is h(k) = k mod 9 ·
+(a) Which data is the first one that occurs a collision?
+(A) 43
+B 5B
+C) 14</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿同一array binary tree，BFS traversal是哪個？(A)+a*−dbc、(B)a+b−c*d、(C)abc−d*+、(D)+a*−bcd。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，+ a * − d b c。</strong>依level由左至右：level0為+；level1為a、*；level2只有−、d；level3為b、c。</p>
+<p>Queue-based BFS先enqueue root，每次dequeue輸出並把存在的left/right children依序入列，便得上述順序。原array是complete-tree index encoding，忽略null後按index掃也恰對應此level order；它與前題postorder不同。</p>
+<h2 id="q11">Q11 十六進位Hash的第一個碰撞</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 11 )
+D) 37
+(b) If the hash table uses linear probing to resolve collisions and has no resizing mechanism, which
+position in the array is 37 inserted?
+(A) 3
+(B 8</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>10個hex keys依序53,3B,66,43,60,5B,7C,14,30,37，放入10-slot circular array，每slot一item，h(k)=k mod9。第一個collision key？(A)43、(B)5B、(C)14、(D)37。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，14₁₆。</strong>先把hex keys轉整數再mod9，53/3B/66/43/60/5B/7C的home positions依序2、5、3、4、6、1、7，都不同。</p>
+<p>14₁₆=20，20 mod9=2，home已放53₁₆，這才是第一個collision。數字看似14不代表decimal14；table有10 slots也不會把題目hash function自行改mod10。</p>
+<h2 id="q12">Q12 Hash mod9、Probe wrap mod10</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 12 )
+C 4
+(D 0
+VII There is a linked-list W1th &quot; elements, which are , , … , l. Let ( &quot; ) be the time complexlty of
+msertmganewelement + 1 t0 thetailofthelist, andg(n) bethatofdeletingthelast elementæn. If
+there is only 0 e pointer point,ed to the head Of the list, we k1iOW tO access the list is tnne-consummg,
+and functions f(n) and g(n) are denoted fl(n) and 91 ( n ) in this case. TO improve it, we may
+also add another pointer pointed tO the tail 0f it, so the functions &quot; ) and 9 ( ) become 2 ( ) and</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿同一hash table，用linear probing且不resize，最後37₁₆插入哪個array index？(A)3、(B)8、(C)4、(D)0。Hash的mod9與array capacity10保留原題差異。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，37₁₆最後插在index0。</strong>Home=h(0x37)=55 mod9=1；先前keys已將index1至9占滿，因此linear probe從1走到9後，以實際capacity10 wrap到0。</p>
+<div class="tablewrap"><table><thead><tr><th>index</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tbody><tr><td>hex key</td><td>37</td><td>5B</td><td>53</td><td>66</td><td>43</td><td>3B</td><td>60</td><td>7C</td><td>14</td><td>30</td></tr></tbody></table></div>
+<p>14在2碰撞後一路到8，30從home3碰撞後到9，故最後0是唯一空位。<strong>mod9用於初始hash，mod10用於circular array probing</strong>，混用會錯誤跳過第9槽。已逐次插入核對整張table。</p>
+<h2 id="q13">Q13 Tail pointer是否加速刪最後節點</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 13 )
+92 ( n ). 、 Ⅵ lich Ofthe followingoption is false ifn becomes large.
+(A)
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>有n-element linked list，f₁/g₁為只有head pointer時tail insert/tail delete的time complexity，f₂/g₂為另加tail pointer後的complexity。n大時哪個比值錯？(A)f₁/g₁=1、(B)f₂/g₂=n、(C)f₁/f₂=n、(D)g₁/g₂=1。原未指single/double list，詳解明列模型。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：採singly linked list及漸近階數，錯項B；若原list其實doubly linked，錯項為B、D。原題未寫single/double。</strong></p>
+<p>Singly list只有head時，tail insert f₁=Θ(n)、tail delete g₁=Θ(n)。加tail pointer後，insert f₂=Θ(1)，但delete仍要找predecessor，g₂=Θ(n)。所以四個ratios依階數為Θ(1)、Θ(1/n)、Θ(n)、Θ(1)，B把第二個寫n，錯。</p>
+<p>Doubly list若另有prev links，加tail後delete也Θ(1)，此時g₁/g₂=Θ(n)，D所列1也錯。這些公式應解讀growth orders，不是聲稱任何實作的實際操作次數比恰等1或n；既然選項語境是time complexity，需明列模型才能唯一作答。</p>
+<h2 id="q14">Q14 Kruskal第六條納入Edge</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 14 )
+(B) 7
+(C) 8
+D) 9
+(b) What is the sixth vertex that Prim&#x27;s algorithm includes ifstarting from vertex A (the numbermg
+ofthe inclusion order starts from 1 , no 讠 0 ) ?
+(A) c
+(B) E</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原weighted undirected graph求MST。Kruskal第六條納入的edge weight是什麼？計數從1起，非第六條檢查的edge。(A)6、(B)7、(C)8、(D)9。完整19條edge見原圖與詳解。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，weight7的A−E。</strong>Edges按weight1..19無ties排序；依序納入F−B(1)、H−C(2)、B−C(3)、I−H(4)，weight5的I−F會成cycle而跳過；再納入A−B(6)、A−E(7)。</p>
+<p>因此第六條<strong>included</strong>是7，不是排序第六的6。完整MST納入weights[1,2,3,4,6,7,9,15]、總weight47；已檢查全部C(19,8)=75,582個8-edge subsets，確認唯一最小spanning tree。</p>
+<h2 id="q15">Q15 Prim第六個Vertex包含起點</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 15 )
+(C) H
+(D) Ⅰ
+IX 、 Ⅵ t is the value ofthe maximum flow for the following st-flow network?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿同一MST graph，Prim從A開始且A算第一個，納入的第六個vertex是？(A)C、(B)E、(C)H、(D)I。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，I。</strong>從A算第一個vertex，依目前tree跨cut的minimum edge加入：A→B（6）→F（1）→C（3）→H（2）→I（4）。此箭頭表示加入順序，不是聲稱依序相鄰成一條path。</p>
+<p>完整order為A,B,F,C,H,I,E,D,G。若把A當第0個，便會off by one；題明訂starting at1。Prim每步是在整個已選集合的frontier取最小，不能改成只看上一步新vertex的鄰居。</p>
+<h2 id="q16">Q16 Max flow與Matching cut證書</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 16 )
+(A) 16
+10
+(B 17
+2
+(C) 18
+4
+8
+9
+6
+(D) 19
+10
+X The Knuth-Morris-Pratt (KMP) algorithm is string-matchmg algonthm. lts core is the pre-
+fix function. Given a pattezn the prefix function for the pattern P is the function</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求原s–t network的maximum flow value：(A)16、(B)17、(C)18、(D)19。Arcs為sA10、sC10、AB4、AC2、AD8、CD9、DB6、Bt10、Dt10，DB方向向B。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，19。</strong>取cut S={s,C}，T={A,B,D,t}，跨出容量只有s→A的10與C→D的9，故max flow≤19。</p>
+<p>可行19-unit flow：sA10、sC9、AB4、AC0、AD6、CD9、DB5、Bt9、Dt10。A有10進10出，C9進9出，D15進15出，B9進9出，每邊不超capacity，所以max flow≥19。</p>
+<p>上下界相同，證最優。原圖中vertical edge是D→B、capacity6，不是B→D；讀反會漏掉把D多餘流量導向B出口的路徑。已枚舉16個s–t cuts並核所有流量守恆。</p>
+<h2 id="q17">Q17 KMP的第七個Prefix value</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 17 )
+卩 , 2 , … .,m} ( 0 卩艹 … , m 一 1 卜 What is 7 亅 for thefollowmg pattern P?
+(A) 4
+1
+a
+2
+b
+3
+a
+4
+b
+(C) 6
+5 6 7
+a b a
+8
+b
+(D) 7
+9 10
+C a</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>KMP pattern P[1..10]=ababababca，求prefix function π[7]。(A)4、(B)5、(C)6、(D)7。原index從1起。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，5。</strong>P前七字元是abababa，其longest proper prefix也是suffix為ababa，長5。長7不proper，長6的ababab與後六位bababa不同。</p>
+<p>整個pattern ababababca的π依序為[0,0,1,2,3,4,5,6,0,1]，使用原題1-based index，因此π[7]就是列表第七個5，不是零起算index7的6。</p>
+<h2 id="q18">Q18 從Partial DFA還原Pattern</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大110軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 18 )
+(A) 4
+B) 5
+(D) 7
+0 1
+2
+3
+4
+5
+6
+7
+8
+9
+2
+7
+3
+0
+10
+Ⅹ Ⅱ Whatcanyouinferfromthefactsthat PROBLEMAisNP-completeand PROBLEMAlinear-timereduces
+to PROBLEMB?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>長10、alphabet{A,B,C}的pattern DFA有partial table。已知δ(3,A/B/C)=4/0/0，δ(4,A/B/C)=5/0/0，δ(6,A/B/C)=2/7/0，δ(9,B/C)=3/10。可還原pattern，問有幾個A？(A)4、(B)5、(C)6、(D)7。Table columns為states、rows為input characters。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，7個A；唯一pattern為AABAAABAAC。</strong>States表示目前匹配prefix的長度，從q到q+1的edge表示下一個pattern字元。因此δ(3,A)=4、δ(4,A)=5、δ(6,B)=7、δ(9,C)=10給s₄=A、s₅=A、s₇=B、s₁₀=C。</p>
+<p>δ(3,B)=δ(3,C)=0迫使首字元不是B/C，故s₁=A。δ(6,A)=2表示讀完s₁..s₆A的最長prefix suffix為s₁s₂，所以s₂=A、s₆=A。δ(9,B)=3同理給s₈s₉B=s₁s₂s₃，所以s₈=A、s₉=A、s₃=B。</p>
+<p>依序拼出A A B A A A B A A C，共7個A。已枚舉ABC上的全部3¹⁰=59,049個patterns，計算題給11個transition constraints，只有這一串符合；不是只猜一個能走到state10的例子。</p>
+<h2 id="q19">Q19 Linear reduction與Cubic algorithm</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大110軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 19 )
+CI: lfthexe exists an 0 ( Ⅳ 3 ) algorithm for PROBLEMB, t,hen p = NP.
+C2: lfthere does not exist an O(N3) algorithm for PROBLEMB: then p Ⅳ
+03 : Ⅱ there exists an 0 ( Ⅳ 3 ) algorithm for PROBLEMB, then there exists an 0 ( Ⅳ 3 ) algorithm for
+PROBLEMA.
+C4: If there exists an 0 ( Ⅳ 3 ) algorithm for PROBLEMA, then there exists an 0 ( Ⅳ 3 ) algorithm for
+PROBLEMB.
+(A) 01 andC3 B CI andC4 (C) C2andC3 (D) C2andC4
+XIII The VERTEX-COVER problem is to find a vertex cover of the 為 in a given graph ln the
+SUBSET-SUM problem, given a fimte set S c N and a target t N, we ask whether there
+a subset S&#x27; S whose elements sum to The VERTEX-COVER problem polynomial-time
+reducible tO the SUBSET-SUM problem. Given an mstance &lt; G,k &gt; of the VERTEX-C()VER
+problem, onecan construct acorrespondmginstance &lt; S,t &gt; oftheSUBSET-SUM problem. Given
+the followmg graph G and k = 3 , ( , , } is the vertex cover of size k = 3. The corresponding
+set S = {1 , 4 , 16 , 64 , 256 , 1040 , 1041 , 1093 , 1284 , 134 is constructed as the followingtable. What is
+the target t?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>已知Problem A NP-complete，且linear-time reduce到B。哪些推論成立？C1：B有O(N³)algorithm則P=NP；C2：B無O(N³)algorithm則P≠NP；C3：B cubic則A cubic；C4：A cubic則B cubic。選(A)C1/C3、(B)C1/C4、(C)C2/C3、(D)C2/C4。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，C1與C3。</strong>A是NP-complete且A≤linear B。若B可O(N³)解，reduction花O(N)且output長O(N)，串接B便以O(N³)解A，所以C3成立；一個NPC有polynomial-time algorithm也推出P=NP，C1成立。</p>
+<p>C2錯：B沒有cubic algorithm不代表沒有quartic或其他polynomial algorithm，亦未給B∈NP，不能直接推出P≠NP。C4錯：reduction只有A到B，不能因A容易就反推B也容易；B可能包含更多、更難的instances。</p>
+<p>此處N是input size，線性reduction保證output長度線性，才可保持cubic bound，而不只是一般polynomial reduction給某個未定高次多項式。</p>
+<h2 id="q20">Q20 Vertex cover到Subset sum的Base4 Target</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大110軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 20 )
+A 2389
+(B) 3417
+C 3754
+(D) 3758
+叨 Od ed 4
+decünal
+0
+0
+| 284
+0
+40
+| 093
+0
+0
+4
+0
+16
+64
+0
+256
+試題隨卷繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將原graph的vertex-cover instance、k=3及cover{v₁,v₃,v₄}轉為SUBSET-SUM。S={1,4,16,64,256,1040,1041,1093,1284,1344}，modified-base4表的vertex numbers為x₀1041、x₁1284、x₂1344、x₃1040、x₄1093，各edge slack為4ʲ。Target t是哪個？(A)2389、(B)3417、(C)3754、(D)3758。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，3754。</strong>最高digit計選了幾個vertices，k=3使其貢獻3·4⁵=3072；下五個digits各對一edge，target都設2，故t=3·4⁵+2(4⁴+4³+4²+4+1)=3072+682=3754。</p>
+<p>每vertex number在它incident edges的digits放1，edge slack yⱼ=4ʲ可補足：cover中某edge只被一端選到，另加該slack；若兩端都選到，已是2不加。若兩端都沒選，只有一個slack至多補1，達不到2，因而強制cover。</p>
+<p>原給{v₁,v₃,v₄}對應x₁+x₃+x₄=1284+1040+1093=3417，這只是vertex部分（選項B的陷阱）。再補y₀+y₂+y₃+y₄=1+16+64+256=337，得到3754。已枚舉S全部1024個subsets核對target及所給cover的補數。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

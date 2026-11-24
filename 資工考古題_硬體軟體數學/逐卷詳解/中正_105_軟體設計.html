@@ -1,0 +1,404 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正105｜軟體設計逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正105｜軟體設計逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中4題提供答案與詳解，11題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 15 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>Yes，然後換行</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>28，然後換行</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>原碼行為未定義；若 i 從 0 或 1 開始，輸出 ABAAB</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>五行依次 A:2、B:9、C:1、D:1、E:3</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>15，沒有換行</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>按 C++11／14：甲 F、乙 F、丙 T、丁 F</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>按所有權分析：甲 F、乙 F、丙 F、丁 T、戊 T</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>getline：F,F,T,F；&gt;&gt;：按字面 F,T,T,F，若指預設的前導空白則戊 T</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>甲 (b)、乙 (d)、丙通常 (d)、丁無正確選項</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>(a) Θ(N)；(b) Θ(N)；(c) Θ(log N)；(d) Θ(V+E)；(e) O((V+E) log V) 二元堆版本</td><td>疑義待確認</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>BST 用 strcmp 導航；串列用指向鏈結的指標處理空表與尾端</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>(a) 平均／期望時真，最壞時假；(b) 通常判假；(c) 假；(d) 真</td><td>疑義待確認</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>(a) 貪婪；(b) DP；(c) 貪婪；(d) DFS；(e) DP</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>Θ(n²(lg n)²)，因此有 Ω(n²(lg n)²) 的緊下界</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>P(1)=1，P(n)=Σ_(k=1)^(n−1) P(k)P(n−k)=C_{n−1}，為 2^{Θ(n)}</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 C 的串聯小於運算</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正105軟體設計原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Write down the output of the following C program
+
+    int main(void)
+    {
+        int a=7, b=6, c=5;
+        if(a &lt; b &lt; c)
+            printf(&quot;Yes\n&quot;);
+        else
+            printf(&quot;No\n&quot;);
+        return 0;
+    }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>寫出 a=7、b=6、c=5 時 if(a&lt;b&lt;c) 的輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以補上 stdio.h 後的 C 程式語意判定。</p>
+<p><strong>答案：</strong> Yes，然後換行。</p>
+<p>C 的關係運算子由左往右結合，a&lt;b&lt;c 是 (a&lt;b)&lt;c。7&lt;6 得整數 0，0&lt;5 為真，所以印 Yes。要表達兩次比較都成立應寫 a&lt;b &amp;&amp; b&lt;c。<a href="https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf">C11 委員會草案 §6.5.8</a></p>
+<h2 id="q02">Q2 continue 與倍數排除</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正105軟體設計原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Write down the output of the following C program
+
+    int main()
+    {
+        int i, count=0;
+        for(i=0; i&lt;35; i++){
+            if(i%5==0) continue;
+            count++;
+        }
+        printf(&quot;%d\n&quot;, count);
+        return 0;
+    }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>追蹤 i=0 到 34，每逢 5 的倍數 continue，其他情況 count++ 的輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以補上 stdio.h 後的 C 程式語意判定。</p>
+<p><strong>答案：</strong> 28，然後換行。</p>
+<p>迴圈共 35 次。被略過的是 0、5、10、15、20、25、30，共 7 次；continue 會跳到 for 的 i++，不執行 count++，所以 35−7=28。</p>
+<h2 id="q03">Q3 未初始化變數與 dangling else</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正105軟體設計原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Write down the output of the following C program
+
+    int main()
+    {
+        for(int i; i&lt;=9; i++)
+        {
+            if(i%2)
+                if(i%3)
+                    printf(&quot;A&quot;);
+            else
+                printf(&quot;B&quot;);
+        }
+        return 0;
+    }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求題給 C 迴圈中未初始化的 i 和雙層 if/else 所產生的輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原碼 i 未初始化；補上初值後另推導輸出。</p>
+<p><strong>答案：</strong> 原碼行為未定義；若 i 從 0 或 1 開始，輸出 ABAAB。</p>
+<p>自動變數 i 在第一次比較 i&lt;=9 前沒有賦值，不能推出唯一輸出。若修成從 0 或 1 起，else 依語法配最近且尚未有 else 的內層 if(i%3)，即使原圖縮排看起來對齊外層。偶數不輸出；奇數 1、3、5、7、9 依次輸出 A、B、A、A、B，沒有換行。<a href="https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf">C11 委員會草案 §6.3.2.1、§6.8.4.1</a></p>
+<h2 id="q04">Q4 陣列指標、解參照及後置遞增</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正105軟體設計原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Write down the output of the following C program
+
+    void main()
+    {
+        int s[5]={1, 3, 9, 6, 4};
+        int *p=s, *ptr=s+2;
+        printf(&quot;A:%d\n&quot;, *p+1);
+        printf(&quot;B:%d\n&quot;, *ptr);
+        printf(&quot;C:%d\n&quot;, s[0]);
+        printf(&quot;D:%d\n&quot;, *p++);
+        printf(&quot;E:%d\n&quot;, *p);
+    }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>s={1,3,9,6,4}，p=s，ptr=s+2。追蹤五個 printf 的輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 依一般題目意圖模擬函式內容；可攜 hosted C 的 main 應回傳 int。</p>
+<p><strong>答案：</strong> 五行依次 A:2、B:9、C:1、D:1、E:3。</p>
+<p>*p+1 是取 s[0] 再加一，p 不變。*ptr 取 s[2]=9，s[0] 為 1。*p++ 解析成 *(p++)，先用遞增前的指標解參照得 1，之後 p 指到 s[1]，故最後 *p=3。以 int main(void) 並包含 stdio.h 可寫成可攜的 hosted C。</p>
+<h2 id="q05">Q5 遞迴歐幾里得演算法</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正105軟體設計原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Write down the output of the following C program
+
+    int func(int a, int b)
+    {
+        if (a &lt; b)
+            return func(b, a);
+        if (b == 0)
+            return a;
+        else
+            return func(b, a%b);
+    }
+    int main(void){
+        int a, b;
+        printf(&quot;%d&quot;, func(30, 75));
+        return 0;
+    }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>追蹤 func(30,75)：較小者在前先交換，b=0 時回傳 a，否則遞迴到 (b,a%b)。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以補上 stdio.h 後的 C 程式語意判定。</p>
+<p><strong>答案：</strong> 15，沒有換行。</p>
+<p>呼叫序列 (30,75)→(75,30)→(30,15)→(15,0)，此時回傳 15。每一步保留最大公因數，因為 a 與 b 的公因數也整除 a mod b，反之亦然。</p>
+<h2 id="q06">Q6 成員存取、結構比較與建構／解構</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正105軟體設計原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正105軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4%) Choose the correct answer (as far as the syntax of C++ language is concerned).
+
+甲. Member functions always have to be public. (a) True (b) False
+乙. If s1 and s2 are structs, s1 == s2 checks if all their data members are identical. (a) True (b) False
+丙. It is possible for a class to have several different constructors. (a) True (b) False
+丁. It is possible for a class to have several different destructors. (a) True (b) False</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷：成員函式都須 public、兩 struct 用 == 可自動逐成員比較、可有多個建構函式、可有多個解構函式。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按考試年代的 C++；另說明 C++20 的比較與候選解構函式。</p>
+<p><strong>答案：</strong> 按 C++11／14：甲 F、乙 F、丙 T、丁 F。</p>
+<p>甲：成員函式也可為 private 或 protected。乙：class 和 struct 都沒有無條件的自動 ==；可自行提供多載，C++20 也可顯式預設比較。丙：可用不同參數列多載建構函式。丁：傳統解構函式無參數，不能用參數多載；C++20 類別模板可宣告不同約束的候選解構函式，但每個特化最後仍選出一個解構函式。<a href="https://eel.is/c++draft/class.dtor">C++ 工作草案 class.dtor</a></p>
+<h2 id="q07">Q7 new[] 所有權與 delete[]</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正105軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Choose the correct answer (as far as the syntax of C++ language is concerned). Consider the following code:
+
+    int a[2];
+    int* x = new int[3];
+    int* y = new int[5];
+    int* t = y;
+    y = x;
+    x = a;
+    delete t;
+    delete y;
+    delete x;
+
+This code compiles. However, what bug(s) does it have? Each item: (a) True (b) False.
+
+甲. cannot delete t, since it was not initialized using new
+乙. has memory leak
+丙. mixes arrays of different lengths
+丁. tries to deallocate a statically-allocated array
+戊. wrong deallocation syntax</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷題列指標程式是否因 t 非由 new 初始化、記憶體洩漏、陣列長度不同、釋放非動態陣列或釋放語法錯誤而出錯。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 不配對的 delete 屬未定義行為；判斷資源所有權與宣告位置時分開說明。</p>
+<p><strong>答案：</strong> 按所有權分析：甲 F、乙 F、丙 F、丁 T、戊 T。</p>
+<p>指標複製後 t 保存 new int[5] 的位址，y 保存 new int[3] 的位址，兩段配置沒有因指標覆寫而遺失，陣列長度不同也無妨。可用 delete[] t 和 delete[] y 正常釋放。原碼對兩者用標量 delete，屬未定義行為，不能保證執行後是否真的洩漏。x 最後指到陣列 a，未由 new 配置，不可 delete。若 a 宣告在函式區塊，其儲存期通常是 automatic；若在命名空間層級則是 static。題目用「statically-allocated」泛指非 new 配置。<a href="https://eel.is/c++draft/expr.delete">C++ 工作草案 expr.delete</a></p>
+<h2 id="q08">Q8 getline 與格式化擷取</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正105軟體設計原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正105軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Choose the correct answer (as far as the syntax of C++ language is concerned). Each item: (a) True (b) False.
+
+The getline function
+
+甲. skips all whitespace.
+乙. can write data directly to an int.
+丙. can cause stream to fail if there is no more data to read.
+丁. can be used with an ofstream.
+
+The &gt;&gt; operator
+
+戊. skips all whitespace.
+己. can write data directly to an int.
+庚. can cause stream to fail if there is no more data to read.
+辛. can be used with an ofstream.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對 getline 和輸入 &gt;&gt; 各判斷是否跳過空白、可寫到 int、無資料可否令 stream 失敗、能否接 ofstream。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 格式化擷取預設略過開頭空白，不能把 all 解成所有位置或所有設定。</p>
+<p><strong>答案：</strong> getline：F,F,T,F；&gt;&gt;：按字面 F,T,T,F，若指預設的前導空白則戊 T。</p>
+<p>getline 讀到分隔字元，通常為換行，保留其他空白並存進字串或字元陣列，不能直接輸出到 int。EOF 且沒有擷取字元時可置 failbit。格式化的 is &gt;&gt; value 可解析 int，無可讀資料會失敗。它預設用 skipws 略過前導空白，讀一個字串時仍會在下一個空白停下，也可用 noskipws 更改行為。ofstream 是輸出串流，標準 getline 和輸入擷取不適用。<a href="https://eel.is/c++draft/string.io">C++ 工作草案 string.io</a> <a href="https://eel.is/c++draft/istream.formatted">格式化輸入</a></p>
+<h2 id="q09">Q9 物件切割、public 繼承及虛函式</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正105軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Choose the best answer (as far as the syntax of C++ language is concerned).
+
+甲. When an object X of a derived class is assigned, using the default assignment operator, to a variable Y of its corresponding base type:
+(a) Y has all the data and function members of the derived class.
+(b) Y has only the data and function members of the base class.
+(c) an error occurs because this is not an allowed operation.
+(d) none of the above
+
+乙. If a class C is derived from class B, which is derived from class A, all through public inheritance, then a class C member function can access
+(a) protected and public data only in C and B.
+(b) protected and public data only in C.
+(c) private data in A and B.
+(d) protected data in A and B.
+
+丙. Usually a pure virtual function
+(a) has complete function body.
+(b) will never be called.
+(c) will be called only to delete an object.
+(d) is defined only in derived class.
+
+丁. In which case is it mandatory to provide a destructor in a class?
+(a) Almost in every class.
+(b) Class for which two or more than two objects will be created.
+(c) Class for which copy constructor is defined.
+(d) Class whose objects will be created dynamically.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選出衍生物件賦給基底物件的效果、C 對 A/B 的存取範圍、純虛函式一般如何實作，以及何時語法強制使用者提供解構函式。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 純虛函式可有基底類別定義；末小題無符合 C++ 語法的一般選項。</p>
+<p><strong>答案：</strong> 甲 (b)、乙 (d)、丙通常 (d)、丁無正確選項。</p>
+<p>甲：Y 本來就是基底物件，預設賦值只複製 X 的基底子物件，稱物件切割。乙：公開繼承保留 A、B 的 protected 存取權，C 成員可經本身或適當 C 型別物件存取，不能直接存取 A/B 的 private。丙：純虛函式以 =0 宣告，具體衍生類須有非純的最終覆寫；基底類仍可以在類別外提供定義，純虛解構函式還需要定義。丁：若沒有自行宣告，普通類別會取得隱式解構函式；物件數、是否寫 copy constructor 或用 new 配置都不是語言強制自訂解構的理由。<a href="https://eel.is/c++draft/class.dtor">C++ 工作草案 class.dtor</a></p>
+<h2 id="q10">Q10 搜尋、BFS 與 Dijkstra 複雜度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正105軟體設計原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正105軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%)
+
+(a) What is the average case time complexity to search in a binary tree of N nodes?
+(b) What is the average case time complexity to search in a sorted linked list of N nodes?
+(c) What is the worst case time complexity to search in an AVL tree of N nodes?
+(d) What is the worst case time complexity of Breadth-First-Search algorithm for a graph with V nodes and E edges?
+(e) What is the worst case time complexity of Dijkstra&#x27;s Shortest Path Algorithm for a graph with V nodes and E edges?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>分別求一般二元樹與排序鏈結串列的平均搜尋、AVL 最壞搜尋、BFS 與 Dijkstra 最壞時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 二元樹是否具搜尋順序以及圖的表示與佇列結構會改變複雜度。</p>
+<p><strong>答案：</strong> (a) Θ(N)；(b) Θ(N)；(c) Θ(log N)；(d) Θ(V+E)；(e) O((V+E) log V) 二元堆版本。</p>
+<p>(a) 無鍵值排序不變量的二元樹只能走訪；若成功目標等機率分布，平均仍看約半數節點。若題意其實是隨機插入的 BST，期望 Θ(log N)；偏斜 BST 可達 Θ(N)。(b) 鏈結串列即使排序，從頭到中間仍要逐鏈前進，平均 Θ(N)。(c) AVL 樹高 Θ(log N)。(d) 鄰接串列掃每點及每條邊一次，Θ(V+E)，矩陣版本為 O(V²)。(e) 非負權圖以鄰接串列和二元堆，取最小至多 V 次，decrease-key 至多 E 次，各 O(log V)。陣列取最小的矩陣版為 Θ(V²)。</p>
+<h2 id="q11">Q11 C 字串 BST 搜尋與串列尾端插入</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正105軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15%)
+
+a). (8%) Please write a C function to search in a Binary Search Tree. Assume that each node contains a key that s a string. Return the node containing the matched key. You have to write the data structure of the tree node.
+
+b). (7%) Please write a C function to insert a new node to the tail of a linked list. Suppose that each node contains a key that is of integer type. You have to write the data structure of the linked list node.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>定義兩個節點型別。寫一個以字串鍵在 BST 搜尋並回傳匹配節點的 C 函式，另寫一個將整數鍵新節點插到單向串列尾端的 C 函式。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> BST 用 strcmp 導航；串列用指向鏈結的指標處理空表與尾端。</p>
+<pre><code data-language="c">#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+typedef struct TreeNode {
+    const char *key;
+    struct TreeNode *left;
+    struct TreeNode *right;
+} TreeNode;
+
+const TreeNode *find_key(const TreeNode *root, const char *key)
+{
+    while (root != NULL) {
+        int cmp = strcmp(key, root-&gt;key);
+        if (cmp == 0)
+            return root;
+        root = cmp &lt; 0 ? root-&gt;left : root-&gt;right;
+    }
+    return NULL;
+}
+
+typedef struct ListNode {
+    int key;
+    struct ListNode *next;
+} ListNode;
+
+int append_key(ListNode **head, int key)
+{
+    ListNode *node = malloc(sizeof *node);
+    if (node == NULL)
+        return 0;
+    node-&gt;key = key;
+    node-&gt;next = NULL;
+    while (*head != NULL)
+        head = &amp;(*head)-&gt;next;
+    *head = node;
+    return 1;
+}</code></pre>
+<p>前提是 BST 採 strcmp 的同一排序規則，所有 key 是有效的 NUL 結尾字串。比較只用符號，不能依賴 strcmp 恰回傳 ±1。搜尋走至多 h+1 個節點，字元比較成本要另計。append_key 接收頭指標的位址，循環中 head 依次指向每個尚待查看的鏈結欄位，終止時改寫原來為 NULL 的欄位；空表也適用。配置失敗回傳 0 且不改串列；成功回傳 1，呼叫者負責日後釋放。無尾指標時需 O(n) 走訪。</p>
+<h2 id="q12">Q12 快排最適性、遞迴形狀與穩定性</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正105軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9%) True or False (每答錯一小題倒扣該小題分數直至本題零分為止。)
+
+(a) (3%) Quicksort is asymptotically optimal
+(b) (3%) When a given set of numbers makes the partitioning of Quicksort maximally unbalanced at every recursive level, the corresponding decision tree is a full binary tree.
+(c) (2%) Insertion sort is not stable
+(d) (1%) Hamiltonian cycle is an NP-complete problem</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷四句：快排漸近最適、每次最不平衡時決策樹為滿二元樹、插入排序不穩定、Hamilton 環是 NP-complete。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 區分快排平均和最壞界、比較決策樹與一次執行的遞迴樹。</p>
+<p><strong>答案：</strong> (a) 平均／期望時真，最壞時假；(b) 通常判假；(c) 假；(d) 真。</p>
+<p>(a) 標準快排在均勻隨機排列或隨機 pivot 下為 Θ(n log n)，達相應比較排序下界；最壞 Θ(n²)。(b) 單次執行中，最不平衡的區段大小為 0 與 n−1，非空的 partition 形成一條鏈。比較決策樹描述所有可能比較結果，一個輸入只走其中一條路。若把空區段呼叫當葉，遞迴樹可能符合「每內節點有兩子」的 full 定義，但仍不是平衡或完美二元樹。(c) 插入排序只把嚴格大於鍵的元素右移，等鍵相對順序保持。(d) Hamilton 環的判定問題是 NP-complete，憑證為依環順序的頂點列表。</p>
+<h2 id="q13">Q13 五種問題的演算法策略</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正105軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5% total; 1% each) Determine which of Floyd-Warshall algorithm, Depth first search, greedy algorithm, or dynamic programming could be the best fit to solve the following problems: (a) Minimum Spanning Tree; (b) 0-1 Knapsack problem; (c) construct Huffman coding; (d) topological sort; (e) construct an optimal binary search tree.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>從 Floyd–Warshall、DFS、貪婪、動態規劃選出適合 MST、0-1 背包、Huffman、拓撲排序、最佳 BST 的方法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 貪婪；(b) DP；(c) 貪婪；(d) DFS；(e) DP。</p>
+<p>MST 可用 Kruskal 或 Prim 取跨切割的安全邊。0-1 背包比較選與不選物品的子問題，整數容量用表 DP。Huffman 每次合併最小的兩個權重並放回堆。DAG 拓撲序可取 DFS 反完成順序，若遇到回邊則有環。最佳 BST 對每個鍵區間試各根，將兩側的最佳成本加上深度增加的權重總和，適用區間 DP。</p>
+<h2 id="q14">Q14 以代入求緊的遞迴界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正105軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) Use substitution method to prove a tight asymptotic lower bound for the recurrence:
+
+T(n) = 4T(n/2) + n² lg n</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用代入法為 T(n)=4T(n/2)+n² lg n 證明緊的漸近下界。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> Θ(n²(lg n)²)，因此有 Ω(n²(lg n)²) 的緊下界。</p>
+<p>令 n=2ᵏ，猜 T(n)=n²[T(1)+k(k+1)/2]。n=1 時 k=0 成立。將 n/2 及 k−1 的公式代入，4T(n/2)+n²k=n²[T(1)+(k−1)k/2+k]=n²[T(1)+k(k+1)/2]。因此對所有 2 的冪都成立，且同時給上、下界。標準 n/2 取整且基底成本有界時，每層有 4^i 個規模約 n/2^i 的子問題；至 i≤(lg n)/2 的前半層仍各花 Θ(n² lg n)，整體上界由 O(lg n) 層各 O(n² lg n) 得到，故量級不變。</p>
+<h2 id="q15">Q15 矩陣鏈括號化的 Catalan 成長</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正105軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Given a chain of n matrices, A₁,A₂,…,Aₙ where the dimension of Aᵢ is dᵢ₋₁ × dᵢ, if we want to exhaustively check all possible parenthesizations of the n-matrices multiplication, (a) derive a recurrence for the number of alternative parenthesizations, P(n) (2%); and (b) prove that it is exponential to n (3%).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>推導 n 個矩陣完整括號化數 P(n) 的遞迴，並證明其對 n 呈指數成長。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> P(1)=1，P(n)=Σ_(k=1)^(n−1) P(k)P(n−k)=C_{n−1}，為 2^{Θ(n)}。</p>
+<p>根乘法唯一選擇切點 k，把連續前 k 個矩陣與後 n−k 個矩陣分開。各側可獨立括號化，相乘再對所有切點加總；單一矩陣只有一種。n≥3 時兩個不同的切點 1、n−1 共貢獻 2P(n−1)，故 P(n)≥2^(n−2)。每個完整括號化也可編成一棵有 n 葉的滿二元樹，用前序的「內節點／葉」位元碼表示 2n−1 個節點，故 P(n)≤2^(2n−1)。也可用 Catalan 閉式 C_{n−1}=binom(2n−2,n−1)/n，量級為 Θ(4ⁿ/n^(3/2))。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

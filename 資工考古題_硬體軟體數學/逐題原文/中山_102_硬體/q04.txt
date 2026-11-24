@@ -1,0 +1,19 @@
+(15% total) Compare the single-cycle implementation, in which all instructions take 1 clock cycle, with the five-stage (IF, ID, EX, MEM, WB) pipelined implementation using the following eight instructions: load word (lw), store word (sw), subtract (sub), and (and), or (or), set-less-than (slt) and branch-on-equal (beq). The operation times for the major functional units are 2 ns for memory access, 2 ns for ALU operation, and 1 ns for register file read or write.
+ 
+4.1 (5%) Please complete the Table 4-1 by filling in the time for each component to calculate the total time of each instruction executed in the single-cycle implementation. Assume that the multiplexors, control unit, PC accesses, and sign extension unit have no delay. Please copy Table 4-1 to your answer sheet and fill in the blanks with your answers.
+4.2 (5%) What is the clock cycle time for the single-cycle implementation and the pipelined implementation? Please copy Table 4-2 to your answer sheet and fill in the blanks with your answers.
+4.3 (5%) Consider a program consisting of 100 lw instructions and in which each instruction is dependent upon the instruction before it. What would the actual CPI be if the program were run on the single-cycle implementation and the pipelined implementation with a forwarding unit and a hazard detection unit? Please copy Table 4-2 to your answer sheet and fill in the blanks with your answers.
+ 
+Table 4-1:
+| Instruction class | Instruction fetch | Register read | ALU operation | Data access | Register write | Total time |
+| --- | --- | --- | --- | --- | --- | --- |
+| Load word (lw) | | | | | | |
+| Store word (sw) | | | | | | |
+| R-format (add, sub, and, or, slt) | 2 ns | 1 ns | 2 ns | | 1 ns | 6 ns |
+| Branch (beq) | | | | | | |
+ 
+Table 4-2:
+| Design | Clock cycle time | Actual CPI |
+| --- | --- | --- |
+| Single-cycle implementation | | |
+| Pipelined implementation | | |

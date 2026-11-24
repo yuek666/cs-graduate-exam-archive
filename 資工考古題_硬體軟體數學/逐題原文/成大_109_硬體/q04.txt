@@ -1,0 +1,37 @@
+﻿〔PDF 第 1 頁〕
+4. [20%] Synchronization is an important mechanism to control concurrent accesses to critical sections by
+multiple processes/threads. Please answer the following questions based on the semaphore-based
+software functions listed below, where the functions can be used by multiple threads to make sure
+that no thread could read or write the shared data while another thread is writing to it.
+semaphore wmut=l;
+semaphore rmut=l ;
+void writer ( )
+wait (wmut) ;
+// Write things on the shared data.
+signal (wmut) ;
+void reader ( )
+wait (rmut) ;
+rcount+=l ;
+if (rcount
+wait (wrnnt) ;
+signal (rmut) ;
+// Read things from the shared data.
+wait (rmut) ;
+rcount ——1 ;
+if (rcount
+signal (wmnt) ;
+signal (rmut) ;
+
+〔PDF 第 2 頁〕
+M : 204 109
+Ffi :
+: 0210 , :
+(l) [5%] Is the above pseudo code representing the optimal solution to the readers-writers
+problems? Why?
+(2) [5%] Assume that there are three threads, a reader RI, a writer WI, and a reader R2, about to
+entering the critical sections as the above order. What is the actual sequence of the three threads
+entering the critical sections?
+(3) [5%] What is the special hardware instruction(s) used to implement the semaphores?
+(4) [5%] Sometimes, some embedded platforms may not have the special hardware instruction(s)
+support. In this case, what kind of the software implementation can be used to ensure that the
+lock operations, such as wait() and signal() semaphore operations, are performed atomically?

@@ -1,0 +1,17 @@
+(10%) Consider a chain of n matrix A₁, A₂, ⋯, Aₙ, where the dimension of Aᵢ is dᵢ₋₁ × dᵢ.
+Assume the number of multiplications to compute Aᵢ × Aᵢ₊₁ is dᵢ₋₁ · dᵢ · dᵢ₊₁. Let m[i,j] denote the minimum number of multiplications to compute the product of the subchain Aᵢ × Aᵢ₊₁ × ⋯ Aⱼ.
+(a) (5%) Give the recursive formula for m[i,j].
+(b) (5%) Show, step by step, how to use your recursive formula to compute m[1,6] from the following tables for computing m[i,j].
+ 
+| matrix | A₁ | A₂ | A₃ | A₄ | A₅ | A₆ |
+| --- | --- | --- | --- | --- | --- | --- |
+| dimension | 30×35 | 35×15 | 15×5 | 5×10 | 10×20 | 20×25 |
+ 
+| m[i,j] | j=1 | 2 | 3 | 4 | 5 | 6 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| i=1 | 0 | 15,750 | 7,875 | 9,375 | 11,875 | ? |
+| 2 | — | 0 | 2,625 | 4,375 | 7,125 | 10,500 |
+| 3 | — | — | 0 | 750 | 2,500 | 5,375 |
+| 4 | — | — | — | 0 | 1,000 | 3,500 |
+| 5 | — | — | — | — | 0 | 5,000 |
+| 6 | — | — | — | — | — | 0 |

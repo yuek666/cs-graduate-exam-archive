@@ -1,0 +1,16 @@
+(20%) The execution of an instruction can be divided into five parts: instruction fetch (IF), register read (RR), ALU operation (EX), data access (MEM), and register write (RW). The following Table 1 shows the execution time of each part for several types of instructions, assuming that the multiplexors, and control unit have no delay.
+
+    Instruction class             IF      RR      EX      MEM     RW
+    Load word (lw)                200 ps  100 ps  200 ps  200 ps  100 ps
+    Store word (sw)               200 ps  100 ps  200 ps  200 ps   —
+    R-format (add, sub, AND,
+              OR, slt)            200 ps  100 ps  200 ps   —      100 ps
+    Branch (beq)                  200 ps  100 ps  200 ps   —       —
+
+If instructions are to be executed in a pipelined CPU with five pipeline stages, IF, RR, EX, MEM, RW where the pipeline stages execute the corresponding operations mentioned above.
+
+3.1 (4%) What is the cycle time of the pipelined CPU? What is the maximum working frequency?
+3.2 (4%) What is the latency of executing the load-word instruction (lw) in the pipelined CPU?
+3.3 (4%) What is the latency of executing the add instruction (add) in the pipelined CPU?
+3.4 (4%) What is the maximum throughput of the pipelined CPU?
+3.5 (4%) Propose a design method to increase the throughput performance of the pipelined CPU.

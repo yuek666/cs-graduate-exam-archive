@@ -1,0 +1,32 @@
+﻿10. Given a static 2-issue pipelined processori where a single 2-issue packet can contam one ALU/Branch
+and one load/store instructions. Assume the original code sequence below will executed for 9
+iterations. By unrolling 3 copies ofthe code with proper register renaming, the scheduled code is listed
+following. TO obtain accurate runmng result with the 011ed code sequence, which offollowing
+statements are correct
+(c) The (A),(B),(C),(D),(E) are 8 ( $ sl ) , 4 ( $ 1 ) , 12($s1), 8($s1), 4($s1), respectively.
+(d) Comparedto original code sequence, the unrolled codehas aspeedup equalto 6 /
+Ori ·
+al COde S uence
+L: lw
+addu $t0, $tO, $s2
+$t0, 0($s1)
+sw
+addi
+$sl, $sl, · 4
+$sl, $zero, L
+bne
+Unrolled code s uence
+ALU/Branch
+L: addi $sl, $sl, 一 12
+nop
+addu $t0, $t0, $s2
+addu $tl, $tl, $s2
+addu $t2, $ , $s2
+bne $sl $zero 100
+Load/store
+lw $tO, O($s1)
+lw $tl, (A)
+lw$t2, )
+sw $t0, (C)
+sw $tl, (D)
+sw $t2,

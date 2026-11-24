@@ -1,0 +1,213 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大109｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大109｜軟體逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中6題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>Part I 三題與 Part II 五題，維持原分區編號。Bloom 以36組小參數核對，生成樹與LCS獨立枚舉。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>QDS1</td><td>真／假／假／視 Big-O 定義／假</td><td>疑義待確認</td><td><a href="#qds1">閱讀解析</a></td></tr><tr><td>QDS2</td><td>精確 E[(S/m)^h]；任意鍵需查詢分布</td><td>疑義待確認</td><td><a href="#qds2">閱讀解析</a></td></tr><tr><td>QDS3</td><td>db,be,df,ac,bc；64</td><td>已詳解</td><td><a href="#qds3">閱讀解析</a></td></tr><tr><td>QALG1</td><td>真／假</td><td>已詳解</td><td><a href="#qalg1">閱讀解析</a></td></tr><tr><td>QALG2</td><td>Θ(n log log n)</td><td>已詳解</td><td><a href="#qalg2">閱讀解析</a></td></tr><tr><td>QALG3</td><td>線性選中位數＋三向切割</td><td>已詳解</td><td><a href="#qalg3">閱讀解析</a></td></tr><tr><td>QALG4</td><td>001010；長6</td><td>已詳解</td><td><a href="#qalg4">閱讀解析</a></td></tr><tr><td>QALG5</td><td>Θ(n³ log log n)</td><td>已詳解</td><td><a href="#qalg5">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="qds1">QDS1 資料結構五項是非</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QDS1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qds1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. Answer True or False for the following statements. Give correct answers for False
+statements. (30%, 6% for each question)
+(I) In static hashing, the worst-case number of comparisons needed for a successful search
+is O(n) for open addressing. The number could be reduced to O(log n) by using
+balanced search tree.
+(2) Let di be the degree of vertex i in a graph Gwith = nand IEI = e, then e
+(3) The path from vertex u to vertex v on a minimal cost spanning tree of an undirected
+graph G is also a shortest path from u to v.
+(4) Let G be a graph with e edges and v vertices. If G is represented by adjacency lists,
+DFS requires O(ev2) time.
+(5) IfanAOV network represents a feasible project, its topological order is not unique.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷五項是非並更正錯項。(1) 靜態雜湊使用開放定址，成功搜尋最壞 O(n) 次比較，改用平衡搜尋樹可降為 O(log n)。(2) 圖的邊數等於各頂點度數之和。(3) 無向圖最小生成樹上 u 到 v 的路徑也是原圖的最短路。(4) 用鄰接串列儲存有 e 條邊、v 個頂點的圖，DFS 需要 O(ev²) 時間。(5) 可行的 AOV 專案有不唯一的拓樸序。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 第 (4) 項原文給的是 <code>O(ev²)</code>，結論取決於是否允許鬆上界，以及是否納入 <code>e=0</code>。以下保留條件並逐項作答。</p>
+<ol>
+<li><strong>真。</strong> 開放定址的成功搜尋可能得探查同一長碰撞鏈中的 <code>n</code> 個鍵，最壞為 <code>O(n)</code>。平衡搜尋樹的高度是 <code>O(log n)</code>，每層比較常數次。</li>
+<li><strong>假。</strong> 無向圖中每條邊為兩個端點各貢獻一次度數，故 <code>Σ deg(vᵢ)=2e</code>。有向圖若只加總出度，才是 <code>e</code>。</li>
+<li><strong>假。</strong> 三角形取 <code>w(uv)=1.5</code>、<code>w(ux)=w(xv)=1</code>。MST 選兩條權 1 的邊，樹上 <code>u→x→v</code> 長 2，原圖的 <code>u→v</code> 長 1.5。</li>
+<li><strong>緊確界是 <code>Θ(v+e)</code>。</strong> 完整 DFS 森林逐一處理頂點，並掃過鄰接串列，每條無向邊至多掃兩次。當 <code>e≥1</code> 時 <code>v+e≤2ev²</code>，所以 <code>O(ev²)</code> 作為鬆上界成立。若要一致涵蓋任意大的無邊圖，<code>ev²=0</code> 無法界住 <code>Θ(v)</code>。考題若把該敘述當成緊確時間，應改成 <code>Θ(v+e)</code>。</li>
+<li><strong>假。</strong> AOV 專案可行表示無有向環，因而存在拓樸序。只有 <code>A→B→C</code> 的鏈是可行專案，但唯一拓樸序就是 <code>A,B,C</code>。</li>
+</ol>
+<h2 id="qds2">QDS2 Bloom filter 誤判率</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QDS2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qds2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. A Bloom Filter consists of m bits of memory and h uniform and independent hash functions
+f, ... ,fh. Each f hashes a key k to an integer in the range [I, m]. Initially all m filter bits are zero,
+and the data set is empty. When key k is added to the data set, bitsfi(k), .. ., fh(k) of the
+filter are set to I. When a query &quot;Is key k is in the data set?&quot; is made, bitsfl(k),
+are examined. The query answer is &quot;maybe&quot; if all these bits are I. Otherwise, the answer is &quot;no.&quot;
+A filter error occurs whenever the answer is &quot;maybe&quot; and the key is not in the data set. Assume
+that key k is an integer in the range [I, n] and u updates are made. Compute the probability of
+filter error for an arbitrary query after the u-th update. (10%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Bloom filter 起始有 m 個 0 bit，使用 h 個獨立均勻的雜湊函數。插入鍵 k 就把其 h 個雜湊位置設為 1。查詢時若這些位置全為 1 則回答「可能有」，否則回答「沒有」。鍵不在集合卻答「可能有」是誤判。鍵範圍 1 到 n，求第 u 次更新後任意查詢的誤判機率。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原文給更新次數 <code>u</code>，但未指定是否重複鍵或查詢分布。以下給定不同鍵數 <code>d</code>，分別算未插入鍵與均勻任意查詢的機率。</p>
+<p>在各不同鍵的雜湊值獨立且均勻的模型，<code>d</code> 個不同鍵給 <code>hd</code> 次均勻放球。重複插入同一鍵會重設原有位置，因此 <code>d≤u</code>。一個指定 bit 保持為 0 的機率是 <code>(1−1/m)^(hd)</code>。令 <code>S</code> 為已置 1 的 bit 數。查詢一個未插入鍵時，給定 <code>S=s</code>，其 <code>h</code> 次雜湊皆落在 1 的位置的機率為 <code>(s/m)^h</code>。因此精確值為</p>
+<pre><code data-language="text">P(誤判 | 鍵未插入) = E[(S/m)^h]
+                   = Σₛ (m)ₛ × Stirling₂(hd,s) × s^h / m^(hd+h)</code></pre>
+<p>和式取 <code>s=0,…,min(m,hd)</code>。<code>Stirling₂(hd,s)</code> 將 <code>hd</code> 次投擲分成 <code>s</code> 組非空集合，<code>(m)ₛ=m(m−1)…(m−s+1)</code> 將這些組指定到相異 bit，分母為所有投擲及查詢方式。常見近似為 <code>[1−(1−1/m)^(hd)]^h</code>，相當於用平均佔用比例取代 <code>S/m</code>。例如 <code>m=2,h=2,d=1</code> 時 <code>S=1</code> 和 <code>S=2</code> 各半，精確值是 <code>(1/4+1)/2=5/8</code>，近似為 <code>9/16</code>。</p>
+<p>已插入鍵的誤判率為 0。若從 <code>1,…,n</code> 均勻且獨立取查詢鍵，總誤判率為 <code>(1−d/n)E[(S/m)^h]</code>。若每次插入皆相異，可代 <code>d=u</code>。若插入鍵獨立均勻且可重複，則可再對 <code>d</code> 平均，其機率為 <code>(n)ᵈ↓ × Stirling₂(u,d)/n^u</code>，其中 <code>(n)ᵈ↓</code> 表示下降階乘。</p>
+<h2 id="qds3">QDS3 最小生成樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QDS3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qds3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 ·
+Part Ⅰ ·
+考試日期 : 0210 , 節次 : 2
+請於答案卷佧 ) 作答 , 於本試題紙上作答者 , 不予計
+資料結構 ( 50 % )
+Answer True or False for the following statements• Give correct answers for False
+statements. ( 30 % , 6 % for each question)
+( 1 ) lnstatichashing, the worst-casenumberofcompansonsneeded forasuccessful search
+is O(n) for open addressing. The number could be reduced t0 0(log n) bY using
+balanced search tree.
+( 3 ) The path from vertex u tO venex 、 , on a minimal cost spanmng tree Ofan undirected
+graph G is also a shoflest path om &quot; t0
+( 4 ) Let G be a graph with e edges and v vertices. If G is represented by adjacency listS&#x27;
+DFS requires 0 ( e ) time.
+( 5 ) IfanAOV network represents a feasible project, its topological order is notunique•
+A B100m FiIter consists Of bits ofmemory and uniform and independent hash fimctionsfl&#x27;
+, … , , Eachfihashes akey t0 anintegerinthe range 卩 , &quot; lnitially all filterbits are zero&#x27;
+and the data set is empty. key is added t0 the data set, bitsf1(k)&#x27;f2(k)&#x27; … 。 ( ) 0fthe
+filter are set tO 1. When a query &quot;ls key is in the data set? ” is mad% bitsf1(k)&#x27;f2(k), … 。 (
+areexamined. The query answeris &#x27;fnaybe ” ifall these bits are l• ()therwisetheansweris “ 0. &#x27;
+Afiltererroroccurs wheneverthe answer is &#x27;%naybe ” andthekey is notinthe data set• Assume
+that key is mteger in the range 卩 , and &quot; updates are made• Compute the probability 0f
+filter error for arbitrary query afterthe u-thupdate. ( 10 % )
+Considerthe following graph:
+2
+13
+8
+7
+24
+9
+21
+15
+Compute minimum costand construct mimmum spanning tree• ( 10 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依原圖求最小生成樹與總成本。圖的邊為 db(7)、be(9)、df(12)、de(13)、ac(15)、ef(18)、bc(21)、ab(24)、ce(29)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 選 <code>db(7), be(9), df(12), ac(15), bc(21)</code>，總權重 <code>64</code>。</p>
+<p>Kruskal 按權重由小到大掃。先接 <code>db,be,df</code>，四點 <code>b,d,e,f</code> 已相連，故跳過 <code>de(13)</code>。<code>ac(15)</code> 連接剩下兩點。<code>ef(18)</code> 的兩端已有路徑，跳過。<code>bc(21)</code> 接合最後兩個連通分量，得到六點五邊的樹。由 cut property，每次接受的邊是當時連接不同分量的最輕選擇，故總權最小。所有邊權相異，MST 唯一。獨立枚舉全部五邊組合有 55 棵生成樹，最小權重也為 64。</p>
+<h2 id="qalg1">QALG1 兩個指數 Big-O 判斷</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QALG1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">編號 : 28
+國立成功大學 18 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第 2 頁 , 共 2 頁
+Part Ⅱ · 演算法 ( 50 % )
+考試日期 : 0210 , 節次 : 2
+2.
+3.
+4.
+5 ·
+Give asymptotic upper and lower bound for ( ) 、 T( 、 ) 十 . Assume that &quot; ) is constant
+forsuffcientlysmall Make your bounds astightas possible. ( 10 % )
+Showhowthetime complexityofquicksoncan bemadetorun inO(nlgn) time. ( 10 % )
+Detemine anLongestCommon Subsequenceof&lt;l,O,0,1 0 , 1 , 0 , 1 &gt; and &lt; 0 , 1 , 0 , 1 , 1 0 , 1 1 , 0 &gt;. ( 10 % )
+lfpossible, usethe mastermethodto solve T(n) = 27 丆 ( 一 ) +@(一一). ( 10 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用 Big-O 定義判斷 5^(n+1)=O(5^n) 與 6^(2n)=O(6^n) 是否成立。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> <code>5^(n+1)=O(5^n)</code> 成立，<code>6^(2n)=O(6^n)</code> 不成立。</p>
+<p>第一式的比值恆為 5，直接取 Big-O 常數 <code>c=5</code>。第二式比值為 <code>6^n</code>，隨 <code>n</code> 無限增加，超過任何固定常數，故無法滿足定義。</p>
+<h2 id="qalg2">QALG2 平方根遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QALG2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qalg2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Give asymptotic upper and lower bound for T (n) = &quot;T (A171) + n . Assume that T(n) is constant
+for suffciently small n. Make your bounds as tight as possible. (10%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求 T(n)=√n T(√n)+n 的漸近上下界，要求盡可能緊確。充分小的 n，其 T(n) 是常數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> <code>T(n)=Θ(n log log n)</code>。</p>
+<p>將 <code>T(n)=√n T(√n)+n</code> 除以 <code>n</code>。令 <code>S(n)=T(n)/n</code>，便有 <code>S(n)=S(√n)+1</code>。第 <code>k</code> 次平方根後輸入是 <code>n^(1/2^k)</code>。取固定基底門檻 <code>c&gt;1</code>，到達 <code>n^(1/2^k)≤c</code> 等價於 <code>2^k≥log n/log c</code>，故深度為 <code>Θ(log log n)</code>。每層為 <code>S</code> 增加 1，底層貢獻常數。乘回 <code>n</code> 得緊確上下界。</p>
+<h2 id="qalg3">QALG3 保證最壞 O(n log n) 的 quicksort</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QALG3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qalg3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Show how the time complexity of quicksort can be made to run in O(nlg n) time. (10%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明如何使 quicksort 的時間複雜度達到 O(n lg n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 用確定性線性選擇找精確中位數為 pivot，採三向 partition。</p>
+<p>Median of medians 將元素以五個為一組找組中位數，再從組中位數遞迴挑 pivot。每一側至少丟掉 <code>3n/10−O(1)</code> 個元素，單次選擇成本滿足 <code>S(n)≤S(⌈n/5⌉)+S(7n/10+O(1))+O(n)=O(n)</code>。用這個選擇程序取得精確中位數，線性時間分成 <code>&lt;pivot</code>、<code>=pivot</code>、<code>&gt;pivot</code> 三段，只對小於及大於兩段遞迴，兩段各至多 <code>⌊n/2⌋</code> 個元素。每層總選擇和 partition 成本 <code>O(n)</code>，至多 <code>O(log n)</code> 層，故最壞 <code>O(n log n)</code>。隨機 pivot 的典型保證是期望 <code>O(n log n)</code>。</p>
+<h2 id="qalg4">QALG4 最長共同子序列</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QALG4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qalg4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. Determine an Longest Common Subsequence of and I (10%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求序列 ⟨1,0,0,1,0,1,0,1⟩ 與 ⟨0,1,0,1,1,0,1,1,0⟩ 的一個最長共同子序列。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 長度 <code>6</code>，其中一組為 <code>0,0,1,0,1,0</code>。</p>
+<p>對 <code>A=10010101</code>、<code>B=010110110</code>，令 <code>L(i,j)</code> 為兩前綴的 LCS 長度。空前綴給 0。末字元相同取 <code>L(i−1,j−1)+1</code>，不同取 <code>max(L(i−1,j),L(i,j−1))</code>。相同時可用兩末字元接在前綴最佳解後，不同時兩末字元至少得捨一個，所以遞迴完整涵蓋最佳解。</p>
+<pre><code data-language="text">       ε 0 1 0 1 1 0 1 1 0
+ε      0 0 0 0 0 0 0 0 0 0
+1      0 0 1 1 1 1 1 1 1 1
+0      0 1 1 2 2 2 2 2 2 2
+0      0 1 1 2 2 2 3 3 3 3
+1      0 1 2 2 3 3 3 4 4 4
+0      0 1 2 3 3 3 4 4 4 5
+1      0 1 2 3 4 4 4 5 5 5
+0      0 1 2 3 4 4 5 5 5 6
+1      0 1 2 3 4 5 5 6 6 6</code></pre>
+<p>從右下角回溯，先捨棄 <code>A[8]</code>，再取匹配 <code>(7,9),(6,7),(5,6),(4,4),(3,3),(2,1)</code>，索引從 1 起。反轉順序即為所列子序列。右下值為 6，也排除了長度 7 的可能。</p>
+<h2 id="qalg5">QALG5 Master theorem 的對數邊界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/109/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QALG5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/qalg5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 ·
+Give asymptotic upper and lower bound for ( ) 、 T( 、 ) 十 . Assume that &quot; ) is constant
+forsuffcientlysmall Make your bounds astightas possible. ( 10 % )
+Showhowthetime complexityofquicksoncan bemadetorun inO(nlgn) time. ( 10 % )
+Detemine anLongestCommon Subsequenceof&lt;l,O,0,1 0 , 1 , 0 , 1 &gt; and &lt; 0 , 1 , 0 , 1 , 1 0 , 1 1 , 0 &gt;. ( 10 % )
+lfpossible, usethe mastermethodto solve T(n) = 27 丆 ( 一 ) +@(一一). ( 10 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>若能使用 Master method，請以該法求解 T(n)=27T(n/3)+Θ(n³/lg n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> <code>Θ(n³ log log n)</code>。基本三情況版無法直接套，因 <code>n³/lg n</code> 只比 <code>n^(log₃27)=n³</code> 少一個對數因子。涵蓋對數次方 <code>−1</code> 的延伸版可以使用。</p>
+<p>也可直接展開。令 <code>n=3^k</code>，<code>S(k)=T(3^k)/27^k</code>。因 <code>lg(3^k)=k lg 3</code>，代入得 <code>S(k)=S(k−1)+Θ(1/k)</code>。到固定小規模為止，把各層相加是調和和 <code>Θ(log k)</code>，底層 <code>S</code> 為常數。代回 <code>k=log₃ n</code>，即得 <code>T(n)=Θ(n³ log log n)</code>。用遞迴樹理解亦同，第 <code>i</code> 層有 <code>27^i</code> 個規模 <code>n/3^i</code> 的子問題，總非遞迴成本為 <code>Θ(n³/(lg n−i lg 3))</code>，累加至固定基底門檻即可。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

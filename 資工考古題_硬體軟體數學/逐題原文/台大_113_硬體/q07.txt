@@ -1,0 +1,50 @@
+﻿〔PDF 第 5 頁〕
+7 · 【 10 points] A group ofresearchersat Massachusetts lnstitute ofTechnologydeveloped a LLM called TinyChatto run on
+weak, power-constrained edge devices (https://hanlab.mit.edu/.blog/tinvchat). First, they profiled the execution time of
+TinyChat in thetargetapplication scenario to understand the workload. The LLM workload was broken down intotwo stages,
+Context stage and Generation Stage, and the profile revealed that the Generation Stage dominated the execution time, as
+Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they used arithmetic intenslty and roofline
+
+〔PDF 第 6 頁〕
+311
+國立臺灣大學 113 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統
+題號 : 311
+節次 :
+2
+共 9 頁之第 6 頁
+model to characterizethe workload, and thefigure below reported the arithmetic intensityforthetwostages.
+Context ( 200 toke )
+一 Gene 0 20 tokens
+310 ms
+180 —Generation-Stage:
+Arithmetic lntensity = 4
+1 4TFLOPS-GW4A16)-
+Con stage.
+Arithmetic lntensity
+108
+> 165
+72
+Generation Stage:
+Arithmetic lntensity = 1
+ITFLOPS ( w16A16 )
+0
+0
+150
+225
+300
+Arithmetic lntensity (FLOPs/Byte)
+Suppose we are designing a processorchip and fine-tune the LLM fora similar application, which ofthe followingstatements
+is/aretrue?
+(A)
+We should include more arithmetic units in the chip design as itwill increase the peakthroughput and effectively
+acceleratethe LLM.
+(B)
+Because the performance Ofthe LLM is mostlymemory-bound, increasingthe memory bandwidth should improvethe
+performance.
+lncreasingthe clock rateforthe processorshould improvethe powerefficiency in terms ofthroughput perwatt.
+(D)
+lmprovingthe branch predictorshould greatly increase the performance because better branch prediction can reduce the
+control hazards.
+Supposethe original LLM uses FP16to storethe parameters, compressingthe model to use FP8 parametersshoutd
+accelerate the LLM by approximately2 times.

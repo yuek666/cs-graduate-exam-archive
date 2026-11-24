@@ -1,0 +1,19 @@
+﻿〔PDF 第 3 頁〕
+8. In Modern GPU Architectures (SIMT - Single Instruction, Multiple Threads), how
+are memory divergence and control divergence handled?
+A. If threads within a single Warp take different paths of an if-else branch, the
+hardware serializes the execution, executing both paths for all threads but
+masking off writes for inactive threads.
+
+〔PDF 第 4 頁〕
+115
+B. Memory Coalescing occurs when threads in a Warp access contiguous memory
+addresses, allowing the GPU memory controller to combine them into a single
+high-bandwidth transaction.
+C. GPUs rely on massive L3 caches (hundreds of MBs) rather than thread-level
+parallelism to hide memory latency.
+D. A Shared Memory (or Scratchpad) bank conflict occurs when multiple threads
+in a Warp try to access different addresses that map to the same physical
+memory bank in the same cycle.
+E. Unlike CPUs, GPUs strictly avoid context switching and run a single kernel to
+completion before starting another.

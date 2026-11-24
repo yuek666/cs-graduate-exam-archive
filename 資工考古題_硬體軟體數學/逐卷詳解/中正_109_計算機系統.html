@@ -1,0 +1,879 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正109｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正109｜計算機系統逐題詳解</h1>
+<p>本卷共20題，已逐題分析全部題號。 其中14題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>五個試題頁先核圖補記。單選 Q1.1–1.10 與 Q2–11 都保留原編號。Banker 各 120 序重算、binary32 檢查，並附 FF 時序與移位暫存器圖。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1.1</td><td>D 若指復原中的一致性判斷；全盤 fsck 並非必要</td><td>疑義待確認</td><td><a href="#q1-1">閱讀解析</a></td></tr><tr><td>Q1.2</td><td>A：copy-on-write</td><td>已詳解</td><td><a href="#q1-2">閱讀解析</a></td></tr><tr><td>Q1.3</td><td>無限制狀態轉移時 B、E 都可成立</td><td>疑義待確認</td><td><a href="#q1-3">閱讀解析</a></td></tr><tr><td>Q1.4</td><td>C：linked allocation</td><td>已詳解</td><td><a href="#q1-4">閱讀解析</a></td></tr><tr><td>Q1.5</td><td>C：atomicity</td><td>已詳解</td><td><a href="#q1-5">閱讀解析</a></td></tr><tr><td>Q1.6</td><td>一般未額外授權選 E</td><td>疑義待確認</td><td><a href="#q1-6">閱讀解析</a></td></tr><tr><td>Q1.7</td><td>D：硬體同步例外</td><td>已詳解</td><td><a href="#q1-7">閱讀解析</a></td></tr><tr><td>Q1.8</td><td>應用程式 API 預期 B 中的 fork</td><td>疑義待確認</td><td><a href="#q1-8">閱讀解析</a></td></tr><tr><td>Q1.9</td><td>典型 MLFQ 選 B</td><td>已詳解</td><td><a href="#q1-9">閱讀解析</a></td></tr><tr><td>Q1.10</td><td>B：頁目前不在記憶體</td><td>已詳解</td><td><a href="#q1-10">閱讀解析</a></td></tr><tr><td>Q2</td><td>指標樹上限 70403120791552 bytes</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>先抹才能重寫、P/E 壽命；GC 回收、WL 平衡、OP 預留</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>第一不安全；第二安全，例如 P1 P2 P0 P3 P4</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>加 RAM、降低多道程度、加快 paging I/O</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>同動態指令數時等速</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>10(N+4) ns（忽略級間開銷）</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>3.5</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>2×3 全為 0xC2000000（−32）</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>Tmin=TC2Q,max+Tcp+Tsetup；hold 另檢查</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>同緣、只有 Q、保持真值：4 DFF、6 NOT、約 8.33 GHz</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q1-1">Q1.1 Log-structured 檔案系統的崩潰復原</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正109計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+1 單選題 ( 2 % each):
+本科目共 5 頁第 1 頁
+(1) Consider a system crash on a log-structured 0 system. Which one Of the following events must
+occur?
+A.
+B.
+C.
+D
+E.
+( 2 )
+Only aborted transactions must be completed.
+AIItransactions in the 10g must be completed
+AII transactions in the log must be marked as invalid.
+FiIe consistency checking must be performed.
+None ofthe above will occur.
+allows the parent and child processes tO initially share the same pages, but when eithe
+process modifies apage, acopy Ofthe shared page is created.
+A.
+B.
+C.
+Copy-on-write
+Zero-fill-on-demand
+Memory-mapped
+VirtuaI memory fork
+Copy-on-reference
+( 3 ) Whichofthe following statements is tme?
+A.
+0
+D.
+Asafe state is a deadlocked state.
+Asafe state may lead tO a deadlocked state.
+An unsafe state is necessarily, and by definition, always a deadlocked state.
+AdeadIocked state maylead to a safe state.
+Anunsafe state may lead t0 a safe state.
+( 4 ) The file-allocation table (FAT) used in some file systems is an example of
+B.
+C.
+D.
+E.
+contiguous allocation
+indexed allocation
+linked allocation
+multllevel index
+extent-based allocation
+( 5 ) A solution tO the critical section problem does 110t have tO satisfy which Of the following
+requirements?
+D.
+E.
+mutual exclusion
+progress
+atomicity
+bounded waiting
+AII ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>log-structured file system 崩潰後何者必然？A 只補被中止交易，B 補完 log 全部交易，C 所有交易標無效，D 檔案一致性檢查，E 以上都不發生。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> D 若指廣義的一致性復原合理，若指完整 fsck，沒有必然。</p>
+<p><strong>答案：</strong> D 若指復原中的一致性判斷；全盤 fsck 並非必要。</p>
+<p>典型 LFS 從最後有效 checkpoint 恢復狀態，再讀之後的 log 資訊，採納完整版本、略過無法復原的部分，必要時修復目錄與 inode 的一致性。A、B、C 都對交易一概而論。D 若指一致性恢復或驗證，符合此意。若特指完整掃磁碟的 fsck，LFS 可以只做 checkpoint 與 roll-forward，並無必然。E 的字面「都不會發生」也強過「沒有一項必然」。 <a href="https://people.eecs.berkeley.edu/~brewer/cs262/LFS.pdf">Sprite LFS 原論文</a></p>
+<h2 id="q1-2">Q1.2 fork 的 copy-on-write</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正109計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+1 單選題 ( 2 % each):
+本科目共 5 頁第 1 頁
+(1) Consider a system crash on a log-structured 0 system. Which one Of the following events must
+occur?
+A.
+B.
+C.
+D
+E.
+( 2 )
+Only aborted transactions must be completed.
+AIItransactions in the 10g must be completed
+AII transactions in the log must be marked as invalid.
+FiIe consistency checking must be performed.
+None ofthe above will occur.
+allows the parent and child processes tO initially share the same pages, but when eithe
+process modifies apage, acopy Ofthe shared page is created.
+A.
+B.
+C.
+Copy-on-write
+Zero-fill-on-demand
+Memory-mapped
+VirtuaI memory fork
+Copy-on-reference
+( 3 ) Whichofthe following statements is tme?
+A.
+0
+D.
+Asafe state is a deadlocked state.
+Asafe state may lead tO a deadlocked state.
+An unsafe state is necessarily, and by definition, always a deadlocked state.
+AdeadIocked state maylead to a safe state.
+Anunsafe state may lead t0 a safe state.
+( 4 ) The file-allocation table (FAT) used in some file systems is an example of
+B.
+C.
+D.
+E.
+contiguous allocation
+indexed allocation
+linked allocation
+multllevel index
+extent-based allocation
+( 5 ) A solution tO the critical section problem does 110t have tO satisfy which Of the following
+requirements?
+D.
+E.
+mutual exclusion
+progress
+atomicity
+bounded waiting
+AII ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>父子程序起先共享頁，任何一方寫時才建立副本，是哪種機制？A COW、B demand zero-fill、C mmap、D virtual-memory fork、E copy-on-reference。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> A：copy-on-write。</p>
+<p>先共用實體頁並以唯讀或等效權限映射。寫入產生例外後，核心為寫入方分配並複製頁，更新映射再重做寫入。其餘讀取者可繼續共用原頁。觸發條件是 write，故選 A。</p>
+<h2 id="q1-3">Q1.3 安全、不安全和死結狀態</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正109計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+1 單選題 ( 2 % each):
+本科目共 5 頁第 1 頁
+(1) Consider a system crash on a log-structured 0 system. Which one Of the following events must
+occur?
+A.
+B.
+C.
+D
+E.
+( 2 )
+Only aborted transactions must be completed.
+AIItransactions in the 10g must be completed
+AII transactions in the log must be marked as invalid.
+FiIe consistency checking must be performed.
+None ofthe above will occur.
+allows the parent and child processes tO initially share the same pages, but when eithe
+process modifies apage, acopy Ofthe shared page is created.
+A.
+B.
+C.
+Copy-on-write
+Zero-fill-on-demand
+Memory-mapped
+VirtuaI memory fork
+Copy-on-reference
+( 3 ) Whichofthe following statements is tme?
+A.
+0
+D.
+Asafe state is a deadlocked state.
+Asafe state may lead tO a deadlocked state.
+An unsafe state is necessarily, and by definition, always a deadlocked state.
+AdeadIocked state maylead to a safe state.
+Anunsafe state may lead t0 a safe state.
+( 4 ) The file-allocation table (FAT) used in some file systems is an example of
+B.
+C.
+D.
+E.
+contiguous allocation
+indexed allocation
+linked allocation
+multllevel index
+extent-based allocation
+( 5 ) A solution tO the critical section problem does 110t have tO satisfy which Of the following
+requirements?
+D.
+E.
+mutual exclusion
+progress
+atomicity
+bounded waiting
+AII ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選真。A 安全即死結，B 安全可能演變死結，C 不安全必死結，D 死結可能到安全，E 不安全可能到安全。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷單選但沒指定是否執行避免或外部復原，B、E 都有可行例子。</p>
+<p><strong>答案：</strong> 無限制狀態轉移時 B、E 都可成立。</p>
+<p>安全表示存在讓各行程完成的資源授權序列。A、C 錯，安全無既有死結，不安全也未必已經互等。例有資源 A、B 各一且兩行程最大各需兩種。起初兩資源空閒，狀態安全；若各分一種給不同程序，再互相請求對方所持資源，可以死結，故 B 可成立。兩程序各持一種而尚未互等時，若其中一方自願先釋放，狀態可回安全，故 E 也可成立。若假定 Banker 一直執行，會拒絕使安全變不安全的分配；D 要從已死結回安全，通常需外部回收、終止或搶占。原卷單選缺少轉移規則。</p>
+<h2 id="q1-4">Q1.4 FAT 是鏈結式配置</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正109計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+1 單選題 ( 2 % each):
+本科目共 5 頁第 1 頁
+(1) Consider a system crash on a log-structured 0 system. Which one Of the following events must
+occur?
+A.
+B.
+C.
+D
+E.
+( 2 )
+Only aborted transactions must be completed.
+AIItransactions in the 10g must be completed
+AII transactions in the log must be marked as invalid.
+FiIe consistency checking must be performed.
+None ofthe above will occur.
+allows the parent and child processes tO initially share the same pages, but when eithe
+process modifies apage, acopy Ofthe shared page is created.
+A.
+B.
+C.
+Copy-on-write
+Zero-fill-on-demand
+Memory-mapped
+VirtuaI memory fork
+Copy-on-reference
+( 3 ) Whichofthe following statements is tme?
+A.
+0
+D.
+Asafe state is a deadlocked state.
+Asafe state may lead tO a deadlocked state.
+An unsafe state is necessarily, and by definition, always a deadlocked state.
+AdeadIocked state maylead to a safe state.
+Anunsafe state may lead t0 a safe state.
+( 4 ) The file-allocation table (FAT) used in some file systems is an example of
+B.
+C.
+D.
+E.
+contiguous allocation
+indexed allocation
+linked allocation
+multllevel index
+extent-based allocation
+( 5 ) A solution tO the critical section problem does 110t have tO satisfy which Of the following
+requirements?
+D.
+E.
+mutual exclusion
+progress
+atomicity
+bounded waiting
+AII ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>FAT 是 A 連續、B 索引、C 鏈結、D 多層索引、E extent 中的哪類？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> C：linked allocation。</p>
+<p>目錄記起始 cluster。FAT 每個 cluster 的 entry 存下一 cluster 或 EOF 標記，依鏈即可走訪檔案。雖然指標集中在一張表，資料位置仍由 next 鏈而非按檔案 offset 直接索引。</p>
+<h2 id="q1-5">Q1.5 臨界區問題的三要求</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正109計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+1 單選題 ( 2 % each):
+本科目共 5 頁第 1 頁
+(1) Consider a system crash on a log-structured 0 system. Which one Of the following events must
+occur?
+A.
+B.
+C.
+D
+E.
+( 2 )
+Only aborted transactions must be completed.
+AIItransactions in the 10g must be completed
+AII transactions in the log must be marked as invalid.
+FiIe consistency checking must be performed.
+None ofthe above will occur.
+allows the parent and child processes tO initially share the same pages, but when eithe
+process modifies apage, acopy Ofthe shared page is created.
+A.
+B.
+C.
+Copy-on-write
+Zero-fill-on-demand
+Memory-mapped
+VirtuaI memory fork
+Copy-on-reference
+( 3 ) Whichofthe following statements is tme?
+A.
+0
+D.
+Asafe state is a deadlocked state.
+Asafe state may lead tO a deadlocked state.
+An unsafe state is necessarily, and by definition, always a deadlocked state.
+AdeadIocked state maylead to a safe state.
+Anunsafe state may lead t0 a safe state.
+( 4 ) The file-allocation table (FAT) used in some file systems is an example of
+B.
+C.
+D.
+E.
+contiguous allocation
+indexed allocation
+linked allocation
+multllevel index
+extent-based allocation
+( 5 ) A solution tO the critical section problem does 110t have tO satisfy which Of the following
+requirements?
+D.
+E.
+mutual exclusion
+progress
+atomicity
+bounded waiting
+AII ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>臨界區解不用滿足哪個標準要求？A 互斥、B 進展、C 原子性、D 有界等待、E 以上全部。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> C：atomicity。</p>
+<p>教材標準要求是 mutual exclusion、progress 和 bounded waiting。原子硬體操作能用來建置鎖，但臨界區內的程式可含很多條指令，甚至因排程被暫停，只要其他參與者無法同時進入。</p>
+<h2 id="q1-6">Q1.6 使用者模式的特權操作</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q1.6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正109計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 5 頁第 2 頁
+( 6 ) Which ofthe following can be directly done by an application (i.e., not via a system call that asks
+the OS to do (t) running in user mode?
+A. Disarm lnterrupts
+B. Setthe system timer
+C. Modify the interrupt vector
+D. Execute an I/O instructron
+E. None ofthe above canbe done in usermode.
+( 7 ) ln OSs for modern machines, what is the rmmediate result ifa process generates an address that is
+oulside its legal address range?
+A. Blue Screen ofDeath
+B. Deadlock
+0 The program will probably notwork right
+D. Ahardware interrupt (trap) will occur
+E. The system call will return anerror
+( 8 ) Whatsystem call does a Linuxjob normally use to start another copy ofitself?
+A. c1011e
+B. fork /exec
+0 shell
+D. dispatch
+E. Noneofthe above is used by a Linuxjob use to start another copy ofitself.
+( 9 ) When an OS is using a Multilevel Feedback Quetung system for scheduling, how is the CPU time
+divided betweenthe queues?
+A. Each level gets apredefined percentage ofthe CPIJ time.
+B. The top v is exhausted and then the next level gets aturn, etc.
+0 Eachlevel gets the samepercentage ofthe cptJ time.
+D. The percentage oftime allocated to a queue vanes with the performance ofthe jobs in tha
+queue. lfthey runtoo long the percentage is decreased.
+E. Each OS is designeddifferently.
+( 10 ) With paged memory hardware there was a bit in each page table entry called the „valid ” bit that
+originally meant the page was not apart ofthe logical address space for the process. When Virtual
+Memory was implementedontop ofthishardware we changed the significance ofthatbit. What did
+itnowmean?
+A. The page had notbeen referenced lately.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>一般 user-mode 程式不用 syscall 可直接做何者？A 關中斷、B 設系統 timer、C 改 interrupt vector、D 執行 I/O 指令、E 以上皆無。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按預設未特別授權的 user mode；裝置授權與特定 ISA 可以改變 D。</p>
+<p><strong>答案：</strong> 一般未額外授權選 E。</p>
+<p>中斷遮蔽、系統時鐘控制、向量表和特權裝置 I/O 都牽涉全系統保護，一般使用者程式只能經受控介面請求服務。某些平台可事先給個別裝置 port 權限，授權後 user mode 的某些 I/O 指令可直接執行。原題未說有這種授權。 <a href="https://man7.org/linux/man-pages/man2/ioperm.2.html">Linux ioperm(2)</a></p>
+<h2 id="q1-7">Q1.7 存取非法地址時的同步例外</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q1.7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正109計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 5 頁第 2 頁
+( 6 ) Which ofthe following can be directly done by an application (i.e., not via a system call that asks
+the OS to do (t) running in user mode?
+A. Disarm lnterrupts
+B. Setthe system timer
+C. Modify the interrupt vector
+D. Execute an I/O instructron
+E. None ofthe above canbe done in usermode.
+( 7 ) ln OSs for modern machines, what is the rmmediate result ifa process generates an address that is
+oulside its legal address range?
+A. Blue Screen ofDeath
+B. Deadlock
+0 The program will probably notwork right
+D. Ahardware interrupt (trap) will occur
+E. The system call will return anerror
+( 8 ) Whatsystem call does a Linuxjob normally use to start another copy ofitself?
+A. c1011e
+B. fork /exec
+0 shell
+D. dispatch
+E. Noneofthe above is used by a Linuxjob use to start another copy ofitself.
+( 9 ) When an OS is using a Multilevel Feedback Quetung system for scheduling, how is the CPU time
+divided betweenthe queues?
+A. Each level gets apredefined percentage ofthe CPIJ time.
+B. The top v is exhausted and then the next level gets aturn, etc.
+0 Eachlevel gets the samepercentage ofthe cptJ time.
+D. The percentage oftime allocated to a queue vanes with the performance ofthe jobs in tha
+queue. lfthey runtoo long the percentage is decreased.
+E. Each OS is designeddifferently.
+( 10 ) With paged memory hardware there was a bit in each page table entry called the „valid ” bit that
+originally meant the page was not apart ofthe logical address space for the process. When Virtual
+Memory was implementedontop ofthishardware we changed the significance ofthatbit. What did
+itnowmean?
+A. The page had notbeen referenced lately.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>行程存取非法位址，立即結果為何？A BSOD、B 死結、C 程式可能不正常、D 硬體 interrupt (trap)、E syscall 回傳錯誤。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> D：硬體同步例外。</p>
+<p>實際進行 load、store 或取指時，MMU 會檢查映射與權限。不合法會發出同步 fault/trap，由核心處理，視情況終止或送出訊號。僅把某個數值算在暫存器不必立刻 fault，須發生存取。</p>
+<h2 id="q1-8">Q1.8 Linux 行程複製與 exec</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q1.8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正109計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 5 頁第 2 頁
+( 6 ) Which ofthe following can be directly done by an application (i.e., not via a system call that asks
+the OS to do (t) running in user mode?
+A. Disarm lnterrupts
+B. Setthe system timer
+C. Modify the interrupt vector
+D. Execute an I/O instructron
+E. None ofthe above canbe done in usermode.
+( 7 ) ln OSs for modern machines, what is the rmmediate result ifa process generates an address that is
+oulside its legal address range?
+A. Blue Screen ofDeath
+B. Deadlock
+0 The program will probably notwork right
+D. Ahardware interrupt (trap) will occur
+E. The system call will return anerror
+( 8 ) Whatsystem call does a Linuxjob normally use to start another copy ofitself?
+A. c1011e
+B. fork /exec
+0 shell
+D. dispatch
+E. Noneofthe above is used by a Linuxjob use to start another copy ofitself.
+( 9 ) When an OS is using a Multilevel Feedback Quetung system for scheduling, how is the CPU time
+divided betweenthe queues?
+A. Each level gets apredefined percentage ofthe CPIJ time.
+B. The top v is exhausted and then the next level gets aturn, etc.
+0 Eachlevel gets the samepercentage ofthe cptJ time.
+D. The percentage oftime allocated to a queue vanes with the performance ofthe jobs in tha
+queue. lfthey runtoo long the percentage is decreased.
+E. Each OS is designeddifferently.
+( 10 ) With paged memory hardware there was a bit in each page table entry called the „valid ” bit that
+originally meant the page was not apart ofthe logical address space for the process. When Virtual
+Memory was implementedontop ofthishardware we changed the significance ofthatbit. What did
+itnowmean?
+A. The page had notbeen referenced lately.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Linux job 通常用什麼開出自身副本？A clone、B fork/exec、C shell、D dispatch、E 以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> B 是應用 API 預期選項，精確地說 fork 自己就可複製，底層可走 clone。</p>
+<p><strong>答案：</strong> 應用程式 API 預期 B 中的 fork。</p>
+<p><code>fork()</code> 建立同一程式及位址空間初始副本，父子可由回傳值分開走。<code>exec</code> 把呼叫行程映像替換成指定程式，通常在 fork 後拿來執行另一個映像，複製本身不用 exec。Linux 的 glibc fork 包裝也可用具等價旗標的 clone 進核心，所以 API 層與實際 syscall 名稱有別。 <a href="https://man7.org/linux/man-pages/man2/fork.2.html">Linux fork(2)</a></p>
+<h2 id="q1-9">Q1.9 MLFQ 的高階佇列優先</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q1.9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正109計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 5 頁第 2 頁
+( 6 ) Which ofthe following can be directly done by an application (i.e., not via a system call that asks
+the OS to do (t) running in user mode?
+A. Disarm lnterrupts
+B. Setthe system timer
+C. Modify the interrupt vector
+D. Execute an I/O instructron
+E. None ofthe above canbe done in usermode.
+( 7 ) ln OSs for modern machines, what is the rmmediate result ifa process generates an address that is
+oulside its legal address range?
+A. Blue Screen ofDeath
+B. Deadlock
+0 The program will probably notwork right
+D. Ahardware interrupt (trap) will occur
+E. The system call will return anerror
+( 8 ) Whatsystem call does a Linuxjob normally use to start another copy ofitself?
+A. c1011e
+B. fork /exec
+0 shell
+D. dispatch
+E. Noneofthe above is used by a Linuxjob use to start another copy ofitself.
+( 9 ) When an OS is using a Multilevel Feedback Quetung system for scheduling, how is the CPU time
+divided betweenthe queues?
+A. Each level gets apredefined percentage ofthe CPIJ time.
+B. The top v is exhausted and then the next level gets aturn, etc.
+0 Eachlevel gets the samepercentage ofthe cptJ time.
+D. The percentage oftime allocated to a queue vanes with the performance ofthe jobs in tha
+queue. lfthey runtoo long the percentage is decreased.
+E. Each OS is designeddifferently.
+( 10 ) With paged memory hardware there was a bit in each page table entry called the „valid ” bit that
+originally meant the page was not apart ofthe logical address space for the process. When Virtual
+Memory was implementedontop ofthishardware we changed the significance ofthatbit. What did
+itnowmean?
+A. The page had notbeen referenced lately.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>MLFQ 如何在 queues 間分 CPU？A 固定百分比、B 高階空後再下一階、C 同百分比、D 依工作表現調整該層比例、E 每個 OS 都不同。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 典型 MLFQ 選 B。</p>
+<p>每次決定下一工作時，先找最高優先的非空就緒佇列。同層可輪轉，單一工作用完 allotment 後降級，較低層需等高層暫無可執行工作。優先提升機制可避免飢餓。這個規則不事先分配每層的固定百分比，變形實作另可加配額。</p>
+<h2 id="q1-10">Q1.10 PTE valid/present 的未駐留語意</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q1.10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正109計算機系統原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q1.10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正109計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 5 頁第 2 頁
+( 6 ) Which ofthe following can be directly done by an application (i.e., not via a system call that asks
+the OS to do (t) running in user mode?
+A. Disarm lnterrupts
+B. Setthe system timer
+C. Modify the interrupt vector
+D. Execute an I/O instructron
+E. None ofthe above canbe done in usermode.
+( 7 ) ln OSs for modern machines, what is the rmmediate result ifa process generates an address that is
+oulside its legal address range?
+A. Blue Screen ofDeath
+B. Deadlock
+0 The program will probably notwork right
+D. Ahardware interrupt (trap) will occur
+E. The system call will return anerror
+( 8 ) Whatsystem call does a Linuxjob normally use to start another copy ofitself?
+A. c1011e
+B. fork /exec
+0 shell
+D. dispatch
+E. Noneofthe above is used by a Linuxjob use to start another copy ofitself.
+( 9 ) When an OS is using a Multilevel Feedback Quetung system for scheduling, how is the CPU time
+divided betweenthe queues?
+A. Each level gets apredefined percentage ofthe CPIJ time.
+B. The top v is exhausted and then the next level gets aturn, etc.
+0 Eachlevel gets the samepercentage ofthe cptJ time.
+D. The percentage oftime allocated to a queue vanes with the performance ofthe jobs in tha
+queue. lfthey runtoo long the percentage is decreased.
+E. Each OS is designeddifferently.
+( 10 ) With paged memory hardware there was a bit in each page table entry called the „valid ” bit that
+originally meant the page was not apart ofthe logical address space for the process. When Virtual
+Memory was implementedontop ofthishardware we changed the significance ofthatbit. What did
+itnowmean?
+A. The page had notbeen referenced lately.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+本科目共 5 頁第 3 頁
+科目名稱 : 計算機系統
+系所組別 • 資訊工程學系一甲組
+B.
+The page was not currently in memory.
+The page was read only.
+Thepage was part Ofthe kernel space.
+E.
+Thepage was dlrty.
+2 ( 5 % ) consider a file system that uses inodes to represent files. Diskblocks are 8-KB in size and a
+pointerto adiskblockrequires 4 bytes• This file system has 12 direct disk blocks, plus singl% double,
+andtnple indlrect diskblocks. What is the maximum size 0fa file that can be stored in this file system?
+(13%) TO meet the growing needs on bOth ofcapacity and performance ofstorage devices, the NAND
+3
+flash-memory-based devrces, i.e., solid-state disks (SSDS), regarded as the primary storage
+candidate on the modern computing system. TO overcome the inherent constraints Of NAND flash
+memory, a key module called &quot;flash translation layer (FTL) ” is implemented and maintained in the SSD
+controller for effciently manage the wh01e device. The FTL consists ofthree components, and they
+address translator, garbage collector, and wear leveler. Please answer the following questrons about th
+SSDs.
+( 1 ) PIease provide tWO inherentconstramts 0fNAND flash memory. ( 4 % )
+( 2 ) Please describe the functionalities Of garbage collector and wear leveler. ( 6 % )
+( 3 ) Over-provisioning space is usually adopted tO improve the perfomance Of garbage collection and
+wear leveling processes. Please explain what is &quot;over-provrsioning space ” and hOW it helps 0
+improving theperformanceofgarbage collection or wearlevelmgprocesses• ( 3 % )
+4 ( 6 % ) Considerthe following snapshotofa system:
+Max
+0
+4 • 0 , 1 0 0 )
+-6 4 , 4 5 ㄣ ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>需求分頁下，題中 valid bit 的反面標記指什麼？A 久未參考、B 不在主記憶體、C 唯讀、D 屬核心、E dirty。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> B：頁目前不在記憶體。</p>
+<p>原卷把 valid 和 invalid 的敘述混在一起。需求分頁的 present/valid=1 通常表示映射的實體頁可使用；設成 0 時，存取引發例外。核心另查位址區域資訊，判斷是不合法，還是合法但尚未駐留而可載入。referenced、dirty、writable 各是不同資訊。</p>
+<h2 id="q02">Q2 8 KiB inode 的多重間接容量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正109計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ( 5 % ) consider a file system that uses inodes to represent files. Diskblocks are 8-KB in size and a
+pointerto adiskblockrequires 4 bytes• This file system has 12 direct disk blocks, plus singl% double,
+andtnple indlrect diskblocks. What is the maximum size 0fa file that can be stored in this file system?
+(13%) TO meet the growing needs on bOth ofcapacity and performance ofstorage devices, the NAND
+3
+flash-memory-based devrces, i.e., solid-state disks (SSDS), regarded as the primary storage
+candidate on the modern computing system. TO overcome the inherent constraints Of NAND flash
+memory, a key module called &quot;flash translation layer (FTL) ” is implemented and maintained in the SSD
+controller for effciently manage the wh01e device. The FTL consists ofthree components, and they
+address translator, garbage collector, and wear leveler. Please answer the following questrons about th
+SSDs.
+( 1 ) PIease provide tWO inherentconstramts 0fNAND flash memory. ( 4 % )
+( 2 ) Please describe the functionalities Of garbage collector and wear leveler. ( 6 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>每 block 8 KiB、pointer 4 bytes、12 個直接指標及單重、雙重、三重各一，求最大檔案。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> inode 拓樸上限與 32-bit block 編號的實體上限分開計算。</p>
+<p><strong>答案：</strong> 指標樹上限 70403120791552 bytes。</p>
+<p>一個間接 block 放 <code>8192/4=2048</code> 指標。最大資料區塊數為 <code>12+2048+2048²+2048³=8594130956</code>，乘 8192 得 <code>70403120791552 B</code>，略大於 64 TiB。這是 inode 拓樸可覆蓋的邏輯容量。如果 4-byte 值本身就是完整 disk block 編號，整個裝置最多可編號 <code>2³²</code> 個 blocks，即 32 TiB，密集檔案還要扣 metadata 等，不能配置到拓樸上限。稀疏檔案是否可到該邏輯大小，也取決於檔案長度欄位和實作上限。</p>
+<h2 id="q03">Q3 SSD FTL、清理、平均磨耗與預留空間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正109計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 (13%) To meet the growing needs on both of capacity and performance of storage devices, the NAND
+flash-memory-based devices, i.e., solid-state disks (SSDs), are regarded as the primary storage
+candidate on the modern computing system. To overcome the inherent constraints of NAND flash
+memory, a key module called &quot;flash translation layer (FTL)&quot; is implemented and maintained in the SSD
+controller for efficiently manage the whole device. The FTL consists of three components, and they
+address translator, garbage collector, and wear leveler. Please answer the following questions about th
+SSDs.
+(I) Please provide two inherent constraints of NAND flash memory. (4%)
+(2) Please describe the functionalities of garbage collector and wear leveler. (6%)
+(3) Over-provisioning space is usually adopted to improve the performance of garbage collection and
+wear leveling processes. Please explain what is &quot;over-provisioning space&quot; and how it helps o
+improving the performance of garbage collection or wear leveling processes. (3%)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>就 SSD 的 FTL 回答。(1) NAND 兩項內在限制。(2) garbage collector 和 wear leveler 各做什麼？(3) over-provisioning 是什麼，如何改善？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 先抹才能重寫、P/E 壽命；GC 回收、WL 平衡、OP 預留。</p>
+<ol>
+<li><strong>限制。</strong> NAND 以 page 讀寫、以包含多 page 的 block 抹除。已編程頁不能像 RAM 一般就地任意改寫，需要寫新位置或先抹除整個 block。每個 block 也只能承受有限的 program/erase 次數。</li>
+<li><strong>GC 與 wear leveling。</strong> 更新時 FTL 將邏輯位址改映射至新頁、標舊頁無效。GC 選含無效頁的 victim block，將仍有效頁搬到別處、更新映射，再 erase 舊 block 成可用空間。Wear leveling 根據抹除次數分散寫入與回收。若只磨耗熱資料所在的 block，可搬移冷資料來增加磨耗平衡的選擇。</li>
+<li><strong>Over-provisioning。</strong> 控制器保留部分實體 NAND 容量、不提供對應主機 LBA。多些空白頁或空 block 可讓 GC 延後到有更多無效頁的 victim 才做，減少搬移與寫放大，也讓 wear leveling 有更多搬移目的地。實際收益取決於工作負載與韌體。 <a href="https://tw.micron.com/content/dam/micron/global/public/products/technical-marketing-brief/overprovisioning-client-ssds-in-storage-executive-windows-brief.pdf">Micron over-provisioning 技術說明</a> <a href="https://americas.kioxia.com/content/dam/kioxia/en-us/business/memory/mlc-nand/asset/KIOXIA_TBW_WAF_NAND_Endurance_Technical_Brief.pdf">KIOXIA NAND 耐久性說明</a></li>
+</ol>
+<h2 id="q04">Q4 Banker 安全序列與不安全狀態</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正109計算機系統原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正109計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+4 (6%) Consider the following snapshot of a system:
+Allocation Max
+PO 3
+
+〔PDF 第 6 頁〕
+國 立 中 正 大 學 109 學 年 度 碩 士 班 招 生 考 試 試 題
+科 目 名 稱 : 計 算 機 系 統 本 科 目 共 5 頁 第 4 頁
+系 所 組 別 : 資 訊 工 程 學 系 一 甲 組
+IJsing the banker&#x27;s algorithm, determine whether or not each of the following states is unsafe. If the
+state is safe, illustrate the order in which the processes may complete. 0ther 、 illustrate why the
+state IS unsafe.
+( 1 ) Available=(1,4, 1 , 2 )
+( 2 ) Available— ( 2 , 1 , 1 , 3 )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>P0..P4 的 Allocation 為 (3,0,1,4),(2,2,1,0),(3,1,2,1),(0,5,1,0),(4,2,1,2)，Max 為 (6,2,2,8),(4,3,2,2),(4,4,3,2),(5,7,2,3),(7,4,3,6)。Available 分別 (1,4,1,2) 與 (2,1,1,3)，判斷安全並給序列或理由。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 第一不安全；第二安全，例如 P1 P2 P0 P3 P4。</p>
+<p><code>Need=Max−Allocation</code>，逐列是 P0 <code>(3,2,1,4)</code>、P1 <code>(2,1,1,2)</code>、P2 <code>(1,3,1,1)</code>、P3 <code>(5,2,1,3)</code>、P4 <code>(3,2,2,4)</code>。若 <code>Need≤Work</code>，模擬該行程完成，將原 Allocation 返還給 Work。</p>
+<ul>
+<li><strong>(1)</strong> 最初只有 P2 可完成，Work 變 <code>(4,5,3,3)</code>。之後可完成 P1，變 <code>(6,7,4,3)</code>，再完成 P3，變 <code>(6,12,5,3)</code>。此時 P0、P4 都要 4 單位 D，只有 3。P1、P3 持有 D 均為 0，無法靠別的順序取得第 4 單位。故不安全。</li>
+<li><strong>(2)</strong> 先 P1，Work <code>(4,3,2,3)</code>；再 P2 得 <code>(7,4,4,4)</code>，接 P0 得 <code>(10,4,5,8)</code>，P3 得 <code>(10,9,6,8)</code>，P4 得 <code>(14,11,7,10)</code>。全可完成所以安全。獨立枚舉兩個狀態各 120 個排列，安全序列個數依序為 0、6。</li>
+</ul>
+<h2 id="q05">Q5 Paging disk 高利用率與 thrashing</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正109計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 ( 6 % ) Consider a demand-paging system with the followmg time-measured utilizations:
+CPU utilization 20 %
+Paging disk 97.7 %
+Other 0 devices 5 %
+PIeaseprovide three ways to improve the CPIJ utilization, The briefexplanation is needed.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>需求分頁系統 CPU 20%、paging disk 97.7%、其他 I/O 5%。提出三個提高 CPU 利用率的方法及解釋。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 加 RAM、降低多道程度、加快 paging I/O。</p>
+<p>這組數據顯示 CPU 可能長期等待缺頁，paging disk 接近飽和。(1) 加實體記憶體，使更多工作集常駐，降 fault 次數。(2) 減少同時駐留／可運行的行程，讓剩下的行程得到足夠 frames，降低互相驅逐。(3) 用較低延遲或更高頻寬的獨立 paging storage，減少每個 fault 的服務時間與排隊。前兩者改 fault 頻率，第三者改每次成本。</p>
+<h2 id="q06">Q6 CPI 和 clock period 的效能比較</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正109計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 ( 5 % ) If we have two machmes p and Q with the same instruction set architecture (ISA), the cycles per
+instruction (CPI) are 2.0 in P and I.O in Q, and the machine p has a clock cycle time of 250ps , and
+machine Q has a clock rate of 2.0 GHz. Then, for any program, please compare the performanc
+between these two machmes.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>P 與 Q 同 ISA。P CPI=2.0、週期 250 ps，Q CPI=1.0、時脈 2.0 GHz。比較同一程式的效能。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 同動態指令數時等速。</p>
+<p>P 每條平均 <code>2×250=500 ps</code>。Q 的週期為 <code>1/(2 GHz)=500 ps</code>，乘 CPI 1 仍是 500 ps。用 <code>CPU time=IC×CPI×period</code>，相同動態指令數即等速。不同編譯器或不同執行路徑若改變 IC，仍須以各自 IC 重算。</p>
+<h2 id="q07">Q7 五級管線完成 N 條的時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正109計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 ( 5 % ) lfapipelined processorhas five stages with the critical path delay of5ns, 4ns, 6ns, 10ns, and 5ns,
+respectively.What is the minimum execution time for N instrucåons? (Assume that no pipeline stalls
+occur)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五段關鍵路徑為 5,4,6,10,5 ns，無 stall。求 N 條的最短時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 10(N+4) ns（忽略級間開銷）。</p>
+<p>固定時脈必容納最慢 10 ns 的級。第一條用 5 週期填滿管線，之後每週期完成一條，總 <code>5+(N−1)=N+4</code>，適用 <code>N≥1</code>。如果另有 pipeline register setup、clock-to-Q 等開銷，需加到時脈週期。</p>
+<h2 id="q08">Q8 I/D 快取 miss 對 CPI 的貢獻</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正109計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 ( 5 % ) Assume a processor operates at clock frequency 2.5GHz, and the instruction cache and data cache
+are split.lfall memory access is hit in the cache, the cycles per lnstruction (CPI) is 2. The penalty
+Ofthe cache is 20ns.Ifa program runs on this processor, in the rnstructions been executed, 20 % ofthem
+are memory access lnstructions. The miss rate for the instruction cache is 2 % , and is 5 % for the da
+cache. What is the actual CPI?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>2.5 GHz、全命中 CPI=2、miss penalty 20 ns。20% 指令存取資料，I-cache miss 2%，D-cache miss 5%。求 CPI。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3.5。</p>
+<p>週期 <code>1/(2.5 GHz)=0.4 ns</code>，20 ns miss penalty 為 50 cycles。每條平均 I miss 0.02 次，D miss <code>0.20×0.05=0.01</code> 次。按 miss 罰時不重疊且每個 memory 指令做一次資料存取，實際 <code>CPI=2+(0.02+0.01)×50=3.5</code>。</p>
+<h2 id="q09">Q9 CNN 卷積與 IEEE 754 單精度</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正109計算機系統原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="中正109計算機系統原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+9 ( 10 % ) Convolutionalneuralnetworks (CNN) have demonstrated impressive performance in various
+computer vision tasks, and CNN spends the majority of computations doing convolution. Th
+following figure shows an example ofconvolution. lfthere is one 3 × 4 input map ( to l), the kernel size
+is 2 × 2 with four parameters (), and z), and then the 2 × 3 output feature map can be computed as
+illustrated in the figure. Based 0 IEEE 754 standard, the single-precision numbers are stored in 32 bit
+with one sign bit, 8 exponent bits, and 23 mantissa bits. The inputs and kernel parameters are expressed
+
+〔PDF 第 7 頁〕
+本科目共 5 頁第 5 頁
+系所組別 : 資訊工程學系一甲組
+in the single-precision fonnat. lfwe assume the values for tO / are 0xc0800000 , the values for w, x,y,
+and z are 0x40000000 , Please compute the output feature map and express the answer i11 th
+single-precisionformat.
+囙 ㄖ 囗
+Kernel
+Ou
+0 十十
+bw 十十
+叨十十
+十十</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>3×4 feature map 的 a..l 皆 binary32 0xc0800000。2×2 kernel 的 w,x,y,z 皆 0x40000000。按原圖做無補零、步幅 1 的 2×3 輸出，求各元素的單精度十六進位。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 2×3 全為 0xC2000000（−32）。</p>
+<p>0xC0800000 的符號 1、指數 129、fraction 0，得 <code>−2^(129−127)=−4</code>。0x40000000 的符號 0、指數 128、fraction 0，得 +2。每個視窗四項都為 <code>−4×2=−8</code>，加成 −32。符號 1、指數 <code>127+5=132</code>、fraction 0，位元 <code>1 10000100 00000000000000000000000</code>，即 0xC2000000。六個視窗輸入數值相同，故整個 2×3 矩陣相同，乘加皆可精確表示。</p>
+<h2 id="q10">Q10 建立、保持、clock-to-Q 與 Amdahl</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="中正109計算機系統原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 ( 15 % )
+( 1 ) lllustrate (a) the setup time (Tsetup), (b) clock-to-q delay (TC2Q), and (c) hold time (Th01d) of
+flip-flop with a timmg diagram.
+( 2 ) Express the minimum clock periOd Of a synchronous C1rcuit in terms Of Tsetup, TC2Q, and Thold Of
+flip-flop (i.e. pipelineregister), and the cntical path delay (Tcp) 0fthe datapath•
+( 3 ) Use AmdahI&#x27;s law to explain why pipelimng a datapath i11t0 Ⅳ stages cannot achieve the ideal
+speedupofN.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>畫 DFF setup、clock-to-Q、hold 時序；求以 Tsetup、TC2Q、Thold 與 Tcp 表示的最小週期；用 Amdahl 說明 N 階管線為何通常達不到 N 倍。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> Tmin=TC2Q,max+Tcp+Tsetup；hold 另檢查。</p>
+<p><strong>(1)</strong> 以正緣 DFF 為例，<code>Tsetup</code> 是邊緣前要求 D 穩定的時間，<code>Thold</code> 是邊緣後仍須保持的時間，<code>TC2Q</code> 是有效時脈邊緣到 Q 出現新值的延遲。</p>
+<p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E6%AD%A3109_FF%E6%99%82%E5%BA%8F.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E6%AD%A3109_FF%E6%99%82%E5%BA%8F.svg" alt="DFF 的 setup、hold 與 clock-to-Q" loading="lazy"></a></p>
+<p><strong>(2)</strong> 忽略 skew，來源正緣後最慢 <code>TC2Q,max</code> 出資料，經最慢組合路徑 <code>Tcp</code>，必須在下一正緣前 <code>Tsetup</code> 已穩定。故 <code>Tmin=TC2Q,max+Tcp+Tsetup</code>。保持由同一正緣的最短路徑檢查 <code>TC2Q,min+Tcd≥Thold</code>，其中 <code>Tcd</code> 是組合污染延遲。若不滿足，拉長週期通常無法補救，須加延遲或調整時脈。</p>
+<p><strong>(3)</strong> 若只有比例 <code>p</code> 的原時間能以 N 階理想重疊，加速上界 <code>1/[(1−p)+p/N]</code>。任何 <code>p&lt;1</code> 且 <code>N&gt;1</code> 都小於 N。實際還有級間暫存器延遲、級不平衡、冒險與填排。理想平衡、零級間開銷且大量指令的極限吞吐，才可趨近 N 倍；有限 M 條即使零 stall 也需 <code>M+N−1</code> 個週期。</p>
+<h2 id="q11">Q11 有 hold 限制的 4-bit shift register</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=7">PDF第7頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="中正109計算機系統原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 ( 10 % ) Design a 4-bit shiftregisterwith amimmum numberof
+( 1 ) flip-flops, 0f which Tsetup=10ps, TC2Q=10ps, and Thom=30PS, and
+( 2 ) inverters, ofwhichthe gate delayTinv=50ps.
+Draw the logic diagram and identify the critical path. What is the maximum operating frequency Ofyo
+shiftregister?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用最少 DFF 和反相器設計 4-bit shift register。Tsetup=10 ps、TC2Q=10 ps、Thold=30 ps、Tinv=50 ps。畫邏輯圖、標臨界路徑與 fmax。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 級間反相器最少數取決於是否有 Q̄ 和位元極性要求。</p>
+<p><strong>答案：</strong> 同緣、只有 Q、保持真值：4 DFF、6 NOT、約 8.33 GHz。</p>
+<p>四個獨立狀態位需四個 DFF。採同一時脈正緣、忽略 skew、每級 Q 都輸出原位元，並以題給單一延遲作最快和最慢值。級間直連時，新資料最快 10 ps 到下一級 D，違反 30 ps hold。加一個 inverter 有 60 ps，卻會把真值反相。只有 Q 輸出且用反相器補延遲時，每條級間路徑要偶數個反相器，最少兩個，三個連接共六個。</p>
+<p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E6%AD%A3109_%E7%A7%BB%E4%BD%8D%E6%9A%AB%E5%AD%98%E5%99%A8.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E6%AD%A3109_%E7%A7%BB%E4%BD%8D%E6%9A%AB%E5%AD%98%E5%99%A8.svg" alt="同緣時脈 4-bit shift register" loading="lazy"></a></p>
+<p>每個 DFF 到下一個 DFF 的臨界組合路徑是兩個 NOT，共 100 ps。最短週期 <code>10+100+10=120 ps</code>，故 <code>fmax=1/120 ps≈8.33 GHz</code>。hold 檢查為 <code>10+100=110≥30 ps</code>。外部輸入自身也要符合首級建立與保持。</p>
+<p>若每個 DFF 免費提供相同延遲的反相輸出 Q̄，可從 Q̄ 接一個 NOT 到下級 D，邏輯仍保留極性。此時只需三個 NOT，週期 <code>10+50+10=70 ps</code>，約 14.29 GHz。原圖未規定 Q̄ 是否可用，也未規定其他編碼，因此最少數字依 DFF 介面和同緣時序模型。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

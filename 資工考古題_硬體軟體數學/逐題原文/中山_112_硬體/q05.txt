@@ -1,0 +1,52 @@
+﻿5 ,
+The matrices are resident in DRAM at the beginning of the computation kernel.
+Your wish tO design a matrix-matrix multiply accelerator given the above assumptions. Your goal is tO
+max11ü1ze compute intensity, defined as the average number Of computations you perform per DRAM
+access. You are given the following hardware budget:
+A multiply-accumulate (MAC) unit with a 伍 flop on each input and the output.
+An SRAM array large enough to store 32 elements.
+Which order of 100p nest in Questions 生 1 or 42 , would you choose, and given the order hOW would
+you paHition the SRAM budget among the different elements tO maximize compute intensity? You can
+reorderthe 100p nests from Questions 4.1 and 42 , but dO not add more 100pS (e.g., no tiling).
+( 15 % total) Considering a system which applies the Sequential Consistency (SC). Suppose that three
+processes, P 1 , P2 and P3 are applied with different processors on a system (the values Of RA, RB, RC
+were all zeros before the executlon •
+P2
+PI.I: ST(A), 1
+P2 , 1 : ST (B), 1
+P3
+P3 上 ST (C), 1
+Pl.2: LDRC, C P2.2 : LDRA, A P3 · 2 : LDRB, B
+After all processes are executed, it is possible for the system tO have multiple machine states. For
+example, {RA, RB, RC}
+卩 , 1 , 1 } is possible if the execution sequence Of instructions is
+PI.1—*P2.11P3 , 11PL21P2.21P3.2. Also, {RA, RB, RC}= 卩 , 1 , is possible ifthe sequence is
+PI.I 一 P1.2 一 P2.1 一 , P3.11 P22 一 P3.2. For eachstate of{RA, RB, RC}: {0 , 0 , 0} 0 , 1 , 卩 , 0 ,
+0 , 0 , 1 specify the execution sequence of instructions that results in the corresponding state. If the
+state is NOT possible with SC, just put Ⅹ .
+( 20 % total) Assuming that you want to design a more efficient, machine-specific implementation of an
+algorithm by observing an existing cache system. The patterns that access various bytes in the system
+can be used tO detemine the cache characteristics. However, the only statistic that you can COllect on
+this system is cache hit rate after performing the access patterns as listed below:
+Se uence NO.
+2
+3
+0
+3 1
+Addresses Accessed (Oldest tO Youn est
+4
+8
+16
+64
+128
+8192 63 16384 4096 8192 64 16384
+Hit Rate
+1 / 2
+5 / 8
+32768 0
+129 1024 3072 8192
+Assume that the cache is initially empty at the beginning Of the first sequence, but not at the beginning
+Of the second and third sequences. The sequences are executed back-to-back, i.e 。 110 Other accesses
+take place between the three sequences. Thus, at the beglnning Of the second (third) sequence, the
+contents are the same as at the end Of the first (second) sequence. Based on what you observe, what are
+the following characteristics Of the cache? Explain tO get points!

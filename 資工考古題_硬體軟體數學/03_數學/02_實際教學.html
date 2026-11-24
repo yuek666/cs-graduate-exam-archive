@@ -1,0 +1,188 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>數學實際教學：離散推理與線性代數</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>數學實際教學：離散推理與線性代數</h1>
+<p>本冊依 M01–M13 講解。每章先建立定義，再帶做一題，最後自行練習並展開解析。範例與練習為自編；原卷的公式、配分與條件請由章末代表題連結閱讀。式子中的n、維度、初值與定義域都屬於解答的一部分。</p>
+<p><a href="../08_實際教學.html">課程總入口</a> · <a href="00_範圍與重點.html">範圍與原題</a> · <a href="../04_讀書與教學順序.html">12階段安排</a></p>
+<h2 id="m01">M01 邏輯、量詞與證明</h2>
+<p><a href="03_考古題詳解.html#m01">閱讀對應原題詳解</a></p>
+<h3>先理解：一句話的否定，要涵蓋全部失敗情況</h3>
+<p>命題p→q只在p真且q假時為假，因此否定為p∧¬q，而不是¬p→¬q。量詞的否定會翻轉∀與∃：¬∀x P(x)等價於∃x ¬P(x)；¬∃x P(x)等價於∀x ¬P(x)。量詞順序通常不能任意交換。</p>
+<h3>帶做：否定「每位學生都至少會一題」</h3>
+<p>令S是學生集合、Q是題目集合，C(s,q)表示s會答q。原句是∀s∈S ∃q∈Q C(s,q)。否定先翻最外層，再翻內層，得到∃s∈S ∀q∈Q ¬C(s,q)：存在某位學生，一題都不會。它不是「所有學生都不會任何題」，後者比正確否定強太多。</p>
+<p>證明全稱句可從任意對象開始推導；推翻它只需合法反例。數學歸納則需基底與歸納步：例如前n個正奇數和為n²。n=1時成立；假設前k個和為k²，加上下一個2k+1，得到k²+2k+1=(k+1)²。必須指出假設用在哪裡，不能把要證明的n+1情況直接當前提。</p>
+<h3>常見錯誤</h3>
+<p>用幾個數值驗證代替全稱證明；反例不在定義域；把逆命題當原命題；寫歸納卻沒有起始情況。若題目要求組合證明，僅代數移項也未必符合要求。</p>
+<h3>自己做</h3>
+<p>否定「對每個整數x，存在整數y，使y&gt;x」。另用一句話否定「若n能被4整除，則n是偶數」。這裡是在寫否定句，不是要求否定句為真。</p>
+<details class="answer"><summary>展開練習解析</summary><p>第一句的否定是「存在整數x，使每個整數y都滿足y≤x」。第二句為「n能被4整除且n不是偶數」。原命題可為真，其否定句仍可被正確寫出；真假與否定操作要分開。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m01">M01代表題</a>。</p>
+<h2 id="m02">M02 集合、關係、函數與基數</h2>
+<p><a href="03_考古題詳解.html#m02">閱讀對應原題詳解</a></p>
+<h3>先理解：用性質逐項檢查</h3>
+<p>等價關係需reflexive、symmetric、transitive；偏序需reflexive、antisymmetric、transitive。symmetric是xRy推出yRx，antisymmetric是兩個方向都成立時必有x=y，兩者不是單純「互相否定」。全序還要求任意兩個元素可比較。</p>
+<p>函數injective表示不同輸入不會撞到同一輸出，surjective表示codomain每個元素都有原像；bijective兩者兼具。是否滿射依賴指定的codomain，不能只看公式。</p>
+<h3>帶做：同餘關係與子集合偏序</h3>
+<p>在整數上定義xRy當且僅當3整除x−y。x−x=0可被3整除，故reflexive；若x−y=3k，則y−x=−3k，故symmetric；若x−y=3a、y−z=3b，相加得x−z=3(a+b)，故transitive。它把整數分成餘數0、1、2三個等價類。</p>
+<p>在集合的power set上，用⊆作關係是偏序：A⊆B且B⊆A推出A=B。但{1}與{2}互不包含，因此當底集合含1與2時，這個偏序不是全序。</p>
+<p>若有限domain有n個元素、codomain有m個，一般函數數為mⁿ，因為每個輸入有m個選擇；單射在n≤m時有m!/(m−n)!種。滿射不能不加條件就套同一式。</p>
+<h3>自己做</h3>
+<p>從3元素集合到2元素集合共有幾個函數、幾個滿射？可不可以有單射？</p>
+<details class="answer"><summary>展開練習解析</summary><p>共有2³=8個；不是滿射的只有兩個常數函數，因此滿射6個。3個不同輸入要放進2個輸出而不碰撞不可能，沒有單射。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m02">M02代表題</a>。</p>
+<h2 id="m03">M03 計數、組合與鴿籠</h2>
+<p><a href="03_考古題詳解.html#m03">閱讀對應原題詳解</a></p>
+<h3>先理解：先確認「什麼算不同」</h3>
+<p>有序選取、無序選取、可重複或不可重複，會給不同答案。排列n個互異物件有n!種；無序選k個是C(n,k)。stars and bars用於非負整數解x₁+…+xᵣ=N，數量C(N+r−1,r−1)，不能直接用於有額外上界的情況而不修正。</p>
+<h3>帶做：先處理下界，再扣上界違規</h3>
+<p>求正整數x+y+z=8且x≤3的解數。先令u=x−1、v=y−1、w=z−1，變u+v+w=5，無上界時共C(7,2)=21。違規為x≥4；令a=x−4、b=y−1、c=z−1，則a+b+c=2，共C(4,2)=6。合法解為21−6=15。</p>
+<p>也能直接按x=1,2,3分：其餘兩個正整數和分別7、6、5，解數6、5、4，合計15。第二種方法提供獨立核對。多個上界同時違規會重疊，要用容斥，不可只各扣一次。</p>
+<p>鴿籠原理則不一定要求列出所有配置。例如Z³格點按三個座標的奇偶分成8類，9個點必有兩個同類，兩點座標和皆偶數，因此中點仍是整數格點。先找到正確「籠子」才是重點。</p>
+<h3>自己做</h3>
+<p>1到30中能被2或3整除的整數有幾個？5個互異的人圍圓桌坐，旋轉視為相同、鏡像不視為相同，有幾種？</p>
+<details class="answer"><summary>展開練習解析</summary><p>容斥為15+10−5=20，交集是6的倍數。圓排列固定一人消除旋轉重複，剩下4人排列，共4!=24；此處沒有再除以2，因為鏡像仍算不同。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m03">M03代表題</a>。</p>
+<h2 id="m04">M04 遞迴、生成函數與數列</h2>
+<p><a href="03_考古題詳解.html#m04">閱讀對應原題詳解</a></p>
+<h3>先理解：遞迴式與初值一起決定答案</h3>
+<p>常係數線性齊次遞迴可試aₙ=rⁿ，再解characteristic equation。不同根對應不同指數項，重根則要乘上n的適當次方；非齊次式還需找particular solution。通式最後一定代入全部初值。</p>
+<h3>帶做：同一個數列用兩種方法</h3>
+<p>給a₀=0、a₁=1，n≥2時aₙ=3aₙ₋₁−2aₙ₋₂。特徵方程r²−3r+2=(r−1)(r−2)，所以aₙ=A+B2ⁿ。a₀=0給A+B=0，a₁=1給A+2B=1，因此B=1、A=−1，得到aₙ=2ⁿ−1。</p>
+<p>令ordinary generating function G(x)=Σₙ≥₀aₙxⁿ。把n≥2的遞迴乘xⁿ後加總：G−x=3xG−2x²G，所以G=x/(1−3x+2x²)。再拆為1/(1−2x)−1/(1−x)，用幾何級數係數得到同樣的2ⁿ−1。</p>
+<p>上式的G−x來自扣掉a₀與a₁x；若忽略初值修正，分母可能對而分子錯。作為formal power series使用時，重點是係數恆等，不必先證數值收斂。</p>
+<h3>自己做</h3>
+<p>a₀=1、aₙ=2aₙ₋₁+3。找通項並算a₃；提示平移bₙ=aₙ+3。</p>
+<details class="answer"><summary>展開練習解析</summary><p>bₙ=2bₙ₋₁、b₀=4，因此bₙ=4×2ⁿ，aₙ=4×2ⁿ−3。a₃=32−3=29；直接逐項為1,5,13,29，可核對初值與遞迴。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m04">M04代表題</a>。</p>
+<h2 id="m05">M05 圖論與樹</h2>
+<p><a href="03_考古題詳解.html#m05">閱讀對應原題詳解</a></p>
+<h3>先理解：每個定理都有圖的前提</h3>
+<p>無向圖degree sum=2|E|，因為每條非loop邊貢獻兩端度數，loop也按2計。樹是連通且無cycle的無向圖，n個頂點時有n−1條邊。Euler走每條邊一次；Hamilton走每個頂點一次，不能混用其條件。</p>
+<p>連通無向圖中，全部度數偶數可有Euler circuit；恰2個奇度頂點可有非封閉Euler trail。這裡連通可理解為有邊的頂點位於同一分量。Hamilton則沒有「全部度數偶數」這種對應充要條件。</p>
+<h3>帶做：用邊數界證明K₃,₃非平面</h3>
+<p>simple planar graph在n≥3時有m≤3n−6；若又是bipartite，因沒有奇cycle，得到更強的m≤2n−4。K₃,₃有n=6、m=9，而且是二分圖。若平面，就應9≤2×6−4=8，矛盾，所以非平面。</p>
+<p>若只用3n−6，會得到9≤12而無法判定；沒有違反某個必要條件不代表一定成立。套邊數界也要排除不符合simple等假設的情況。</p>
+<p>adjacency matrix另有重要連結：(Aʳ)ᵢⱼ計數從i到j長度r的walk，允許重複頂點／邊；不是一般要求不重複頂點的simple path數。這個差異在文字題尤其容易漏掉。</p>
+<h3>自己做</h3>
+<p>一張連通無向simple graph的度數為3,3,2,2。邊有幾條？有Euler circuit嗎？有非封閉Euler trail嗎？</p>
+<details class="answer"><summary>展開練習解析</summary><p>邊數(3+3+2+2)/2=5。有兩個奇度頂點，因此沒有Euler circuit，但有從其中一個奇度點到另一個的Euler trail。結論使用了題目給的連通前提。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m05">M05代表題</a>。</p>
+<h2 id="m06">M06 數論與模運算</h2>
+<p><a href="03_考古題詳解.html#m06">閱讀對應原題詳解</a></p>
+<h3>先理解：同餘保存加法與乘法，除法要小心</h3>
+<p>a≡b mod m表示m整除a−b。可在加、減、乘的中間步驟取餘數以降低數字大小，但除以a等於乘上模反元素，只有gcd(a,m)=1時才有反元素。</p>
+<h3>帶做：Euclidean algorithm與模冪</h3>
+<p>求gcd(252,198)：252=198+54；198=3×54+36；54=36+18；36=2×18。最後非零餘數18就是gcd。每一步gcd(a,b)=gcd(b,a mod b)，所以過程保持答案。</p>
+<p>求2¹⁰⁰ mod 7，可以注意2³=8≡1，因此2¹⁰⁰=(2³)³³×2≡2。也可用費馬小定理：7是質數且7不整除2，2⁶≡1，100除6餘4，2⁴=16≡2。</p>
+<p>若模數不是質數，或底數不是與模數互質，就不能不檢查條件套a^(p−1)≡1。計算一般大次方時可用repeated squaring，逐次平方並取mod，所需乘法次數對指數大小呈對數。</p>
+<p>模反元素例：7×15=105≡1 mod 26，所以7⁻¹≡15。反元素不是實數1/7，也不是任意把分子分母各取餘數後相除。</p>
+<h3>自己做</h3>
+<p>求3在mod 7的反元素；6在mod 9有反元素嗎？求5¹⁰⁰ mod 7。</p>
+<details class="answer"><summary>展開練習解析</summary><p>3×5=15≡1 mod7，反元素為5。gcd(6,9)=3，所以沒有反元素。5與7互質，100 mod6=4，5¹⁰⁰≡5⁴=625≡2 mod7。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m06">M06代表題</a>。</p>
+<h2 id="m07">M07 離散機率</h2>
+<p><a href="03_考古題詳解.html#m07">閱讀對應原題詳解</a></p>
+<h3>先理解：分母取決於已知條件</h3>
+<p>在有限等可能樣本空間中，P(A)=|A|/|Ω|。若有條件B且P(B)&gt;0，P(A|B)=P(A∩B)/P(B)。獨立不是互斥：獨立要求P(A∩B)=P(A)P(B)，互斥則交集為空。</p>
+<h3>帶做：同一個骰子和，換條件就換分母</h3>
+<p>兩顆公平且獨立的六面骰，以有序對表示結果，共36種。事件A是和為8：有(2,6),(3,5),(4,4),(5,3),(6,2)，故P(A)=5/36。</p>
+<p>若已知第一顆為奇數，事件B有3×6=18種；其中和8的只有(3,5)、(5,3)，所以P(A|B)=2/18=1/9。它不等於5/36，因此A與B不獨立。不能保留原來36作條件機率的分母。</p>
+<p>期望值E[X]=Σx xP(X=x)。若X是一串指示變數之和，E[X]=ΣE[Iᵢ]，線性期望不要求這些變數獨立；獨立性會影響某些variance或乘積公式，不能把條件混在一起。</p>
+<p>樣本不等可能時要按機率加總，不能只數結果種類。例如兩骰「和」的2到12共11種，但這11種和並非等可能。</p>
+<h3>自己做</h3>
+<p>丟3次公平且獨立的硬幣，恰2個正面的機率與正面數期望各是多少？若已知第1次為正面，恰2個正面的條件機率呢？</p>
+<details class="answer"><summary>展開練習解析</summary><p>恰2個正面有C(3,2)=3種，總8種，所以3/8。期望為3×1/2=1.5。已知第1次正面後，剩兩次要恰1次正面，有HT、TH兩種，占四種結果的2/4=1/2。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m07">M07代表題</a>。</p>
+<h2 id="m08">M08 矩陣、消去與線性方程</h2>
+<p><a href="03_考古題詳解.html#m08">閱讀對應原題詳解</a></p>
+<h3>先理解：看rank決定解的形狀</h3>
+<p>Ax=b有解需rank(A)=rank([A|b])；有解後若未知數n大於rank，便有自由變數。方陣可逆等價於rank滿、det非零、齊次方程只有零解等性質；非方陣不能直接用det判斷。</p>
+<p>row operations保留線性方程解集合，但不會讓行列式一直原封不動：交換兩列改符號、某列乘c讓det乘c、以一列加另一列倍數則不變。</p>
+<h3>帶做：消去和LU是同一段工作</h3>
+<p>解x+y=3、2x+3y=8。第二式減第一式2倍，得y=2，回代x=1。係數矩陣A的消去乘數為2，因此可寫：</p>
+<pre><code data-language="text">A = [1 1]     L = [1 0]     U = [1 1]
+    [2 3]         [2 1]         [0 1]
+A = L U</code></pre>
+<p>先解Lz=b，得到z₁=3、2z₁+z₂=8，所以z₂=2；再解Ux=z，得到y=2、x=1。若同一個A配很多個b，只要先分解一次，再重複三角求解。</p>
+<p>這裡不需pivoting，但一般矩陣可能要換列才能穩健消去，此時常寫PA=LU；看到分解題必須依它給的pivoting約定處理。</p>
+<h3>自己做</h3>
+<p>方程x+y=2、2x+2y=k，何時有解？有解時是唯一解嗎？</p>
+<details class="answer"><summary>展開練習解析</summary><p>第二式左邊必為第一式2倍，所以k=4才一致，此時任取y=t、x=2−t，無限多解。若k≠4無解。det(A)=0只告訴你方陣不可逆，不代表所有b一律無解。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m08">M08代表題</a>。</p>
+<h2 id="m09">M09 向量空間與線性映射</h2>
+<p><a href="03_考古題詳解.html#m09">閱讀對應原題詳解</a></p>
+<h3>先理解：基底是能唯一描述所有向量的座標系</h3>
+<p>span表示可線性組合得到的集合；linear independence表示只有全部係數為0才組合成零向量。basis同時張成且獨立，dimension是其元素數。不同基底數目可很多，但同一有限維空間的dimension固定。</p>
+<p>對線性映射T，kernel是送到0的輸入，image是所有可能輸出；rank-nullity給dim(domain)=dim(kernel)+dim(image)。單射等價於kernel只有0，滿射等價於image等於指定codomain。</p>
+<h3>帶做：從公式讀出kernel與image</h3>
+<p>令T:R³→R²，T(x,y,z)=(x+y,y+z)。求kernel要解x+y=0、y+z=0，得到(x,y,z)=t(−1,1,−1)，故nullity=1。任意輸出(a,b)都可由(a,0,b)得到，因此image=R²、rank=2。3=1+2，也核對了rank-nullity。此T滿射但不單射。</p>
+<p>換基則不是改變向量本身。若R²的基底B為b₁=(1,1)、b₂=(1,−1)，想表達v=(4,2)，解c₁+c₂=4、c₁−c₂=2，得c₁=3、c₂=1，所以[v]B=(3,1)。不要把標準座標(4,2)與B座標(3,1)當成兩個不同幾何向量。</p>
+<h3>自己做</h3>
+<p>T:R²→R²，T(x,y)=(x+y,2x+2y)。求kernel、image、rank，並判斷單射／滿射。</p>
+<details class="answer"><summary>展開練習解析</summary><p>kernel=span{(1,−1)}；image=span{(1,2)}，rank=1。kernel不只0，所以不單射；image只有一條直線，不是R²，所以不滿射。nullity=1，與domain維度2一致。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m09">M09代表題</a>。</p>
+<h2 id="m10">M10 特徵值、對角化與矩陣冪</h2>
+<p><a href="03_考古題詳解.html#m10">閱讀對應原題詳解</a></p>
+<h3>先理解：特徵向量找出「方向不變」的軸</h3>
+<p>Av=λv且v≠0時，v為特徵向量、λ為特徵值。方陣可對角化需有足夠多線性獨立特徵向量；有重複特徵值不代表一定不能對角化。real symmetric matrix可選正交單位特徵向量，寫A=QΛQᵀ；一般對角化則是PΛP⁻¹。</p>
+<h3>帶做：不連乘也能求Aⁿ</h3>
+<p>令A=[[2,1],[1,2]]。對(1,1)，A把它變成(3,3)，所以λ=3；對(1,−1)，A把它變成(1,−1)，所以λ=1。將兩向量除以√2形成Q，得到Λ=diag(3,1)。</p>
+<p>因此Aⁿ=Q diag(3ⁿ,1) Qᵀ，展開為：</p>
+<pre><code data-language="text">A^n = 1/2 × [3^n+1  3^n-1]
+              [3^n-1  3^n+1]</code></pre>
+<p>n=2得到[[5,4],[4,5]]，可以直接乘A²交叉核對。這也說明trace(A)=3+1=4、det(A)=3×1=3。</p>
+<p>對照J=[[1,1],[0,1]]，唯一特徵值1雖有代數重數2，但(J−I)v=0只給一維特徵空間，因此不能對角化。處理矩陣高次方前，不能跳過這個檢查。</p>
+<h3>自己做</h3>
+<p>用上式求A³。矩陣I₂只有同一個特徵值1，是否因此不能對角化？</p>
+<details class="answer"><summary>展開練習解析</summary><p>A³=1/2×[[28,26],[26,28]]=[[14,13],[13,14]]。I₂本身已是對角矩陣，所有非零向量都是λ=1的特徵向量，可挑兩個獨立者，因此可對角化。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m10">M10代表題</a>。</p>
+<h2 id="m11">M11 正交、QR與最小平方</h2>
+<p><a href="03_考古題詳解.html#m11">閱讀對應原題詳解</a></p>
+<h3>先理解：解不了等式時，可以找最接近的投影</h3>
+<p>最小平方求min ||Ax−b||²，幾何上將b投影到A的column space。殘差r=b−Ax須與該空間正交，因此Aᵀr=0，得到normal equations AᵀAx=Aᵀb。只有A具full column rank時，才可直接用(AᵀA)⁻¹Aᵀb。</p>
+<h3>帶做：用一個常數近似三筆觀測</h3>
+<p>A=[1,1,1]ᵀ，b=[1,2,6]ᵀ，要找常數x讓(x−1)²+(x−2)²+(x−6)²最小。AᵀA=3、Aᵀb=9，所以x=3。投影為[3,3,3]ᵀ，殘差[−2,−1,3]ᵀ，與A的內積−2−1+3=0；平方誤差4+1+9=14。</p>
+<p>QR以正交向量讓計算更清楚。對a₁=(1,1)、a₂=(1,0)，q₁=(1,1)/√2；把a₂在q₁方向的投影(1/2,1/2)扣掉，剩(1/2,−1/2)，正規化得到q₂=(1,−1)/√2。這就是Gram-Schmidt的核心。</p>
+<p>rank不足時，最小平方的x可能不唯一，minimum-norm還要從所有最小平方解中選||x||最小者。例如x₁+x₂=2的解無限多，但x₁²+x₂²在x₁=x₂=1時最小。最小「殘差」與最小「解向量範數」是不同目標。</p>
+<h3>自己做</h3>
+<p>A=[1,1]ᵀ、b=[2,4]ᵀ，最小平方x及平方殘差為何？另比較(2,0)與(1,1)作x₁+x₂=2的解，哪個範數較小？</p>
+<details class="answer"><summary>展開練習解析</summary><p>x=(2+4)/2=3，殘差[−1,1]ᵀ，平方和2。(2,0)範數2，(1,1)範數√2，所以後者較小；兩者滿足等式，但minimum-norm選擇不同。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m11">M11代表題</a>。</p>
+<h2 id="m12">M12 正定、SVD與最佳化</h2>
+<p><a href="03_考古題詳解.html#m12">閱讀對應原題詳解</a></p>
+<h3>先理解：用二次型與奇異值檢查性質</h3>
+<p>對real symmetric A，positive definite指任何非零x均有xᵀAx&gt;0，semidefinite則≥0。AᵀA必為PSD，因xᵀAᵀAx=||Ax||²；若A有非零kernel，就不一定是PD。SVD寫A=UΣVᵀ，奇異值非負；非方陣或非對稱矩陣也可做SVD。</p>
+<h3>帶做一：縮減SVD與rank-1近似</h3>
+<p>A=diag(3,1,0)的非零奇異值為3、1。reduced SVD只保留前兩個標準基底方向，Σ縮為2×2的diag(3,1)，U、V各為3×2。保留最大奇異值的rank-1近似為diag(3,0,0)，Frobenius誤差為1。一般rank-k截斷的平方誤差是被捨棄奇異值平方和。</p>
+<h3>帶做二：正則化如何讓解唯一</h3>
+<p>最小化f(x)=||Ax−b||²+λ||x||²，λ&gt;0。微分得∇f=2Aᵀ(Ax−b)+2λx，令其為0：</p>
+<pre><code data-language="text">(A^T A + λI)x = A^T b
+x* = (A^T A + λI)^(-1) A^T b</code></pre>
+<p>因非零z滿足zᵀ(AᵀA+λI)z=||Az||²+λ||z||²&gt;0，此矩陣PD且可逆。例A=[1,1]、b=2、λ=1，解[[2,1],[1,2]]x=[2,2]ᵀ，得到x=(2/3,2/3)。這不是原本等式的精確解，而是誤差與解大小的折衷。</p>
+<h3>帶做三：Hessian與範數限制</h3>
+<p>一維也能理解相對平滑：f(x)=−ln x、g(x)=−2ln x，x&gt;0，(Lg−f)&#x27;&#x27;=(2L−1)/x²。要求處處非負，最小L=1/2。多維時用Hessian PSD取代二階導數非負；先備是偏微分與二次型。</p>
+<p>核範數||X||*是奇異值總和。若A為PSD，最大特徵值λmax對應單位向量v，c&gt;0，且允許Hermitian X取負值，在||X||*≤c下min trace(AX)=−cλmax，由X=−cvv*達到。此處v*表示共軛轉置；實數時就是vᵀ。理由是|trace(AX)|≤||A||₂||X||*≤cλmax。不能因A是PSD就誤認X也必為PSD。</p>
+<h3>自己做</h3>
+<p>A=diag(5,2,0)，最佳rank-1近似的Frobenius誤差多少？f=−3ln x、g=−ln x時，依本章定義最小相對平滑常數L多少？</p>
+<details class="answer"><summary>展開練習解析</summary><p>保留5，捨棄2和0，誤差√(2²+0²)=2。第二題(Lg−f)&#x27;&#x27;=(L−3)/x²，故L≥3，最小為3。兩題都要先確認範數及定義，不能只憑名稱套值。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m12">M12代表題</a>。</p>
+<h2 id="m13">M13 有限狀態機與跨類數學</h2>
+<p><a href="03_考古題詳解.html#m13">閱讀對應原題詳解</a></p>
+<h3>先理解：狀態記住的是「對未來還有用的過去」</h3>
+<p>Moore machine的輸出只依狀態，Mealy machine則依狀態與當前輸入。設計狀態時不必記整段歷史，而要保留足以判斷未來行為的資訊。開始、接受／輸出、永久錯誤等狀態必須明確標示。</p>
+<h3>帶做：當且僅當目前字串以01結尾時輸出1</h3>
+<p>建立A、B、C三狀態：A沒有可用的0後綴，B目前末尾是0，C目前以01結尾。開始在A，只有C輸出1。</p>
+<div class="tablewrap"><table><thead><tr><th>目前狀態</th><th>讀0後</th><th>讀1後</th><th>目前輸出</th></tr></thead><tbody><tr><td>A</td><td>B</td><td>A</td><td>0</td></tr><tr><td>B</td><td>B</td><td>C</td><td>0</td></tr><tr><td>C</td><td>B</td><td>A</td><td>1</td></tr></tbody></table></div>
+<p>用101測試：A讀1仍A，讀0到B，讀1到C，最後輸出1。用010測試：A→B→C→B，最後輸出0，表示後續輸入會改變結果；這裡不是一旦成功就永遠鎖住接受狀態。</p>
+<p>若原題另要求先收到11 header、違規永久lockout，就需額外記住header進度及錯誤狀態，不能直接挪用這台「只判後綴」的機器。</p>
+<p>矩陣題也可能跨到演算法。傳統LU核心更新包含三層約n尺度的迴圈，總工作Θ(n³)；若題目提供block遞迴與快速矩陣乘法，需逐一建立分解、三角求解與乘法的遞迴式，再比較主導項，不能只看到LU名稱就答n³。</p>
+<h3>自己做</h3>
+<p>設計「當且僅當目前字串以00結尾時輸出1」的Moore machine，寫三狀態轉移。起始空字串輸出0。</p>
+<details class="answer"><summary>展開練習解析</summary><p>A表示末尾非0或起始，B表示末尾恰有1個0，C表示末尾至少2個0。A讀0→B、讀1→A；B讀0→C、讀1→A；C讀0→C、讀1→A。只有C輸出1。讀000仍在C，符合末尾00的要求。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#m13">M13代表題</a>。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

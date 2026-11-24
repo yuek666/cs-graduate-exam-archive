@@ -1,0 +1,11 @@
+﻿8 5 ts Regarding cache conflict patterns, consider the following C code executing on a system with a 32 KB direct-mapped LI
+ta cache, 64-byte cache lines, and 4-byte integers:
+int A[8192], B[8192]; // Arrays allocated contiguously, cache-line aligned
+for (inti = 0; i < 8192; i++) {
+A[i] = Ali] + B[i];
+elect correct description(s).
+A) Every access to B[i] results in a cache miss due to conflict with A[i].
+B) Changing the cache to 2-way set-associative with the same total size would eliminate all conflict misses.
+C) Adding padding of 8192 integers between arrays A and B would eliminate conflict misses.
+) Loop interchange would improve cache performance for this code.
+E) Prefetching B(i+161 in each iteration would eliminate all cache misses.

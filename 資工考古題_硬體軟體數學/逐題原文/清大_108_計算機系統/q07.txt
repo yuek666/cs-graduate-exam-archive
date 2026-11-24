@@ -1,0 +1,32 @@
+﻿〔PDF 第 3 頁〕
+7 · ( 8 % ) Consider the OpenMP approach for process synchronization.
+COde fragments in Fig. 1 and Fig. 2 are examples used. Assume
+"result" is a shared variable by all threads and already properly
+declared. Please answer the following questions.
+a. ( 4 % ) Please identify the race condition in Fig. 1 and explain why
+the code fragment in Fig. 2 can handle race conditions.
+b. ( 4 % ) Further optimize the OpenMP code fragment in Fig. 2 tO
+reduce the amount Of critical sections.
+
+〔PDF 第 4 頁〕
+~ .IL m-. ;k !ffe 1 0 8 * ~ & ~~ ± J}I ~ t~A !ffe t~Jl!
+J~ f}TJ}I/JI.>i1 : j-"M{..:r..5f.¥_* *
+~1~# § ( ~~) : ( 2302) it J.~ * #t.
+#_7_1t , J_3_yt
+Void update (int value) {
+#pragma omp parallel for shared(result)
+for (i=0; i< 1000; i++) {
+}
+}
+result+= (2*value*value + 5) *i;
+Fig 1: Code fragment with OpenMP
+Void update (int value) {
+#pragma omp parallel for shared(result)
+for (i=0; i< 1000; i++) {
+}
+}
+#pragma omp critical
+{
+result+= (2* value *value + 5) *i;
+}
+Fig 2: Code fragment with Open MP critical linguistics

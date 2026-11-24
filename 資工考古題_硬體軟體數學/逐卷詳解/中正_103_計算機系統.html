@@ -1,0 +1,184 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正103｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正103｜計算機系統逐題詳解</h1>
+<p>本卷共9題，已逐題分析全部題號。 其中7題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 9 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>加減分組有機會降低切換，但要看資料和微架構。</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>在預測不跳、錯判代價兩拍、條件碼可轉送的模型，(a) 依三條路徑為 7、8、7 個有效週期，(b) 為 7。</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>(e) 採十進位傳輸率為 115 ms；若兩單位都採二進位為 112.65625 ms。</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>優先權越高，給越多張籤。</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>LRU 18 次；FIFO 17 次；Optimal 13 次。</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>在同欄壓縮器模型，壓成單列完整 7 位元總和最少 7 D_FA；若只問常見整列 CSA 樹的兩列輸出，三層即可。</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>先供所需字、重疊查找、提前取入可能使用的指令。</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>採原子讀寫與循序一致記憶體的 Peterson 演算法。</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>容量 N，empty=N、full=0、mutex=1，使用可阻塞的 wait。</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 內積、二補數與位元切換功耗</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正103計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(18 pt) Implement the inner product calculation of two 64-entry vectors (i.e. ∑ᵢ₌₀⁶³ xᵢ×yᵢ).
+(a) Assume xᵢ and yᵢ are signed integers (int). Write a C program to calculate their inner product. Use a loop to accumulate the products (i.e. with the loop body of “acc += x[i]*y[i];”)
+(b) Assume xᵢ is {1, -2, 3, -4, 5, -6, ..., -62, 63, -64}, where odd numbers are positive and even numbers are negative. Find the binary representations (2’s complement) of x₀, x₁, x₂, and x₃ respectively.
+(c) The leading bits of the binary representations for small numbers (such as those in xᵢ in (b)) are all sign bits (i.e. 0’s for positive and 1’s for negative). Therefore, the inner product calculation of (b) will have significant bit transitions (due to the alternated signs) and thus consume large power. Someone unrolled the loop body in (a) as
+ </code></pre>
+<p>acc += x[2*j]*y[2*j]; acc -= x[2*j+1]*y[2*j+1];</p>
+<pre><code data-language=""> 
+with all-positive xᵢ = {1, 2, 3, 4, 5, 6, ..., 62, 63, 64} to reduce bit transitions (i.e. the leading sign bits are all zeroes now), but found it did not actually save power for some processors (also with a single hardware multiplier only). List two possible reasons.
+(d) An alternative to implement the low-power inner product in (c) is to use two separate loops: one for “acc += x[2*j]*y[2*j];” and the other for “acc -= x[2*j+1]*y[2*j+1];”. Can this approach help to save power? Briefly explain your answer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 用 C 迴圈計算兩個 64 維帶符號整數向量內積。(b) 寫出 x 的前四項 1,−2,3,−4 的二補數。(c) 將 x 全改存正值，交替累加和累減，為何有些單乘法器處理器仍不省電？列兩個理由。(d) 把加與減拆成兩段迴圈是否可能省電？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 加減分組有機會降低切換，但要看資料和微架構。。</p>
+<p>(a) 下列採 32 位元 int、乘積與每次累加值均可放入 int64_t 的模型：</p>
+<pre><code data-language="c">#include &lt;stdint.h&gt;
+ 
+int64_t dot64(const int x[64], const int y[64]) {
+    int64_t acc = 0;
+    for (int i = 0; i &lt; 64; ++i) {
+        acc += (int64_t)x[i] * y[i];
+    }
+    return acc;
+}</code></pre>
+<p>要求涵蓋任意 32 位元輸入時，64 項和可能超過 64 位元，須用足夠寬（至少 70 位元帶符號）的累加器或多精度。(b) 32 位元依序為 0x00000001（31 個 0 接 1）、0xFFFFFFFE（31 個 1 接 0）、0x00000003（30 個 0 接 11）、0xFFFFFFFC（30 個 1 接 00）。(c) 第一，y 的符號或其他位元仍可能讓乘法器與結果大量切換。第二，加減交替可能在共享加法器引起運算碼、反相運算元或進位輸入頻繁切換；若硬體用共用 MAC，改寫也可能增加指令。(d) 拆迴圈可使加法和減法各自連續，降低模式切換。若增加迴圈開銷或兩次掃描降低快取重用，則未必降低總能耗。重排後的中間總和也要能表示。</p>
+<h2 id="q02">Q2 條件執行與分支代價</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正103計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(7 pt) Both the following assembly codes implement the C statement “if((R1==R2)&amp;&amp;(R3==R4)) R5++;”.
+ 
+(a)</code></pre>
+<p>BNE R1, R2, Exit BNE R3, R4, Exit ADD R5, R5, #1 EXIT:</p>
+<pre><code data-language=""> 
+(b)</code></pre>
+<p>CMP R1, R2 CMPEQ R3, R4 ADDEQ R5, R5, #1</p>
+<pre><code data-language=""> 
+Calculate the execution times of each assembly code on a classical 5-stage pipelined processor (i.e. IF / ID / EX / MEM / WB), where branch instructions are resolved at EX.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>兩段組合語言都實作雙條件同真才將 R5 加一。比較一般分支寫法和條件執行寫法在五級管線的時間，分支在 EX 判斷。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷未指定分支政策、條件碼旁路與計時終點；上述明列假設。</p>
+<p><strong>答案：</strong> 在預測不跳、錯判代價兩拍、條件碼可轉送的模型，(a) 依三條路徑為 7、8、7 個有效週期，(b) 為 7。。</p>
+<p>用含填充的 N+4，再將錯判氣泡計入到匯合點的影響。(a) 第一個條件不等時只執行 1 條 BNE，錯判一次，1+4+2=7。第一個相等、第二個不等，執行 2 條 BNE，錯判一次，2+4+2=8。都相等時執行兩個 BNE 及 ADD，無錯判，3+4=7。(b) 三條始終進管線，條件失敗的指令不改旗標或目的地，忽略旗標停頓時是 3+4=7。若只測量片段最後一條已執行指令的退休，不測其後的匯合指令，taken BNE 的清除不延後該 BNE 本身，(a) 應分別記 5、6、7。</p>
+<h2 id="q03">Q3 OS 綜合題與換出時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正103計算機系統原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15 pt) 綜合簡答題:
+(a) (3 pt) Explain the process of starvation and how aging can be used to prevent it.
+(b) (3 pt) What is the difference between deadlock prevention and deadlock avoidance?
+(c) (3 pt) Explain how copy-on-write operates.
+(d) (3 pt) Do all file systems suffer from internal fragmentation? Why?
+(e) (3 pt) What is the context switch time, associated with swapping, if a disk drive with a transfer rate of 2 MB/s is used to swap out part of a program that is 200 KB in size? Assume that no seeks are necessary and that the average latency is 15 ms. The time should reflect only the amount of time necessary to swap out the process.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 飢餓及老化如何避免它？(b) 死結預防與避免有何差異？(c) 解釋寫入時複製。(d) 每種檔案系統都有內部破碎嗎？(e) 以 2 MB/s 的磁碟換出 200 KB、無尋道、平均延遲 15 ms，只算換出需多久？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (e) 採十進位傳輸率為 115 ms；若兩單位都採二進位為 112.65625 ms。。</p>
+<p>(a) 優先權等政策可能讓某工作持續被插隊而無限等待；老化逐步提高等待者優先權，配合同級公平規則使它終能執行。(b) 預防從規則破壞至少一個必要條件，如固定順序取鎖消除循環等待；避免逐筆檢查資源配置後是否仍有安全完成序列。(c) 起初共用同一實體頁並禁止寫入，第一次寫觸發例外，分配私有複本、更新頁表、重執寫入；其餘讀者繼續共用舊頁。(d) 固定區塊專屬配置可能浪費最後一塊的剩餘位元組；採尾端打包或位元組粒度配置可避免這項特定的浪費。(e) 用 200/2000 秒加 0.015 秒得 0.115 秒；若用 KiB/MiB 則 200/2048 秒再加 15 ms。</p>
+<h2 id="q04">Q4 抽籤排程與期望 CPU 份額</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4 pt) One technique for implementing lottery scheduling works by assigning processes lottery tickets, which are used for allocating CPU time. Whenever a scheduling decision has to be made, a lottery ticket is chosen at random, and the process holding that ticket gets the CPU. The BTV operating system implements lottery scheduling by holding a lottery 50 times each second, with each lottery winner getting 20 milliseconds of CPU time (20 milliseconds × 50 = 1 second). Describe how the BTV scheduler can ensure that higher-priority threads receive more attention from the CPU than lower-priority threads.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>BTV 每秒抽 50 次籤，每次中籤取得 20 ms 的 CPU 時間。說明如何讓高優先權執行緒獲得更多 CPU 時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 優先權越高，給越多張籤。。</p>
+<p>只在就緒執行緒的籤中均勻抽取。持 t 張、全體共 T 張時，單輪中籤機率 t/T，在就緒集合固定期間每秒期望取得 50×20×t/T=1000t/T ms。這是長期期望；單一時段可能波動。</p>
+<h2 id="q05">Q5 三頁框的置換逐步追蹤</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6 pt) Consider the following page reference string:
+7, 2, 3, 1, 2, 5, 3, 4, 6, 7, 7, 1, 0, 5, 4, 6, 2, 3, 0, 1.
+Assuming demand paging with three frames, how many page faults would occur for the following replacement algorithms?
+• LRU replacement
+• FIFO replacement
+• Optimal replacement</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>三個初始空框，以需求分頁處理題給的 20 次存取。分別求 LRU、FIFO、最佳置換的缺頁次數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> LRU 18 次；FIFO 17 次；Optimal 13 次。。</p>
+<p>以從 1 開始的存取序號列命中位置。LRU 將命中頁更新為最新，命中為 5、11。FIFO 命中不改進入順序，命中為 5、7、11。OPT 每次替換下次出現最晚或永不再用的頁，命中為 5、7、11、12、14、19、20。用 20 減命中數即可。</p>
+<h2 id="q06">Q6 位元欄壓縮與最後加法</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10 pt) If we want to design a carry-save adder to compute the addition of six 4-bit unsigned numbers: A, B, C, D, E, F with ONLY 1-bit full adders, and the delay time of the full adder is D_FA. Please determine the minimum delay time for this carry-save adder.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以 1 位元全加器將六個 4 位元無符號數相加，每個全加器延遲 D_FA，求進位保留加法器的最短延遲。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以同欄 FA/接零 FA 壓縮，且 sum、carry 各同延遲為模型。原題未說明只計兩列表示或含最終單列輸出。</p>
+<p><strong>答案：</strong> 在同欄壓縮器模型，壓成單列完整 7 位元總和最少 7 D_FA；若只問常見整列 CSA 樹的兩列輸出，三層即可。。</p>
+<p>同一權重的 3 個 bit 用一個 FA 產生同欄 sum 和高一欄 carry。只剩 2 個 bit 時也可用 FA 並把第三輸入接 0。令輸入 bit 在時刻 0 就緒，兩個輸出都是所選輸入的最晚時間加 1。下表給出可達 7 的時序。每列列出該欄各次壓縮的輸入就緒時間，同欄依序可使用前一步的 sum。</p>
+<div class="tablewrap"><table><thead><tr><th>欄</th><th>壓縮所選的時間組</th><th>向下一欄輸出的 carry 時間</th></tr></thead><tbody><tr><td>0</td><td>(0,0,0)，(0,0,0)，(1,1)</td><td>1,1,2</td></tr><tr><td>1</td><td>(0,0,0)，(0,0,0)，(1,1,1)，(1,2,2)</td><td>1,1,2,3</td></tr><tr><td>2</td><td>(0,0,0)，(0,0,0)，(1,1,1)，(1,2,2)，(3,3)</td><td>1,1,2,3,4</td></tr><tr><td>3</td><td>(0,0,0)，(0,0,0)，(1,1,1)，(1,2,2)，(3,3,4)</td><td>1,1,2,3,5</td></tr><tr><td>4</td><td>(1,1,2)，(3,3,5)</td><td>3,6</td></tr><tr><td>5</td><td>(3,6)</td><td>7</td></tr><tr><td>6</td><td>無</td><td>無</td></tr></tbody></table></div>
+<p>驗證 6 層不可行的方法是從低權重往上枚舉 carry 時間的多重集合。每一欄將上一欄 carry 與本欄原始 bit（欄 0–3 各六個時間 0）合在一起；任選兩個或三個時間，把它們換成 max+1，並將同一時間加入本欄 carry 集合，直到剩一個輸出。等價狀態可合併，欄 0–4 的 carry 需在第 5 層前或當層就緒，因下一欄至少有兩個 bit 要合併。限制在六層時，欄 0、1、2、3 的合法 carry 多重集合數依序為 9、151、192、128；欄 4 沒有可行集合。若輸出只要求兩列 carry-save 表示，可按整列數 6→4→3→2 壓三層，不含最後轉成二進位總和。</p>
+<h2 id="q07">Q7 降低快取停頓的三種技術</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15 pt) The following techniques have been developed to reduce cache miss penalty or miss rate: “critical word first and early restart”, “pipelined cache access”, and “hardware prefetching of instructions”. Please briefly explain these techniques and how they work.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明 critical word first 與 early restart、管線化快取存取、硬體指令預取的工作方式及所改善的成本。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 先供所需字、重疊查找、提前取入可能使用的指令。。</p>
+<p>Critical word first 在區塊填入時先向下層要 CPU 所需的那個字，其他字接著回來。Early restart 允許所需字一到即恢復 CPU，即使其餘字尚未填完；也可搭配固定順序填入。Pipelined cache access 把標籤比對、資料選取等拆成級，使新請求可在舊請求未完成時進入，提升吞吐但單次命中延遲未必下降。硬體指令預取根據順序或預測控制流，在真正取指前將區塊送入快取或預取緩衝；有用且及時時能避掉需求 miss，但錯誤預取會占頻寬或汙染快取。</p>
+<h2 id="q08">Q8 互斥、進展、有界等待與 Peterson 演算法</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15 pt) The critical-section problem is to design a protocol that the processes can use to cooperate. Please answer following questions.
+(1) (5 pt) What are the requirements that a correct solution to the critical-section problem must satisfy?
+(2) (10 pt) Design a correct software solution to the critical-section problem for two processes. Present a justification of the algorithm&#x27;s correctness.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(1) 正確的臨界區解需滿足哪些要求？(2) 為兩個程序設計純軟體解法，證明正確。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 採原子讀寫與循序一致記憶體的 Peterson 演算法。。</p>
+<p>共享 want[0]=want[1]=false 與 turn。對程序 i，令 j=1−i：</p>
+<pre><code data-language="text">want[i] = true
+turn = j
+while want[j] and turn == j: wait
+critical section
+want[i] = false</code></pre>
+<p>互斥：若兩者都宣告想進，最後寫 turn 的程序把機會交給另一方，因此在另一方的 want 仍為真時它不能通過。進展：僅一方有興趣時另一方的 want 為假；兩者同時有興趣時 turn 至少讓一方通過。有界等待：對手離開後若再次請求，會把 turn 設為 i，只要 i 的 want 仍為真，對手不能再超過它。實際語言實作需使用具備相應記憶體次序的原子操作。</p>
+<h2 id="q09">Q9 有界緩衝區的阻塞式信號量解</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正103計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10 pt) Give an “efficient” solution to the producer-consumer problem. Present a justification of the algorithm&#x27;s correctness.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>提出有效率的生產者消費者解法並證明正確。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 容量 N，empty=N、full=0、mutex=1，使用可阻塞的 wait。。</p>
+<p>生產者先準備物件，執行 wait(empty)、wait(mutex)、入隊、signal(mutex)、signal(full)。消費者執行 wait(full)、wait(mutex)、出隊、signal(mutex)、signal(empty)，再處理物件。empty 和 full 的許可數限制可預約的空槽與已完成物件，因而不會越界或讀空；mutex 使緩衝區和索引的更新互斥。等待資源時未持有 mutex，避免兩方互鎖。讓 wait 阻塞而非忙等，且實際生產與消費不在臨界區。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

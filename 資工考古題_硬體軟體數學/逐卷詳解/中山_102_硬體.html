@@ -1,0 +1,217 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山102｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山102｜硬體逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中7題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 8 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>Mbase 2.80、178.57 MIPS；Mopt 2.45、244.90 MIPS；Mcomp 2.80952，速度比 1.11665。</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>OPA=$s3、OPB=$s5、OPC=$t1、OPD=$s1、OPE=$s2。</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>P=(0,1,1,1)，G=(0,1,0,0)，C4=1。</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>單週期 8 ns、CPI=1。管線 2 ns、100 條的實際 CPI=2.03。</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>位元組定址時，組數 4096、2048、1024、1；tag 總數 65536、69632、73728、114688 位。</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>M,M,M,H,M,M,H,M,M,H,M,M,H,H,M,H；最後列 0–3 的起址是 16、4、8、空。</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>7.1 為 6；7.2 為 3.5。</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>至多 1/99，約 1.01%。</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 硬體與編譯器的指令率、時間比較</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山102硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(18% total) You are the lead designer of a new processor. The processor design and compiler are complete, and now you must decide whether to produce the current design as it stands or spend additional time to improve it. Please consider and answer the following problems.
+ 
+1.1 (10%) You discuss this problem with your hardware engineering team and arrive at the following options:
+(a) Leave the design as it stands. Call this base machine Mbase. It has a clock rate of 500 MHz.
+(b) Optimize the hardware. The hardware team claims that it can improve the processor design to give it a clock rate of 600 MHz. Call this machine Mopt.
+The following measurements have been made using a simulator for Mbase and Mopt.
+ 
+| Instruction class | Frequency | CPI Mbase | CPI Mopt |
+| --- | ---: | ---: | ---: |
+| A | 40% | 2 | 2 |
+| B | 25% | 3 | 2 |
+| C | 25% | 3 | 3 |
+| D | 10% | 5 | 4 |
+ 
+What are the CPI and MIPS (million instructions per second) rate for Mbase and Mopt? Copy Table 1-1 to your answer sheet and fill in the blanks with your answers.
+ 
+1.2 (8%) The compiler team proposes to improve the compiler for the machine to further enhance performance. Call this combination of the improved compiler and the base machine Mcomp. The instruction improvements from this enhanced compiler have been estimated as follows.
+ 
+| Instruction class | Percentage of instruction executed vs. base machine |
+| --- | ---: |
+| A | 90% |
+| B | 90% |
+| C | 85% |
+| D | 95% |
+ 
+For example, if the base machine executed 500 class A instructions, Mcomp would execute 0.9 × 500 = 450 class A instructions for the same program. What is the CPI for Mcomp? How much faster is Mcomp than Mbase? Copy Table 1-2 to your answer sheet and fill in the blanks with your answers.
+ 
+Table 1-1:
+| Machine | CPI | MIPS rate |
+| --- | --- | --- |
+| Mbase | | |
+| Mopt | | |
+ 
+Table 1-2:
+| Machine | CPI | Execution time Mbase / Execution time Mcomp |
+| --- | --- | --- |
+| Mcomp | | |</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較原 500 MHz 的 Mbase、改硬體的 600 MHz Mopt、原機器加新編譯器的 Mcomp。(1.1) 求前兩者 CPI 和 MIPS。(1.2) 各類指令依表縮減，求 Mcomp CPI 及對 Mbase 的加速比。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> Mbase 2.80、178.57 MIPS；Mopt 2.45、244.90 MIPS；Mcomp 2.80952，速度比 1.11665。。</p>
+<p>CPI 用頻率加權。Mbase=0.4·2+0.25·3+0.25·3+0.1·5=2.8，Mopt=0.4·2+0.25·2+0.25·3+0.1·4=2.45，MIPS 為 MHz÷CPI。令原指令數 N。新各類指令數除以 N 為 0.36、0.225、0.2125、0.095，合計 0.8925。原 CPI 按類別不變，新總週期/N=0.36·2+0.225·3+0.2125·3+0.095·5=2.5075。新 CPI 以新指令數作分母，2.5075/0.8925≈2.80952。兩者時脈同為 500 MHz，因此用總週期比 2.8/2.5075≈1.11665。</p>
+<h2 id="q02">Q2 MIPS 陣列位移和條件分支</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山102硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Here is a loop in C:
+ </code></pre>
+<p>Loop:   g = g + A[i]; i = i + j; if (i != h) goto Loop;</p>
+<pre><code data-language=""> 
+Assume that A is an array of 100 elements and the variables g, h, i, and j are in registers $s1, $s2, $s3, and $s4, respectively. In addition, assume that the base of the array A is in $s5. Other registers that can be used are $t0 and $t1. A possible MISP assembly code corresponding to this C loop is showed as follows:
+ </code></pre>
+<p>Loop:   add $t1, $s3, OPA add $t1, $t1, $t1 add $t1, $t1, OPB lw  $t0, 0(OPC) add OPD, $s1, $t0 add $s3, $s3, $s4 bne $s3, OPE, Loop</p>
+<pre><code data-language=""> 
+Please determine proper values for the operands (OPA, OPB, OPC, OPD, OPE). Copy the Table 2 to your answer sheet and fill in the operand values.
+ 
+| Operand | OPA | OPB | OPC | OPD | OPE |
+| --- | --- | --- | --- | --- | --- |
+| Value | | | | | |</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依暫存器配置將迴圈對應到題給 MIPS，求五個運算元。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> OPA=$s3、OPB=$s5、OPC=$t1、OPD=$s1、OPE=$s2。。</p>
+<p>以 lw 讀 4 B 整數陣列。前兩個 add 將 $s3 的 i 倍增為 2i、再變 4i；加基址 $s5 得 A[i] 的 byte 位址，lw 從 $t1 指向處讀入 $t0。把 g+A[i] 寫回 $s1，再以 $s4 增加 $s3，和 h 所在 $s2 比較。若在啟用分支延遲槽的舊模型實際組譯，需安排安全的槽指令。</p>
+<h2 id="q03">Q3 用四位元分組算產生與傳播</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山102硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山102硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Figure 1 shows a 16-bit adder consisting of four 4-bit ALUs using carry lookahead. Assume that gᵢ=aᵢ·bᵢ (generate) and pᵢ=aᵢ+bᵢ (propagate). Determine the value of P0, P1, P2, P3, G0, G1, G2, G3, and C4 (CarryOut) when adding two 16-bit numbers 0001101000110011 and 1110010111101011 with Carry_In bit equal to 0. Please copy Table 3 to your answer sheet and fill in the blanks with your answers.
+ 
+| Signal | P0 | P1 | P2 | P3 | G0 | G1 | G2 | G3 | C4 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Value | | | | | | | | | |
+ 
+[Figure 1, p. 4: ALU0–ALU3 respectively handle bits 0–3, 4–7, 8–11 and 12–15. Their P/G pairs feed the carry-lookahead unit, which outputs C1–C4. C4 is CarryOut.]</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>四個 4 位元群組以 OR 定義 p。對 0001101000110011 和 1110010111101011、輸入進位 0，求群組 P、G 及最終進位。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> P=(0,1,1,1)，G=(0,1,0,0)，C4=1。。</p>
+<p>兩操作數是 0x1A33、0xE5EB。由低至高各群組 (3,B)、(3,E)、(A,5)、(1,E)。P=1 當四位各有至少一個輸入 1，檢查 OR 得 B、F、F、F，故第一組 0 其餘 1。G=1 當該組在 C_in=0 時總和≥16，各組未含進位的和 14、17、15、15，只有第二組產生。用 Cᵢ₊₁=Gᵢ∨PᵢCᵢ 得 C1,C2,C3,C4=0,1,1,1。全和 0x1001E 核對最後進位。</p>
+<h2 id="q04">Q4 五級管線的 load-use 和填充成本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山102硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山102硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15% total) Compare the single-cycle implementation, in which all instructions take 1 clock cycle, with the five-stage (IF, ID, EX, MEM, WB) pipelined implementation using the following eight instructions: load word (lw), store word (sw), subtract (sub), and (and), or (or), set-less-than (slt) and branch-on-equal (beq). The operation times for the major functional units are 2 ns for memory access, 2 ns for ALU operation, and 1 ns for register file read or write.
+ 
+4.1 (5%) Please complete the Table 4-1 by filling in the time for each component to calculate the total time of each instruction executed in the single-cycle implementation. Assume that the multiplexors, control unit, PC accesses, and sign extension unit have no delay. Please copy Table 4-1 to your answer sheet and fill in the blanks with your answers.
+4.2 (5%) What is the clock cycle time for the single-cycle implementation and the pipelined implementation? Please copy Table 4-2 to your answer sheet and fill in the blanks with your answers.
+4.3 (5%) Consider a program consisting of 100 lw instructions and in which each instruction is dependent upon the instruction before it. What would the actual CPI be if the program were run on the single-cycle implementation and the pipelined implementation with a forwarding unit and a hazard detection unit? Please copy Table 4-2 to your answer sheet and fill in the blanks with your answers.
+ 
+Table 4-1:
+| Instruction class | Instruction fetch | Register read | ALU operation | Data access | Register write | Total time |
+| --- | --- | --- | --- | --- | --- | --- |
+| Load word (lw) | | | | | | |
+| Store word (sw) | | | | | | |
+| R-format (add, sub, and, or, slt) | 2 ns | 1 ns | 2 ns | | 1 ns | 6 ns |
+| Branch (beq) | | | | | | |
+ 
+Table 4-2:
+| Design | Clock cycle time | Actual CPI |
+| --- | --- | --- |
+| Single-cycle implementation | | |
+| Pipelined implementation | | |</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較題定單週期與五級 MIPS。填各功能元件延遲與週期，再求相鄰 100 條 lw 互相依賴時的 CPI。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 單週期 8 ns、CPI=1。管線 2 ns、100 條的實際 CPI=2.03。。</p>
+<p>各列依 IF、ID、EX、MEM、WB：lw 為 (2,1,2,2,1) 合 8；sw 為 (2,1,2,2,0) 合 7；R 為 (2,1,2,0,1) 合 6；beq 為 (2,1,2,0,0) 合 5。對 beq，目標計算可與比較並行，最慢路徑採比較資料路徑。單週期用最長 lw 的 8 ns。管線假設無額外暫存器開銷，最長級 2 ns。相鄰每對 lw 都有 load-use，完整轉送後仍停 1 拍，共 99 拍。加 100 條及五級填充 4 拍，合 203 拍，故 CPI=2.03；只看穩態時約 2。</p>
+<h2 id="q05">Q5 四種相連度的組數和標籤量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山102硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(12%) Increasing associativity requires more comparators, as well as more tag bits per cache block. Assuming a cache of 4K blocks, a four-word block size, and a 32-bit address, find the total number of sets and the total number of tag bits for caches that are direct mapped, two-way and four-way set associative, and fully associative. Please copy Table 5 to your answer sheet and fill in your answers.
+ 
+| Cache | The total number of sets | The total number of tag bits |
+| --- | --- | --- |
+| Direct mapped | | |
+| Two-way set associative | | |
+| Four-way set associative | | |
+| Fully associative | | |</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>快取 4K 列、每列 4 個 word、32 位元位址。求直映、二路、四路、全相連的組數與全部 tag 位元。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 未明示位址單位，主解按同卷 MIPS byte addressing；下一題另明定 word address。</p>
+<p><strong>答案：</strong> 位元組定址時，組數 4096、2048、1024、1；tag 總數 65536、69632、73728、114688 位。。</p>
+<p>假設 MIPS 的 1 word=4 B，block=16 B，offset 4 位。四個版本索引依序 12、11、10、0 位，故每列 tag 依序 16、17、18、28。每一版本都有 4096 列，各乘 4096。若題意採 word 位址，offset 改 2 位，其餘組數不變，每列 tag 增 2 位，總量各增 8192 位。</p>
+<h2 id="q06">Q6 直接映射的逐筆命中追蹤</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山102硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15%) Here is a series of address references given as word addresses: 1, 4, 8, 5, 20, 17, 19, 56, 9, 11, 4, 43, 5, 6, 9, 17. Assuming a direct-mapped cache with four-word blocks and a total size of 16 words that is initially empty, label each reference in the list as a hit or a miss and show the final contents of the cache. Please copy Table 6-1 and Table 6-2 to your answer sheet and fill in your answers.
+ 
+Table 6-1:
+| Reference | 1 | 4 | 8 | 5 | 20 | 17 | 19 | 56 | 9 | 11 | 4 | 43 | 5 | 6 | 9 | 17 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hit or miss | Miss | Miss | | | | | | | | | | | | | | |
+ 
+Table 6-2:
+| Block # | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| Starting address | | | | |</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>字組位址按題序存取。快取初始空白，16 字容量、每區塊 4 字、直接映射，逐筆列命中和最後四列內容。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> M,M,M,H,M,M,H,M,M,H,M,M,H,H,M,H；最後列 0–3 的起址是 16、4、8、空。。</p>
+<p>以 block=⌊word address/4⌋、index=block mod 4 計算。題序的 block 為 0,1,2,1,5,4,4,14,2,2,1,10,1,1,2,4。每筆比對對應列目前區塊，miss 就寫入。例如 20 的 block 5 會蓋掉列 1 的 block 1，43 的 block 10 會蓋掉列 2 的 block 2。末狀態 block [4,1,2,空]，乘 4 得首字位址。</p>
+<h2 id="q07">Q7 兩級快取的全域未命中與 CPI</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山102硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15% total) Suppose we have a processor with a base CPI of 1.0, assuming all references hit in the primary cache, and a clock rate of 1 GHz. Assume a main memory access time of 100 ns, including all the miss handling.
+7.1 (7%) Suppose the miss rate per instruction at the primary cache is 5%. What is the effective CPI for the machine with one level of caching?
+7.2 (8%) If we add a secondary cache that has a 10-ns access time for either a hit or a miss and is large enough to reduce the miss rate to main memory to 2%. What is the effective CPI for the machine with the two-level cache?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>1 GHz、基礎 CPI=1，主存代價 100 ns。(7.1) 每指令 L1 miss 5% 時有效 CPI？(7.2) 加入 L2（每次查 10 ns），到主存的全域 miss 降為 2%，有效 CPI？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 7.1 為 6；7.2 為 3.5。。</p>
+<p>1 GHz 的一拍是 1 ns。只有 L1 時平均加 0.05×100=5 拍。兩級時全部 L1 miss 都查 L2，因此加 0.05×10=0.5 拍；全域 0.02 還去主存，再加 0.02×100=2 拍。合計 1+0.5+2=3.5。2% 是相對全部指令，不再乘 5%。</p>
+<h2 id="q08">Q8 Amdahl 定律反解序列比例</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/102/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山102硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_102_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Suppose you want to achieve a speedup of 50 with 100 processors. What fraction of the original computation can be sequential?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>100 個處理器希望加速 50 倍。原運算容許多少比例必須序列執行？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 至多 1/99，約 1.01%。。</p>
+<p>令 s 為序列比例，平行部分理想分成 100 份，S=1/[s+(1−s)/100]。設 S=50，得 100s+1−s=2，所以 99s=1；S 隨 s 增大而下降，因此要達至少 50，s≤1/99。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,93 @@
+﻿〔PDF 第 4 頁〕
+號
+, Linear Algebra ( 50 % )
+6. By factoring A intO the LU decomposition allows solving Ax = by frst
+Ly = b, followed by Ux = each 0 y a single triangular solv Thus'
+computing A = LU is crucia•l in large-scale computer engineering applications•
+( ) Give the complexity Ofthe classic LU decompositi011' shown Algorithm ( 10 % )
+AIgorithm 1 LU Decomposition Without Pivoting
+Require: Matrix A
+Ensure: Lower triangular matrix Upper triangular U such that
+A = LU
+1 : lmtialize L , U 0 ㄨ
+2 : for = 1 tO d0
+> Compute k-th ro Of U
+for j = t0 dO
+3 :
+Uk,j k,J 一 > 】 = 1 LkiS Us
+4 :
+end for
+5 :
+> Compute k-th c015 n 0f L
+for = 為十 1 t0 d0
+6 :
+7 :
+end for
+8 :
+9 : end for
+10 : return (L , U)
+(b) An improvement Of ) based 0 the block matrix multiplication is shown in Algo-
+rithm 2 、 Give the complexity 0f the speed-improved LU decomposition• ( i0%)
+AIgorithm 2 speed-lmproved B10Ck LU Decomposition
+Require: Matrix A × is a power Of 2
+Ensure: Matrices L, U with A = LU
+1 : function SPEEDIMPROVEDBLOCKLU(A)
+size of A
+2 :
+3 :
+if = 1 then
+return( 囯 ,[AII])
+4 :
+end if
+5 ;
+AII A12
+Partition Ainto blocks: A 一
+6 :
+A21 A22
+( L11 , U 1 ) SPEEDIMPROVEDBLOCKLU ( A11 )
+7 :
+8 :
+U12 SISOWE(L11yA12,lower
+9 ;
+L21 SlSOLvE(UL1,A21,upper)
+S A22 一 SlMULTIPLY(L21,U12)
+10 :
+11 :
+( L22 , U22 ) SPEEDIMPROVEDBLOCKLU(S)
+U11 U12
+12 :
+Construct: L 一
+22
+21
+return (), U)
+13 :
+14 : end function
+
+〔PDF 第 5 頁〕
+140
+I: function SISOLVE(T , B, type) 1: function SIMULTIPLY(A, B)
+2: if n = 1 then 2: if n = I then
+return B/ T 3: return A • B
+3:
+end if 4: end if
+Partition T, B into blocks: 5: Partition A, B into;
+TII T12 All A12 BII
+1
+132 A21 A 22
+6: if type = lower then MI (Ali + + BE)
+SISOLVE(TII, Bl) M2 (A21 + A22)B11
+8: SISOLVE(T22, - M3 All — B22)
+9: else Mé 4- A22(B21 — Bu)
+10: SISOLVE(T22, B2) (All +
+X1 4- SISOLVE(Tn, - T12X2)
+end if M 7 (A12 — + BE)
+13: return
+14: end function
+Cll C12
+C21 (322
+return C
+19: end function
+, compute the LU decomposition A = LU using the speed-
+(c) Given A —
+improved LU decomposition method in (b).
+(Note: List the key intermediate results from Algorithm 2 to receive full credit.)

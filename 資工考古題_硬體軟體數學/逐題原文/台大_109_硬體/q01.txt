@@ -1,0 +1,87 @@
+﻿〔PDF 第 1 頁〕
+406
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Part | : Computer Architecture
+題號 : 406
+共 4 頁之第 1 頁
+( 50 points) The convolutional layer is the core building block of a Co , 0 / " o , / NeuraI Ⅳ wo (CNN), which is W1dely used in
+today's machine learningmethods tO classify images and recogmze speeches. For example, the figurebelow shows a CNN which
+contains tWO convolutionallayers. The first convolutional layer applies 4 learnable filters (orkernels) to theinput lmage and
+produces 4 featuremaps.
+Feature maps
+0 p
+Convoiutions
+Subsampling
+Convolutions
+Subsampiing FuIIy connected
+A typica! CNN architecture ( om Wikipedia)
+AIthough the above example uses 2-dimensionaI convolutions, let us start with 1 -dimensional convolution here for simplicity.
+The convolution Of two l-dimensional finite sequences is defined by as the following:
+m——M
+where the symbOI *denotes a convolution operator,fis theinput sequence, andgis the convolutionkernel ofsize ( 2 + 丿 ).
+Suppose the input sequencefin our case study contains Ⅳ data points, and each data point is represented by a 32-bit floating-point
+number. The convolutionkernel gis also composed by 32-bit floating-point numbers.
+PIease answer the following questions:
+(a) 〔 5 points] Please write a C code tO implement the convolution function in ourcase study. Please make sure that your code is
+comprehensive with sufficient comments.
+(b) points] Please convert your C code tO an assembly code. NO optimization is needed here. You can use any instruction set
+architecture, but please make sure that your code is comprehensive with sufflcient comments.
+(c) 阝 points] Suppose that 、 have a simple 5-stage pipelined processor here. The pipeline stages are IF (instruction fetch), ID
+(instruction decode/reglster), EX (execution), MEM (memory), andWB (write-back), as shown in the figurebelow. The
+pipeline is in-order issue and in-order execution with ideal one cycle-per-instruction (CPl).lt executes a branch instruction in
+the EX stage. lt can detect hazards, but does not support forwarding between pipeline stages.
+
+〔PDF 第 2 頁〕
+題號 ·
+406
+科目 : 計算機結構與作業系統 ( B )
+題 • 406
+共 4 頁之第 2 頁
+節次 :
+2
+0
+P18s0 an 0 e hazardsintheassemblycode whichmaycausetheptpelineto stall, assuming all theinstructions and data
+areintheinstruction and data caches and d0 not cause stalls in the lF and MEM stages•
+(d) 阝 points] TO improve thepipelineperformanceinthepreviousquesuon, wewould liket0 reducethe impactofcontrol
+b " p c 0 t0 theprocessorpipeline• Pleasedescribe howthis canbedone andhowitaffectsthe
+pe 0m1 1c0.
+( 0 ) [5 points] TO furtherimprovethepipelineperformanceintheprevious question, wewould hketoreducethe impact ofdata
+hazardsbyunrollingthe op. Pleasedescribehowthis canbedone andhow it affectstheperformance.
+(f) [5 points] Now,Iet us takethe datamemorymto consideration.Assume eachmemory accesstakes 10 cycles, d 伍 ereis a
+p ord ca speed up thememoryaccess forreused data• lfanaccess hits 0 data cach% thentheprocessor
+wouldnotstall. Supposethedatacacheis adirect-mapped cachewhichhas 16blocks and eachblockhas 16 b Estimate
+the datacachemissrates forM=1, , and &
+(g) [5 points] Can “ b c 刃 ' be t0 reduce the cachemsses inthepreuous question? lfyes,pleaserewritethe codewith
+bloe g and estimate theperformancebenefitofblocking.
+) [5 pomts] Supposewewantt0 applythe same convolution kemel t0 manymdependentmput sequences, canwetake
+adv geof " gt0 increasethe pe ce ? Pleasedescribehow suchmultithreadingcan be done, orwhyit
+cannotbedone.
+(i) 〔 5 points] Supposewewant t0 applydifferent convolutionkemels t0 onemputsequence, canwetake advantageofa
+" ort0 mcreasetheperformance? Please descTibehow suchmultiprocessingcanbe done, orwhyit cannotbedone.
+) [5 points] Letus esumatethe processorperformancewith arooflinemodelshown inthe figureblow. lfyou know the
+arithmeticintensityofacomputingkemel, 0 youknow 0 attainableperformancewould notbehigherthan theroofline.
+ForexampIe, Kemel 1 in the figure can attam no morethan 8 GFLOPS (Floating-P0int OP 0 Per Second), and Kemel 2
+can attendup t0 16 GFLOPS
+接次頁
+
+〔PDF 第 3 頁〕
+題號
+406
+科目 : 計算機結構與作業系統 ( B )
+題號 : 406
+節次 :
+2
+共 4 頁之第 3 頁
+9u08S d01 9 élqeu!euv
+Npeak fl, ting-point perform nce
+4 · 0
+(Corrputati n
+—;--Ban widt —i-rmjted
+: limitåd)
+Arithmetic lntensity: FLOPs/Byte RatiO
+P10 e calculatethe anthmeticintensityofthe convolutionkemel and estimatethe attainableperformancein casethereis no
+datacache. | 1 , discuss whatwouldhappento 0 attainableperformanceofourconvolutionkernel whenadata cacheis
+addedto theprocessor. Furthermore, discuss whatwould happento theroofl 0 d e attainableperformance ofour
+convolutionkemel ifa vector is added t0 theprocessortoprovide4 times ofattainable perfomance.

@@ -1,0 +1,799 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正106｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正106｜計算機系統逐題詳解</h1>
+<p>本卷共11題，已逐題分析全部題號。 其中5題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 11 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>(1) E；(2) C；(3) D；(4) A 最接近；(5) C；(6) D；(7) E；(8) C；(9) A（journaling）；(10) C</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>主要考量是回應延遲、能耗、快閃寫入及使用者體驗</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>FCFS P1,P2,P3,P4,P5；SJF P2,P4,P3,P5,P1；Priority P2,P5,P1,P3,P4；RR P1,P2,P3,P4,P5,P1,P5,P1</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>(a) 11,559；(b) 4,756；(c) 9,233 柱</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>在原運算相依下，最短為 3.3 Dmul</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>原運算相依下 8 拍</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>單精度 96 bits=12 B；雙精度 192 bits=24 B；定點 48 bits=6 B</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>SRAM</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>(a) Q⁺=¬Q，每拍反相、輸出除頻 2；(b) 2 GHz</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>(a) Q⁺=¬Q；(b) 題給延遲下無可保證的安全時脈頻率</td><td>疑義待確認</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>兩者都記錄駐留對應，但頁表按 VPN 查 PTE，全相連快取則比對有效 tag</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 作業系統十個選擇題</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正106計算機系統原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正106計算機系統原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正106計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+第 3 節
+選擇題 ( 2 pt each):
+科目 : 計算機系統
+第 / 頁 , 共頁
+(l) Which ofthe following can be drectlydone by an application (i.e., not 、 a
+system callthat asksthe OS to do (t) runninginusermode?
+A) DisarmInterrupts
+B) Setthe system timer
+C) Modify theinterruptvector
+D) FxecuteanI/O instrucUon
+E) Noneofthe above canbe done inusermode.
+( 2 ) When a controller generates an interrupt, whathappens?
+A) The OS checksbetweeneachinstructionto see ifan interrupt occurred_
+B) TheOS checksto seewhich controllercausedthe interrupt.
+C) Thehardwarejumps to thehandlerthroughthe interrupt vector.
+D) The running application calls the os to handle the interrupt.
+E) Noneofthe abovehappens afteracontrollergenerates an rntcrrupt.
+( 3 ) When we allow preemption with a CPU scheduling algorithm we will often
+rmprove the average waiting time as we W1th the SRTF algorithm But
+e 、 rerything comes with a cost. the cost ofallowmg preemption in the
+scheduler?
+A)We introducetheconvoyeffect.
+B) Wemay see starvation.
+C) We will see a decrease in CPU utilization.
+D) We incurmorecontext switches.
+E) None oftheabove is acostofallowingpreemption the scheduler.
+( 4 ) What is themain disadvantage ofKerne11_evel Threads?
+A) Theyreqmreaninternxpt foreach thread librarycall.
+B) A blockmg system call will block the entire process.
+C) We neverknowwhatthe underlymgmodelis.
+D) They arenot &quot;threadsafe&quot;.
+E) None ofthe above is the main disadvantageofUserLevelThreads.
+( 5 ) We illustrated the ideaofthe need for synchromzation betweenprocesses by
+showing a problem with an instruction like )&lt; = ㄨ + What was the problem
+with this instruction?
+A) The compilerlen a numberin aregister.
+B) ThecompiIerproduced code that was notreentrant.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 106
+科目 : 計算機系統
+系所別 : 資訊工程學系一甲組
+第頁 , 共頁
+第 3 節
+C) ltwasnotatomic.
+D) Modern pipelined CPUs wouldexecute things inthewrong order.
+E) Noneoftheabove explams theproblem withthis instruction.
+( ) Whatis themeamng oftheterm &#x27;tUnsafe state&quot;?
+A) Aprocess has gainedcontrol ofthememoryofanotherprocess.
+B) Ourmemoryis nearly 伈 ll.
+C) Twoprocesses areeachwmting foraresource theotherprocess holds.
+D) We cannot guarantee thatwe have enoughresources to finish allrunning
+processes.
+E) None ofthe above describes an &quot;Unsafe state&#x27;
+( 7 ) lfwe are going to try to detect deadlocks, we need to decide when to do it.
+Which of these was NOT a suggestion as to when we might run the
+detection algorithm?
+A) at some time interval
+B) when the system response is 0 slow
+C) ifsome eventwait lasts t00 10 g
+D) when the CPU utilization is t00 10w
+E) AII ofthe abovewere suggested timesto check fordeadlocks.
+( 8 ) Whyweremu1ti-leveI pagetables developed?
+A) lt madelookup faster.
+B) So theydid nothave to include theprocess identifier.
+C) Page tables were so large thattheycaused external fra ne 0
+D) SO asystemcallwas notnecessanly.
+E) None ofthe above
+( 9 ) WhatisthefunctionofaIogbased file system?
+A) Logtransactions of systemmetadataupdatesto mcrease reliability.
+B) Log all data writes for security audlting.
+C) Logallfile opens to lirmt access to files.
+D) Log all data transactions to increase reliability.
+E) None ofthe above
+( 10 ) Whatis the advantage ofRAID 6 overRAID 5 ?
+A) lt is faster on amulti-blockread
+B) Ⅱ isfasteronamulti-block wnte.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共一頁
+第 3 節
+2
+3
+4
+5
+C) ltcan standthe loss 0f2 drrves atthe same trme.
+D) ltrequires fewerextradnves.
+E) None oftheabove is anadvantageofRAID 6 over RAID 5.
+( 5 (t) ExplainwhymobiIeoperating systems generallydo notsupport swapping.
+( 15 (t) Consider the following set of processes, the length ofthe cptJ burst
+glven Ⅲ milliseconds:
+Process
+P2
+P5
+Burst time
+9
+1
+3
+5
+priorl
+3
+3
+4
+2
+The processes are assumed to have amved inthe orderP1 P2, P3, P4 and P5 all
+at time 0.
+Please draw fourGantt charts that i}lustrate the executron oftheseprocesses
+using the followmg scheduling algorithms: FCFS, SJF, nonpreemptn 「 e priority
+( a smaller pnority number implies a hlgher priority), RR (quantum = 4 〔 ).
+( 10 (t) supposethata diskdri 、 ℃r5000 cylinders, numbered()to 4999 , The drive
+is currently semngarequestatcylinder 143 , and thepreuous request was at
+cylinder 125 , The queue ofpendmgrequests is
+86 , 1470 , 800 , 337 , 4677 , 890 , 220 , 32
+Whatis the total distance ()n cyhnders) thatthe diskarmmovesto satisfyallthe
+requests forthe algorithms?
+a. (3pt) FCFS
+b. (3pt) SSTF
+c. (4pt) C-LOOK
+( 川 (t) ln deep leaming algorlthms, neuron networks are appJied to learn proper
+featuresto representthe input data. ln the followmg simple neuron network, there
+are three inputs (XI, X2, (3) andone output (Y). The 0 中 ut y can be computed
+1
+by 八 : 1 M4Xi), where 丆 ( =
+a 十 bx 十 cx is a non-linear sigmoid
+functionwhich modeled by a second-orderpolynomial function. lfweassume the
+delay times for adder and a multiplier are DADD and DMUL, respectively. ln
+addition, DADD is equal to 0. DMUI„ P1ease determine the mimmum delay time
+forthis neuron network in terms ofDMUL (Hmt: you canperform multlplications
+and additions inparallelto minimze the de1ayUme)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>逐答使用者模式、中斷、搶佔、執行緒、同步、unsafe、死結偵測、頁表、日誌、RAID。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 第 4、7、8、9 小題各有措辭或課堂語境差異，逐項列出採用的模型。</p>
+<p><strong>答案：</strong> (1) E；(2) C；(3) D；(4) A 最接近；(5) C；(6) D；(7) E；(8) C；(9) A（journaling）；(10) C。</p>
+<p>(1) 一般使用者模式不可直接停硬體中斷、改系統時鐘或向量、執行受保護裝置指令。(2) 硬體接收中斷，經向量進 handler，OS 仍可能在共享中斷時查來源。(3) 搶佔增加切換上下文的機會與成本。(4) 核心執行緒建立、管理與部分切換須進核心，成本較高，A 最接近；不是每次 library 呼叫都須中斷，E 的 User Level 與題幹不一致。(5) x=x+1 是讀、加、寫，兩方交錯可丟失一次更新，故非原子。(6) unsafe 表示無法保證所有行程可完成，未必已死結。(7) 定時、反應變慢、等待太久和 CPU 使用率過低都可當觸發線索，所以按一般設計 E；若問課堂實際列過哪個，仍需課堂資料。(8) 單層表過大時難以維持連續，分層可把子表分散到頁框並省去空洞子表，C 最貼近。(9) 若 log-based 指 metadata journaling，A；若特指 log-structured file system 或完整 data journaling，資料也可進 log，D 更貼近全資料寫入的表述。(10) RAID 6 額外冗餘讓兩碟同時故障仍可復原。</p>
+<h2 id="q02">Q2 行動作業系統對磁碟交換的取捨</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正106計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共一頁
+第 3 節
+2
+3
+4
+5
+C) ltcan standthe loss 0f2 drrves atthe same trme.
+D) ltrequires fewerextradnves.
+E) None oftheabove is anadvantageofRAID 6 over RAID 5.
+( 5 (t) ExplainwhymobiIeoperating systems generallydo notsupport swapping.
+( 15 (t) Consider the following set of processes, the length ofthe cptJ burst
+glven Ⅲ milliseconds:
+Process
+P2
+P5
+Burst time
+9
+1
+3
+5
+priorl
+3
+3
+4
+2
+The processes are assumed to have amved inthe orderP1 P2, P3, P4 and P5 all
+at time 0.
+Please draw fourGantt charts that i}lustrate the executron oftheseprocesses
+using the followmg scheduling algorithms: FCFS, SJF, nonpreemptn 「 e priority
+( a smaller pnority number implies a hlgher priority), RR (quantum = 4 〔 ).
+( 10 (t) supposethata diskdri 、 ℃r5000 cylinders, numbered()to 4999 , The drive
+is currently semngarequestatcylinder 143 , and thepreuous request was at
+cylinder 125 , The queue ofpendmgrequests is
+86 , 1470 , 800 , 337 , 4677 , 890 , 220 , 32
+Whatis the total distance ()n cyhnders) thatthe diskarmmovesto satisfyallthe
+requests forthe algorithms?
+a. (3pt) FCFS
+b. (3pt) SSTF
+c. (4pt) C-LOOK
+( 川 (t) ln deep leaming algorlthms, neuron networks are appJied to learn proper
+featuresto representthe input data. ln the followmg simple neuron network, there
+are three inputs (XI, X2, (3) andone output (Y). The 0 中 ut y can be computed
+1
+by 八 : 1 M4Xi), where 丆 ( =
+a 十 bx 十 cx is a non-linear sigmoid
+functionwhich modeled by a second-orderpolynomial function. lfweassume the
+delay times for adder and a multiplier are DADD and DMUL, respectively. ln
+addition, DADD is equal to 0. DMUI„ P1ease determine the mimmum delay time
+forthis neuron network in terms ofDMUL (Hmt: you canperform multlplications
+and additions inparallelto minimze the de1ayUme)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明行動作業系統通常避免以持久儲存空間做 swapping 的原因。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按題意討論寫入非揮發儲存的 swapping，與 RAM 內壓縮及具交換空間的實作分開。</p>
+<p><strong>答案：</strong> 主要考量是回應延遲、能耗、快閃寫入及使用者體驗。</p>
+<p>將匿名頁移到儲存裝置會把記憶體壓力轉成讀寫與換入延遲，互動程式容易卡頓，寫入亦帶來能耗和快閃磨耗。系統可以釋放可重建 cache、回收背景行程或用 RAM 壓縮減少所需頁框。行動實作可以支援 zram 或其他 swap 配置，題意的典型取捨針對將頁面頻繁換到持久儲存。</p>
+<h2 id="q03">Q3 四種排程的甘特圖</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正106計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共一頁
+第 3 節
+2
+3
+4
+5
+C) ltcan standthe loss 0f2 drrves atthe same trme.
+D) ltrequires fewerextradnves.
+E) None oftheabove is anadvantageofRAID 6 over RAID 5.
+( 5 (t) ExplainwhymobiIeoperating systems generallydo notsupport swapping.
+( 15 (t) Consider the following set of processes, the length ofthe cptJ burst
+glven Ⅲ milliseconds:
+Process
+P2
+P5
+Burst time
+9
+1
+3
+5
+priorl
+3
+3
+4
+2
+The processes are assumed to have amved inthe orderP1 P2, P3, P4 and P5 all
+at time 0.
+Please draw fourGantt charts that i}lustrate the executron oftheseprocesses
+using the followmg scheduling algorithms: FCFS, SJF, nonpreemptn 「 e priority
+( a smaller pnority number implies a hlgher priority), RR (quantum = 4 〔 ).
+( 10 (t) supposethata diskdri 、 ℃r5000 cylinders, numbered()to 4999 , The drive
+is currently semngarequestatcylinder 143 , and thepreuous request was at
+cylinder 125 , The queue ofpendmgrequests is
+86 , 1470 , 800 , 337 , 4677 , 890 , 220 , 32
+Whatis the total distance ()n cyhnders) thatthe diskarmmovesto satisfyallthe
+requests forthe algorithms?
+a. (3pt) FCFS
+b. (3pt) SSTF
+c. (4pt) C-LOOK
+( 川 (t) ln deep leaming algorlthms, neuron networks are appJied to learn proper
+featuresto representthe input data. ln the followmg simple neuron network, there
+are three inputs (XI, X2, (3) andone output (Y). The 0 中 ut y can be computed
+1
+by 八 : 1 M4Xi), where 丆 ( =
+a 十 bx 十 cx is a non-linear sigmoid
+functionwhich modeled by a second-orderpolynomial function. lfweassume the
+delay times for adder and a multiplier are DADD and DMUL, respectively. ln
+addition, DADD is equal to 0. DMUI„ P1ease determine the mimmum delay time
+forthis neuron network in terms ofDMUL (Hmt: you canperform multlplications
+and additions inparallelto minimze the de1ayUme)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五行程依序在 t=0 到達，burst 9,1,3,1,5，priority 3,1,3,4,2，畫 FCFS、SJF、非搶佔 priority、RR(q=4)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> FCFS P1,P2,P3,P4,P5；SJF P2,P4,P3,P5,P1；Priority P2,P5,P1,P3,P4；RR P1,P2,P3,P4,P5,P1,P5,P1。</p>
+<p>同 burst 或同 priority 按到達順序。FCFS 時間界點 0|9|10|13|14|19；SJF 為 0|1|2|5|10|19；Priority 為 0|1|6|15|18|19。RR 為 0|4|5|8|9|13|17|18|19。RR 的第一次 P1 跑 4 留 5、第一次 P5 跑 4 留 1，第二次 P1 跑 4 留 1，最後依序 P5、P1 各跑 1。每張圖總長均為 19 ms。</p>
+<h2 id="q04">Q4 磁碟排程的柱移動距離</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正106計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共一頁
+第 3 節
+2
+3
+4
+5
+C) ltcan standthe loss 0f2 drrves atthe same trme.
+D) ltrequires fewerextradnves.
+E) None oftheabove is anadvantageofRAID 6 over RAID 5.
+( 5 (t) ExplainwhymobiIeoperating systems generallydo notsupport swapping.
+( 15 (t) Consider the following set of processes, the length ofthe cptJ burst
+glven Ⅲ milliseconds:
+Process
+P2
+P5
+Burst time
+9
+1
+3
+5
+priorl
+3
+3
+4
+2
+The processes are assumed to have amved inthe orderP1 P2, P3, P4 and P5 all
+at time 0.
+Please draw fourGantt charts that i}lustrate the executron oftheseprocesses
+using the followmg scheduling algorithms: FCFS, SJF, nonpreemptn 「 e priority
+( a smaller pnority number implies a hlgher priority), RR (quantum = 4 〔 ).
+( 10 (t) supposethata diskdri 、 ℃r5000 cylinders, numbered()to 4999 , The drive
+is currently semngarequestatcylinder 143 , and thepreuous request was at
+cylinder 125 , The queue ofpendmgrequests is
+86 , 1470 , 800 , 337 , 4677 , 890 , 220 , 32
+Whatis the total distance ()n cyhnders) thatthe diskarmmovesto satisfyallthe
+requests forthe algorithms?
+a. (3pt) FCFS
+b. (3pt) SSTF
+c. (4pt) C-LOOK
+( 川 (t) ln deep leaming algorlthms, neuron networks are appJied to learn proper
+featuresto representthe input data. ln the followmg simple neuron network, there
+are three inputs (XI, X2, (3) andone output (Y). The 0 中 ut y can be computed
+1
+by 八 : 1 M4Xi), where 丆 ( =
+a 十 bx 十 cx is a non-linear sigmoid
+functionwhich modeled by a second-orderpolynomial function. lfweassume the
+delay times for adder and a multiplier are DADD and DMUL, respectively. ln
+addition, DADD is equal to 0. DMUI„ P1ease determine the mimmum delay time
+forthis neuron network in terms ofDMUL (Hmt: you canperform multlplications
+and additions inparallelto minimze the de1ayUme)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>磁頭從 125 走到 143，對八個待處理柱號算 FCFS、SSTF、C-LOOK 移動總距離。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 11,559；(b) 4,756；(c) 9,233 柱。</p>
+<p>從目前 143 開始計距。FCFS 走 86→1470→800→337→4677→890→220→32，逐段絕對差相加為 11,559。SSTF 每次取最近，走 86→32→220→337→800→890→1470→4677，距離 (143−32)+(4677−32)=4756。C-LOOK 沿原方向向上，走 220→337→800→890→1470→4677，跳到 32，再走到 86。包含實際回跳距離，總和 (4677−143)+(4677−32)+(86−32)=9233。</p>
+<h2 id="q05">Q5 神經元的乘加關鍵路徑</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正106計算機系統原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正106計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共一頁
+第 3 節
+2
+3
+4
+5
+C) ltcan standthe loss 0f2 drrves atthe same trme.
+D) ltrequires fewerextradnves.
+E) None oftheabove is anadvantageofRAID 6 over RAID 5.
+( 5 (t) ExplainwhymobiIeoperating systems generallydo notsupport swapping.
+( 15 (t) Consider the following set of processes, the length ofthe cptJ burst
+glven Ⅲ milliseconds:
+Process
+P2
+P5
+Burst time
+9
+1
+3
+5
+priorl
+3
+3
+4
+2
+The processes are assumed to have amved inthe orderP1 P2, P3, P4 and P5 all
+at time 0.
+Please draw fourGantt charts that i}lustrate the executron oftheseprocesses
+using the followmg scheduling algorithms: FCFS, SJF, nonpreemptn 「 e priority
+( a smaller pnority number implies a hlgher priority), RR (quantum = 4 〔 ).
+( 10 (t) supposethata diskdri 、 ℃r5000 cylinders, numbered()to 4999 , The drive
+is currently semngarequestatcylinder 143 , and thepreuous request was at
+cylinder 125 , The queue ofpendmgrequests is
+86 , 1470 , 800 , 337 , 4677 , 890 , 220 , 32
+Whatis the total distance ()n cyhnders) thatthe diskarmmovesto satisfyallthe
+requests forthe algorithms?
+a. (3pt) FCFS
+b. (3pt) SSTF
+c. (4pt) C-LOOK
+( 川 (t) ln deep leaming algorlthms, neuron networks are appJied to learn proper
+featuresto representthe input data. ln the followmg simple neuron network, there
+are three inputs (XI, X2, (3) andone output (Y). The 0 中 ut y can be computed
+1
+by 八 : 1 M4Xi), where 丆 ( =
+a 十 bx 十 cx is a non-linear sigmoid
+functionwhich modeled by a second-orderpolynomial function. lfweassume the
+delay times for adder and a multiplier are DADD and DMUL, respectively. ln
+addition, DADD is equal to 0. DMUI„ P1ease determine the mimmum delay time
+forthis neuron network in terms ofDMUL (Hmt: you canperform multlplications
+and additions inparallelto minimze the de1ayUme)</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 1 06
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共
+第 3 節
+6
+7
+8
+9
+XI
+X2
+X3
+( 5 (I) For the same neuron network shown in Problem 5 , if we use a neuron
+processing unit (NPU) tO compute the output Of this neuron network, and the
+NPU has two adders and one multiplier. Thus, in one clock cycle, it can execute
+tWO additions and one multiplicatlon slmultaneously. PIease determine the
+m-lmmum clock cycles tO computethe output ofthis neuron network when inputs
+are changed.
+( 5 (t) For the same neuron network shown ProbIem 5 , based on IEEE 754
+standard, please calculate the memoy space requlrements for storing weight
+values ( ) in single precision number, double precision number, and 16-bit
+fixed-point number format.
+( 5 (t) DRAM SRAM, andflashmemoryare threeprimarymemory typesused in
+memoryherarchies. Which onehasfastest access time?
+(8pt) le following is alog1C circtut, consistingofan inverteranda flip-flop.
+) DescHbethe ålnction ofthecircurt withits next state equauon.
+(b) Assumethe setup time, clock-to-qdelay, andholdtime ofthe flip-flop are
+100ps, 100ps, and300psrespectiveIY, andthe inverterhas 300ps delay.
+What isthe maximum operatmg frequencyofthe circuit?
+D Q
+clk
+(7pt)RedoProbIem9 forthe following circult.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對三個加權輸入先求和再套二次式 f(t)=a+bt+ct²，給並行加法器和乘法器時求最小延遲，Dadd=0.1Dmul。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按原式先算 dot product，再以獨立乘加電路求二次式；改寫或預先合併常數會改變最短路徑。</p>
+<p><strong>答案：</strong> 在原運算相依下，最短為 3.3 Dmul。</p>
+<p>三個 WᵢXᵢ 同時算，花 1 Dmul。三項和要兩層加法，t 在 1.2 Dmul 就緒。之後 bt 與 t² 平行於 2.2 Dmul 完成，t² 再乘 c 於 3.2 Dmul 完成。同時先算 a+bt，在 2.3 Dmul 即完成。最後相加於 3.3 Dmul 完成。原資料流的 WᵢXᵢ、兩層和、兩次連續乘法及一次最後加法構成不可省的關鍵路徑。若可改寫為其他代數表示、預先合併權重或有融合乘加，這個下界只適用原相依圖。</p>
+<h2 id="q06">Q6 單乘法器的 NPU 週期排程</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正106計算機系統原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正106計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 06 學年度碩士班招生考試試題
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共一頁
+第 3 節
+2
+3
+4
+5
+C) ltcan standthe loss 0f2 drrves atthe same trme.
+D) ltrequires fewerextradnves.
+E) None oftheabove is anadvantageofRAID 6 over RAID 5.
+( 5 (t) ExplainwhymobiIeoperating systems generallydo notsupport swapping.
+( 15 (t) Consider the following set of processes, the length ofthe cptJ burst
+glven Ⅲ milliseconds:
+Process
+P2
+P5
+Burst time
+9
+1
+3
+5
+priorl
+3
+3
+4
+2
+The processes are assumed to have amved inthe orderP1 P2, P3, P4 and P5 all
+at time 0.
+Please draw fourGantt charts that i}lustrate the executron oftheseprocesses
+using the followmg scheduling algorithms: FCFS, SJF, nonpreemptn 「 e priority
+( a smaller pnority number implies a hlgher priority), RR (quantum = 4 〔 ).
+( 10 (t) supposethata diskdri 、 ℃r5000 cylinders, numbered()to 4999 , The drive
+is currently semngarequestatcylinder 143 , and thepreuous request was at
+cylinder 125 , The queue ofpendmgrequests is
+86 , 1470 , 800 , 337 , 4677 , 890 , 220 , 32
+Whatis the total distance ()n cyhnders) thatthe diskarmmovesto satisfyallthe
+requests forthe algorithms?
+a. (3pt) FCFS
+b. (3pt) SSTF
+c. (4pt) C-LOOK
+( 川 (t) ln deep leaming algorlthms, neuron networks are appJied to learn proper
+featuresto representthe input data. ln the followmg simple neuron network, there
+are three inputs (XI, X2, (3) andone output (Y). The 0 中 ut y can be computed
+1
+by 八 : 1 M4Xi), where 丆 ( =
+a 十 bx 十 cx is a non-linear sigmoid
+functionwhich modeled by a second-orderpolynomial function. lfweassume the
+delay times for adder and a multiplier are DADD and DMUL, respectively. ln
+addition, DADD is equal to 0. DMUI„ P1ease determine the mimmum delay time
+forthis neuron network in terms ofDMUL (Hmt: you canperform multlplications
+and additions inparallelto minimze the de1ayUme)</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 1 06
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共
+第 3 節
+6
+7
+8
+9
+XI
+X2
+X3
+( 5 (I) For the same neuron network shown in Problem 5 , if we use a neuron
+processing unit (NPU) tO compute the output Of this neuron network, and the
+NPU has two adders and one multiplier. Thus, in one clock cycle, it can execute
+tWO additions and one multiplicatlon slmultaneously. PIease determine the
+m-lmmum clock cycles tO computethe output ofthis neuron network when inputs
+are changed.
+( 5 (t) For the same neuron network shown ProbIem 5 , based on IEEE 754
+standard, please calculate the memoy space requlrements for storing weight
+values ( ) in single precision number, double precision number, and 16-bit
+fixed-point number format.
+( 5 (t) DRAM SRAM, andflashmemoryare threeprimarymemory typesused in
+memoryherarchies. Which onehasfastest access time?
+(8pt) le following is alog1C circtut, consistingofan inverteranda flip-flop.
+) DescHbethe ålnction ofthecircurt withits next state equauon.
+(b) Assumethe setup time, clock-to-qdelay, andholdtime ofthe flip-flop are
+100ps, 100ps, and300psrespectiveIY, andthe inverterhas 300ps delay.
+What isthe maximum operatmg frequencyofthe circuit?
+D Q
+clk
+(7pt)RedoProbIem9 forthe following circult.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>同一網路每拍最多兩次加法與一次乘法，求新輸入到輸出的最少拍數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按原運算相依、單乘法器及每個運算須整拍，詳列排程。</p>
+<p><strong>答案：</strong> 原運算相依下 8 拍。</p>
+<p>第 1、2、3 拍分別做 W₁X₁、W₂X₂、W₃X₃，第 3 拍可同做前兩項的和；第 4 拍得到三項和 t。第 5 拍算 t²，第 6 拍算 bt，第 7 拍並做 ct² 與 a+bt，第 8 拍合併。因一個乘法器，三個輸入乘積最早在第 3 拍末都就緒，所以 t 最早第 4 拍末。後續三個乘法都依賴 t 且至少占三拍，最末乘積完成後還需最後相加，故不能少於 8 拍。</p>
+<h2 id="q07">Q7 三個權重的三種數值表示</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正106計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 1 06
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共
+第 3 節
+6
+7
+8
+9
+XI
+X2
+X3
+( 5 (I) For the same neuron network shown in Problem 5 , if we use a neuron
+processing unit (NPU) tO compute the output Of this neuron network, and the
+NPU has two adders and one multiplier. Thus, in one clock cycle, it can execute
+tWO additions and one multiplicatlon slmultaneously. PIease determine the
+m-lmmum clock cycles tO computethe output ofthis neuron network when inputs
+are changed.
+( 5 (t) For the same neuron network shown ProbIem 5 , based on IEEE 754
+standard, please calculate the memoy space requlrements for storing weight
+values ( ) in single precision number, double precision number, and 16-bit
+fixed-point number format.
+( 5 (t) DRAM SRAM, andflashmemoryare threeprimarymemory typesused in
+memoryherarchies. Which onehasfastest access time?
+(8pt) le following is alog1C circtut, consistingofan inverteranda flip-flop.
+) DescHbethe ålnction ofthecircurt withits next state equauon.
+(b) Assumethe setup time, clock-to-qdelay, andholdtime ofthe flip-flop are
+100ps, 100ps, and300psrespectiveIY, andthe inverterhas 300ps delay.
+What isthe maximum operatmg frequencyofthe circuit?
+D Q
+clk
+(7pt)RedoProbIem9 forthe following circult.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>三個 Wᵢ 用 IEEE 754 單精度、雙精度或 16-bit 定點數時，各占多少儲存空間？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 單精度 96 bits=12 B；雙精度 192 bits=24 B；定點 48 bits=6 B。</p>
+<p>只計三個權重本身。binary32 每值 32 bits，binary64 每值 64 bits，指定定點格式每值 16 bits，各乘 3。不含陣列對齊、額外中繼資料及其他係數。</p>
+<h2 id="q08">Q8 SRAM、DRAM 與 flash 的速度</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正106計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 1 06
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共
+第 3 節
+6
+7
+8
+9
+XI
+X2
+X3
+( 5 (I) For the same neuron network shown in Problem 5 , if we use a neuron
+processing unit (NPU) tO compute the output Of this neuron network, and the
+NPU has two adders and one multiplier. Thus, in one clock cycle, it can execute
+tWO additions and one multiplicatlon slmultaneously. PIease determine the
+m-lmmum clock cycles tO computethe output ofthis neuron network when inputs
+are changed.
+( 5 (t) For the same neuron network shown ProbIem 5 , based on IEEE 754
+standard, please calculate the memoy space requlrements for storing weight
+values ( ) in single precision number, double precision number, and 16-bit
+fixed-point number format.
+( 5 (t) DRAM SRAM, andflashmemoryare threeprimarymemory typesused in
+memoryherarchies. Which onehasfastest access time?
+(8pt) le following is alog1C circtut, consistingofan inverteranda flip-flop.
+) DescHbethe ålnction ofthecircurt withits next state equauon.
+(b) Assumethe setup time, clock-to-qdelay, andholdtime ofthe flip-flop are
+100ps, 100ps, and300psrespectiveIY, andthe inverterhas 300ps delay.
+What isthe maximum operatmg frequencyofthe circuit?
+D Q
+clk
+(7pt)RedoProbIem9 forthe following circult.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在 DRAM、SRAM、flash 中選存取時間最短的記憶體。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> SRAM。</p>
+<p>典型 SRAM 以雙穩態電路保存 bit，無須像 DRAM 做週期刷新及啟動列後感測電荷，也免去 flash 的慢速程式寫入與抹除；通常作為低延遲快取。</p>
+<h2 id="q09">Q9 有反相器的 DFF 回授</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正106計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 1 06
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共
+第 3 節
+6
+7
+8
+9
+XI
+X2
+X3
+( 5 (I) For the same neuron network shown in Problem 5 , if we use a neuron
+processing unit (NPU) tO compute the output Of this neuron network, and the
+NPU has two adders and one multiplier. Thus, in one clock cycle, it can execute
+tWO additions and one multiplicatlon slmultaneously. PIease determine the
+m-lmmum clock cycles tO computethe output ofthis neuron network when inputs
+are changed.
+( 5 (t) For the same neuron network shown ProbIem 5 , based on IEEE 754
+standard, please calculate the memoy space requlrements for storing weight
+values ( ) in single precision number, double precision number, and 16-bit
+fixed-point number format.
+( 5 (t) DRAM SRAM, andflashmemoryare threeprimarymemory typesused in
+memoryherarchies. Which onehasfastest access time?
+(8pt) le following is alog1C circtut, consistingofan inverteranda flip-flop.
+) DescHbethe ålnction ofthecircurt withits next state equauon.
+(b) Assumethe setup time, clock-to-qdelay, andholdtime ofthe flip-flop are
+100ps, 100ps, and300psrespectiveIY, andthe inverterhas 300ps delay.
+What isthe maximum operatmg frequencyofthe circuit?
+D Q
+clk
+(7pt)RedoProbIem9 forthe following circult.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>寫 DFF 以 Q 經反相器回到 D 的次態式，再以 setup 100、clk-to-Q 100、hold 300、反相器 300 ps 求最大頻率。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 假設題給延遲用於最大及最小路徑，不計時鐘偏斜和線延遲。</p>
+<p><strong>答案：</strong> (a) Q⁺=¬Q，每拍反相、輸出除頻 2；(b) 2 GHz。</p>
+<p>正緣取樣 D=¬Q，故交替。setup 要求 T≥tCQ+tinv+tsetup=100+300+100=500 ps，頻率 ≤1/500 ps=2 GHz。同緣 hold 要求新值不得在 300 ps 內改變 D，最早到達為 100+300=400 ps，符合。</p>
+<h2 id="q10">Q10 互補輸出直接回授的 hold 違反</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正106計算機系統原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正106計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">學年度碩士班招生考試試題
+國立中正大學 1 06
+系所別 : 資訊工程學系 - 甲組
+科目 : 計算機系統
+第頁 , 共
+第 3 節
+6
+7
+8
+9
+XI
+X2
+X3
+( 5 (I) For the same neuron network shown in Problem 5 , if we use a neuron
+processing unit (NPU) tO compute the output Of this neuron network, and the
+NPU has two adders and one multiplier. Thus, in one clock cycle, it can execute
+tWO additions and one multiplicatlon slmultaneously. PIease determine the
+m-lmmum clock cycles tO computethe output ofthis neuron network when inputs
+are changed.
+( 5 (t) For the same neuron network shown ProbIem 5 , based on IEEE 754
+standard, please calculate the memoy space requlrements for storing weight
+values ( ) in single precision number, double precision number, and 16-bit
+fixed-point number format.
+( 5 (t) DRAM SRAM, andflashmemoryare threeprimarymemory typesused in
+memoryherarchies. Which onehasfastest access time?
+(8pt) le following is alog1C circtut, consistingofan inverteranda flip-flop.
+) DescHbethe ålnction ofthecircurt withits next state equauon.
+(b) Assumethe setup time, clock-to-qdelay, andholdtime ofthe flip-flop are
+100ps, 100ps, and300psrespectiveIY, andthe inverterhas 300ps delay.
+What isthe maximum operatmg frequencyofthe circuit?
+D Q
+clk
+(7pt)RedoProbIem9 forthe following circult.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 106 學年度碩
+系所別 : 資訊工程學系一甲組
+第 3 節
+D Q
+clk Q
+士班招生考試試題
+科目 : 計算機系統
+11 ( 10 (t) A page-based virtual memory system is similar t0 a fully-assocntive cache,
+where the basic management units are n mo pages and cache blocks
+respectlvely. What is the relauonshnp between a &quot;page table ” and a &quot;cache tag
+RAM ” ? Descr1be how check whether an item exists in the physicalmemory
+orcache?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>改成 DFF 的 Q̄ 直接回到 D，重做次態及最大時脈。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> Q̄ 直接回授造成 hold 不足，不能只用 setup 得到的上限回答。</p>
+<p><strong>答案：</strong> (a) Q⁺=¬Q；(b) 題給延遲下無可保證的安全時脈頻率。</p>
+<p>理想邏輯仍每拍切換。setup 單獨給 T≥100+100=200 ps，即 5 GHz 上限。然而新 Q̄ 在時脈緣後 100 ps 就可能到 D，早於 300 ps 的 hold，差 200 ps。降頻不會改變同一個時脈緣後的 hold 關係。若把最短回授路徑加至少 200 ps 且最大亦恰加 200 ps，setup 上限會變成 1/400 ps=2.5 GHz；這是額外修正的模型。</p>
+<h2 id="q11">Q11 頁表與全相連 cache tag RAM</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正106計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 106 學年度碩
+系所別 : 資訊工程學系一甲組
+第 3 節
+D Q
+clk Q
+士班招生考試試題
+科目 : 計算機系統
+11 ( 10 (t) A page-based virtual memory system is similar t0 a fully-assocntive cache,
+where the basic management units are n mo pages and cache blocks
+respectlvely. What is the relauonshnp between a &quot;page table ” and a &quot;cache tag
+RAM ” ? Descr1be how check whether an item exists in the physicalmemory
+orcache?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明兩者的關係，及各自如何判斷項目在實體記憶體或快取內。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 兩者都記錄駐留對應，但頁表按 VPN 查 PTE，全相連快取則比對有效 tag。</p>
+<p>頁可放在任一實體頁框，類似全相連。一般頁表以虛擬頁號及位址空間為鍵，PTE present 時回傳頁框並接上頁內位移，未駐留的合法頁會觸發 page fault，非法映射或權限不足另作處理。TLB 是轉譯快取。全相連資料快取每條 line 儲存實際持有區塊的 tag 和 valid bit，將請求的區塊號和各有效 tag 比對，命中讀對應 line，未命中從下一層填入。兩者皆有映射與有效性資訊，但一般頁表不必逐個掃描所有頁框。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

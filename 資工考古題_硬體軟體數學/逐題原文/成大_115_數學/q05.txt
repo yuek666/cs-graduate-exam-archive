@@ -1,0 +1,29 @@
+﻿5 , ( 10 % ) You are designing the firmware logic for ahigh-security electronic lock• The lock
+receives a stream ofbinaw signals ( 0 or 1 ) from a keypad• You needt0 draw the state
+transition diagrams for different versions 0f the security protocol• Use Moore
+Machine model for b0th versions• specifically, use circles t0 represent states with labels Si
+where i iS the index starting 丘 om 0 , use arrows tO represent transitions' use an tO point
+to the start state, andmarkthe "Unlock" state as double circles•
+(a) The Standard "Header-Trailer" Protocol Specification
+The very first signals received must be a 1 followedby another
+2 · security Vi01ation: lfthe firsttwo signals are anything other than a pair 0f IS' the system
+detects a hack. lt must lmmediately enter a PennanentLockout state where it ignores a11
+future input and never unlocks•
+3 , Monitoring: Once the valid header (ll) is received' the system waits•lt ignores the
+specific pattern ofthe signals in the middle•
+UnIocking: The door shouldunlock ifand only ifthe lasttwo signals receivedwere a 0
+followed by another 0.
+5. ReIocking: lfthe system receives more signals afterunlocking that break the " 00 " ending'
+the door must lock again and go back t0 monitoring for anew " 00 " endmg•
+(b) The Advanced "SfrictRhythm" Protocol Specification
+We request a securlty update t0 the logic designed (a)• Pleasemodify your Finite State
+Machine t0 incorporatethe following three specific changes• AII 0ther behaviors (like the
+" 11 " start-up check) remain the same•
+1. Enforce AltematingData: lnstead ofignoring the signals betweenthe header and the
+unlock command, the system must now strictly enforce an altemating " 0 , 1 , 0 1 … ' ' pattern•
+2. lmmediate Lockout on EIT0r: lfthis alternating rhythm is broken (for example' iftwo ls
+appear consecutively afterthe header), the system must immediately enter the Pemanent
+Lockout state.
+3. One-Time Access: The "Relock" feature is removed• Once the door unlocks (upon
+receiving the " 00 " suffix), any further input signals are considered a securityviolation and
+musttriggerthe PermanentLockout state•

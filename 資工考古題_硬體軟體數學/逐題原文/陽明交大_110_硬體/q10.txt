@@ -1,0 +1,50 @@
+﻿10.
+cylinder 90. Which Of following statements are true?
+(a) If SSTF (Shortest seek-time first) is used, the requests will be serviced in the
+order 0 f 9 0 , 8 5 , 8 0 , 1 2 0 , 1 8 5 , 2 5 , 1 1 , 5.
+(b) If C-SCAN (Circular SCN) is used, the requests will be serviced in the order of
+90 , 1 20 , 1 8 5 , 8 5 , 8 0 , 2 5 , 1 1 , 5.
+(c) SSTF may suffer from the problem of starvation
+(d) C-SCAN is a variant of SCAN, designed to reduce the disk seek time needed by
+SCAN.
+System calls are the interface between application programs and kernel. What
+descriptions about system calls are correct?
+(a) Just like hardware devices that generate interrupts, system calls alSO generate
+interrupts and jump tO the kernel.
+(b) Just like hardware devices, there are alSO vector entries for system calls and they
+point tO interrupt service routines for bOth hardware and software interrupts.
+(c) If there are many parameters tO a system call, the user program can store a11
+parameters in a table and pass the address Ofthe table as a parameter tO the
+system call.
+(d) If memory copy between kernel and user program is heavy, it can be offloaded t0
+D MA.
+State Of a process switches between ready, running, and waiting, when device
+interrupt, clock interrupt, or system call happens. Suppose now a process is in the
+running state.
+(a) When a device interrupt happens, the process enters the waiting state first.
+(b) When a clock interrupt happens, the process enters the ready state first.
+(c) When an I/O system call is invoked, the process enters the waiting state first.
+(d) When a non-I/O system call is invoked, the process enters the ready state first.
+ln message passing for inter-process communication, with send() and receive() being
+tWO system calls, if send() in sender is non-blocking but receive() in receiver is
+blocking.
+(a) lfreceive() happens before send(), the receiver will not get the message.
+(b) If receive() happens after send(), the receiver will get the message.
+(C) lfnow reversed, send() in sender iS blocking and receive() in receiver iS non-
+blocking. lfreceive() happens before send(), the receiver will get the message.
+(d) Continued from (c), ifreceive() happens after send(), the receiver will not get the
+message.
+For a user thread there can be a corresponding kernel thread. DO they bOth maintain
+stack and PCB (process control block)? SeparateIy orjointly? What possibilities
+below are valid?
+(a) User thread has its stack and PCB, but the corresponding kernel thread does not
+have.
+(b) User thread and kernel thread share the same stack and PCB.
+(c) User thread and kernel thread have their own stack separately but PCB jointly.
+(d) User thread and kernel thread have their own stack and PCB separately.
+Modern operating systems adjust priority in scheduling processes. What strategies
+are commonly used?
+(a) lncrease priority when a process uses up its quantum•
+(b) lncrease priority when a process has frequent I/O.
+(c) lncrease priority when a process wakes up from a long sleep•
+d lncrease riorit for a fore round rocess.

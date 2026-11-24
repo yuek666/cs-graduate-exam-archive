@@ -1,0 +1,1015 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正107｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正107｜計算機系統逐題詳解</h1>
+<p>本卷共17題，已逐題分析全部題號。 其中7題提供答案與詳解，10題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 17 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1.1</td><td>C（題設的一般使用者程式中斷情形）</td><td>疑義待確認</td><td><a href="#q1-1">閱讀解析</a></td></tr><tr><td>Q1.2</td><td>B，硬體產生同步例外並陷入核心</td><td>已詳解</td><td><a href="#q1-2">閱讀解析</a></td></tr><tr><td>Q1.3</td><td>C，長工作可拖住許多短工作</td><td>已詳解</td><td><a href="#q1-3">閱讀解析</a></td></tr><tr><td>Q1.4</td><td>A 為直接實作障礙，B 也是可能後果</td><td>疑義待確認</td><td><a href="#q1-4">閱讀解析</a></td></tr><tr><td>Q1.5</td><td>A，建立執行中行程的子行程副本</td><td>已詳解</td><td><a href="#q1-5">閱讀解析</a></td></tr><tr><td>Q1.6</td><td>呼叫端是 fork()，故 A 最接近。若問 glibc wrapper 的核心 syscall，C 可成立</td><td>疑義待確認</td><td><a href="#q1-6">閱讀解析</a></td></tr><tr><td>Q1.7</td><td>單選以 D 為最直接的預防法。可安全搶回資源時，C 也能用於預防</td><td>疑義待確認</td><td><a href="#q1-7">閱讀解析</a></td></tr><tr><td>Q1.8</td><td>D，可能需要同步</td><td>已詳解</td><td><a href="#q1-8">閱讀解析</a></td></tr><tr><td>Q1.9</td><td>A，該頁目前未駐留記憶體（在頁本身合法的前提）</td><td>疑義待確認</td><td><a href="#q1-9">閱讀解析</a></td></tr><tr><td>Q1.10</td><td>B，匯流排本身的平行寬度</td><td>已詳解</td><td><a href="#q1-10">閱讀解析</a></td></tr><tr><td>Q2</td><td>只按指標樹公式為 70,403,120,791,552 bytes。若 4-byte 指標是全域區塊編號，實際單卷還受 2³² 個區塊限制</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>（a）RMS 可以，最壞反應時間 10、30、90、300。（b）EDF 也可以，U=1</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>（a）2⁵² 頁。（b）6 層。（c）2³⁹ bytes，即 512 GiB</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>依題給兩階段資料流為 3.6 D_MUL</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>21 拍</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>小而快的 L1；提高相連度；在 L1 與主記憶體之間加 L2</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>（a）第 3 次 182。（b）第 8 次 182。（c）1。（d）第 10 次 32。（e）1</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q1-1">Q1.1 中斷處理完畢</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正107計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 / 頁 , 共 S 頁
+選擇題 ( 2 pts each):
+(l) After the interrupt handler processes an interrupt, whathappens?
+A) The OS checks betweeneach lnstructionto see ifan interrupt occurred.
+B) The OS checks to see which controller caused the interrupt.
+C) The interrupt handlerreturns to the interrupted program user mode.
+D) The hardwarejumps tothe handler through the interruptvector.
+E) None ofthe above happens after a controller generates an interrupt.
+( 2 ) ln OSs for modern machmes, what is the immediate result if a process
+generates an address that is outside its legal address range?
+A) Blue Screen ofDeath
+B) A hardware interrupt (trap) will occur
+C) The program Ⅷ Ⅱ probably notwork rlght
+D) The O/S call will return error
+E) None of the above is the immediate result of generating illegal
+address.
+( 3 ) What is the biggestproblem with the FCFS CPU scheduling algorithm?
+A) lt is h d 0 implement
+B) lt is not fair
+C) Alongjob can delay shorter 0 心 s
+D) is not intultive to understand
+E) None ofthe above is true about the FCFS algorithm
+( 4 ) What is the problem with the Shortest Run Time First process scheduling
+algorithm?
+A) We don&#x27;t know the next CPU burst length.
+B) lt may lead to starvation.
+C) Ⅱ can make shorterjobs wait behind longerjobs.
+D) ltuses t00 much CPUtime to run
+E)None ofthe above is a problem with SRTFjob scheduling.
+( 5 ) What does the OS Call to Fork aProcess ask the OS to do?
+A) start a new copy Ofthe running process
+B) start a program running as another process
+C) klll a running process
+D) create anew emptyprocess but do not start any program runnlng m it yet
+E) None Ofthe above is what a fork call does.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>中斷處理常式處理完後發生什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> C 假設原本中斷的是使用者程式且中斷處理後直接恢復原執行緒。</p>
+<p><strong>答案：</strong> C（題設的一般使用者程式中斷情形）。</p>
+<p>中斷返回指令恢復原本的 PC、狀態與權限，可回到被中斷的使用者程式。查向量跳到 handler 是入口。若原先在核心模式或中途發生排程，返回位置則依保存的上下文或排程結果。</p>
+<h2 id="q1-2">Q1.2 非法位址的直接結果</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正107計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 / 頁 , 共 S 頁
+選擇題 ( 2 pts each):
+(l) After the interrupt handler processes an interrupt, whathappens?
+A) The OS checks betweeneach lnstructionto see ifan interrupt occurred.
+B) The OS checks to see which controller caused the interrupt.
+C) The interrupt handlerreturns to the interrupted program user mode.
+D) The hardwarejumps tothe handler through the interruptvector.
+E) None ofthe above happens after a controller generates an interrupt.
+( 2 ) ln OSs for modern machmes, what is the immediate result if a process
+generates an address that is outside its legal address range?
+A) Blue Screen ofDeath
+B) A hardware interrupt (trap) will occur
+C) The program Ⅷ Ⅱ probably notwork rlght
+D) The O/S call will return error
+E) None of the above is the immediate result of generating illegal
+address.
+( 3 ) What is the biggestproblem with the FCFS CPU scheduling algorithm?
+A) lt is h d 0 implement
+B) lt is not fair
+C) Alongjob can delay shorter 0 心 s
+D) is not intultive to understand
+E) None ofthe above is true about the FCFS algorithm
+( 4 ) What is the problem with the Shortest Run Time First process scheduling
+algorithm?
+A) We don&#x27;t know the next CPU burst length.
+B) lt may lead to starvation.
+C) Ⅱ can make shorterjobs wait behind longerjobs.
+D) ltuses t00 much CPUtime to run
+E)None ofthe above is a problem with SRTFjob scheduling.
+( 5 ) What does the OS Call to Fork aProcess ask the OS to do?
+A) start a new copy Ofthe running process
+B) start a program running as another process
+C) klll a running process
+D) create anew emptyprocess but do not start any program runnlng m it yet
+E) None Ofthe above is what a fork call does.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>程式存取超出合法範圍的位址時，最先發生什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> B，硬體產生同步例外並陷入核心。</p>
+<p>實際嘗試存取時，MMU 或保護檢查失敗使 CPU 轉入例外處理。OS 再根據原因調入頁面、通知或終止行程。只算出某整數形式的位址而未拿來存取，通常尚未觸發位址檢查。</p>
+<h2 id="q1-3">Q1.3 FCFS 的車隊效應</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正107計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 / 頁 , 共 S 頁
+選擇題 ( 2 pts each):
+(l) After the interrupt handler processes an interrupt, whathappens?
+A) The OS checks betweeneach lnstructionto see ifan interrupt occurred.
+B) The OS checks to see which controller caused the interrupt.
+C) The interrupt handlerreturns to the interrupted program user mode.
+D) The hardwarejumps tothe handler through the interruptvector.
+E) None ofthe above happens after a controller generates an interrupt.
+( 2 ) ln OSs for modern machmes, what is the immediate result if a process
+generates an address that is outside its legal address range?
+A) Blue Screen ofDeath
+B) A hardware interrupt (trap) will occur
+C) The program Ⅷ Ⅱ probably notwork rlght
+D) The O/S call will return error
+E) None of the above is the immediate result of generating illegal
+address.
+( 3 ) What is the biggestproblem with the FCFS CPU scheduling algorithm?
+A) lt is h d 0 implement
+B) lt is not fair
+C) Alongjob can delay shorter 0 心 s
+D) is not intultive to understand
+E) None ofthe above is true about the FCFS algorithm
+( 4 ) What is the problem with the Shortest Run Time First process scheduling
+algorithm?
+A) We don&#x27;t know the next CPU burst length.
+B) lt may lead to starvation.
+C) Ⅱ can make shorterjobs wait behind longerjobs.
+D) ltuses t00 much CPUtime to run
+E)None ofthe above is a problem with SRTFjob scheduling.
+( 5 ) What does the OS Call to Fork aProcess ask the OS to do?
+A) start a new copy Ofthe running process
+B) start a program running as another process
+C) klll a running process
+D) create anew emptyprocess but do not start any program runnlng m it yet
+E) None Ofthe above is what a fork call does.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>FCFS CPU 排程最大的問題是什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> C，長工作可拖住許多短工作。</p>
+<p>非搶佔 FCFS 依就緒順序執行。短工作即使很快可完成，只要排在長 CPU burst 後，就要一起等。這是 convoy effect。</p>
+<h2 id="q1-4">Q1.4 最短剩餘時間排程的限制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正107計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 / 頁 , 共 S 頁
+選擇題 ( 2 pts each):
+(l) After the interrupt handler processes an interrupt, whathappens?
+A) The OS checks betweeneach lnstructionto see ifan interrupt occurred.
+B) The OS checks to see which controller caused the interrupt.
+C) The interrupt handlerreturns to the interrupted program user mode.
+D) The hardwarejumps tothe handler through the interruptvector.
+E) None ofthe above happens after a controller generates an interrupt.
+( 2 ) ln OSs for modern machmes, what is the immediate result if a process
+generates an address that is outside its legal address range?
+A) Blue Screen ofDeath
+B) A hardware interrupt (trap) will occur
+C) The program Ⅷ Ⅱ probably notwork rlght
+D) The O/S call will return error
+E) None of the above is the immediate result of generating illegal
+address.
+( 3 ) What is the biggestproblem with the FCFS CPU scheduling algorithm?
+A) lt is h d 0 implement
+B) lt is not fair
+C) Alongjob can delay shorter 0 心 s
+D) is not intultive to understand
+E) None ofthe above is true about the FCFS algorithm
+( 4 ) What is the problem with the Shortest Run Time First process scheduling
+algorithm?
+A) We don&#x27;t know the next CPU burst length.
+B) lt may lead to starvation.
+C) Ⅱ can make shorterjobs wait behind longerjobs.
+D) ltuses t00 much CPUtime to run
+E)None ofthe above is a problem with SRTFjob scheduling.
+( 5 ) What does the OS Call to Fork aProcess ask the OS to do?
+A) start a new copy Ofthe running process
+B) start a program running as another process
+C) klll a running process
+D) create anew emptyprocess but do not start any program runnlng m it yet
+E) None Ofthe above is what a fork call does.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Shortest Run Time First 有何問題？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 未知 burst 與長工作飢餓都可能是問題。</p>
+<p><strong>答案：</strong> A 為直接實作障礙，B 也是可能後果。</p>
+<p>完美 SRTF 要知道下一個 CPU burst 的長度與剩餘量，實際系統通常只能估計，對應 A。如果短工作不斷到達，長工作可能一直無法獲 CPU，對應 B。單選題未加限制時兩者皆可成立。</p>
+<h2 id="q1-5">Q1.5 fork 的程序效果</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正107計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 / 頁 , 共 S 頁
+選擇題 ( 2 pts each):
+(l) After the interrupt handler processes an interrupt, whathappens?
+A) The OS checks betweeneach lnstructionto see ifan interrupt occurred.
+B) The OS checks to see which controller caused the interrupt.
+C) The interrupt handlerreturns to the interrupted program user mode.
+D) The hardwarejumps tothe handler through the interruptvector.
+E) None ofthe above happens after a controller generates an interrupt.
+( 2 ) ln OSs for modern machmes, what is the immediate result if a process
+generates an address that is outside its legal address range?
+A) Blue Screen ofDeath
+B) A hardware interrupt (trap) will occur
+C) The program Ⅷ Ⅱ probably notwork rlght
+D) The O/S call will return error
+E) None of the above is the immediate result of generating illegal
+address.
+( 3 ) What is the biggestproblem with the FCFS CPU scheduling algorithm?
+A) lt is h d 0 implement
+B) lt is not fair
+C) Alongjob can delay shorter 0 心 s
+D) is not intultive to understand
+E) None ofthe above is true about the FCFS algorithm
+( 4 ) What is the problem with the Shortest Run Time First process scheduling
+algorithm?
+A) We don&#x27;t know the next CPU burst length.
+B) lt may lead to starvation.
+C) Ⅱ can make shorterjobs wait behind longerjobs.
+D) ltuses t00 much CPUtime to run
+E)None ofthe above is a problem with SRTFjob scheduling.
+( 5 ) What does the OS Call to Fork aProcess ask the OS to do?
+A) start a new copy Ofthe running process
+B) start a program running as another process
+C) klll a running process
+D) create anew emptyprocess but do not start any program runnlng m it yet
+E) None Ofthe above is what a fork call does.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>fork 要 OS 執行什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> A，建立執行中行程的子行程副本。</p>
+<p>子行程從同一呼叫位置返回，得到獨立 PID 與位址空間語意。父程式收到子 PID，子程式收到 0。後續若想跑另一個程式映像，可由子程式再 exec。</p>
+<h2 id="q1-6">Q1.6 Linux fork 與 clone 的兩層語意</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正107計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第頁 , 共頁
+( 6 ) What system call does a Linux jOb normally use tO start another COPY Of
+itself?
+A) fork/exec
+B) shell
+C) clone
+D) dispatch
+E) None of the above is used by a Linux jOb use tO start another COPY Of
+itself.
+( 7 ) We said that we could prevent some deadlocks by using which Of these
+techniques?
+A) PeriodicaIIy check for a loop in the walt states.
+B) AIways check for a safe state before granting resources•
+C) Preempt resources om processes.
+D) Agree about the order tO apply locks
+E) None ofthe above will prevent any deadlocks.
+( 8 ) Shared memory is a very fast mechanism for interprocess communication
+because bOth processes can see any changes instantly• What is the main
+drawbackto shared memory?
+A) lt is limitedto asmall space.
+B) lt requires an OS call.
+C) lt is limited to two processes at one time.
+D) lt may reqtnre synchronization.
+E) None Ofthe above is adrawbackto shared memory.
+( 9 ) With paged memory hardware there was a bit in each page table entry called
+the &quot;valid ” bit that onginally meant the page was not a part Of the logical
+address space for the process. When Virtual Memory was lmplemented on
+top Ofthis hardware we changed the significance Ofthat bit• What did it now
+mean?
+A) The page was not currently in memory.
+B) The pagehad not beenreference lately.
+C) The page wasread 01 y ·
+D) 111e page was part ofthe kernel space.
+E) None ofthe above describes the meaning Ofthe &quot;valid ” bit underVM•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Linux 工作通常用什麼系統呼叫建立自身的另一份副本？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> fork 是程式介面，clone 可是底層系統呼叫。A 將 fork 與 exec 合寫。</p>
+<p><strong>答案：</strong> 呼叫端是 fork()，故 A 最接近。若問 glibc wrapper 的核心 syscall，C 可成立。</p>
+<p>fork 自身就建立父程式的子副本。exec 會取代當前行程映像，複製目前執行點時無須 exec。Linux 的 glibc NPTL 實作可用具等效旗標的 clone 來完成 fork，因而程式 API 與底層 syscall 答案可不同。<a href="https://man7.org/linux/man-pages/man2/fork.2.html">Linux fork 手冊</a></p>
+<h2 id="q1-7">Q1.7 死結預防、避免及偵測</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正107計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第頁 , 共頁
+( 6 ) What system call does a Linux jOb normally use tO start another COPY Of
+itself?
+A) fork/exec
+B) shell
+C) clone
+D) dispatch
+E) None of the above is used by a Linux jOb use tO start another COPY Of
+itself.
+( 7 ) We said that we could prevent some deadlocks by using which Of these
+techniques?
+A) PeriodicaIIy check for a loop in the walt states.
+B) AIways check for a safe state before granting resources•
+C) Preempt resources om processes.
+D) Agree about the order tO apply locks
+E) None ofthe above will prevent any deadlocks.
+( 8 ) Shared memory is a very fast mechanism for interprocess communication
+because bOth processes can see any changes instantly• What is the main
+drawbackto shared memory?
+A) lt is limitedto asmall space.
+B) lt requires an OS call.
+C) lt is limited to two processes at one time.
+D) lt may reqtnre synchronization.
+E) None Ofthe above is adrawbackto shared memory.
+( 9 ) With paged memory hardware there was a bit in each page table entry called
+the &quot;valid ” bit that onginally meant the page was not a part Of the logical
+address space for the process. When Virtual Memory was lmplemented on
+top Ofthis hardware we changed the significance Ofthat bit• What did it now
+mean?
+A) The page was not currently in memory.
+B) The pagehad not beenreference lately.
+C) The page wasread 01 y ·
+D) 111e page was part ofthe kernel space.
+E) None ofthe above describes the meaning Ofthe &quot;valid ” bit underVM•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些技術能防止部分死結？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 若只選一項，D 最直接。C 視資源可否搶回而定，B 分類為 avoidance。</p>
+<p><strong>答案：</strong> 單選以 D 為最直接的預防法。可安全搶回資源時，C 也能用於預防。</p>
+<p>固定全域鎖順序使等待只能朝遞增順序，破壞循環等待。若能安全搶佔資源，設計主動回收規則可破壞 no preemption。檢查安全狀態是 avoidance，可廣義防止死結，但分類與 prevention 不同。週期查環是偵測，通常事後執行。</p>
+<h2 id="q1-8">Q1.8 共享記憶體的同步需求</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正107計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第頁 , 共頁
+( 6 ) What system call does a Linux jOb normally use tO start another COPY Of
+itself?
+A) fork/exec
+B) shell
+C) clone
+D) dispatch
+E) None of the above is used by a Linux jOb use tO start another COPY Of
+itself.
+( 7 ) We said that we could prevent some deadlocks by using which Of these
+techniques?
+A) PeriodicaIIy check for a loop in the walt states.
+B) AIways check for a safe state before granting resources•
+C) Preempt resources om processes.
+D) Agree about the order tO apply locks
+E) None ofthe above will prevent any deadlocks.
+( 8 ) Shared memory is a very fast mechanism for interprocess communication
+because bOth processes can see any changes instantly• What is the main
+drawbackto shared memory?
+A) lt is limitedto asmall space.
+B) lt requires an OS call.
+C) lt is limited to two processes at one time.
+D) lt may reqtnre synchronization.
+E) None Ofthe above is adrawbackto shared memory.
+( 9 ) With paged memory hardware there was a bit in each page table entry called
+the &quot;valid ” bit that onginally meant the page was not a part Of the logical
+address space for the process. When Virtual Memory was lmplemented on
+top Ofthis hardware we changed the significance Ofthat bit• What did it now
+mean?
+A) The page was not currently in memory.
+B) The pagehad not beenreference lately.
+C) The page wasread 01 y ·
+D) 111e page was part ofthe kernel space.
+E) None ofthe above describes the meaning Ofthe &quot;valid ” bit underVM•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共享記憶體做 IPC 的主要缺點是什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> D，可能需要同步。</p>
+<p>映射建立後各行程可直接操作同一資料，不必每次透過核心傳送訊息。但並行讀寫必須用號誌、鎖、適當的原子操作與順序保證，才能避免競爭。</p>
+<h2 id="q1-9">Q1.9 虛擬記憶體的有效位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正107計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第頁 , 共頁
+( 6 ) What system call does a Linux jOb normally use tO start another COPY Of
+itself?
+A) fork/exec
+B) shell
+C) clone
+D) dispatch
+E) None of the above is used by a Linux jOb use tO start another COPY Of
+itself.
+( 7 ) We said that we could prevent some deadlocks by using which Of these
+techniques?
+A) PeriodicaIIy check for a loop in the walt states.
+B) AIways check for a safe state before granting resources•
+C) Preempt resources om processes.
+D) Agree about the order tO apply locks
+E) None ofthe above will prevent any deadlocks.
+( 8 ) Shared memory is a very fast mechanism for interprocess communication
+because bOth processes can see any changes instantly• What is the main
+drawbackto shared memory?
+A) lt is limitedto asmall space.
+B) lt requires an OS call.
+C) lt is limited to two processes at one time.
+D) lt may reqtnre synchronization.
+E) None Ofthe above is adrawbackto shared memory.
+( 9 ) With paged memory hardware there was a bit in each page table entry called
+the &quot;valid ” bit that onginally meant the page was not a part Of the logical
+address space for the process. When Virtual Memory was lmplemented on
+top Ofthis hardware we changed the significance Ofthat bit• What did it now
+mean?
+A) The page was not currently in memory.
+B) The pagehad not beenreference lately.
+C) The page wasread 01 y ·
+D) 111e page was part ofthe kernel space.
+E) None ofthe above describes the meaning Ofthe &quot;valid ” bit underVM•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>加入虛擬記憶體後，頁表的 invalid 狀態代表什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原題 valid bit 的描述實指位元為 invalid。</p>
+<p><strong>答案：</strong> A，該頁目前未駐留記憶體（在頁本身合法的前提）。</p>
+<p>即使某虛擬頁屬於合法位址空間，它仍可被換出或尚未載入。硬體以 invalid/not present 使存取陷入。OS 另外查記憶體區域與權限資料，區分可補頁和真正非法的地址。</p>
+<h2 id="q1-10">Q1.10 區塊 I/O 的理由</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正107計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+系所別 : 資訊工程學系一甲組
+學年度碩士班招生考試試題
+科目 : 計算機系統
+第 3 頁 , 共頁
+第 3 節
+2
+3
+( 10 ) When data is transfened between memory and an I/O device the transfer is
+0 e dO in blocks. There are several reasons whY&#x27; we might dO block
+transfers. Which Ofthe following is not areason for using blocktransfers?
+A) Only 0 e interruptperblock.
+B) Exploit the parallelism ofthe bus
+C) Spreadthe overhead ofaccessmgthe medra (e.g., tape start-stop time)
+D) ExpIOit the principle Of locality Of reference
+E) AII ofthe above are reasons whywe might dO blocktransfers•
+( 5 pts) Consider a file system that uses inodes tO represent files• Disk blocks are
+8-KB in size and a pointer tO a disk block reqmres 4 bytes. This le system has
+12 direct disk blocks, plus single, double, and triple indirect disk blocks• What is
+the maxrmum size Ofa file that can be stored in this file system?
+( 10 pts; 5 pts each) Rate Monotonic Scheduling (RMS) is a prtority assignment
+algorithm used in real-time operating systems with a static-priority scheduling
+class. The priority of a process IS assigned based on the inverse Of• its per10d• On
+the other hand, Earliest Deadline First Scheduling (EDF) is also a priority
+assignment algorithm in real-tlme operating sy.stems with a dynamic-prionty
+schedulmg class. priontles are assigned according tO deadlines: the earlier the
+deadline, the higher the prionty; the later the deadline, the lower the priority•ln
+the hard real-trme enuronment, any task must be serviced by its deadline• That
+every task should acqtllre enough processing time tO finish its execution before its
+deadline/petiod, which is also referred as &quot;meet the deadline requirement ” .
+Suppose there are four real-time processes in the as shown in the table•
+Please answer the followmg quesåons:
+process
+P2
+P3
+Processmg Time
+20
+50
+80
+Period
+50
+100
+150
+300
+(a)
+(b)
+Suppose the Rate Monotonic Scheduling algorithm (RMS) is adopted t0
+schedule the real-time process set, and all the processes are ready at time 0.
+Assume the deadline for each process equals tO its perrod. Can all the
+process meettheirdeadline requirements?
+Suppose that the Earliest Deadline First Scheduling (EDF) is adopted tO
+schedule the real-time process set, and all the processes are ready at time 0 ·</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪一項通常不是 memory 與裝置之間區塊傳輸的理由？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> B，匯流排本身的平行寬度。</p>
+<p>區塊傳輸可攤平一次中斷、命令、媒體啟停等固定成本，鄰近資料常連續用到。匯流排資料線平行度由硬體決定，單筆傳輸也可用它。若將 B 解作 burst 或跨通道排程，區塊傳輸確實可提高匯流排利用率，與題目所比的資料線平行寬度需區分。</p>
+<h2 id="q02">Q2 8 KiB inode 間接索引容量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正107計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+系所別 : 資訊工程學系一甲組
+學年度碩士班招生考試試題
+科目 : 計算機系統
+第 3 頁 , 共頁
+第 3 節
+2
+3
+( 10 ) When data is transfened between memory and an I/O device the transfer is
+0 e dO in blocks. There are several reasons whY&#x27; we might dO block
+transfers. Which Ofthe following is not areason for using blocktransfers?
+A) Only 0 e interruptperblock.
+B) Exploit the parallelism ofthe bus
+C) Spreadthe overhead ofaccessmgthe medra (e.g., tape start-stop time)
+D) ExpIOit the principle Of locality Of reference
+E) AII ofthe above are reasons whywe might dO blocktransfers•
+( 5 pts) Consider a file system that uses inodes tO represent files• Disk blocks are
+8-KB in size and a pointer tO a disk block reqmres 4 bytes. This le system has
+12 direct disk blocks, plus single, double, and triple indirect disk blocks• What is
+the maxrmum size Ofa file that can be stored in this file system?
+( 10 pts; 5 pts each) Rate Monotonic Scheduling (RMS) is a prtority assignment
+algorithm used in real-time operating systems with a static-priority scheduling
+class. The priority of a process IS assigned based on the inverse Of• its per10d• On
+the other hand, Earliest Deadline First Scheduling (EDF) is also a priority
+assignment algorithm in real-tlme operating sy.stems with a dynamic-prionty
+schedulmg class. priontles are assigned according tO deadlines: the earlier the
+deadline, the higher the prionty; the later the deadline, the lower the priority•ln
+the hard real-trme enuronment, any task must be serviced by its deadline• That
+every task should acqtllre enough processing time tO finish its execution before its
+deadline/petiod, which is also referred as &quot;meet the deadline requirement ” .
+Suppose there are four real-time processes in the as shown in the table•
+Please answer the followmg quesåons:
+process
+P2
+P3
+Processmg Time
+20
+50
+80
+Period
+50
+100
+150
+300
+(a)
+(b)
+Suppose the Rate Monotonic Scheduling algorithm (RMS) is adopted t0
+schedule the real-time process set, and all the processes are ready at time 0.
+Assume the deadline for each process equals tO its perrod. Can all the
+process meettheirdeadline requirements?
+Suppose that the Earliest Deadline First Scheduling (EDF) is adopted tO
+schedule the real-time process set, and all the processes are ready at time 0 ·</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>資料區塊 8 KiB、指標 4 bytes，inode 12 個直接指標及單、雙、三層間接各一，求最大檔案。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 教科書的指標樹容量與 32-bit 指標可定址的磁碟上限分列。</p>
+<p><strong>答案：</strong> 只按指標樹公式為 70,403,120,791,552 bytes。若 4-byte 指標是全域區塊編號，實際單卷還受 2³² 個區塊限制。</p>
+<p>每索引區塊可放 8192/4=2048 指標，資料容量上限公式為 8192(12+2048+2048²+2048³)=2⁴⁶+2³⁵+2²⁴+98304 bytes。索引區塊不計入檔案資料。若一個 32 位元指標直接編號每個實體區塊，整卷總資料及索引區塊至多 2³² 個，故單一完整配置的檔案小於 32 TiB。保留區、檔案大小欄位及指標語意未給，實際最大值不能只由題面決定。支援 sparse file 時，邏輯長度與實際占用又可不同。</p>
+<h2 id="q03">Q3 RMS 反應時間與 EDF 可排程性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正107計算機系統原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正107計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07
+系所別 : 資訊工程學系一甲組
+學年度碩士班招生考試試題
+科目 : 計算機系統
+第 3 頁 , 共頁
+第 3 節
+2
+3
+( 10 ) When data is transfened between memory and an I/O device the transfer is
+0 e dO in blocks. There are several reasons whY&#x27; we might dO block
+transfers. Which Ofthe following is not areason for using blocktransfers?
+A) Only 0 e interruptperblock.
+B) Exploit the parallelism ofthe bus
+C) Spreadthe overhead ofaccessmgthe medra (e.g., tape start-stop time)
+D) ExpIOit the principle Of locality Of reference
+E) AII ofthe above are reasons whywe might dO blocktransfers•
+( 5 pts) Consider a file system that uses inodes tO represent files• Disk blocks are
+8-KB in size and a pointer tO a disk block reqmres 4 bytes. This le system has
+12 direct disk blocks, plus single, double, and triple indirect disk blocks• What is
+the maxrmum size Ofa file that can be stored in this file system?
+( 10 pts; 5 pts each) Rate Monotonic Scheduling (RMS) is a prtority assignment
+algorithm used in real-time operating systems with a static-priority scheduling
+class. The priority of a process IS assigned based on the inverse Of• its per10d• On
+the other hand, Earliest Deadline First Scheduling (EDF) is also a priority
+assignment algorithm in real-tlme operating sy.stems with a dynamic-prionty
+schedulmg class. priontles are assigned according tO deadlines: the earlier the
+deadline, the higher the prionty; the later the deadline, the lower the priority•ln
+the hard real-trme enuronment, any task must be serviced by its deadline• That
+every task should acqtllre enough processing time tO finish its execution before its
+deadline/petiod, which is also referred as &quot;meet the deadline requirement ” .
+Suppose there are four real-time processes in the as shown in the table•
+Please answer the followmg quesåons:
+process
+P2
+P3
+Processmg Time
+20
+50
+80
+Period
+50
+100
+150
+300
+(a)
+(b)
+Suppose the Rate Monotonic Scheduling algorithm (RMS) is adopted t0
+schedule the real-time process set, and all the processes are ready at time 0.
+Assume the deadline for each process equals tO its perrod. Can all the
+process meettheirdeadline requirements?
+Suppose that the Earliest Deadline First Scheduling (EDF) is adopted tO
+schedule the real-time process set, and all the processes are ready at time 0 ·</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107
+學年度碩士班招生考試試題
+系所別 ·
+· 資訊工程學系一甲組
+科目 : 計算機系統
+第 3 節
+第頁 , 共頁
+Assume the deadline for each process equals tO its period. Can all the
+process meet their deadline requirements?
+4
+( 15 pts; 5 pts each) Given a computer system with 64-bits virtual address and 48 一
+bits physical address, and the system is word-addressable (S uppose 1 word = 2
+bytes). Suppose each entry in the page table takes 8 bytes to record the
+management information, and the page size is 8KB
+What would be the ma,vmum number of pages owned by a process?
+(b)
+Suppose that we have multi-le 、 ,ㄖ paging. HOW many le 、 &#x27;els dO we have in
+multi-level paging?
+(c)
+Assurne that the lnverted Page TabIes is used to reduce the DRAM
+consumption. AISO, assume that each entry in the inverted page table takes
+8 bytes tO record the mapping information. What is the amount Of DRAM
+(bytes) required for the whole inverted page table?
+5
+00 pts) ln the followlng simple neuron network, there are K inputs ()l to aK),
+(K+I) model parameters ( Ⅳ 1 to WK and b) and 0 e neuron network output ( .
+可 : ) is a non-linear slgmoid filnction which modeled by a second-order
+polynomial function. The model parameters ( Ⅳ 1 tO WK ) are loaded before
+computing the neuron network output. If we assume the delay times for a two-
+input adder and a two-input multiplier are DADD and D 、 IUL, respectively. AISO,
+DADD is equalto DMUL.If there are 6 inputs (K=16 ) , Please determine the
+mimmum delay time for this neuron network in terms Of D 、 IUI„ (Hint: You can
+perform multiplications and additions in parallel to minimize the delay time)
+Activation
+function
+b bias
+weights
+h 十 2 2 十 … • 十 : u 十 … , 十 (-IKWK 十 b
+1
+1 十 e</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>四週期任務同時自 0 釋出且 deadline 等於 period，分別用 RMS、EDF，能否全數準時？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> （a）RMS 可以，最壞反應時間 10、30、90、300。（b）EDF 也可以，U=1。</p>
+<p>單核心、可搶佔、任務獨立且無切換成本。RMS 優先序 P1&gt;P2&gt;P3&gt;P4。以 Rᵢ=Cᵢ+Σⱼ&lt;ᵢ⌈Rᵢ/Tⱼ⌉Cⱼ 從 Cᵢ 反覆代入。P1=10。P2 20→30→30。P3 50→80→90→90。P4 80→170→260→300→300。結果均不超過 50、100、150、300。RMS 的通用充分利用率界不通過並不代表排程失敗。</p>
+<p>EDF 在相同假設及隱含截止時間下，U≤1 是可排程判準。U=10/50+20/100+50/150+80/300=1，剛好滿載，所有任務仍可準時，需允許在截止點完成。<a href="https://www.cis.upenn.edu/~lee/07cis505/Lec/liu73scheduling.pdf">Liu 與 Layland 原始論文</a></p>
+<h2 id="q04">Q4 Word-addressable 分頁位數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正107計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107
+學年度碩士班招生考試試題
+系所別 ·
+· 資訊工程學系一甲組
+科目 : 計算機系統
+第 3 節
+第頁 , 共頁
+Assume the deadline for each process equals tO its period. Can all the
+process meet their deadline requirements?
+4
+( 15 pts; 5 pts each) Given a computer system with 64-bits virtual address and 48 一
+bits physical address, and the system is word-addressable (S uppose 1 word = 2
+bytes). Suppose each entry in the page table takes 8 bytes to record the
+management information, and the page size is 8KB
+What would be the ma,vmum number of pages owned by a process?
+(b)
+Suppose that we have multi-le 、 ,ㄖ paging. HOW many le 、 &#x27;els dO we have in
+multi-level paging?
+(c)
+Assurne that the lnverted Page TabIes is used to reduce the DRAM
+consumption. AISO, assume that each entry in the inverted page table takes
+8 bytes tO record the mapping information. What is the amount Of DRAM
+(bytes) required for the whole inverted page table?
+5
+00 pts) ln the followlng simple neuron network, there are K inputs ()l to aK),
+(K+I) model parameters ( Ⅳ 1 to WK and b) and 0 e neuron network output ( .
+可 : ) is a non-linear slgmoid filnction which modeled by a second-order
+polynomial function. The model parameters ( Ⅳ 1 tO WK ) are loaded before
+computing the neuron network output. If we assume the delay times for a two-
+input adder and a two-input multiplier are DADD and D 、 IUL, respectively. AISO,
+DADD is equalto DMUL.If there are 6 inputs (K=16 ) , Please determine the
+mimmum delay time for this neuron network in terms Of D 、 IUI„ (Hint: You can
+perform multiplications and additions in parallel to minimize the delay time)
+Activation
+function
+b bias
+weights
+h 十 2 2 十 … • 十 : u 十 … , 十 (-IKWK 十 b
+1
+1 十 e</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求每行程最大虛擬頁數、每表限一頁的最少層數、全實體框的反向頁表容量。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 多層頁表假設每表至多占一頁，反向表按整個實體位址空間都可配框估算。</p>
+<p><strong>答案：</strong> （a）2⁵² 頁。（b）6 層。（c）2³⁹ bytes，即 512 GiB。</p>
+<p>8 KiB 頁容納 2¹² 個二位元組 word，偏移 12 bits，故 VPN 為 64−12=52 bits。每頁可放 8192/8=1024 個 PTE，每層提供 10 bits，52 要 6 層，頂層只需 2 bits。實體位址為 48 位的 word index，PFN 有 48−12=36 bits；每框 8 bytes 項目，總 2³⁶×8=2³⁹ bytes。若實際只裝部分 RAM，反向表按實際可用框數配置。</p>
+<h2 id="q05">Q5 神經元組合電路關鍵路徑</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正107計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107
+學年度碩士班招生考試試題
+系所別 ·
+· 資訊工程學系一甲組
+科目 : 計算機系統
+第 3 節
+第頁 , 共頁
+Assume the deadline for each process equals tO its period. Can all the
+process meet their deadline requirements?
+4
+( 15 pts; 5 pts each) Given a computer system with 64-bits virtual address and 48 一
+bits physical address, and the system is word-addressable (S uppose 1 word = 2
+bytes). Suppose each entry in the page table takes 8 bytes to record the
+management information, and the page size is 8KB
+What would be the ma,vmum number of pages owned by a process?
+(b)
+Suppose that we have multi-le 、 ,ㄖ paging. HOW many le 、 &#x27;els dO we have in
+multi-level paging?
+(c)
+Assurne that the lnverted Page TabIes is used to reduce the DRAM
+consumption. AISO, assume that each entry in the inverted page table takes
+8 bytes tO record the mapping information. What is the amount Of DRAM
+(bytes) required for the whole inverted page table?
+5
+00 pts) ln the followlng simple neuron network, there are K inputs ()l to aK),
+(K+I) model parameters ( Ⅳ 1 to WK and b) and 0 e neuron network output ( .
+可 : ) is a non-linear slgmoid filnction which modeled by a second-order
+polynomial function. The model parameters ( Ⅳ 1 tO WK ) are loaded before
+computing the neuron network output. If we assume the delay times for a two-
+input adder and a two-input multiplier are DADD and D 、 IUL, respectively. AISO,
+DADD is equalto DMUL.If there are 6 inputs (K=16 ) , Please determine the
+mimmum delay time for this neuron network in terms Of D 、 IUI„ (Hint: You can
+perform multiplications and additions in parallel to minimize the delay time)
+Activation
+function
+b bias
+weights
+h 十 2 2 十 … • 十 : u 十 … , 十 (-IKWK 十 b
+1
+1 十 e</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>16 組乘積加 bias 後代入二次多項式，在並行硬體下求最少延遲。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按題示運算分兩段計算，假設係數一般、運算單元充足及可重排加法。</p>
+<p><strong>答案：</strong> 依題給兩階段資料流為 3.6 D_MUL。</p>
+<p>16 組乘積並行，需 1 D_MUL。將 16 組結果及 b 放入二輸入加法樹，需 5 層，因此 z 在 1.5 D_MUL 時就緒。加法樹若每個乘積到輸出最多四層，16 個乘積已占滿全部葉位置，無空位放 b，故至少有一乘積經五層。以 z 同時算 z² 與 Ez，下一個乘法延遲做 Fz²，D+Ez 可與它重疊，最後一次相加再加 0.1 D_MUL，共 1.5+2+0.1=3.6。假定保留 z 作為兩階段界線且不跨階段展開多項式。</p>
+<h2 id="q06">Q6 一乘一加的神經元排程</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正107計算機系統原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正107計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 107
+學年度碩士班招生考試試題
+系所別 ·
+· 資訊工程學系一甲組
+科目 : 計算機系統
+第 3 節
+第頁 , 共頁
+Assume the deadline for each process equals tO its period. Can all the
+process meet their deadline requirements?
+4
+( 15 pts; 5 pts each) Given a computer system with 64-bits virtual address and 48 一
+bits physical address, and the system is word-addressable (S uppose 1 word = 2
+bytes). Suppose each entry in the page table takes 8 bytes to record the
+management information, and the page size is 8KB
+What would be the ma,vmum number of pages owned by a process?
+(b)
+Suppose that we have multi-le 、 ,ㄖ paging. HOW many le 、 &#x27;els dO we have in
+multi-level paging?
+(c)
+Assurne that the lnverted Page TabIes is used to reduce the DRAM
+consumption. AISO, assume that each entry in the inverted page table takes
+8 bytes tO record the mapping information. What is the amount Of DRAM
+(bytes) required for the whole inverted page table?
+5
+00 pts) ln the followlng simple neuron network, there are K inputs ()l to aK),
+(K+I) model parameters ( Ⅳ 1 to WK and b) and 0 e neuron network output ( .
+可 : ) is a non-linear slgmoid filnction which modeled by a second-order
+polynomial function. The model parameters ( Ⅳ 1 tO WK ) are loaded before
+computing the neuron network output. If we assume the delay times for a two-
+input adder and a two-input multiplier are DADD and D 、 IUL, respectively. AISO,
+DADD is equalto DMUL.If there are 6 inputs (K=16 ) , Please determine the
+mimmum delay time for this neuron network in terms Of D 、 IUI„ (Hint: You can
+perform multiplications and additions in parallel to minimize the delay time)
+Activation
+function
+b bias
+weights
+h 十 2 2 十 … • 十 : u 十 … , 十 (-IKWK 十 b
+1
+1 十 e</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 5 頁 , 共頁
+6 ( 10 pts) or the same neuron network shown in problem 1 , if a CPU is used to
+compute the neuron network output• Addition&#x27; the hardware resource
+restricts 0 one multiplication and one addition c21 execute in in one
+clock cycle. Please determine the nunimum clock cycles to compute the of
+th1S neuron net 、 vork when inputs are changed•
+7 ( 5 pts) H1t time, miss rate and miss penalty are three mefrics for cache
+optimlzations. For each metriC&#x27; please glve one method for cache
+8 ( 25 pts; 5 pts each) The main memory is byte-addressable and the CPU is going
+tO access the fOllO 、 vmg 12 addresses: 8 , 20 , 182 , 88 , 39 , 40 , 98 , 182 , 57 , 32 , 66 ,
+88 (m decimal).
+(a)
+(b)
+(c)
+(d)
+(e)
+Assume CPU uses these addresses tO read 12 32-bit variables• Whichis the
+first non-aligned memory access?
+Assume CPU uses these addresses t0 read 12 8-bit (l-byte) variables&#x27; and a
+direct-mapped cache exists between CPU and main memory• If the cache
+has 10 blocks, each 0f which can only h01d l-byte data&#x27; 、 vhlCh is the first
+read access that has a &quot;cache hit ” ?
+What is the tOtal number ofcache hits forthe 12 read accesses in (b)?
+If each cache block in (b) can hold l()-byte data (i•e• the block size now
+becomes 10-byte), which is the first read access that has a &#x27;cache hit ” ?
+What is thetotal number ofcache hits for the 12 read accesses in(d)?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>同一神經元每拍最多一乘一加，輸入變更後求最少拍數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 題幹的 problem 1 指 Q5 神經元，採一拍完成一運算、下一拍可用結果的模型。</p>
+<p><strong>答案：</strong> 21 拍。</p>
+<p>第 1–16 拍依序算 pᵢ=aᵢwᵢ。第 2–17 拍以加法器把 p₁ 至 p₁₆ 依序加進從 b 開始的累計值，故 z 最早第 17 拍末產生。其後可用 Horner：第 18 拍 Fz，第 19 拍加 E，第 20 拍乘 z，第 21 拍加 D。若照原式分項，z 就緒後仍需 z²、Fz²、Ez 共三次乘法，單乘法器至少三拍，最後還要一拍合成，故同樣不能早於第 21 拍。</p>
+<h2 id="q07">Q7 快取三指標的改善方法</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正107計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 5 頁 , 共頁
+6 ( 10 pts) or the same neuron network shown in problem 1 , if a CPU is used to
+compute the neuron network output• Addition&#x27; the hardware resource
+restricts 0 one multiplication and one addition c21 execute in in one
+clock cycle. Please determine the nunimum clock cycles to compute the of
+th1S neuron net 、 vork when inputs are changed•
+7 ( 5 pts) H1t time, miss rate and miss penalty are three mefrics for cache
+optimlzations. For each metriC&#x27; please glve one method for cache
+8 ( 25 pts; 5 pts each) The main memory is byte-addressable and the CPU is going
+tO access the fOllO 、 vmg 12 addresses: 8 , 20 , 182 , 88 , 39 , 40 , 98 , 182 , 57 , 32 , 66 ,
+88 (m decimal).
+(a)
+(b)
+(c)
+(d)
+(e)
+Assume CPU uses these addresses tO read 12 32-bit variables• Whichis the
+first non-aligned memory access?
+Assume CPU uses these addresses t0 read 12 8-bit (l-byte) variables&#x27; and a
+direct-mapped cache exists between CPU and main memory• If the cache
+has 10 blocks, each 0f which can only h01d l-byte data&#x27; 、 vhlCh is the first
+read access that has a &quot;cache hit ” ?
+What is the tOtal number ofcache hits forthe 12 read accesses in (b)?
+If each cache block in (b) can hold l()-byte data (i•e• the block size now
+becomes 10-byte), which is the first read access that has a &#x27;cache hit ” ?
+What is thetotal number ofcache hits for the 12 read accesses in(d)?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>各提出一種改善 hit time、miss rate、miss penalty 的方法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 小而快的 L1；提高相連度；在 L1 與主記憶體之間加 L2。</p>
+<p>小型 L1 可縮短標籤與資料陣列命中路徑。增加相連度可減少彼此映到同組的區塊衝突。L2 命中可用較短延遲滿足 L1 miss，使其平均懲罰下降。三個參數可相互牽動，最後可比較 AMAT=hit time+miss rate×miss penalty。</p>
+<h2 id="q08">Q8 自然對齊及十組直接對映快取</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正107計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/107/%E4%B8%AD%E6%AD%A3_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 1 07 學年度碩士班招生考試試題
+系所別 : 資訊工程學系一甲組
+第 3 節
+科目 : 計算機系統
+第 5 頁 , 共頁
+6 ( 10 pts) or the same neuron network shown in problem 1 , if a CPU is used to
+compute the neuron network output• Addition&#x27; the hardware resource
+restricts 0 one multiplication and one addition c21 execute in in one
+clock cycle. Please determine the nunimum clock cycles to compute the of
+th1S neuron net 、 vork when inputs are changed•
+7 ( 5 pts) H1t time, miss rate and miss penalty are three mefrics for cache
+optimlzations. For each metriC&#x27; please glve one method for cache
+8 ( 25 pts; 5 pts each) The main memory is byte-addressable and the CPU is going
+tO access the fOllO 、 vmg 12 addresses: 8 , 20 , 182 , 88 , 39 , 40 , 98 , 182 , 57 , 32 , 66 ,
+88 (m decimal).
+(a)
+(b)
+(c)
+(d)
+(e)
+Assume CPU uses these addresses tO read 12 32-bit variables• Whichis the
+first non-aligned memory access?
+Assume CPU uses these addresses t0 read 12 8-bit (l-byte) variables&#x27; and a
+direct-mapped cache exists between CPU and main memory• If the cache
+has 10 blocks, each 0f which can only h01d l-byte data&#x27; 、 vhlCh is the first
+read access that has a &quot;cache hit ” ?
+What is the tOtal number ofcache hits forthe 12 read accesses in (b)?
+If each cache block in (b) can hold l()-byte data (i•e• the block size now
+becomes 10-byte), which is the first read access that has a &#x27;cache hit ” ?
+What is thetotal number ofcache hits for the 12 read accesses in(d)?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求 32-bit 資料首次未對齊及兩種 block size 的首次命中與總命中數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按一般冷快取與十進位整除取索引模型計算。</p>
+<p><strong>答案：</strong> （a）第 3 次 182。（b）第 8 次 182。（c）1。（d）第 10 次 32。（e）1。</p>
+<p>（a）自然 32 位元對齊需地址是 4 的倍數。8、20 對齊，182 mod 4=2。</p>
+<p>（b）（c）block size=1 時 block number 是原地址，index=地址 mod 10。第 3 次 182 放在組 2，在第 8 次前未被逐出，故第 8 次 hit。地址 88 的同組之後被 98 覆蓋，第 12 次重訪 88 仍 miss。其餘地址第一次出現，總 1 hit。</p>
+<p>（d）（e）block size=10 時依序取 ⌊addr/10⌋ 得 0,2,18,8,3,4,9,18,5,3,6,8，index=block mod 10。18 和 8 都落組 8，三次重訪時交替覆蓋，所以不命中。第 5 次 39 載入 block 3，第 10 次 32 同 block 3，為唯一命中。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

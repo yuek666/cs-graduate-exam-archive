@@ -1,0 +1,13 @@
+(5 pts.) Assume the following execution time for different operations: MUL takes 6 cycles, DIV takes 15 cycles, and ADD and SUB both take 1 cycle to complete. The instructions are issued into the pipeline in order, but out of order execution and completion is allowed. What hazards will be encountered when executing this code sequence?
+
+    MUL F1, F3, F2
+    ADD F2, F7, F8
+    DIV F10, F1, F5
+    SUB F5, F8, F2
+    SD  8(R1), F2
+
+(A) No hazards for this code sequence
+(B) There will be a data hazard when the ADD instruction is executed.
+(C) There will be a data hazard when the SD instruction is executed
+(D) There will be a data hazard when the DIV instruction is executed.
+(E) A Write After Read (WAR) hazard is possible when SUB instruction completes execution.

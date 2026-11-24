@@ -1,0 +1,4 @@
+(10 pt) Consider a file system that use inodes to represent files. Disk blocks are 16KB in size, and a pointer to a disk block requires 2 bytes. The file system keeps 15 pointers of the index block in the file’s inode. The first 12 pointers point to direct blocks. The next 3 pointers point to single, double and triple indirect blocks, respectively. What is the maximum size of a file that can be stored in this file system?
+ 
+Hint:
+[Original inode diagram, p. 2: mode, owners (2), timestamps (3), size block count, direct blocks, single indirect, double indirect and triple indirect. Direct pointers lead to data; a single-indirect block leads to multiple data blocks, and a double-indirect block first leads to arrays of indirect pointers.]

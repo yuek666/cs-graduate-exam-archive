@@ -1,0 +1,166 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大108｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大108｜硬體逐題詳解</h1>
+<p>本卷共5題，已逐題分析全部題號。 其中1題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>三頁先核圖補記。逐筆 cache trace、磁碟 I/O、RR，及負索引邊界修正後的平行化。四執行緒版與 SIMD 標註版在 67 種尺寸逐元素核對。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>直接映射 10/12 miss，AMAT 167⅔ cycles；四路 7/12 miss，AMAT 118⅔ cycles</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>補齊 Y 邊界且理想伸縮時，四核心 10 ms、2.8 倍；8-wide SIMD 7 ms、4 倍，後者較快</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>(1) F，(2) T（可用 DSM），(3) F，(4) F，(5) F</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>64/256 KiB；1800 KiB/s；單頁 40.556/42.222 ms；等量 4 KiB 為 162.222/42.222 ms，模型內選 4 KiB 頁</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>interrupt latency 與 dispatch latency；搶占；表列順序 RR 平均等待 73 ms、週轉 113.5 ms；FCFS 24 種</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 兩種 L1 的逐筆命中與 AMAT</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大108硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. 0 % 亅 Caches are importantto providing a high-performance memory hierarchy to processors. BeIOW is a
+list of 32-bit memory address references, glven as word addresses.
+35 , 149 , 43 , 90 , 191 , 91 , 148 , 14 , 42 , 190 , 69 , 15
+( 1 ) [8 % 亅 For each of these references, identify the tag and the index given a direct-mapped L 1 cache with
+two-word blocks and a total size of 16 words. Also list if each reference is a hit or a m1SS,
+assuming the cache is initially empty.
+( 2 ) [8 % 1 For each Of these references, identify the tag and the index given a four-way set-associative LI
+cache with two-word blocks and a total size of 16 words. Also list if each reference is a hit or a
+m1SS, assuming the cache is initially empty and LRU replacement is used•
+( 3 ) % 亅 Given the above memory address reference, whatis the average memory access time (AMAT) if
+the hit time Of the directed-mapped L 1 is one cycle and main memory access takes 200 cycles.
+What is the AMAT ofthe four way set-associative cache ifthe hit time is 2 cycles andmain
+memory access aISO takes 200 cycles?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 位字地址序列為 35,149,43,90,191,91,148,14,42,190,69,15。L1 初空，容量 16 words，每塊 2 words。(1) 直接映射求每筆 tag、index、hit/miss。(2) 改成四路組相聯、LRU，求同樣資訊。(3) L1 hit time 分別為 1 和 2 cycles，主記憶體 200 cycles，求兩者 AMAT。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 直接映射 10/12 miss，AMAT 167⅔ cycles；四路 7/12 miss，AMAT 118⅔ cycles。</p>
+<p>字地址 x 的 block 號 b=⌊x/2⌋，低 1 位是 word offset。直接映射有 8 組，index=b mod 8、tag=⌊b/8⌋。四路有 8/4=2 組，index=b mod 2、tag=⌊b/2⌋。表內數字用十進位。</p>
+<div class="tablewrap"><table><thead><tr><th>字地址</th><th>直接 tag</th><th>直接 index</th><th>結果</th><th>四路 tag</th><th>四路 index</th><th>結果</th></tr></thead><tbody><tr><td>35</td><td>2</td><td>1</td><td>Miss</td><td>8</td><td>1</td><td>Miss</td></tr><tr><td>149</td><td>9</td><td>2</td><td>Miss</td><td>37</td><td>0</td><td>Miss</td></tr><tr><td>43</td><td>2</td><td>5</td><td>Miss</td><td>10</td><td>1</td><td>Miss</td></tr><tr><td>90</td><td>5</td><td>5</td><td>Miss</td><td>22</td><td>1</td><td>Miss</td></tr><tr><td>191</td><td>11</td><td>7</td><td>Miss</td><td>47</td><td>1</td><td>Miss</td></tr><tr><td>91</td><td>5</td><td>5</td><td>Hit</td><td>22</td><td>1</td><td>Hit</td></tr><tr><td>148</td><td>9</td><td>2</td><td>Hit</td><td>37</td><td>0</td><td>Hit</td></tr><tr><td>14</td><td>0</td><td>7</td><td>Miss</td><td>3</td><td>1</td><td>Miss</td></tr><tr><td>42</td><td>2</td><td>5</td><td>Miss</td><td>10</td><td>1</td><td>Hit</td></tr><tr><td>190</td><td>11</td><td>7</td><td>Miss</td><td>47</td><td>1</td><td>Hit</td></tr><tr><td>69</td><td>4</td><td>2</td><td>Miss</td><td>17</td><td>0</td><td>Miss</td></tr><tr><td>15</td><td>0</td><td>7</td><td>Miss</td><td>3</td><td>1</td><td>Hit</td></tr></tbody></table></div>
+<p>四路在 x=14 時，set 1 的 tag 由最舊到最新原為 8、10、47、22，換出 8。直接映射則 90 蓋掉 43 的 block，14 蓋掉 191，190 又蓋回 14，故 42、190、15 皆 miss。依 AMAT=hit time+miss rate×miss penalty，分別為 1+200×10/12=503/3，2+200×7/12=356/3 cycles。</p>
+<h2 id="q02">Q2 對角相依的四核心與 8-wide SIMD</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大108硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 2 ) 〔 6 % 〕 Parallelize the program suitable for the processor with the SIMD engine and calculate the speedup
+Of the parallelized program.
+( 3 ) 卩 % Based on the speedups calculated in (1) and ( 2 ) , please detemine which processor is faster? Why?
+TI
+T2
+T3
+VOid main 0 (
+//Some initialization code.
+fo 「 ( i = 0 ; i40000 ; i++)
+fo 「 ( j = 0 : 卜 10000 ; j + + )
+Y 呲刂 = Y 丨卜 1 Ⅱ i 一 1F2 :
+fO 「 ( i = 0 ; 10000 ; i++)
+fo 「 ( j = 0 : 卜 10000 ; j + + )
+//Somefinalization COde.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依序執行 T1 初始化、T2 的 Y[j][i]=Y[j−1][i−1]+2、T3 的 X[i][j]=Y[j][i]×5、T4 結尾，各耗 2、8、16、2 ms。T2/T3 的 i、j 各跑 0 至 9999。(1) 針對同 ISA 四核心平行化並算加速；(2) 針對單核 8-wide SIMD 平行化並算加速；(3) 比較兩者。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原 C 在 i=0 或 j=0 會讀負索引。速度依初始化邊界及理想平行模型估計。</p>
+<p><strong>答案：</strong> 補齊 Y 邊界且理想伸縮時，四核心 10 ms、2.8 倍；8-wide SIMD 7 ms、4 倍，後者較快。</p>
+<p>先假設 T1 備妥上方與左側的 halo，例如以 Y2[i+1][j+1] 儲存原 Y[j][i]，額外配置 row 0 與 column 0，合法表達原先的負索引。這也是沿 i 掃描時讓 j 連續的配置。</p>
+<p>T2 相依方向為 (Δi,Δj)=(1,1)。固定 i 時不同 j 可同時算，且只讀前一個 i 的結果；四核心可在每個 i 平分 j，該輪末有 barrier 後才開始下一個 i。也可按 j−i 把整條對角線分工，線內依序推進。T3 只讀已完成的 Y，各輸出可獨立平分。T1/T4 留序列，理想耗時 2+8/4+16/4+2=10，原 28 ms，所以 S=2.8。迴圈 worksharing 的 barrier 可見 <a href="https://www.openmp.org/spec-html/5.2/openmpse66.html">OpenMP 5.2 規格</a>。</p>
+<p>SIMD 每個固定 i 對 j 取八個一組，T2 讀前一個 i 的八個相鄰 halo 位，逐 lane 加 2 後寫回；完成該 i 才做下一個 i。T3 也以八個輸出獨立乘 5。j 長 10000 可被 8 整除。若保留原 C 的 row-major Y[j][i] 佈局，需 gather/scatter、轉置或分塊。理想時間 2+8/8+16/8+2=7，S=4；由於兩者平行化相同的 24 ms，理想寬度 8 比 4 時間短。實際題目沒給頻寬、barrier、資料重排成本，故無法據此預測實測時間。</p>
+<h2 id="q03">Q3 GPU、叢集、兩層快取與結合律</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大108硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. 卩 5 % 亅 Determine whethereach ofthe following statements is True (T) orFaIse (F), and explain your
+answer.
+( 1 ) 卩 % 〕 Graphics applications deliver higher performance because the DR_AM chips on GPU cards help
+reduce memory latency.
+( 2 ) 卩 % 〕 A shared memory canbe created for computer clusters to exchange data.
+( 3 ) 卩 % 亅 A GPU is always faster than a CPU at the cost that the GPU has higher power consumption.
+( 4 ) 卩 % 〕 Given the two-level caches, thepurpose ofthe first-level cache is more about miss rate, andthe
+pumose Of the second-level cache is more about hit time.
+( 5 ) 卩 % 亅 Associativ1ty of the addition operations holds for both integer and floating-point numbers.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷並說明。(1) GPU 顯卡的 DRAM 降低存取延遲，所以圖形應用效能提高。(2) 叢集可建立共享記憶體供交換資料。(3) GPU 總比 CPU 快，代價是 GPU 功耗較高。(4) L1 重 miss rate，L2 重 hit time。(5) 整數與浮點加法都符合結合律。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> Q3(2) 以軟體分散式共享記憶體為可行實作；若只指一般 cluster 的本機實體 RAM，節點沒有天然共用位址空間。</p>
+<p><strong>答案：</strong> (1) F，(2) T（可用 DSM），(3) F，(4) F，(5) F。</p>
+<p>(1) 高吞吐來自平行執行、頻寬及用其他可執行工作隱藏等待；DRAM 頻寬較大不保證個別存取較低延遲。</p>
+<p>(2) 叢集的本地記憶體是分散的，可經網路通訊和一致性協定提供共享的邏輯記憶體抽象。實例見 <a href="https://www.usenix.org/conference/usenix-winter-1994-technical-conference/presentation/tread-marks-distributed-shared-memor">TreadMarks 原論文</a>。</p>
+<p>(3) 有串行相依、分支發散或很小的工作時，GPU 可能較慢；功耗也因裝置和負載而異。</p>
+<p>(4) L1 位於最常走的路徑，要優先縮短 hit time。L2 可增大以攔截更多 L1 misses，降低到主記憶體的比例。</p>
+<p>(5) 精確整數加法有結合律；定寬有號溢位還要看語言定義。以 binary64 最近捨入，(2⁵⁴+(−2⁵⁴))+1=1，但 2⁵⁴+((−2⁵⁴)+1)=0，因括號內的 1 在捨入中消失。</p>
+<h2 id="q04">Q4 TLB reach、轉速及缺頁 I/O</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大108硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. [20%] Consider a computer With a 64-entry TLB in its main processor. The computer has a hard disk
+spinning at 5400 RPM and holding 40 sectors per track with a sector size of 512 bytes. In addition, the access
+latency time for the hard drive is IO milliseconds, and the seek time is 30 milliseconds.
+(I) [4%] Calculate TLB reach when the computer supports memory page sizes of I KB and 4 KB,
+respectively.
+(2) [4%] Compute the data transfer rate of the hard disk in KB/s.
+(3) [4%] Estimate the 1/0 times when page faults occur; give your 1/0 times in milliseconds for handling
+the page fault ofa I -KB page and a 4-KB page, respectively.
+(4) [8%] We assume that the data transfer time of the hard disk is proportional to the page sue. What are the
+1/0 times to transfer the same amount of data (i.e., 4KB data) with I-KB and 4-KB pages,
+respectively? In such a case, if we want to minimize the 1/0 time on the computer, which page size
+(1 KB or 4KB) is desired?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>64-entry TLB，硬碟 5400 RPM、每軌 40 sectors、每 sector 512 bytes，access latency 10 ms、seek 30 ms。(1) 頁 1 KB、4 KB 的 TLB reach。(2) 磁碟傳輸速率 KB/s。(3) 各頁大小的缺頁 I/O ms。(4) 讀同樣 4 KB 時，兩種頁大小各需多久，應選哪種？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 採題列 10 ms latency 與 30 ms seek 分別相加，每個缺頁需獨立 I/O。若 10 ms 已含 seek 或多頁合併，時間需另算。</p>
+<p><strong>答案：</strong> 64/256 KiB；1800 KiB/s；單頁 40.556/42.222 ms；等量 4 KiB 為 162.222/42.222 ms，模型內選 4 KiB 頁。</p>
+<p>(1) 每一 TLB 項對應一頁，reach=64×page size，得 64 KiB 或 256 KiB。</p>
+<p>(2) 5400/60=90 轉每秒，每轉 40×512=20 KiB，傳輸率 1800 KiB/s（1,843,200 bytes/s）。</p>
+<p>(3) 以題給 seek 30 ms 與 latency 10 ms 為分開項目。一頁的 I/O time=30+10+1000×頁大小(KiB)/1800 ms。分別得 40+5/9 及 40+20/9 ms。題目已給 10 ms，故不另疊加用轉速推得的半圈時間。</p>
+<p>(4) 四個 1 KiB 分別缺頁時付四次固定延遲，共 160+20/9；4 KiB 單次付一次，共 40+20/9。若能把四頁合併成一筆連續 I/O，固定延遲不必付四次，這是另一個實作條件。</p>
+<h2 id="q05">Q5 即時延遲與同時到達的 RR</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/108/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大108硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. 卩 0 % 〕 Considering the real-time systems, which are waiting for events ln runtime tO occur, when an event
+occurs, the system must act and respond to the event as fast as possible. On such systems, event latency is
+used tO denote the amount Of the elapsed time from the event occurring time to the time where it is
+(1) 卩 0 % 〕 What are the vo types oflatencies thataffect the event latency ofsuch systems?
+( 2 ) 阝 % 亅 Which process scheduling scheme (i.e., preempüon- or non-preemption-based scheme) is preferred
+tO provide less latency?
+( 3 ) 卩 0 % Suppose that the following processes anive for execution upon at the arrival time. Each process
+will the amount of time as listed below. Based on your answer given in ( 2 ) , choose FCFS or
+RR (quantum = 20 milliseconds) to compute the average waiting tlme and the average turnaround
+time for the processes.
+Process
+Arrival Time
+0
+0
+0
+0
+Burst Time
+53
+17
+68
+24
+( 4 ) 阝 % 亅 If FCFS is used to schedule the processes gwen in ( 3 ) on one processor, how many possible
+different schedules are there?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>即時系統等待事件並需快速服務。(1) 哪兩種延遲影響事件延遲？(2) 搶占與非搶占何者適合低延遲？(3) P1–P4 都在 t=0 到達，CPU burst 是 53、17、68、24 ms。依 (2) 選 FCFS 或量子 20 ms 的 RR，求平均等待和週轉時間。(4) 單核 FCFS 有多少種排程？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> RR 的同時到達按題目表列順序入列；FCFS 可在沒有指定 tie-break 時枚舉 24 種。</p>
+<p><strong>答案：</strong> interrupt latency 與 dispatch latency；搶占；表列順序 RR 平均等待 73 ms、週轉 113.5 ms；FCFS 24 種。</p>
+<p>(1) 中斷延遲從中斷發生到中斷服務開始，包含核心關中斷等等待。派送延遲從需排程新的工作到該工作真正取得 CPU，包括停下舊工作與切換狀態。</p>
+<p>(2) 可搶占允許重要的就緒行程及時取得 CPU，避免等目前工作自行結束；實時保證仍取決於優先權、臨界區與各項延遲的上界。</p>
+<p>(3) 取表列順序，RR 為 0–20 P1、20–37 P2、37–57 P3、57–77 P4、77–97 P1、97–117 P3、117–121 P4、121–134 P1、134–154 P3、154–162 P3。最後一段只有 P3 可執行。完成時間就是週轉時間，依序 134、37、162、121，平均 454/4=113.5。各自減 burst 得等待 81、20、94、97，平均 292/4=73。</p>
+<p>(4) 四者同時抵達且未指定平手規則，可用任意初始排列，4!=24。若明定同時按 P1→P4 入列，就只剩該排列。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

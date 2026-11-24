@@ -1,0 +1,28 @@
+﻿10. Considertheprune-and-search algorithmusingthemedianofmedians forfinding the k-th
+smallestelementin anunsorted arrayA 0fn distinctelements, where 1 kS as described below:
+AIgorithm Select(), :
+lnput: An arrayA Of elements and an integerk, l-<k =
+Output: The k-th smallest element in 一亻
+Step 1 : IflAlS5,then sortarrayA (with any method, e.g., inseltion SO ) and returnthe element
+withrankk (i.e., the k-th element in the sorted array)
+Step 2 : Divide the arrayA intO groups 0f意 、 'eelements each (ignore the last group ifit has fewer
+than five elements).
+Step 3 : Find themedian ofeach group.
+Step 4 : RecursiveIy compute the median Of the found medians, denoted by .
+Step 5 : Panition the original array intothe following three sets:
+Step 6 : If = | ㄐ 十 1 thenreturn
+Else if k 丨 ㄐ then return SeIect(), k)
+EIse return Select(R,k 一 | 一 1 ) ·
+Select or 10re correctstatements.
+D.
+E.
+Aftergrouping elements intO blocks offiveand choosingthemedian ofmedians asthe pivot
+denotedm, atleast3 / 10 elements are guaranteedto be lessthan or equal tothepivot•
+The recurrence 'T(n) = T ( / 5 ) 十 T ( 7 / 10 )+0@L) impliesthatthe algorithmruns in
+0 log ) time.
+Using groups Of size 3 instead 0f 5 still guarantees linear worst-case running time•
+The correctness ofthepruning step relies onthe factthatthepivotis anapproximate median
+Ofthe entlre array.
+le median-finding problem is a specialcase ofthe k-th smallestselectionproblem, where
+/ 21 , and both can be solved in worst-case linear time.
+注意 : 背面有試題

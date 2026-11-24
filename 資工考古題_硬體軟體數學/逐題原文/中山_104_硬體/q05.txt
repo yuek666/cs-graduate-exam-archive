@@ -1,0 +1,13 @@
+5. (16% total) We have a program core consisting of several conditional branches. The program core will be executed thousands of times. Below are the outcomes of each branch for one execution of the program core (T for taken, N for not taken).
+Branch 1: T-T-T-T, Branch 2: N-N-N-N-N, Branch 3: T-N-T-N-T-N, Branch 4: T-T-T-N-T
+Assume the behavior of each branch remains the same for each program core execution. For dynamic schemes, assume each branch has its own prediction buffer and each buffer initialized to the same state before each execution. List the predictions and calculate the prediction accuracy for the following branch prediction schemes:
+5.1 (5%) Always-taken
+5.2 (5%) 1-bit predictor (initialized to predict taken)
+5.3 (6%) 2-bit predictor as shown in Figure 2 (initialized to weakly predict taken)
+
+[Figure 2 transcription, in diagram order. The bottom-left node is the one that reaches Predict taken on a Taken result; the bottom-right node loops on Not taken. The diagram labels both bottom nodes “Predict not taken.”]
+State                       | On Taken        | On Not taken
+Predict taken (top-left)    | top-left        | top-right
+Predict taken (weakly)      | top-left        | bottom-right
+Predict not taken (bottom-left)  | top-left   | bottom-right
+Predict not taken (bottom-right) | bottom-left | bottom-right

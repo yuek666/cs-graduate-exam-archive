@@ -1,0 +1,802 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陽明交大104｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大104｜硬體逐題詳解</h1>
+<p>本卷共38題，已逐題分析全部題號。 其中19題提供答案與詳解，19題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 38 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>(c) ready</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>(a) shared memory</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>(e)，以上皆非</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>(b) 1</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>(e)，對稱加密檔案，公鑰只封裝已簽的會談金鑰</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>(a)</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>(d)</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>(b)</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>標準單選為 (d)</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>(e)</td><td>疑義待確認</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>一般核心排程模型下為 (a)(b)(c)(d)(e)</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>(b)(e)</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>(a)(b)(c)(d)</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>(b)(c)(d)(e)</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>(c)(d)</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>按簡化 ALU 模型為 (a)(b)</td><td>疑義待確認</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>在教材的五級單週期 ALU 模型為 (a)(b)(c)</td><td>疑義待確認</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>(b)(c)</td><td>已詳解</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>(a)(b)(d)</td><td>已詳解</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>(b)(e)，冷掃描失誤率為 1/16</td><td>疑義待確認</td><td><a href="#q20">閱讀解析</a></td></tr><tr><td>Q21</td><td>按四個為 (b) 70；若含 P5 則 (e) 100</td><td>疑義待確認</td><td><a href="#q21">閱讀解析</a></td></tr><tr><td>Q22</td><td>(b) 1</td><td>疑義待確認</td><td><a href="#q22">閱讀解析</a></td></tr><tr><td>Q23</td><td>允許主動閒置為 (b) 2；要求有工作即執行則為 (d) 4</td><td>疑義待確認</td><td><a href="#q23">閱讀解析</a></td></tr><tr><td>Q24</td><td>按整數除法為 (e) 0，X=1375</td><td>疑義待確認</td><td><a href="#q24">閱讀解析</a></td></tr><tr><td>Q25</td><td>(c) 2</td><td>疑義待確認</td><td><a href="#q25">閱讀解析</a></td></tr><tr><td>Q26</td><td>(b) 3</td><td>疑義待確認</td><td><a href="#q26">閱讀解析</a></td></tr><tr><td>Q27</td><td>(b) 3</td><td>疑義待確認</td><td><a href="#q27">閱讀解析</a></td></tr><tr><td>Q28</td><td>(b) 3</td><td>疑義待確認</td><td><a href="#q28">閱讀解析</a></td></tr><tr><td>Q29</td><td>(c) 48</td><td>已詳解</td><td><a href="#q29">閱讀解析</a></td></tr><tr><td>Q30</td><td>(d) 72</td><td>已詳解</td><td><a href="#q30">閱讀解析</a></td></tr><tr><td>Q31</td><td>(b) beq $1,$3,7</td><td>已詳解</td><td><a href="#q31">閱讀解析</a></td></tr><tr><td>Q32</td><td>(e) NOP</td><td>已詳解</td><td><a href="#q32">閱讀解析</a></td></tr><tr><td>Q33</td><td>(e) 第 7 拍觸發</td><td>疑義待確認</td><td><a href="#q33">閱讀解析</a></td></tr><tr><td>Q34</td><td>(c) 1,0,3,8,11,3</td><td>已詳解</td><td><a href="#q34">閱讀解析</a></td></tr><tr><td>Q35</td><td>(e) 1,0,1,0,1,1</td><td>已詳解</td><td><a href="#q35">閱讀解析</a></td></tr><tr><td>Q36</td><td>(d) 0,0,1,4,5,1</td><td>已詳解</td><td><a href="#q36">閱讀解析</a></td></tr><tr><td>Q37</td><td>(d) miss,miss,miss,miss,miss,hit</td><td>疑義待確認</td><td><a href="#q37">閱讀解析</a></td></tr><tr><td>Q38</td><td>(c) 2</td><td>疑義待確認</td><td><a href="#q38">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 忙迴圈行程的狀態</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大104硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">一、單一選擇題，共 10 題，每一題答對給 4 分，未答得 0 分，答錯倒扣 1.5 分。請使用答案卡作答。
+
+Assume there are 1,000 processes of ProgramX (Figure 1) running on a system equipped with an Intel Core i5 processor. If we randomly pick one of the processes, which of the following CPU states (a–e as shown in Figure 1) is the most likely one that the process will be at?
+
+    int main()
+    {
+        while(1);
+        return 0;
+    }
+
+Figure 1. ProgramX. CPU scheduling state of a process: (a) new, (b) terminated, (c) ready, (d) running, (e) waiting. Transitions: new→ready (admitted), ready→running (scheduler dispatch), running→ready (interrupt), running→terminated (exit), running→waiting (I/O or event wait), waiting→ready (I/O or event completion).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>1000 個行程執行不會結束的空忙迴圈，隨機抽一個最可能處於哪種狀態？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (c) ready。</p>
+<p>忙迴圈在進入穩態後不主動等 I/O 或退出，故行程可執行。實際 running 的數量最多等於可同時執行的硬體執行緒數，遠小於 1000，其他在 ready queue 等排程。</p>
+<h2 id="q02">Q2 行程間共享記憶體的同步</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大104硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following inter-process communication mechanisms requires explicit synchronization in general?
+
+(a) Shared memory
+(b) Message queue
+(c) Signal
+(d) TCP/IP
+(e) Pipe</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共享記憶體、訊息佇列、signal、TCP/IP、pipe 中，通常哪個需要顯式同步以協調共享資料存取？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) shared memory。</p>
+<p>共享記憶體讓不同執行者直接讀寫同一區域，沒有隱含的訊息交付邊界，須用鎖、semaphore、原子操作等避免競態。其他選項由介面提供傳遞機制，應用層仍可另訂協調協定。</p>
+<h2 id="q03">Q3 配置、分段、抖動與 FIFO</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大104硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements about memory management is correct?
+
+(a) To allocate contiguous memory from free holes, the best-fit algorithm is the optimum solution in memory utilization.
+(b) Pure segmentation suffers from internal fragmentation.
+(c) A system can detect thrashing by using a figure, in which CPU utilization is plotted against the execution time.
+(d) For first-in-first-out page replacement, the page-fault rate will definitely not increase as the number of frames increases.
+(e) None of the above is correct.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 best-fit 最優、純分段的碎裂、以 CPU 使用率單獨辨識 thrashing、FIFO 缺頁單調性等說法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (e)，以上皆非。</p>
+<p>best-fit 是局部貪婪，可能留下難重用的小洞，未保證整段請求序列的最優。純分段依區段大小配置，經典問題是外部碎裂。CPU 使用率的時間曲線下降也可能來自 I/O 等因素，須搭配缺頁率等才可辨識。FIFO 可能有 Belady 異常，增加頁框也可能增加缺頁。</p>
+<h2 id="q04">Q4 三層頁表的有效存取時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大104硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大104硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Suppose that we use a three-level paging system, and it takes 20 ns to search the TLB (translation look-aside buffer) and the TLB hit ratio is 90 percent. The effective memory-access time by the probability is 202 ns. If we speed up the memory and the new memory access time is 50% of the original one (other conditions are the same), the new effective memory-access time is T ns. Please choose the correct value of “(round(T) mod 5)”.
+(Hint: round(T) returns the nearest integer of T. You do not have to consider page faults.)
+
+(a) 0 (b) 1 (c) 2 (d) 3 (e) 4</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>TLB 查詢 20 ns、命中率 .9，三層分頁的舊有效時間為 202 ns。記憶體單次時間減半後，求四捨五入的 T mod 5。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (b) 1。</p>
+<p>令原每次記憶體存取為 m。TLB 命中需讀實體資料 1 次，未命中需先走三層再讀資料共 4 次。202=20+(.9×1+.1×4)m=20+1.3m，得 m=140 ns。新 m=70，T=20+1.3×70=111，取模餘 1。</p>
+<h2 id="q05">Q5 大檔傳輸的混合加密</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大104硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">A large file M of size 3 Giga bytes needs to be transferred from Alice to Bob over the Internet. Alice&#x27;s RSA public key, secret key, one-time DES key are Kpa, Ksa, and Kda, respectively. Bob&#x27;s RSA public key, secret key, are Kpb and Ksb, respectively. To achieve both confidentiality and authentication, what will be the best way for Alice to send the file M? {M}_K represents the encryption of M using K. Checksum function is already embedded in the operations.
+
+(a) {{M}_Ksa}_Kpb
+(b) {{M}_Kpb}_Ksa
+(c) {{M}_Kpb,{Kda}_Kpb}_Ksa
+(d) {{M}_Kda,{Kda}_Ksa}_Kpb
+(e) {M}_Kda, {{Kda}_Ksa}_Kpb</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Alice 要傳 3 GB 檔案給 Bob。在題給 RSA 公私鑰、一次性 DES 金鑰和內建校驗假設下，選較有效率且兼顧機密與驗證的方式。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 依題設的混合加密與已內建的驗證來選；只簽會談金鑰並不能普遍保證檔案內容的完整性。</p>
+<p><strong>答案：</strong> (e)，對稱加密檔案，公鑰只封裝已簽的會談金鑰。</p>
+<p>M 用一次性對稱金鑰 Kda 處理，避免以 RSA 處理整個大檔。Alice 簽 Kda，Bob 的公鑰再保護這個簽過的金鑰；只有 Bob 可用私鑰解封，並可用 Alice 的公鑰驗證金鑰來源。A–D 都把大檔放進至少一層 RSA 型操作。若按字面只簽 Kda，普通 DES 與無金鑰 checksum 仍不保證檔案不被修改，題設的驗證要確實涵蓋密文或內容。DES 是原題的歷史假設，NIST 已撤回該標準。<a href="https://csrc.nist.gov/pubs/fips/46-3/final">NIST FIPS 46-3</a></p>
+<h2 id="q06">Q6 Unix 八進位權限</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大104硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Unix-like operating systems use access permissions to control file access. Given an access permission 0751, which of the following statement is correct:
+
+(a) Both the owner and group members can read and execute the file
+(b) The group members can read and write the file
+(c) The group members can write and execute the file.
+(d) Others can read the file
+(e) Others can write the file</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>檔案權限 0751，判斷擁有者、群組和其他使用者的讀寫執行權。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a)。</p>
+<p>r、w、x 的權值分別 4、2、1。7 為 rwx，5 為 r-x，1 為 --x。因此擁有者與群組都可讀與執行，群組不可寫，其他人也不可讀或寫。</p>
+<h2 id="q07">Q7 補數溢位與 MIPS 延伸</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大104硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statement is correct?
+
+(a) Instructions addi, beq, and j (jump) all need to perform sign extension.
+(b) The most significant bit of 2&#x27;s complement representation is the sign bit - a sign bit of 1 indicates a positive number.
+(c) The range of numbers represented by n-bit 2&#x27;s complement is: −(2^(n−1))+1 ~ ±0 ~ (2^(n−1))−1.
+(d) Consider an addition of two 32-bit signed integers with a 32-bit ripple-carry adder, which consists of 32 1-bit full adders connected in series: if the carry-in and the carry-out of the most-significant-bit (MSB) full adder have different logic values, then there is an overflow due to the addition.
+(e) The operation of adding one very large positive integer and one very small negative integer may produce an overflow.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 sign extension、二補數的符號和範圍，以及加法溢位的五項說法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (d)。</p>
+<p>二補數有號溢位等於最高位 carry-in XOR carry-out；也等價於兩運算元同號、結果異號。MIPS addi 與 beq 的立即欄會符號延伸，j 的跳躍索引則與 PC 高位組接。二補數最高位 1 代表負數，範圍 −2^(n−1) 至 2^(n−1)−1，只有一個 0。異號相加不會有有號溢位。</p>
+<h2 id="q08">Q8 流水線平衡與吞吐量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大104硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statement is correct?
+
+(a) Pipelining improves the performance of a processor by decreasing the latency of a job (e.g., an instruction) to be done.
+(b) The more balanced pipeline stages a specific datapath has, the higher performance this pipelined datapath can achieve.
+(c) Every single instruction, when being executed in a n-stage pipelined datapath, consistently needs n clock cycles before its execution is completely done.
+(d) It is likely to have fewer hazards and less severe impact of hazards with deeper design of pipelining (i.e., more pipeline stage).
+(e) The number of pipeline stages monotonically grows with technology advance such as shrinking transistor size.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較流水線的延遲、各級平衡程度、單指令週期數、危障及技術演進。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> B 須在總邏輯量、級數與其他成本可比的條件下理解。</p>
+<p><strong>答案：</strong> (b)。</p>
+<p>固定級數下，時脈週期至少等於最慢一級延遲加暫存器成本。級間負荷較平衡可降低瓶頸，提升理想吞吐。流水線主要讓指令重疊，單指令延遲不必下降。stall 或指令可提早完成的設計使週期數不固定。加深管線也可能增加 branch misprediction 的代價，級數隨功耗、面積與目標頻率權衡。</p>
+<h2 id="q09">Q9 快取寫入策略與 L1/L2 重點</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大104硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statement is correct?
+
+(a) For write-back cache, both cache and memory will be updated on data-write hit.
+(b) For write-through cache, multiple writes within a block may require only one write to the memory.
+(c) Write-through is widely used in virtual memory in order to keep memory and disk consistent.
+(d) First-level caches are more concerned about hit time, and second-level caches are more concerned about miss rate.
+(e) Increase associativity may increase miss rate due to conflict misses</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較 write-back、write-through、虛擬記憶體寫回、L1/L2 的設計重點與相聯度。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> D 是標準單選；具寫入合併緩衝區時，B 的「may」也可能成立。</p>
+<p><strong>答案：</strong> 標準單選為 (d)。</p>
+<p>L1 幾乎每次都先查，因此重視低命中延遲；L2 只在 L1 miss 時進入，常用較大容量降低進主記憶體的比率。Write-back hit 只更新快取並設 dirty，逐出才寫下層；分頁也通常按 dirty 與回收時機寫回。普通 write-through 的每筆寫入要傳到下層，但若有寫入合併緩衝區，數次寫同一塊確可合成較少實體交易，B 的字面有條件成立。通常提高相聯度是為了減少衝突失誤。</p>
+<h2 id="q10">Q10 TLB、頁表與資料快取的一致性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">In a memory system, there is one TLB, one physically addressed cache, and one physical main memory. Assuming all memory addresses are translated to physical addresses before the cache is accessed. Which of the following events is impossible in memory system (Note: PT stands for page table)?
+
+(a) TLB: hit, PT: hit, Cache: miss
+(b) TLB: miss, PT: hit, Cache: hit
+(c) TLB: miss, PT: hit, Cache: miss
+(d) TLB: miss, PT: miss, Cache: miss
+(e) TLB: hit, PT: miss, Cache: hit</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>實體定址 cache 前先做地址轉譯。在五組 TLB、頁表、cache 狀態中找不可能者。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> PT 與 cache 狀態按可用性理解；TLB 命中時通常不實際查 PT，缺頁時也尚未查資料快取。</p>
+<p><strong>答案：</strong> (e)。</p>
+<p>有效 TLB 命中代表該 VPN 已有可用映射，因此一致性維護正確時，不應同時出現 PT 無有效映射的情形。頁表有映射但 TLB 未快取該映射時，資料 cache 既可能已存也可能沒存。PT miss 時原本無法查資料 cache，D 的「cache miss」可理解為資料不可從 cache 取得，需先處理缺頁。</p>
+<h2 id="q11">Q11 Windows 的使用者態至核心態轉換</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">二、複選題，共十題，每題全對得 4 分，答錯一個選項得 2 分，答錯兩個以上選項、或未答得 0 分。
+
+Assume the processor of a Windows 8 laptop is executing some user-mode code. Which of the following events will cause a user-mode to kernel-mode transition (i.e. involving execution of kernel-mode code)?
+
+(a) Process context switch
+(b) Thread context switch (the threads are native Windows threads)
+(c) Interrupt handling
+(d) Open a file on the disk
+(e) Page fault handling</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在 Windows 8 執行 user-mode 時，判斷行程切換、原生執行緒切換、中斷、開啟磁碟檔案、缺頁處理是否會進核心態。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 依一般核心排程的原生執行緒作答，另外區分 Windows 8 的 UMS 例外。</p>
+<p><strong>答案：</strong> 一般核心排程模型下為 (a)(b)(c)(d)(e)。</p>
+<p>系統排程的行程或原生執行緒切換、硬體中斷與缺頁例外都由核心處理；真正打開磁碟檔案也要呼叫核心的檔案系統介面。Windows 的 UMS 是特例，可由應用程式在使用者態切換 UMS 執行緒；題目通常假定一般由 OS 排程的原生執行緒。<a href="https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads">Windows 執行緒說明</a> <a href="https://learn.microsoft.com/en-us/windows/win32/procthread/user-mode-scheduling">Windows UMS</a></p>
+<h2 id="q12">Q12 檔案配置與兩層索引容量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements about file systems are correct?
+
+(a) A remote directory can only be mounted over the root directory through the network file systems.
+(b) Linked allocation does not suffer from external fragmentation.
+(c) If the size of a block is 1024 bytes and a pointer require 32 bits, in a two-level index system, a file associated with a first-level index block can have a size of up to 256MB.
+(d) Using on-line compaction can efficiently conquer the fragmentation problem of contiguous allocation.
+(e) Compared with conventional lined allocation, caching the file-allocation tables (FAT) in memory can improve the efficiency of random access.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷遠端掛載、鏈結配置、1024 B 區塊與 32-bit 指標的兩層索引容量、線上壓縮、記憶體 FAT 等說法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (b)(e)。</p>
+<p>遠端檔案系統可掛在一般掛載點。鏈結配置每區塊可放到任意可用位置，沒有外部碎裂。每個索引塊有 1024/4=256 個指標，兩層可達 256² 個資料塊，容量 64 MiB，故 C 的 256MB 錯。線上搬移大量資料的成本高，不能一般稱作高效。FAT 放在 RAM 仍須順鏈，但可免每一步為了下一指標而讀磁碟，改善隨機定位成本。</p>
+<h2 id="q13">Q13 儲存裝置的用途</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements are true?
+
+(a) Smartphones normally do not have hard disk drives (HDDs).
+(b) Solid state drives (SSDs) are replacing HDDs where speed, power consumption and durability are more important considerations.
+(c) Secondary storage is normally non-volatile.
+(d) Cloud storage has become a popular way for data storage.
+(e) Wearable devices are normally equipped with hard disk drives to increase its storage space.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷手機、SSD、次級儲存、雲端儲存、穿戴裝置的常見特性。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a)(b)(c)(d)。</p>
+<p>題意比較典型情形：手機與穿戴裝置通常用固態儲存，穿戴裝置並不一般配 HDD。SSD 可避免機械尋道、較耐震，常用於在意延遲、耗電和耐用性的情境。次級儲存一般須斷電後仍保留資料，雲端服務則提供遠端資料存放。</p>
+<h2 id="q14">Q14 網路防護與應用程式信任</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following are true?
+
+(a) Android applications on Google Play (formerly known as Google Android Market) are trustworthy.
+(b) Firewall can filter network traffic.
+(c) Intrusion detection system (IDS) can analyze malicious network traffic.
+(d) VPN (virtual private network) gateways can be used to establish confidential tunnels between two network gateways.
+(e) Many routers are equipped with firewall and VPN functions.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 Google Play 應用是否可一概信任，以及防火牆、IDS、VPN 閘道與路由器功能。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (b)(c)(d)(e)。</p>
+<p>上架審查不構成每個應用的信任保證。防火牆可按規則篩流；IDS 可檢查惡意流量特徵或異常；兩網路閘道可用加密 VPN 互通。路由器可整合封包篩選與 VPN，E 只稱許多設備具備，並非所有。</p>
+<h2 id="q15">Q15 位元組順序的回文判斷</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大104硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following 32-bit hexadecimal data will have identical storage sequence in the (byte-addressable) memory no matter the machine is big-endian or little-endian?
+
+(a) AABBAABB hex
+(b) ABBAABBA hex
+(c) ABBBBBAB hex
+(d) ABCDCDAB hex
+(e) ABCDDCBA hex</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較五個 32-bit 十六進位值，選出不論大小端都以同一位元組序儲存者。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (c)(d)。</p>
+<p>將每兩個十六進位數字分成一個 byte。反轉四個 byte 後要相同，第一須等於第四、第二須等於第三。(c) 為 AB BB BB AB；(d) 為 AB CD CD AB，都符合。(e) 逐十六進位字元像回文，但其 byte 為 AB CD DC BA，不符合。</p>
+<h2 id="q16">Q16 SLT、Booth 與 IEEE 754</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements are correct?
+
+(a) Given that every 1-bit ALU has a propagation delay of 1 unit, the cumulative propagation delay for an SLT (set-on-less-than) operation is 32 units in the worst case.
+(b) The operation of 00110011 (multiplicand) * 11011011 (multiplier) based on the Booth&#x27;s algorithm requires 2 additions and 3 subtractions.
+(c) The Booth&#x27;s algorithm is always better than traditional multiplication in terms of the total number of required additions and subtractions.
+(d) 0.3125 * 2^130 can be represented by the IEEE 754 single-precision floating-point standard format without any loss of accuracy.
+(e) IEEE 754 double-precision floating-point representation is exactly 2X more precise than the single-precision counterpart.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 32 級 ALU 延遲、指定 Booth 乘法的加減次數、與傳統乘法的比較、單精度可表示性及雙精度位數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> SLT 以題給 32 級進位路徑簡化模型計；若將回送與結果選擇另計，會有額外延遲。</p>
+<p><strong>答案：</strong> 按簡化 ALU 模型為 (a)(b)。</p>
+<p>A 按 32 個 1-bit slice 的進位傳播為 32；若另外計最高位比較結果回送低位及多工器，須另加該延遲。B 將 11011011 右端補 0，從低往高的位元對是 10,11,01,10,11,01,10,11，10 做減、01 做加，正好三減兩加。交錯位元可能使 Booth 不比移位相加省，故 C 錯。D 的值為 1.25×2^128，超過 binary32 最大有限值。E 的有效位數是 53 對 24，非恰好兩倍。</p>
+<h2 id="q17">Q17 管線級數、轉送、預測和延遲槽</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements are correct?
+
+(a) Trying to allow some instructions to take fewer cycles does not help, since the throughput is determined by the clock cycle; the number of pipeline stages per instruction affects latency, not throughput.
+(b) Instead of trying to make instructions take fewer cycles, we should explore making the pipeline longer (deeper), so that instructions take more cycles, but the cycles are shorter. This could improve performance.
+(c) A data hazard between two adjacent R-type instructions can always be resolved with forwarding.
+(d) Perfect branch prediction (i.e., 100% prediction accuracy) combined with data forwarding would allow a processor to always keep its pipeline full.
+(e) If we use an instruction from the fall-through (untaken) path to fill in a delay slot, we must duplicate the instruction.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷各種管線效能與危障敘述，包含深管線、相鄰 R 型指令、完美分支預測及延遲槽。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> A、C 依理想固定吞吐管線與單週期 R-type ALU 模型；一般微架構並非無條件。</p>
+<p><strong>答案：</strong> 在教材的五級單週期 ALU 模型為 (a)(b)(c)。</p>
+<p>A 在穩態每拍一條的理想管線成立，單條少走幾級只改延遲。B 深化有時可縮短週期，是否加速還取決於新增開銷。C 相鄰的普通 R 型 ALU 指令，前者 EX 結束已有值，可轉送到後者 EX；多週期運算則需另議。D 仍有 load-use、快取 miss 或結構危障。E 從 fall-through 移入可安全投機的指令後，未採分支時應只執行一次，並無必須複製的一般規則。</p>
+<h2 id="q18">Q18 三種指令比例的 Amdahl 加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Suppose you have a machine which executes a program spending 50% of execution time in floating-point multiply, 20% in floating-point divide, and 30% in integer instructions. Which of following statements are correct?
+
+(a) If we make the floating-point divide run 3 times faster, the speedup relative to original machine is about 0.87.
+(b) If we make the floating-point multiply run 8 times faster, the speedup relative to original machine is about 1.78.
+(c) If we make both divide and multiply run faster as described in (a) and (b), the speedup relative to original machine is about 2.33.
+(d) If we can make all the floating-point instructions run 15 times faster, the percent of floating-point instructions need to be about 90.36 in order to achieve a speedup 4.
+(e) The rule stating that the performance enhancement possible with a given improvement is limited by the amount that the improved feature is used is called Moore&#x27;s law.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原時間 50% 浮點乘、20% 浮點除、30% 整數。判斷各單獨或組合加速的比率及相關法則。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (b)(c)。</p>
+<p>只加速除法三倍時，新舊時間比 .8+.2/3≈.867，speedup 是倒數 1.154，故 A 錯。只加速乘法八倍得 1/(.5+.5/8)≈1.78。兩者一起得 1/(.3+.5/8+.2/3)≈2.33。浮點時間比例 p 若要以 15 倍帶來總加速 4，解 (1−p)+p/15=.25 得 p≈80.36%，且這是時間比例。這是 Amdahl 定律。</p>
+<h2 id="q19">Q19 兩處理器的 CPI 與 MIPS</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大104硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大104硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Consider two different implementations, M1 and M2, of the same instruction set. There are three classes of instructions (A, B, and C) in the instruction set. M1 has a clock rate of 80MHz and M2 has a clock rate of 100MHz. The average number of cycles for each instruction class and their frequencies (for a typical program) are as the table below. Which of following statements are correct (Note, the MIPS in these statements stand for Millions of Instruction Per Second)?
+
+    Class  M1 cycles/instruction  M2 cycles/instruction  Frequency
+    A      1                      2                      60%
+    B      2                      3                      30%
+    C      4                      4                      10%
+
+(a) The average CPI for M1 is 1.6
+(b) The average CPI for M2 is 2.5
+(c) M2 has higher MIPS rating than M1.
+(d) If we change CPI of instruction class A for M2 to 1, M2 has higher MIPS rating than M1.
+(e) If we increase the clock rate of M1 to 100MHz without affecting the CPI of A, B, and C. The speedup of M1 is 0.8.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>按題給三類指令比例與兩部機器時脈，比較加權 CPI、MIPS、變更類別 A 的 CPI 與提高時脈的加速比。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a)(b)(d)。</p>
+<p>M1 的 CPI=.6×1+.3×2+.1×4=1.6，M2=.6×2+.3×3+.1×4=2.5。MIPS 各是 80/1.6=50 與 100/2.5=40。M2 的 A 類降到 1 後，CPI=1.9，MIPS≈52.63，大於 50。M1 固定 CPI 由 80 升至 100 MHz，速度提高為 100/80=1.25，0.8 是時間比。</p>
+<h2 id="q20">Q20 步長二的串流快取失誤率</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大104硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Assume a 128KB direct-mapped cache with a 32-byte block. Consider a video streaming workload that accesses a 64KB working set sequentially with the following address stream: 0, 2, 4, 6, 8, 10, 12, 14, 16, …etc. Which of the following statements are correct?
+
+(a) The miss rate is 1/32.
+(b) All the misses are compulsory misses based on the 3Cs model.
+(c) The miss rate is sensitive to the size of the cache.
+(d) The miss rate is sensitive to the size of the working set.
+(e) The miss rate is sensitive to the block size.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>128 KiB 直接映射快取、32 B 區塊，循序讀 64 KiB 工作集，位址步長 2 B。判斷 3C 分類與對各參數的敏感度。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 區分單次冷掃描、反覆循環且可容納工作集，以及改變容量到發生逐出。</p>
+<p><strong>答案：</strong> (b)(e)，冷掃描失誤率為 1/16。</p>
+<p>每 32 B 區塊訪問 16 次，只有首次讀該區塊是 compulsory miss。工作集共 2048 個連續區塊，少於 4096 個快取索引且各落不同索引，沒有其他類失誤。單次冷掃描改變區塊大小會改每次 miss 攤提的訪問數；在此掃描及容納工作集的條件下改變容量或工作集大小不會改比例（忽略邊界）。若反覆掃描整個已快取區域，後續全 hit；若再改到超過容量，跨輪失誤可能改變。</p>
+<h2 id="q21">Q21 FCFS 的完成時間與行程數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q21及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大104硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">三、題組，共四個題組，題組內小題完全答對得 5 分，答錯任一小題或未作答得 0 分。題組 A 包含題號 21–23，題組 B 包含題號 24–28，題組 C 包含題號 29–33，題組 D 包含題號 34–38。
+
+A. Consider the execution of the following set of processes on a single-core processor:
+
+    Process  Creation Time  Required Execution Time
+    P1       0              30
+    P2       10             10
+    P3       20             20
+    P4       20             10
+    P5       90             10
+
+Assume we use first-come-first-served (FCFS) scheduling. How long will it take for the four processes to complete?
+
+(a) 60 (b) 70 (c) 80 (d) 90 (e) 100</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依題組表，使用 FCFS，問題面所說四個行程完成所需時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 題面明說四個，但題組列五個，分別給 70、100。</p>
+<p><strong>答案：</strong> 按四個為 (b) 70；若含 P5 則 (e) 100。</p>
+<p>P1 在 0–30、P2 在 30–40，P3 與 P4 同在 20 到達，無論誰先，後兩者共再用 30，四個行程在 70 完成。若題目原意包含第五個，CPU 在 70–90 閒置，P5 在 90–100 執行。</p>
+<h2 id="q22">Q22 非搶占最短平均等待的十位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大104硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Find a non-preemptive scheduling that minimizes the average waiting time. The minimal average waiting time is a two-digit number D₁D₀. Please select from the following the value of D₁.
+
+(a) 0 (b) 1 (c) 2 (d) 3 (e) 4</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用題給行程，求最小平均等待時間 D₁D₀ 的十位 D₁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 非搶占不必然禁止主動閒置。含五個行程時兩種模型分別為 12 和 14，十位相同。</p>
+<p><strong>答案：</strong> (b) 1。</p>
+<p>含五個行程且不主動閒置時，0–30 執行 P1，30 時在已就緒者中讓兩個 10 單位的 P2、P4 先於 P3；前四個等待合計 0+20+20+30=70，P5 零等待，平均 14。若可刻意等到 10，順序 P2、P4、P3、P1、P5 的等待合計 60，平均 12。可枚舉行程排列，以 t=max(t,arrival) 決定該順序最早開始並更新等待，再取最小。兩種解讀的十位同為 1。</p>
+<h2 id="q23">Q23 非搶占最短平均等待的個位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q23及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大104硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q23及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Continue from previous question. Please select from the following the value of D₀.
+
+(a) 1 (b) 2 (c) 3 (d) 4 (e) 5</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承第 22 題，求最小平均等待時間的個位 D₀。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 含五個行程時，允許主動閒置得 12，不允許則得 14，個位不同。</p>
+<p><strong>答案：</strong> 允許主動閒置為 (b) 2；要求有工作即執行則為 (d) 4。</p>
+<p>不主動閒置的最小合計 70，除 5 為 14。允許主動閒置時，可從 10 起依 P2 10–20、P4 20–30、P3 30–50、P1 50–80、P5 90–100，等待為 0,0,10,50,0，共 60。固定排列時提早執行不會使任何人的等待變長，因此枚舉五個行程的排列及各自的最早執行時間即可核定最小值 12。若全組僅算前四個，非閒置平均為 17.5，允許閒置平均為 15。</p>
+<h2 id="q24">Q24 LRU 末次位址與五進位 X₄</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q24及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">B. A system provides users paging-based virtual-memory space of 2^16 bytes, it has 3 physical frames and the page size is 2^10 bytes. When a process accesses a sequence of the hexadecimal virtual addresses: 0x0A08, 0x012C, 0x05DF, 0x0722, 0x08A6, 0x0B33, 0x0428, 0x0CF2, 0x0160, 0x0D5F. The physical memory address of the last access “0x0D5F” is “X” by the LRU algorithm. X/4 = X₄*5^4+X₃*5^3+X₂*5^2+X₁*5^1+X₀ (0≤X₀,X₁,X₂,X₃,X₄&lt;5). Please choose the correct values of X₄, X₃, X₂, X₁, and X₀ in the following.
+
+X₄=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>三個實體頁框、每頁 1024 B，依題給的十筆十六進位位址執行 LRU，求末次位址除 4 後五進位的最高位。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原印 X/4 不是整數；以下採整數除法、空框自 0 順填。第 25–28 題同。</p>
+<p><strong>答案：</strong> 按整數除法為 (e) 0，X=1375。</p>
+<p>VPN 序列為 2,0,1,1,2,2,1,3,0,3。依空框 0、1、2 順填，前三筆成 [2,0,1]。頁 3 初次出現時換掉最久未用的頁 0，成 [2,3,1]。隨後頁 0 換掉頁 2，成 [0,3,1]，末次頁 3 在頁框 1。位移 0x15F=351，故 X=1024+351=1375。原印 1375/4=343.75 無法等於右側整數；若採整除取商 343，則 343=(02333)₅，X₄=0。</p>
+<h2 id="q25">Q25 LRU 位址的五進位 X₃</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q25及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">X₃=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承第 24 題，求 343 的五進位 5³ 位係數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 沿用第 24 題的整數除法、頁框順序。</p>
+<p><strong>答案：</strong> (c) 2。</p>
+<p>末次的頁 3 位於頁框 1，偏移 351，取整數商 ⌊(1024+351)/4⌋=343。扣掉 0×625 後，⌊343/125⌋=2，餘 93。</p>
+<h2 id="q26">Q26 LRU 位址的五進位 X₂</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q26及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q26.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">X₂=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承第 24 題，求 343 的五進位 5² 位係數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 沿用第 24 題的整數除法、頁框順序。</p>
+<p><strong>答案：</strong> (b) 3。</p>
+<p>商 343 先扣除 2×125=250，餘 93。⌊93/25⌋=3，扣掉 75 後餘 18，故 X₂=3。</p>
+<h2 id="q27">Q27 LRU 位址的五進位 X₁</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q27及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q27.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">X₁=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承第 24 題，求 343 的五進位 5¹ 位係數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 沿用第 24 題的整數除法、頁框順序。</p>
+<p><strong>答案：</strong> (b) 3。</p>
+<p>343−2×125−3×25=18，18=3×5+3，因此 X₁=3。</p>
+<h2 id="q28">Q28 LRU 位址的五進位 X₀</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q28及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q28.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">X₀=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承第 24 題，求 343 的五進位個位。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 沿用第 24 題的整數除法、頁框順序。</p>
+<p><strong>答案：</strong> (b) 3。</p>
+<p>整數商 343 除以 5 餘 3，故 X₀=3。完整展開 0×625+2×125+3×25+3×5+3=343。</p>
+<h2 id="q29">Q29 分支等待時的 IF 加法器</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大104硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q29.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">C. Consider the following MIPS code in a 5-stage pipelined CPU (see Figure 1)
+
+    # memory address: instruction in the memory
+    36: sub $1, $4, $8
+    40: beq $1, $3, 7
+    44: and $12, $2, $5
+    48: or  $13, $2, $6
+    …
+    72: lw  $4, 50($7)
+    76: add $14, $4, $2
+    80: slt $15, $6, $7
+    …
+
+Figure 2 shows the pipeline state (in clock cycle 3) when the branch instruction (beq $1, $3, 7) is in the ID stage. Assume that (i) this branch will be taken, (ii) branch outcome are to be determined in the ID stage, and (iii) although not shown in the figure, forwarding to the ID stage (from EX/MEM pipeline registers) is available.
+
+Figure 2. A pipeline datapath. Clock 3: IF and $12,$2,$5; ID beq $1,$3,7; EX sub $1,$4,$8; MEM before&lt;1&gt;; WB before&lt;2&gt;.
+
+In the next clock cycle (clock cycle 4), what is the output value of the ALU (for program counter addition) in the IF stage?
+
+(a) 40 (b) 44 (c) 48 (d) 72 (e) 76</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 MIPS 題組及第 3 拍圖，問第 4 拍 IF 的 PC+4 加法器輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (c) 48。</p>
+<p>第 3 拍 sub 在 EX，beq 在 ID 要讀它尚未寫入 EX/MEM 的 $1。須凍結 PC 與 IF/ID 一拍，故第 4 拍 IF 仍用 PC=44。即使 PC 寄存器凍結，組合加法器仍輸出 44+4=48。</p>
+<h2 id="q30">Q30 ID 的分支目標加法器</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大104硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q30.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">In the next clock cycle (clock cycle 4), what is the output value of the ALU (for program counter addition) in the ID stage?
+
+(a) 40 (b) 44 (c) 48 (d) 72 (e) 76</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 MIPS 題組，問第 4 拍 ID 的分支目標加法器輸出。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (d) 72。</p>
+<p>beq 留在 ID，IF/ID 中對應的 PC+4 是 40+4=44。分支立即數 7 左移兩位為 28，目標加法器輸出 44+28=72。第 4 拍 EX/MEM 已含 sub 結果，可轉送到 ID 做 taken 比較。</p>
+<h2 id="q31">Q31 分支相依時留在 ID 的指令</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q31及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q31及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大104硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q31.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">In the next clock cycle (clock cycle 4), what is the instruction being executed in the ID stage?
+
+(a) sub $1, $4, $8
+(b) beq $1, $3, 7
+(c) and $12, $2, $5
+(d) lw $4, 50($7)
+(e) NOP (no operation)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 MIPS 題組，問第 4 拍 ID 的指令。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (b) beq $1,$3,7。</p>
+<p>第 3 拍的 beq 需要 sub 在 EX 結束才算出的 $1，而旁路來源是 EX/MEM，所以先凍結 IF/ID。第 4 拍 beq 仍在 ID，這時才能收到前一拍完成的結果並解分支。</p>
+<h2 id="q32">Q32 分支相依時送入 EX 的氣泡</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q32及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q32及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大104硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q32及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q32.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">In the next clock cycle (clock cycle 4), what is the instruction being executed in the EX stage?
+
+(a) sub $1, $4, $8
+(b) beq $1, $3, 7
+(c) and $12, $2, $5
+(d) lw $4, 50($7)
+(e) NOP (no operation)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 MIPS 題組，問第 4 拍 EX 的指令。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (e) NOP。</p>
+<p>第 3 拍 sub 已做 EX，在第 4 拍進 MEM。beq 留在 ID，危障偵測器對送往 ID/EX 的控制訊號置零，以免 beq 重複前進或執行錯的操作，因此第 4 拍 EX 是氣泡。</p>
+<h2 id="q33">Q33 採分支後的 load-use 等待</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q33及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大104硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q33及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大104硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q33及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q33.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Is there any stall required after the branch is taken (given that Figure 1 shows the pipeline state in clock cycle 3)?
+
+(a) No, no required stall after the branch.
+(b) Yes, one required stall will occur in clock cycle 4
+(c) Yes, one required stall will occur in clock cycle 5
+(d) Yes, one required stall will occur in clock cycle 6
+(e) Yes, one required stall will occur in clock cycle 7</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>分支跳到 72 後是否還需停頓？若需要，選出觸發的時脈。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 第 7 拍偵測並凍結，第 8 拍可見 EX 氣泡。</p>
+<p><strong>答案：</strong> (e) 第 7 拍觸發。</p>
+<p>第 4 拍末選目標 72 並清除誤取指令。第 5 拍取 lw，第 6 拍 lw 在 ID 且取 add，第 7 拍 lw 在 EX、add 在 ID。add 立即讀 lw 的 $4，載入值到第 8 拍 MEM 尾才有，故在第 7 拍偵測並凍結一拍，第 8 拍 EX 顯示氣泡，第 9 拍 add 可用轉送進 EX。</p>
+<h2 id="q34">Q34 4 KiB 分頁的 VPN 序列</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q34及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q34.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">D. Assume 4KB pages, a 4-entry two-way set associative TLB and true LRU replacement. If pages must be brought in from disk, increase the next largest page number. Given the virtual address references, and the initial TLB and page table states provided below. Which of following statements is(are) true?
+
+Virtual address references: 4669, 2227, 13916, 34587, 48870, 12608
+
+    TLB
+    Set  valid  tag  Physical page number
+    0    0      11   12
+    0    1      3     6
+    1    1      7     4
+    1    0      4     9
+
+    Page Table
+    valid  Physical page number or in disk
+    1       5
+    0       Disk
+    0       Disk
+    1       6
+    1       9
+    1       11
+    0       Disk
+    1       4
+    0       Disk
+    0       Disk
+    1       3
+    1       12
+
+For the given address references, list the corresponding virtual page numbers.
+
+(a) 0, 0, 0, 2, 2, 0
+(b) 1, 0, 3, 0, 3, 3
+(c) 1, 0, 3, 8, 11, 3
+(d) 0, 0, 1, 4, 5, 1
+(e) 1, 0, 1, 0, 1, 1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將六個十進位虛擬位址各自換為虛擬頁號。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (c) 1,0,3,8,11,3。</p>
+<p>每頁 4096 B，VPN 為 ⌊VA/4096⌋。以位址 13916 為例，3×4096=12288≤13916&lt;16384，故 VPN=3。其餘依序得到 1、0、8、11、3 的對應結果，完整序列為 1,0,3,8,11,3。</p>
+<h2 id="q35">Q35 兩組 TLB 的索引序列</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q35及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q35及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大104硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q35.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">For the given address references, the corresponding indexes to the TLB are
+
+(a) 0, 0, 0, 2, 2, 0
+(b) 1, 0, 3, 0, 3, 3
+(c) 1, 0, 3, 8, 11, 3
+(d) 0, 0, 1, 4, 5, 1
+(e) 1, 0, 1, 0, 1, 1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>把題組的六個位址換為四項二路相聯 TLB 的組索引。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (e) 1,0,1,0,1,1。</p>
+<p>有 4/2=2 組，所以組索引取 VPN 最低 1 位，也就是 VPN mod 2。對 1,0,3,8,11,3 分別取餘得 1,0,1,0,1,1。</p>
+<h2 id="q36">Q36 兩組 TLB 的標籤序列</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q36及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q36及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大104硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q36.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">For the given address references, the corresponding tags to the TLB are
+
+(a) 0, 0, 0, 2, 2, 0
+(b) 1, 0, 3, 0, 3, 3
+(c) 1, 0, 3, 8, 11, 3
+(d) 0, 0, 1, 4, 5, 1
+(e) 1, 0, 1, 0, 1, 1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>把六個位址換為 TLB 標籤。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (d) 0,0,1,4,5,1。</p>
+<p>先去掉 12 位頁內偏移取得 VPN，再去掉 VPN 最低 1 位的組索引。標籤是 ⌊VPN/2⌋，對 1,0,3,8,11,3 得 0,0,1,4,5,1。</p>
+<h2 id="q37">Q37 二路 TLB 的逐次 LRU</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q37及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q37及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大104硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q37.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">For the given reference, accesses to TLB are
+
+(a) miss, miss, miss, miss, miss, miss
+(b) miss, hit, miss, miss, miss, miss
+(c) miss, miss, hit, hit, hit, hit
+(d) miss, miss, miss, miss, miss, hit
+(e) miss, hit, hit, miss, hit, hit</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依初始 TLB 與真 LRU，求六次參照的 hit／miss。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 初始 TLB 表與頁表有欄位不一致，但本序列不命中那些初始項。</p>
+<p><strong>答案：</strong> (d) miss,miss,miss,miss,miss,hit。</p>
+<p>兩組按舊到新用 tag 記，初始 S0=[3]、S1=[7]。六次參照依序：S1 加 0 得 [7,0]；S0 加 0 得 [3,0]；S1 加 1 換 7 得 [0,1]；S0 加 4 換 3 得 [0,4]；S1 加 5 換 0 得 [1,5]；S1 查 1 命中並移至較新位置得 [5,1]。初始有效 tag/set 對應的 VPN 與頁表有不一致處，但這些初始項未被命中。</p>
+<h2 id="q38">Q38 頁表缺頁與 TLB 失誤區分</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/104/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q38及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大104硬體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q38及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大104硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q38.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">For the given reference, how many page faults in total?
+
+(a) None (b) 1 (c) 2 (d) 3 (e) 4</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依題組初始頁表及六次參照，求真正的缺頁數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以題設有可新增的實體頁框為準。</p>
+<p><strong>答案：</strong> (c) 2。</p>
+<p>VPN 1、8 的頁表項初始在磁碟，各首次出現觸發一次缺頁，分配新 PPN 13、14。VPN 0、3、11 原已有 PPN 5、6、12；它們的 TLB miss 只需重填轉譯，不是缺頁。最後再查 VPN 3 的 TLB 還命中，因此總計 2。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

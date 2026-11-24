@@ -1,0 +1,470 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山115｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山115｜硬體逐題詳解</h1>
+<p>本卷共13題，已逐題分析全部題號。 其中13題提供答案與詳解，0題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>原卷六大部分下，分別以Q1.1等獨立配分題號作答，本頁保留13個原題號。原卷允許對未明確指定的模型提出合理假設；各題已明列時序與計算前提。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1.1</td><td>功耗／等待限制</td><td>已詳解</td><td><a href="#q1-1">閱讀解析</a></td></tr><tr><td>Q1.2</td><td>2.4s→1.5s；1.6倍</td><td>已詳解</td><td><a href="#q1-2">閱讀解析</a></td></tr><tr><td>Q1.3</td><td>看加權成本</td><td>已詳解</td><td><a href="#q1-3">閱讀解析</a></td></tr><tr><td>Q2.1</td><td>CPI2.1；0.84s</td><td>已詳解</td><td><a href="#q2-1">閱讀解析</a></td></tr><tr><td>Q2.2</td><td>25/19≈1.316倍</td><td>已詳解</td><td><a href="#q2-2">閱讀解析</a></td></tr><tr><td>Q3.1</td><td>IC×CPI×cycle time</td><td>已詳解</td><td><a href="#q3-1">閱讀解析</a></td></tr><tr><td>Q3.2</td><td>重定位、短編碼、提早算目標</td><td>已詳解</td><td><a href="#q3-2">閱讀解析</a></td></tr><tr><td>Q4.1</td><td>−128至127；10000000</td><td>已詳解</td><td><a href="#q4-1">閱讀解析</a></td></tr><tr><td>Q4.2</td><td>有限精度與不結合；通常先小後大</td><td>已詳解</td><td><a href="#q4-2">閱讀解析</a></td></tr><tr><td>Q5.1</td><td>RAW；標準時序停1cycle</td><td>已詳解</td><td><a href="#q5-1">閱讀解析</a></td></tr><tr><td>Q5.2</td><td>D−1模型：4/9/19與0.4/0.9/1.9</td><td>已詳解</td><td><a href="#q5-2">閱讀解析</a></td></tr><tr><td>Q6.1</td><td>3cycles</td><td>已詳解</td><td><a href="#q6-1">閱讀解析</a></td></tr><tr><td>Q6.2</td><td>hit成本可能超過miss收益</td><td>已詳解</td><td><a href="#q6-2">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q1-1">Q1.1 時脈提升的功耗與等待限制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山115硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. Short Conceptual Questions ( 20 POints)
+
+〔PDF 第 2 頁〕
+Q l. 1 ( 7 points)
+For several decades&#x27; processor performance improvements were largely achieved by increasing clock
+frequency. However&#x27; this approach eventually stopped being the pnmary driver of
+Modern processo ” &quot; 0 、 、 , 「 elY heavily 0 &quot; techniques such as parallelism&#x27; pipelining&#x27;
+speculative executiom and hierarchical memory systems•
+orimprovingprocessorperformance. lnyour exp a 0 :
+po ldentifr 0 丿 il , å / p / or ar 劯 / co &quot; / the b 0
+2 , ( 3 0 ) ow CO t directly 0 s the ℃ c / shUitowardparallelism&#x27;
+(} &quot; 「 answershouldbe ba “ dO 00 戺 computer a 戺 t ~ t &quot; 「 , p 「 p / “ t / , 「 a &quot; ctt &quot; gor
+rk g considerations•)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>過去數十年主要靠提高時脈提升效能，現在仰賴平行、管線、投機及記憶體階層。說明為何單加時脈不再是主要途徑：(1)指出兩個基本物理或架構限制；(2)解釋它們如何促使轉向平行。以架構原理作答，勿以行銷或市場為理由。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：功耗／散熱限制，以及記憶體與相依等待的架構限制，使單靠提高frequency的效益遞減。</strong></p>
+<p>(1)動態功耗近似P=αCV²f。提高f直接增加切換功耗；若為了縮短閘延遲還得提高V，V²項會進一步增加能耗與熱密度，散熱與供電限制便成為power wall。架構因此改以較合理時脈的多個核心、SIMD或更有效率的指令層平行，在可平行工作上增加每單位時間的產出；平行單元也耗電，仍須受整體power budget限制。</p>
+<p>(2)DRAM存取、資料相依及分支決策不會因核心時脈提高就同比例縮短。若一次DRAM延遲的實際ns大致不變，f越高，等待所占的cycles反而越多，CPI上升會抵銷cycle time的下降。Cache階層利用locality降低平均存取延遲；out-of-order／多執行緒在等待期間安排獨立工作；branch prediction與speculation減少等待控制流決定造成的空轉。</p>
+<p>CPU time=IC×CPI/f，所以只有在CPI等其餘因素不惡化時，提高f才近似同比加速。更深管線還增加暫存器開銷、分支失誤成本與驗證複雜度，不能視為免費提高frequency。</p>
+<h2 id="q1-2">Q1.2 加權CPI與記憶體系統改善</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山115硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. Short Conceptual Questions ( 20 POints)
+
+〔PDF 第 2 頁〕
+Q 1.2 ( 7 points)
+A program executes on a processor with the following characteristics:
+· TOtal inst111Ction count: 2 × 109 instructlons
+lnstructlon ml.x:
+0 50 % arithmetic instructions&#x27; CPI = 1
+0 30 % memory instmctions, CPI = 5
+0 20 % co r01 instructions, CPI = 2
+0 Processor clock frequency: 2 GHZ
+ㄥ ( 3 0 ) Compute the tO / CPUexecution e oftheprogram•
+2 po The processor g p ves the , e so the CPI of e o
+instructions isreducedfrom 5 tO 2 叨 p the new execution timeandthe 0 、 , / / sp d p ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>程式2×10⁹指令，算術50%/CPI1、記憶體30%/CPI5、控制20%/CPI2，時脈2GHz。(1)求總CPU時間；(2)記憶體CPI由5降2，求新時間與整體加速比。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：原時間2.4秒；新時間1.5秒；整體speedup=1.6。</strong>假設IC與2GHz時脈不因改善而變。</p>
+<p>原平均CPI=0.50×1＋0.30×5＋0.20×2=2.4，總cycles=2×10⁹×2.4=4.8×10⁹，因此T=4.8×10⁹/(2×10⁹)=2.4s。</p>
+<p>記憶體指令CPI由5降到2後，平均CPI&#x27;=0.50＋0.60＋0.40=1.5，cycles&#x27;=3×10⁹、T&#x27;=1.5s。Speedup=T/T&#x27;=2.4/1.5=1.6，不是只看記憶體指令的5/2=2.5倍。</p>
+<p>原本記憶體操作占執行時間1.5/2.4=62.5%，與其指令數比例30%不同；以這個時間比例套Amdahl亦得1/[0.375＋0.625/2.5]=1.6。</p>
+<h2 id="q1-3">Q1.3 Make the common case fast的加權成本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山115硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q1-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+1. Short Conceptual Questions ( 20 POints)
+
+〔PDF 第 2 頁〕
+Q1.3 ( 6 points)
+Many architectural OPtimi ” tions a 「 e designed tO &quot;make the common case fast• ” 尸 &quot; “ / &quot; / &quot; &quot; , / &quot; / ,
+rinciple m P c whY 0 / g often / worse 0 , 丫 forn &quot; ce , e ifrare
+cases becomefaster.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解釋「讓常見情況快」原則，及為何即使罕見情況更快、忽略常見情況仍可能使總效能更差。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：讓常見且占重要執行時間的路徑維持低成本，整體最佳化要看所有情況的加權總和。</strong>在時脈固定的模型，平均成本E[C]=ΣpᵢCᵢ；若硬體改動使常見路徑增加δ，只有當其他路徑節省的加權成本大於此損失，整體才加速。</p>
+<p>例：99%操作原花1cycle、1%花10cycles，平均1.09cycles。若為加速罕見路徑而使常見者變2cycles，罕見者降到1cycle，平均變1.99cycles，反而更慢。罕見情況雖加速10倍，也抵不過99%路徑每次多付1cycle。</p>
+<p>實際還要比較clock period、IC及能耗。例如加深cache查找邏輯即使降低少數miss，也可能拖慢每次hit或全處理器時脈；處理rare case時常以額外週期或慢路徑完成，以保持常見路徑簡單。這不是單看出現次數，原本非常昂貴的少數事件仍可能占大部分時間，應量測profile再取捨。</p>
+<h2 id="q2-1">Q2.1 平均CPI與0.4ns週期</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山115硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q2.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+2. Performance Analysis ( 20 points)
+
+〔PDF 第 2 頁〕
+Q2.1 ( 川 points)
+A program executes on a processor with the following characteristics:
+35 % of instructions are arithmetic instructions (CPI = l)
+45 % are memory access instructions (CPI = 3 )
+· 20 % are control instructions (CPI = 2 )
+Clock c cle time = 4 ns
+試題請隨卷繳回 , 請留意背面是否有題
+
+〔PDF 第 3 頁〕
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+The program executes 1 bi Ⅲ 011 instructions.
+lease calculate:
+ㄥ ( 5 points)Average CPI
+2 , ( 5 points) 丆 0 / CPU execution ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>程式10⁹指令，算術35%/CPI1、記憶體45%/CPI3、控制20%/CPI2，週期0.4ns。(1)求平均CPI；(2)求總CPU時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：平均CPI=2.1，CPU時間=0.84秒。</strong></p>
+<p>CPIavg=0.35×1＋0.45×3＋0.20×2=0.35＋1.35＋0.40=2.10。IC=10⁹，故總cycles=2.1×10⁹。</p>
+<p>原圖clock cycle time是<strong>0.4ns</strong>，所以T=2.1×10⁹×0.4×10⁻⁹=0.84s。對應frequency為2.5GHz。若漏看小數點當成4ns，會把答案放大十倍，不能採用該OCR讀值。</p>
+<h2 id="q2-2">Q2.2 浮點部分五倍加速的Amdahl上限</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 115 學年度碩士班考試入學招生考試試題
+科目名稱 : 計算機構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+The program executes 1 bi Ⅲ 011 instructions.
+lease calculate:
+ㄥ ( 5 points)Average CPI
+2 , ( 5 points) 丆 0 / CPU execution ,
+Q2.2 (10points)
+題號 : 434001
+共 4 頁第 2 頁
+An architect accelerates a floating-point unit so that floating-point instructions run five times faster.
+OriginaIIy, floating-point instructions account for 30 % of total execution time. PIease use e. / i &quot; &quot; /
+erformance laws compute the &quot; r poss / e speedup ofthe entireprogram.
+3.Instruction Set Architecture ( 15 points)
+Q3 ( 8 points)
+A processor designer iS considermg adding complex instructions that directly operate on memo operands
+(thus potentially doing more work per instruction), which would reduce the number of instructions in
+programs but increase the complexity and latency of each instruction. Considering a 尸 c c / trade-o
+rinciples, please explain why modern ruc 0 set ℃ h / / res , or p RISC-sty[e 初 st ons
+even means executingmore ruc 0 s t0 acco / h thesame / s
+Q3 , 2 ( 7 points)
+ln modem 64-bit processors with fixed-length mstructions and deep pipelines, conditional branch
+instmctions almost always use PC-relative addressing, where the branch target is encoded as an offset from
+the current program counter, instead Of using an absolute target address.
+Consider the followmg design and system context:
+· Programs may be loaded at different memory addresses due to dynamic linking, shared libraries,
+or address space randomization.
+· Branch instructions are frequent and often target nearby instructions such as 100p back-edges or
+conditional blocks.
+· Deep pipelines require early branch target calculation to reduce control hazards.
+· lnstructlon cache performance is sensitive t0 instruction size and code density.
+edo the above context, pleaseanswerthefollowingtwo s 0 s :
+( ( 4 points) State two reasons the r &quot; ct / 0 小 s / s level Ⅵ , , C - addressing
+preferredover absolute ad ℃ g ,
+¢ ) ( 3 points ) &amp; eo e aso e icroa 戺 / / / e / w , C&#x27; ℃ / iv ad g e e a /
+beneficialforpipelinedprocessors.
+Your answers should be concise and focus on architectural principles.
+4 · Computer Arithmetic ( 15 points)
+Q4.1 ( 8 points)
+A processor represents signed integers using 8-bit two &#x27;s complement format. The most sigmficant bit is
+used as the sign bit, and arithmetic is performed using standard two &#x27;s complement rules. Consider the
+following design and usage context:
+· A11 arithmetic operations are performed modulo 2 , 、 8 ,
+· Negation is implemented by bitwise inversion followed by adding l.
+· The same hardware is used forboth si ed and unsi ed arithmet1C.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>浮點指令原占執行時間30%，浮點單元加速5倍。用適當效能定律求整體最大可能加速比。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：在題目指定五倍加速下，整體最多25/19≈1.316倍。</strong>原浮點部分占的是總執行時間30%，其餘70%不變。</p>
+<p>將原時間正規化為1，新時間為0.70＋0.30/5=0.76，因此S=1/0.76=25/19。這是理想假設沒有新增額外成本、其餘部分不變時的最大收益。</p>
+<p>若把浮點單元再加速到無限快，才是S∞=1/0.70=10/7≈1.429。題目已給五倍，不能直接用無限快的上限代替1.316；也不能把浮點指令的速度五倍當成整支程式五倍。</p>
+<h2 id="q3-1">Q3.1 簡單指令與複雜記憶體運算的取捨</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 115 學年度碩士班考試入學招生考試試題
+科目名稱 : 計算機構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+The program executes 1 bi Ⅲ 011 instructions.
+lease calculate:
+ㄥ ( 5 points)Average CPI
+2 , ( 5 points) 丆 0 / CPU execution ,
+Q2.2 (10points)
+題號 : 434001
+共 4 頁第 2 頁
+An architect accelerates a floating-point unit so that floating-point instructions run five times faster.
+OriginaIIy, floating-point instructions account for 30 % of total execution time. PIease use e. / i &quot; &quot; /
+erformance laws compute the &quot; r poss / e speedup ofthe entireprogram.
+3.Instruction Set Architecture ( 15 points)
+Q3 ( 8 points)
+A processor designer iS considermg adding complex instructions that directly operate on memo operands
+(thus potentially doing more work per instruction), which would reduce the number of instructions in
+programs but increase the complexity and latency of each instruction. Considering a 尸 c c / trade-o
+rinciples, please explain why modern ruc 0 set ℃ h / / res , or p RISC-sty[e 初 st ons
+even means executingmore ruc 0 s t0 acco / h thesame / s
+Q3 , 2 ( 7 points)
+ln modem 64-bit processors with fixed-length mstructions and deep pipelines, conditional branch
+instmctions almost always use PC-relative addressing, where the branch target is encoded as an offset from
+the current program counter, instead Of using an absolute target address.
+Consider the followmg design and system context:
+· Programs may be loaded at different memory addresses due to dynamic linking, shared libraries,
+or address space randomization.
+· Branch instructions are frequent and often target nearby instructions such as 100p back-edges or
+conditional blocks.
+· Deep pipelines require early branch target calculation to reduce control hazards.
+· lnstructlon cache performance is sensitive t0 instruction size and code density.
+edo the above context, pleaseanswerthefollowingtwo s 0 s :
+( ( 4 points) State two reasons the r &quot; ct / 0 小 s / s level Ⅵ , , C - addressing
+preferredover absolute ad ℃ g ,
+¢ ) ( 3 points ) &amp; eo e aso e icroa 戺 / / / e / w , C&#x27; ℃ / iv ad g e e a /
+beneficialforpipelinedprocessors.
+Your answers should be concise and focus on architectural principles.
+4 · Computer Arithmetic ( 15 points)
+Q4.1 ( 8 points)
+A processor represents signed integers using 8-bit two &#x27;s complement format. The most sigmficant bit is
+used as the sign bit, and arithmetic is performed using standard two &#x27;s complement rules. Consider the
+following design and usage context:
+· A11 arithmetic operations are performed modulo 2 , 、 8 ,
+· Negation is implemented by bitwise inversion followed by adding l.
+· The same hardware is used forboth si ed and unsi ed arithmet1C.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>設計者考慮加入直接操作記憶體的複雜指令，雖減指令數卻增複雜度及延遲。依架構取捨解釋現代ISA為何常偏好簡單RISC指令，即使完成同工作需更多指令。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：指令數較少不代表程式較快；規則、簡單的操作有利於較短cycle time與較低CPI。</strong>應比較T=IC×CPI×Tclock的乘積。</p>
+<p>直接做多次記憶體存取的複雜指令可減少IC，卻需要較複雜解碼、不同長度的執行路徑及更多例外／相依處理，可能拉長clock period，或讓每指令使用更多cycles。簡單的load/store與暫存器運算較容易分段、轉送、動態排程及平行發射，也方便編譯器安排獨立操作。</p>
+<p>只要CPI與Tclock降低的比例超過IC增加的比例，執行更多簡單指令仍更快。簡單指令也可能降低控制與解碼能耗；但load/store數、程式碼密度及instruction-cache壓力仍是成本，不能宣稱RISC對任何程式必勝。某些複雜ISA也把外部指令解成內部簡單micro-ops，反映相同的內部執行取捨。</p>
+<h2 id="q3-2">Q3.2 PC-relative分支的系統與管線優點</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q3-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Q3 , 2 ( 7 points)
+ln modem 64-bit processors with fixed-length mstructions and deep pipelines, conditional branch
+instmctions almost always use PC-relative addressing, where the branch target is encoded as an offset from
+the current program counter, instead Of using an absolute target address.
+Consider the followmg design and system context:
+· Programs may be loaded at different memory addresses due to dynamic linking, shared libraries,
+or address space randomization.
+· Branch instructions are frequent and often target nearby instructions such as 100p back-edges or
+conditional blocks.
+· Deep pipelines require early branch target calculation to reduce control hazards.
+· lnstructlon cache performance is sensitive t0 instruction size and code density.
+edo the above context, pleaseanswerthefollowingtwo s 0 s :
+( ( 4 points) State two reasons the r &quot; ct / 0 小 s / s level Ⅵ , , C - addressing
+preferredover absolute ad ℃ g ,
+¢ ) ( 3 points ) &amp; eo e aso e icroa 戺 / / / e / w , C&#x27; ℃ / iv ad g e e a /
+beneficialforpipelinedprocessors.
+Your answers should be concise and focus on architectural principles.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>64位固定長指令、深管線的條件分支常以PC相對位移表示。考慮動態連結/共享函式庫/ASLR使載入位置變動、分支頻繁且常近距離、需提早算目標、指令快取受編碼密度影響。(a)列兩個ISA/系統層理由；(b)列一個微架構層管線優點。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)程式整體搬移時位移不變；附近目標只需較短offset，有利固定長度編碼與code density。(b)現有PC與短offset可提早並行形成分支目標。</strong></p>
+<p>若branch與target都平移Δ，(target＋Δ)−(PC＋Δ)=target−PC，因此內部PC-relative分支通常不用在每次載入、共享庫搬移或ASLR時逐一改寫絕對目標；跨模組的重定位仍可能需要linker／loader處理。</p>
+<p>64-bit完整絕對位址通常無法塞進短的固定長度branch instruction，而分支常跳到附近loop／conditional block，有限有號offset已足夠。較精簡的指令可減少取指頻寬及I-cache占用；超出範圍時再用長跳轉序列或trampoline。</p>
+<p>微架構上PC在取指時已有，offset來自固定指令欄位，可用專用adder提早算PC＋sign-extended offset（依ISA規定可能還要位移／選PC基準），不需先等一般register讀取或記憶體載入。這可和其他解碼、方向預測工作重疊。PC-relative本身並非比「已完整編碼的絕對目標」少一次加法；優點來自短欄位、規則資料路徑及可早產生target，不能因此說所有control hazard都消失。</p>
+<h2 id="q4-1">Q4.1 八位元二補數的範圍與不對稱</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山115硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q4.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山115硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+4 · Computer Arithmetic ( 15 points)
+
+〔PDF 第 3 頁〕
+Q4.1 ( 8 points)
+A processor represents signed integers using 8-bit two &#x27;s complement format. The most sigmficant bit is
+used as the sign bit, and arithmetic is performed using standard two &#x27;s complement rules. Consider the
+following design and usage context:
+· A11 arithmetic operations are performed modulo 2 , 、 8 ,
+· Negation is implemented by bitwise inversion followed by adding l.
+· The same hardware is used forboth si ed and unsi ed arithmet1C.
+試題請隨卷繳回 , 請留意背面是否有題
+
+〔PDF 第 4 頁〕
+科目名 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Please answer e / Ⅳ g 戺 e s 0
+題號 : 434001
+共 4 頁第 3 頁
+丿 ( 3p0 determine the u d Ⅲ integers be repæsentedin , e
+( 3po ) whY the set p s b / e values asymmewic&#x27; 。 why there 0 ,
+po 丿 ld w , 0 c bitpattern causes &quot; &quot; &quot; , &quot; / e 卭 「 0 0
+CO p e arithmetic.
+Youranswers shouldbe conciseandbasedon representationproperties ratherthan examples a</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>8位二補數有號整數，算術模2⁸、取負為反相加1、有/無號共用硬體。(a)求最小/最大可表示值；(b)解釋為何正負範圍不對稱；(c)指出造成取負溢位的位元圖樣。應依表示性質而非只舉例。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)最小−128、最大127；(b)零使用一個非負編碼，負數端因此多一個；(c)關鍵bit pattern是10000000。</strong></p>
+<p>二補數值為−b₇·2⁷＋Σᵢ₌₀⁶bᵢ2ⁱ。b₇=0時為0到127，共128個非負值；b₇=1時為−128到−1，共128個負值。正數只有127個，另一個非負編碼已用於0，因此負數比正數多一個，不存在另一個負零。</p>
+<p>10000000的值是−128；其bitwise inversion再加1，在mod256運算下仍得到10000000。也就是這個最小負值的數學相反數+128無法以同樣8-bit signed格式表示，negation會有signed overflow。硬體的模256結果仍確定為0x80，這與「數學有號結果可表示」是不同層次；兩補數加法可與unsigned共用bitwise adder，但overflow判斷不同。</p>
+<h2 id="q4-2">Q4.2 浮點加總順序與捨入誤差</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山115硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q4-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+4 · Computer Arithmetic ( 15 points)
+
+〔PDF 第 4 頁〕
+Q4.2 ( 7 points)
+A p 「 ocesso 「 implements floating-point arithmetic using a fixed-precision binary floating-point format that
+rounds the result Of every arithmetic operation to the nearest representable value• Consider the following
+scenar10 :
+· You are given a very large a1Tay Of floating-point numbers whose magnimdes widely•
+· Two programs compute the sum Of all elements in the array:
+0 program Asums the elements from leftto right•
+0 program B sorts the elements bY magnitude and sums 丘 om smallest to largest•
+· Both programs use the same floating-point format and the same
+Despite using , / e i &quot; c 0 s , the twoprogramsproduce results•
+Please answer t / / w g st :
+) 0 state 0 , 7 t pr e , es of 0 g - po t e c why the 0
+programs mayproduce &quot; e 叨
+丿 ( 3 0 五 / &quot; &quot; &quot; , ch &quot; , &quot; 0 0 &quot; 0 &quot; r , &quot; 0 d p 「 0 , &quot; &quot; 0 &quot; 00c &quot; &quot; 0 「 e &quot; / 0 &quot; , , ,
+Your answers should refer representation and et properties OJf 0 g - po numbers&#x27;
+IP / e e 0 bugs orsoftware errors•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>固定精度二進位浮點每次四捨五入。大量數值大小差異很大的陣列，A由左至右加總，B依大小排序由小至大加總，同格式同捨入模式卻結果不同。(a)列兩項浮點算術性質解釋；(b)預期哪種較準及理由，不以程式錯誤解釋。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)有限有效位數使每步需捨入，且可表示數間距隨指數增大，導致浮點加法不滿足結合律；(b)通常預期先小後大較準，但對任意含嚴重正負相消資料不保證。</strong></p>
+<p>大數加小數時，對齊指數會把小數的低位移出保留精度；每一步rounding都可能丟掉它。不同括號／累積順序改變每步的中間量與捨入，所以相同指令、格式與硬體仍可能得到不同和。基本現象可寫成fl(fl(a＋b)＋c)不必等於fl(a＋fl(b＋c))。</p>
+<p>例如以binary32示範，資料為2²⁴及八個1/4。左到右時，在2²⁴附近相鄰浮點數間距為2，每次加1/4都被捨掉，最後仍是16777216。先把八個1/4加成2，再加到2²⁴，得到可精確表示的16777218，正好是數學真值。這個例子不依賴正好半間距時的tie-breaking。</p>
+<p>先小後大讓小量先累積成較可保留的量，通常能減少被大和吸收。本題允許合理假設，可明示以同號或相消不嚴重的資料作此預期；若任意混合正負號，強烈相消也會使問題的condition number很差，不能聲稱依絕對值排序對每筆資料都一定最佳。</p>
+<h2 id="q5-1">Q5.1 五階管線的load-use hazard</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山115硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+5. Pipelining &amp; Hazards (15 points)
+
+〔PDF 第 4 頁〕
+Q5.I (8 points)
+Consider a 5-stage pipeline (IF, ID, EX, MEM, WB). A load instruction is immediately followed by an
+instruction that uses the loaded value (for example, LW RI, O(R2) followed by ADD R3, RI, R4). Please
+explain in detail: (l) (3 points) Why a data hazard occurs in this scenario, (2) (3 points) Why forwarding
+alone is insufficient to resolve it, and (3) (2 points) The minimum pipeline stall required (if any) to handle
+the hazard.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五級IF/ID/EX/MEM/WB管線，LW R1,0(R2)後緊接ADD R3,R1,R4。(1)指出危障；(2)說明為何轉送仍不足完全解決；(3)通常如何處理？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：RAW load-use相依；標準五階時序即使有完整forwarding仍至少停1cycle。</strong>假設load資料在MEM階段結束才可用、消費指令在EX階段開始就需要輸入。</p>
+<pre><code data-language="text">cycle  1   2   3       4       5   6   7
+LW     IF  ID  EX      MEM     WB
+ADD        IF  ID      ID停頓  EX  MEM WB
+EX階段                bubble</code></pre>
+<p>不插stall時，ADD會在cycle4的EX開始需要R1，但LW要到cycle4的MEM結束才從記憶體得到R1。Forwarding只能轉送已產生的資料，不能讓結果提前一cycle存在，所以單靠forwarding不夠。</p>
+<p>停一次後，ADD於cycle5進EX，由MEM/WB等可用路徑轉送load結果；hazard unit通常保持PC與IF/ID、在ID/EX插bubble。這是標準階段延遲假設下的最少停頓；若架構採不同階段切分、提早取得load資料或允許同週期跨MEM到EX的特殊長路徑，必須另說明，不能直接沿用此數字。</p>
+<h2 id="q5-2">Q5.2 管線深度與分支失誤成本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山115硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q5.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="中山115硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+5. Pipelining &amp; Hazards (15 points)
+
+〔PDF 第 4 頁〕
+Q5.2 (7 points)
+Modern high-performance processors often use deep pipelines to increase clock frequency. However,
+deeper pipelines suffer higher penalties when branch predictions are incorrect. Assume the following
+simplified model:
+A branch is resolved at the end of the pipeline
+• Amis-predicted branch causes all younger instructions in the pipeline to be flushed
+• Branch prediction accuracy is fixed at 90%
+• Each pipeline stage takes 1 cycle
+Please answer the following two parts.
+(a) Numerical Analysis (3 points)
+or the following pipeline depths, please compute the branch misprediction penalty and the average
+mis rediction cost er branch. Please draw a new table on ur answer sheet or our answers.
+
+〔PDF 第 5 頁〕
+科目名稱 · 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+題號 : 434001
+共 4 頁第 4 頁
+5
+2
+2
+2
+2
+2
+2
+b p 戺 c 0 e 、 , 劭 whenpredlctzon accuracydoes c / g po</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>簡化模型：分支在管線末端解析，誤判清除所有較年輕指令，準確率90%，每級1週期。(a)對5、10、20級各求誤判懲罰及每分支平均誤判成本；(b)即使準確率不變，為何加深仍提高分支成本？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：在下述單發射時序，深度5、10、20的新增懲罰為4、9、19cycles，每分支平均新增0.4、0.9、1.9cycles。</strong>原卷明許自行說明合理假設。</p>
+<p>採每cycle取一條指令、branch於自己的第D階段結束解析、下一cycle立刻從正確路徑重取，且無其他redirect開銷。Branch在cycle1取入時，正確預測可在cycle2取下一條；錯誤預測則到cycle D＋1才能取正確下一條，新增延遲為(D＋1)−2=D−1，而不是把branch自己的正常執行cycle也重算。</p>
+<div class="tablewrap"><table><thead><tr><th>管線深度D</th><th>每次misprediction新增cycles</th><th>0.1×penalty：每分支平均新增cycles</th></tr></thead><tbody><tr><td>5</td><td>4</td><td>0.4</td></tr><tr><td>10</td><td>9</td><td>0.9</td></tr><tr><td>20</td><td>19</td><td>1.9</td></tr></tbody></table></div>
+<p>可將平均成本對深度畫為直線C(D)=0.1(D−1)，三個座標為(5,0.4)、(10,0.9)、(20,1.9)。雖然失誤機率固定10%，每次失誤會作廢更多年輕指令、正確路徑啟動更晚，故平均損失仍隨深度上升。若branch占全部指令比例fᵦ，對整體CPI的額外項才是fᵦ×0.1×(D−1)，不能把per-branch成本直接當全體指令平均。</p>
+<p>若另假設redirect還要一個額外cycle，penalty便為D，表會是5、10、20與0.5、1、2；這是另一個明示時序的答案。原題未指定這個額外開銷，本頁主表採立即重取的D−1模型。比較實際執行秒數時也要考慮各設計的clock period，不能單憑cycles就斷言較深管線一定較慢。</p>
+<h2 id="q6-1">Q6.1 Cache的平均記憶體存取時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q6.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="中山115硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q6-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+6. Cache &amp; Memory HierarchY ( 15 POints)
+
+〔PDF 第 5 頁〕
+Q6.l ( 8 points)
+A system has a cache and memory with the following characteristics:
+cache hit time = 1 cycle
+· cache miss rate = 2 % ( 0.02 )
+· Miss penalty (time tO fetch from lower-level on a miss) = 100 cycles
+Please calculate the averagememoryaccess e ( 亻 (T) , / br s• s ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>快取命中1週期、失誤率0.02、失誤額外取下層懲罰100週期，求AMAT。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：AMAT=3cycles。</strong>原題的miss penalty是miss時從下一層取資料的額外100cycles，hit time為每次都需先付的1cycle。</p>
+<p>因此AMAT=hit time＋miss rate×miss penalty=1＋0.02×100=3。也可寫0.98×1＋0.02×101=3。若寫0.98×1＋0.02×100=2.98，是把miss總時間錯當只要100，而漏掉那次cache查找的1cycle。</p>
+<h2 id="q6-2">Q6.2 相連度提高後的查找成本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/115/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q6.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="中山115硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_115_%E7%A1%AC%E9%AB%94/q6-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+6. Cache &amp; Memory HierarchY ( 15 POints)
+
+〔PDF 第 5 頁〕
+Q6.2 ( 7 points)
+11 、 0 「 00 : i &quot; g 0 “ he 0 : : ociati &quot; i 丶 ed &quot; 00 00 , Ⅲ ict , 、 、 i 0 : but &quot; 、 ay deg 「 0d0 pe , fo 、 、 、 、 00. Please 0 / 0 , &quot; 、 、 ,
+increasingassociativity eventually / a ce , usingarchitecturalcostreasoning•
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>提高快取相聯度可減衝突失誤，但最終可能降低效能。以架構成本解釋原因。原卷允許對不明確/不足條件提出合理假設，須明列及說明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：更多ways降低部分conflict misses，但增加hit path的比較、選擇、佈線與能耗；miss收益遞減時，增加的常態成本可能超過收益。</strong>假設總容量、block size等其他條件固定。</p>
+<p>Set-associative cache要同時讀出及比較更多tags，再由較大的way-select mux挑資料；更多比較器、較長導線與較高電容，可能延長hit latency，或迫使查找加pipeline stage。替換策略也更複雜。若改成逐way查找以省能耗，又可能多花cycles。</p>
+<p>另一方面，很多conflict在中等ways數就已消除，compulsory或真正的容量限制不會靠一直增加ways完全消失。以AMAT=h＋mP看，若hit time增加Δh、miss rate只減少Δm，且Δh&gt;PΔm，AMAT就惡化。</p>
+<p>例：原h=1、m=0.02、P=100，AMAT=3；提高ways後h=2、m=0.015，AMAT=3.5，雖miss較少卻較慢。這說明可能反效果及成本條件，並非宣稱任何工作負載、任何硬體只要增加一way都必退步。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

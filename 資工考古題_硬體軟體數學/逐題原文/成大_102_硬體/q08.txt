@@ -1,0 +1,16 @@
+[10%] The following implementation of a semaphore is risky. Please describe why it could fail in a multithreaded application. What kind of system supports is required to implement a thread-safe semaphore?
+ 
+```cpp
+class Semaphore {
+    int available;    // in shared memory
+public:
+    Semaphore() {available=1;}
+    int acquire() {
+        while (available < 1) {
+            sleep(1);
+        }
+        --available;
+    }
+    int release() {++available;}
+};
+```

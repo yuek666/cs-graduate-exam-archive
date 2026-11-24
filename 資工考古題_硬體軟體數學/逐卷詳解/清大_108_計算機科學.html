@@ -1,0 +1,313 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大108｜計算機科學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大108｜計算機科學逐題詳解</h1>
+<p>本卷共12題，已逐題分析全部題號。 其中9題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 2 題，補齊其餘 10 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>見逐步解答</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>見逐步解答</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>3 種</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>C、E</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>stack2、stack1、stack2、stack1、stack2、stack2</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>(A) 100(50,300(200,400))；(B) 225(100(50(25,∅),200),300(250(240,260),400(∅,500)))</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>層序 [188,62,78,16,9,14,10,2,7,5]</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>常數雜湊模型 O(n)；普通 BST 最壞 O(n²)；AVL O(n log n)</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>48</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>MST 權重 85；距離 (0,30,35,25,50,50)；DFS 1,4,6,5,2,3</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>A–F 為 3、3、4、4、3、5</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>可分割背包排序法 O(n log n)，可做到 O(n)；0/1 可列舉 O(2ⁿ) 或整數容量 DP O(nW)</td><td>疑義待確認</td><td><a href="#q12">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 清大108計算機科學Q1：生成函數解遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大108計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10%) Use generating functions to answer the following questions.
+(A) (7%) Find the solution of the recurrence relation an=4an-1-3an-2+2n+n+ 3
+with ao=l and ai=4.
+(B) (3 % ) Find the coefficient of x10 in the power series of x4/(1-3x)3.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用生成函數：(A)解aₙ=4aₙ₋₁−3aₙ₋₂+2ⁿ+n+3，a₀=1、a₁=4；(B)求x⁴/(1−3x)³冪級數展開中x¹⁰的係數。</p>
+<h3>4. 詳解</h3>
+<p>原卷主檔在軟體：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
+<p><strong>(A)答案：aₙ=(1+39·3ⁿ−32·2ⁿ−2n²−20n)/8。</strong></p>
+<p>原式aₙ=4aₙ₋₁−3aₙ₋₂+2ⁿ+n+3，初值a₀=1、a₁=4。令G(x)=Σₙ≥₀aₙxⁿ。將n≥2的式子乘xⁿ加總，左邊為：</p>
+<pre><code data-language="text">(G−1−4x) − 4x(G−1) + 3x²G
+  = (1−4x+3x²)G − 1
+
+Σ[n≥2](../03_%E6%95%B8%E5%AD%B8/2%5En%2Bn%2B3)x^n
+  = (1/(1−2x)−1−2x)
+    + (x/(1−x)²−x) + (3/(1−x)−3−3x)</code></pre>
+<p>整理並做partial fractions得到：</p>
+<pre><code data-language="text">G(x) = 19/[8(1−x)] − 7/[4(1−x)²] − 1/[2(1−x)³]
+       − 4/(1−2x) + 39/[8(1−3x)]</code></pre>
+<p>利用(1−x)⁻²的xⁿ係數為n+1、(1−x)⁻³的xⁿ係數為C(n+2,2)，得到19/8−(7/4)(n+1)−(1/2)C(n+2,2)−4·2ⁿ+(39/8)3ⁿ，化簡即上方通項。n=0,1,2得到1、4、22，代原遞迴也成立。</p>
+<p><strong>(B)答案：20412。</strong></p>
+<p>求x¹⁰在x⁴/(1−3x)³的係數，等同求x⁶在(1−3x)⁻³的係數。依廣義二項級數為C(6+2,2)3⁶=28×729=20412。外面的x⁴只改變所需次數，不是再乘4。</p>
+<h2 id="q02">Q2 清大108計算機科學Q2：關係數量</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大108計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) How many relations are there on a set with n elements that are
+(A) (5%) both reflexive and symmetric?
+(B) (5%) neither reflexive nor irreflexive?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n元素集合上有多少二元關係：(A)同時反身與對稱？(B)既非反身、亦非反反身？兩小題各5%。</p>
+<h3>4. 詳解</h3>
+<p>原卷主檔在軟體：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
+<p><strong>(A) 同時reflexive與symmetric：2^[n(n−1)/2]。</strong></p>
+<p>reflexive固定所有n個對角(a,a)必須出現。對每一對不同元素{a,b}，symmetric要求(a,b)、(b,a)一起出現或一起不出現，共兩選擇。這樣的無序對有C(n,2)，故2^C(n,2)。</p>
+<p><strong>(B) neither reflexive nor irreflexive：(2ⁿ−2)×2^[n(n−1)]。</strong></p>
+<p>不reflexive表示對角不能全選；不irreflexive表示對角不能全不選，因此對角2ⁿ種配置扣掉2種。非對角有n(n−1)個有序位置，完全自由，共2^[n(n−1)]種，乘起來即答案。n=0或1時沒有「部分但非全」對角配置，實際答案為0；n≥1的公式直接給出n=1為0，空集n=0另處理。</p>
+<p><strong>易錯點：</strong>(B)並沒有symmetric限制，不能沿用(A)的C(n,2)個自由選擇。</p>
+<h2 id="q03">Q3 五點非同構無根樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大108計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (5%) How many nonisomorphic unrooted trees are there with five vertices?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>有幾種五頂點非同構的無根樹？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3 種。</p>
+<p>樹有四邊，度數和 8。最大度 4 時為星形；最大度 2 時是五點路徑。最大度 3 時，只能是度數 3,2,1,1,1，兩個非葉必相鄰，度 3 的點接兩葉、度 2 的點接一葉，唯一形狀。三者最大度不同，所以互不相同。</p>
+<h2 id="q04">Q4 從線性探測終表反推插入順序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大108計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (5%) Multiple answer question. (It is possible that more than one of the choices
+are correct. Find out all correct choices.)
+A hash table of length 10 uses the hash function h(k) = k mod 10 and the
+linear probing for handling overflow. After inserting 6 values into an initially­
+empty hash table, the table is as shown below. Which one(s) of the following
+choices gives a possible order in which the key values could have been inse1ied
+in the table?
+0
+1
+2 42
+3 23
+4 34
+5 52
+6 46
+7 33
+8
+9
+(A) 46,42,34,52,23,33
+(B) 34,42,23,52,33,46
+(C) 46,34,42,23, 52,33
+(D) 42,46,33,23,34,52
+(E) 42,23,34,46,52,33
+. - 1 -</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>表長 10、h(k)=k mod 10，線性探測。最後槽 2 至 7 依序 42,23,34,52,46,33。選所有可產生此表的插入次序。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> C、E。</p>
+<p>52 從槽 2 出發，要到槽 5 必須等 42、23、34 都已放好。33 從槽 3 出發，要到槽 7 必須等 23、34、52、46 都已放好。A 先放 52 再放 23，52 會停在 3；B 先放 33 再放 46，33 會停在 6；D 過早放 33，直接停在 3。C、E 都滿足先後限制，模擬後相符。</p>
+<h2 id="q05">Q5 兩個堆疊模擬 FIFO</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大108計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (5%) Fill in the six blanks (I, II, ... , and VI) in the following program that
+implements a queue by using 2 stacks.
+class MyQueue&lt;T&gt;{
+private:
+stack&lt;T&gt; stackl;
+stack&lt;T&gt; stack2;
+public:
+}
+MyQueue()
+{
+}
+stackl = new stack&lt;T&gt;();
+stack2 = new stack&lt;T&gt;();
+// enqueue(): Add an element at the rear side of MyQueue
+void enqueue(T e)
+{
+stackl.push(e);
+}
+// dequeue(): Remove the front element from MyQueue
+T dequeue(T e)
+{
+if( (_I _) .isEmpty() )
+while( !(_11_).isEmpty())
+( Ill ).push( ( IV ) .pop() );
+T temp= null;
+if( !(_V_).isEmpty() )
+temp= ( VI ).pop();
+return temp;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>入列固定 push 到 stack1；出列的條件、搬移及 pop 分別缺 I–VI，填入堆疊名。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> stack2、stack1、stack2、stack1、stack2、stack2。</p>
+<p>stack2 頂端是最早尚未出列的元素。當它空了，將 stack1 全部 pop 再 push 到 stack2，反轉抵達順序。若 stack2 仍空，佇列原先無資料，照題示回 null。每元素在每個 stack 至多一進一出，攤銷 O(1)；單次搬一批可 O(n)。原碼按虛擬碼語意解題。</p>
+<h2 id="q06">Q6 兩段 AVL 插入</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大108計算機科學原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大108計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+6. (5%) AVL Tree.
+(A) (2%) Please draw how an initially-empty AVL tree would look like after
+sequentially inse1iing the integer keys 100, 200, 50, 300, 400. There is no
+need to show it in a step-by-step fashion; you only need to draw the final
+result.
+- 2 -
+
+〔PDF 第 4 頁〕
+i f&#x27;frJ)lfJL~ij : £tJ!tt J}.;rl~t-$
+;;Jg-t~~+ § ( 1~1.~) : 2301
+#_4_Jf &#x27; i_3 _Jf
+(B) (3%) Continue the previous sub-problem. Suppose that the integer keys 25,
+250, 225, 500, 240, 260 are sequentially inserted into the AVL tree of the
+previous sub-problem. Draw the AVL tree after all of these integer keys are
+inserted.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>（A）依序插 100,200,50,300,400。（B）續插 25,250,225,500,240,260。各給最終 AVL。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (A) 100(50,300(200,400))；(B) 225(100(50(25,∅),200),300(250(240,260),400(∅,500)))。</p>
+<p>用鍵(左,右)表示。400 使 200 的右鏈過高，左旋 200 得子根 300。第二段插 225 時，200 的右兒 250 左重，先右旋 250 再左旋 200 得 225(200,250)。插 240 時，100 的右子樹 300 左重，先右旋 300 再左旋 100，225 成為總根。再將 260 接在 250 右側。各節點的中序仍遞增且子樹高度差 ≤1。</p>
+<h2 id="q07">Q7 由中序重建最大堆</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大108計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (5%) Reconstruct and draw the maximum binary heap whose in-order traversal is
+2, 16, 7, 62, 5, 9, 188, 14, 78, 10. There is no need to show it in a step-by-step
+fashion; you only need to draw the final result.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>max binary heap 的中序為 2,16,7,62,5,9,188,14,78,10，重建並畫出。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 層序 [188,62,78,16,9,14,10,2,7,5]。</p>
+<p>堆為完全二元樹，十點形狀固定。以 1-based 層序槽編號，中序依序走 8,4,9,2,10,5,1,6,3,7；將題給數值逐個填入。根 188 的子為 62、78；62 的子為 16、9；78 的子為 14、10；16 的子為 2、7；9 的左子為 5。各父鍵皆較子鍵大。</p>
+<h2 id="q08">Q8 去重的資料結構複雜度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大108計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (5%) The following algorithm takes an array as input and returns the array with
+all the duplicate elements removed. For example, if the input array is { 1, 3, 3, 2,
+4, 2}, the algorithm returns {1, 3, 2, 4}.
+S = new empty set
+A= new empty dynamic array
+for every element x in input array
+if not S.member(x) then
+S.insert(x)
+A.append(x)
+return A
+Suppose that the input array has n elements. What is the big-O complexity of
+this algorithm, if the set S is implemented as:
+(A) (1 %) a hash table (with the assumption that overflow does not occur)?
+(B) (2%) a binary search tree?
+(C) (2%) an AVL tree?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>陣列逐項查 set；首次遇到才插入且 append 到輸出。set 分別用無 overflow 的 hash table、普通 BST、AVL，時間如何？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 雜湊「無 overflow」按常數查找模型處理。只知容量未滿，不能保證常數時間。</p>
+<p><strong>答案：</strong> 常數雜湊模型 O(n)；普通 BST 最壞 O(n²)；AVL O(n log n)。</p>
+<p>每個輸入做一次查找及至多一次插入。雜湊平均 O(1) 時為 O(n)，而只保證表未滿仍可能長探測；普通 BST 依高度，單調新鍵能使查找累加 1+…+n；AVL 高度 O(log n)。若輸出用倍增動態陣列，所有 append 的總攤銷成本 O(n)，不改各界。</p>
+<h2 id="q09">Q9 分治遞迴的最快整數門檻</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大108計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (10%) The recurrence T(n) = 7T (;) + n 2 describes the running time of an
+algorithm A. A competing algorithm A&#x27; has a running time of T&#x27; (n) = aT&#x27; (~) +
+n 2 • What is the largest integer value for a such that A&#x27; is asymptotically faster
+than A?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>T(n)=7T(n/2)+n²。T′(n)=aT′(n/4)+n²。求 A′ 嚴格漸近更快時最大整數 a。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 48。</p>
+<p>T=Θ(n^(log₂7))，其指數大於 2。a&lt;16 時 T′=Θ(n²)，a=16 時 Θ(n²log n)，都比 T 慢成長。a&gt;16 時 T′=Θ(n^(log₄a))，需 log₄a&lt;log₂7，等價於 a&lt;49，故最大 48。a=49 同階。</p>
+<h2 id="q10">Q10 Kruskal、Dijkstra 與帶權選鄰 DFS</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大108計算機科學原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大108計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+10. (15%) Consider the following undirected graph G=(V,E).
+- 3 -
+
+〔PDF 第 5 頁〕
+i pfrJ)Ifa.JiJJ1] : £,i;J!tt J-,ttff-*
+=4f t~f+ § ( +\i.~) : 2301
+· *-· _4_J , i_4_J
+(A) (5%) Draw the process of finding a minimum spanning tree using Kruskal&#x27;s
+algorithm.
+(B) (5%) Draw the process of solving the single-source shortest path problem
+with node nl as the source vertex using Dijkstra&#x27;s algorithm.
+(C) (5%) Starting from nl, find the Depth-First Search (DFS) traversal sequence
+of G (the priority ofnode is inversely propo1iional to the weight of incident
+edge,).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>圖中依序做（A）Kruskal 最小生成樹，（B）以 n1 為起點的 Dijkstra，（C）以 n1 為起點、先走較輕邊的 DFS。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> MST 權重 85；距離 (0,30,35,25,50,50)；DFS 1,4,6,5,2,3。</p>
+<p>(A) 依序選 2–3(5)、5–6(10)、3–6(15)，此時 2–5(20) 成環跳過。再選 1–4(25)、1–2(30)，所有點接通，總重 85。</p>
+<p>(B) 先定 1，暫得 d₂=30,d₄=25。定 4 給 d₃=75,d₆=65；定 2 改 d₃=35 並給 d₅=50；定 3 改 d₆=50；5、6 同距且不能互相改善，可先 5。對應樹前驅為 2←1、3←2、4←1、5←2、6←3。</p>
+<p>(C) 各層只挑仍未拜訪的鄰點，從 1 先到 4，再到 6、5、2、3。3 的鄰點均已走訪，開始回溯。</p>
+<h2 id="q11">Q11 比較 binary 與 Fibonacci 搜尋</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大108計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ,(18%) Given an ordered file with keys 1, 2, .. : , 16, determine the number of key
+comparisons made by a search algorithm A while searching for a specific key K.
+(A) (3%) A is the binary search algorithm and K is 2.
+(B) (3%) A is the binary search algorithm and K is 10.
+(C) (3%) A is the binary search algorithm and K is 15.
+(D) (3%) A is the Fibonacci search algorithm and K is 2.
+(E) (3%) A is the Fibonacci search algorithm and K is 10.
+(F) (3%) A is the Fibonacci search algorithm and K is 15.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>排序鍵 1…16，求 binary search 查 2、10、15 的比較次數，以及 Fibonacci search 查同三鍵的次數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 逐次與一個鍵比較記為一次。binary 選較小中點，Fibonacci 採下述 offset 版本。</p>
+<p><strong>答案：</strong> A–F 為 3、3、4、4、3、5。</p>
+<p>Binary search 選 floor((lo+hi)/2)：2 比 8→4→2；10 比 8→12→10；15 比 8→12→14→15。</p>
+<p>Fibonacci search 使用最小覆蓋長度 21（F₈），保留被淘汰前綴長 offset，探測 1-based 的 min(offset+Fₖ₋₂,16)。較小保留左邊，k 減 2；較大令 offset 為剛比較的位置，k 減 1，最後如剩一候選再比。初始 offset=0，第一個鍵 8。2 的路徑 8→3→1→2；10 為 8→13→10；15 為 8→13→16→14→15。若改用另一套初始分割、上取中點或把 ==、&lt; 各自算一次，須另列計數。</p>
+<h2 id="q12">Q12 可分割背包與 0/1 背包</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大108計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (7%) Given a store of n items, what&#x27;s is the least upper bound (in Big-O notation)
+of the running time of the solutions to the following problems:
+(A) (3%) Fractional knapsack problem;
+(B) (4%) General 0/1 knapsack problem.
+- 4 -</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n 件物品，分別說明 fractional knapsack 與 general 0/1 knapsack 的時間上界。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 0/1 背包的時間依輸入數域與演算法。O(nW) 中 W 是整數容量，並非只用 n 的多項式界。</p>
+<p><strong>答案：</strong> 可分割背包排序法 O(n log n)，可做到 O(n)；0/1 可列舉 O(2ⁿ) 或整數容量 DP O(nW)。</p>
+<p>可分割時依價重比由大至小拿，交換論證保證最優，先排序再掃描為 O(n log n)。若只需最佳值或各物品拿取量，線性選擇中位比值，線性分三群並計總重。容量足以拿完高比值與同值群就只往低群遞迴，容量小於高比值群就只往高群，其餘可在同值群填滿；每次至多遞迴半數，總 O(n)，且最壞需讀 n 件。0/1 不可切分，密度貪婪無保證。用遞迴逐件選或不選，隨手維護總重、總值，可 O(2ⁿ)；整數容量 W 可 DP 記各容量最佳值、容量逆向更新，O(nW) 時間 O(W) 空間。一般判定版 NP 完全，僅給 n 不會導出唯一「最小」上界。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

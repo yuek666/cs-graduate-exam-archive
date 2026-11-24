@@ -1,0 +1,40 @@
+(13 points) Suppose that we use disjoint-set forests with union by rank and path compression to represent disjoint sets.
+(a) (6 points) Fill the blanks in the following programs that perform the three operations for disjoint sets.
+ 
+```text
+Make-Set(x)
+    x.parent=x
+    x.rank=0
+ 
+Union(x,y)
+    Link(Find-Set(x),Find-Set(y))
+ 
+Link(x,y)
+    if ___(a)___
+        y.parent=x
+    else
+        x.parent=y
+        if ___(b)___
+            y.rank=y.rank+1
+ 
+Find-Set(x)
+    if x≠x.parent
+        ___(c)___
+    return x.parent
+```
+ 
+(b) (7 points) Draw the data structure that results after running the following program. For each tree node, please mark its parent and labels its identification number (in the form of xᵢ, 1≤i≤16)
+ 
+```text
+for i=1 to 16
+    Make-Set(xᵢ)
+for i=1 to 15 by 2
+    Union(xᵢ,xᵢ₊₁)
+for i=1 to 13 by 4
+    Union(xᵢ,xᵢ₊₂)
+Union(x₁,x₁₅)
+Union(x₁₁,x₁₃)
+Union(x₁,x₁₀)
+Find-Set(x₂)
+Find-Set(x₉)
+```

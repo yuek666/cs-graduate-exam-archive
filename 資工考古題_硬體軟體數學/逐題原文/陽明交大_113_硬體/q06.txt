@@ -1,0 +1,31 @@
+﻿6 ,
+write 一 write t0 ~ fi1e descriptor
+LIBRARY
+Standard C library ( Libc,
+SYNOPSIS
+#include <unistd , h>
+SSiZe t write(int fd, const void buft.count], size t count);
+DESCRIPTION top
+write ( ) writes up tO t bytes from the buffer starting at buf
+tO the file referred to by the file descriptor fd.
+The number Of bytes written may be 1e5 5 than our 汒 if, fo 「
+example, there is insufficient space on the underlying physical
+medium, 0 「 the RLIMIT FSIZE resource limit is encountered (see
+setrlimit ( 2 ) ) , or the ca11 was interrupted by a signal handler
+after having written 1e55 than count bytes ,
+(See also pipe(7).)
+Which Of the following statement(s) is true for invoking the sys_write system call?
+(a) Need tO assign fd tO RAX.
+(b) Need toassign the address value ofbuf to RSI.
+(c) The actual number Of bytes written may be less than the number specified by count.
+(d) User-IeveIprograms can use 5y5ca11 to call any functioninthekemel.
+Which Of the following statements on process are true?
+(a) ln UNIX, a new process is created by the fork() system call. The new process consists Of a copy Of
+the address space Of the origmal process.
+(b) A thread shares with Other threads belonging tO the same process its code section, data section,
+stack, and Other operating-system resources, such as open files and signals•
+(c) With using standard C library, user program can easily read or write a file 丘 om storage devices
+without the help 丘 om operating systems.
+(d) When a context switch occurs, the kernel saves the context of the 01d process in its PCB and loads
+the saved context Of the new process scheduled tO run. The context includes the value Of the CPU
+registers, the process state, and memory-management information.

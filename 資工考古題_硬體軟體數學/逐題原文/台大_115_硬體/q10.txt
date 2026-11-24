@@ -1,0 +1,38 @@
+﻿10 10 ts Regarding CPU-accelerator data orchestration for LLM inference, consider a system for LLM with
+e followmg speclfications:
+· Hardware Configurat10n:
+0 CPU: 128 GB DDR5 memory, 50 GB/smemorybandw1dth, 2 TFLOPS 1NT8 throughput
+0 NPU (Neural Processing Umt): 8 GB on-chip SRAM, 1 TB/s intemalbandwldth, 400 TFLOPS INT8 thro*ut
+0 lnterconnect. PCIe 5.0 x16 , 50 GB/s effectivetransferbandwldth
+· Model Characteristics ( 70B parameter LLM, INT8 quantization):
+0 TotaI model weights: 70 GB
+0 Numberoftransformer layers: 80
+0 Weight sizeperlayer: 875 MB
+0 Computat10noperaUons perlayer: 140bi Ⅲ on INT8 operaåons
+ince the NPU delivers 200X higher computation t ou 0 CPU, running inference on the CPU a10 0 would be
+practlcally slow ( 35 seconds per token versus 175 ms 0 NPU). The system must use the NPU for all matrix computations.
+owever, the NPU's 8 GB SRAM cannot hold the 70 GB model, requiring layer weights to be streamed om CPU memory during
+ence
+e followmg code generates a single output token.
+void generate one token()
+/ / Process a11 80 layers sequenually
+for(intL = 0 ; L < 80 ; L + + )
+//Transfer: CPUmemory 一 > NPU SRAM ( 875 MB perlayer)
+pcie transfer tO npu(weight[L], 875 MB);
+/ / Compute: 140 billion INT8 operations at 400 TFLOPS
+npu_compute_Iayer(L);
+sample_output_token();
+· CalcuIated Latencies Per Layer:
+0 PCIe transmissionlatency: 875 MB 亠 50 GB/s = 17.5 ms
+0 NPU computation latency: 140 × 109 ops ÷ 400 × IO | 2 op s = 0 , 35 ms
+elect correct description(s).
+A) 1e total PCIe transmssion latency per token (1.4 seconds) is 50 × longer than the total NPU computation latency ( 28 ms),
+•ngthis system severeIyPCIe-bandw1dth-bound.
+B) Quant1ztng om INT8 tO INT4 would halve 伍 0 weight S1ze to 35 GB, reducing per-token latency om approximately 1.4
+econds tO approximately 0.7 seconds.
+C) If the NPU had 70 GB of SRAM instead of 8 GB, all weights would remain resident and per-token latency would drop to
+proximately 28 ms.
+D) Running inference entirely onthe CPU would achieve lower latency than using the NPU because it eliminates PCIe transmission
+verhead.
+E) DoubIingthe PCIebandwidthto 100 GB/S would reducetotal per-token latencybyexactly 50 %.
+接次頁

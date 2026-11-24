@@ -1,0 +1,541 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大106｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大106｜計算機系統逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中10題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 15 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>iOS 的 XNU 是混合式核心；Android 的 Linux 核心採可模組化單體架構</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>交易內所有更新一起提交，或全部取消</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>以 ready、blocked 換出到 suspend，換入後按等待旗標回 ready 或 blocked</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>m=n(k−1)+1（n,k≥1）</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>一般程式無法在編譯時精確知道完整未來參考序列，但可用實測近似</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>可以，兩類都是同一個工作視窗中實際觸及的頁集合</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>低頻事件用中斷避免空轉；高頻事件以輪詢批次攤銷中斷成本</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>−13</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>3,072,000 bytes</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>ELSE=0xF000800C，DONE=0xF0008010</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>依序 lw $t0,8($s3) → sll $t0,$t0,2 → addu $t0,$s2,$t0 → lw $t1,0($t0) → addiu $s1,$t1,−4</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>(b) N=3；(d) 九包；(e) 最少 7 包且 N=6；(f) 七包排程如下</td><td>疑義待確認</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>(a) 3；(b) 同拍先 WB 後 ID 時 3；(c) 是，仍 3；(d) 同樣時序下改需 11</td><td>疑義待確認</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>(a) 非揮發且高密度；(b) 容量／成本及非揮發優勢；(c)(d) 作讀多寫少的主記憶體區，由耐寫層吸收熱寫</td><td>疑義待確認</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>(a) S=20%；(b) 四個 Y，5 倍；(c) 6 倍；(d) 6.4、80/13、8 倍，選異質</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 單體、微核心與行動 OS</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) What is monolithic OS? What is microkernel OS? What is the kernel type Of Apple&#x27;s
+iOS and Google&#x27;s Android? Please also give some examples to illustrate the services and/or
+functions found in a typical monolithic OS that may be external subsystems to a
+microkernel OS.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>定義 monolithic 與 microkernel，分類 iOS 和 Android 的核心，舉例哪些單體服務在微核心可移到外部。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> iOS 的 XNU 是混合式核心；Android 的 Linux 核心採可模組化單體架構。</p>
+<p>單體核心把檔案系統、網路堆疊與許多驅動等服務放在同一特權核心位址空間，彼此可直接呼叫。微核心保留排程、基本位址空間管理和 IPC 等機制，檔案系統、網路協定或部分驅動可由使用者空間伺服器提供，透過訊息通信。XNU 整合 Mach、BSD 與 IOKit，故分類為 hybrid。Android 建於 Linux，載入式模組通常仍在核心特權空間。<a href="https://github.com/apple-oss-distributions/xnu">Apple XNU 說明</a> <a href="https://source.android.com/docs/core/architecture/kernel">Android 核心文件</a></p>
+<h2 id="q02">Q2 交易原子性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (4%) Please explain the concept of transaction atomicity.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解釋 transaction atomicity。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 交易內所有更新一起提交，或全部取消。</p>
+<p>例如帳戶轉帳先扣 A 再加 B，兩項在提交後都成立；若中途故障，復原應取消已做的扣款，使系統回到交易前一致狀態。日誌可記提交點並提供 redo/undo 資訊，避免崩潰留下半筆交易。原子性描述結果的全有全無，隔離性另外限制併發交易可見的狀態。</p>
+<h2 id="q03">Q3 六態行程模型及 FIFO 佇列</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (15%) A commonly used process model shows processes operating in the following five
+states: new, ready, waiting (or blocked), running, and exit, and the state transition events
+include admitted, interrupt (or timeout), completion, 1/0 (or event wait), dispatch and exit.
+But when considering the need of swapping, one suspend state and some state transition
+events will be newly added to the process model.
+(a) (4%) Please draw a six-state process model and indicate the types of events that lead
+to each state transition.
+(b) (7%) Please list all of the impossible transitions and explain why.
+(c) (4%) For the six-state process model, please draw a queuing diagram. Note that the
+queue obeys a First-In, First-Out (FIFO) rule.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在 new、ready、blocked、running、exit 外加入 suspend。(a) 畫轉移及事件。(b) 列不可能直接轉移及理由。(c) 畫 FIFO 佇列。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 題目允許一種六態模型。主答只加一個 suspend 狀態，另存等待旗標，明訂不允許外部強制終止。</p>
+<p><strong>答案：</strong> 以 ready、blocked 換出到 suspend，換入後按等待旗標回 ready 或 blocked。</p>
+<p>選定教科書型模型，N=new、R=ready、W=waiting、C=running、S=suspend、X=exit。(a) N→R 接納，R→C dispatch，C→R 中斷或用完時間片，C→W 等 I/O，W→R 事件完成，C→X 結束。R→S 或 W→S 由中程排程換出，保存是否仍等事件；S→R 為換入且已可執行，S→W 為換入但事件未完成。在 S 完成事件只清旗標。(b) 排除不變狀態，所有其餘直接轉移為 N→C/W/S/X（需先接納）；R→N/W/X（無返回建立階段，阻塞或自結束要先執行）；W→N/C/X（完成事件必先就緒）；C→N/S（換出先經搶佔回 R）；S→N/C/X（先恢復再排程）；X→N/R/W/C/S（終態）。外部殺行程及未接納就換出屬其他模型。(c) N→就緒 FIFO→CPU→X；CPU 遇 I/O 入等待 FIFO、事件完成回就緒尾，時間片到也回就緒尾；就緒或等待隊列可抽出至暫停 FIFO，換入按旗標入就緒尾或等待尾。各資源可有各自的等待佇列，只有事件已完成的項目能喚醒。</p>
+<h2 id="q04">Q4 同類資源不死結的最小數量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (5%) Consider a system consisting of m resources of the same type that are shared by n
+processes, each of which needs at most k resources. What is the minimum numbers of
+instances of resources to guarantee that the system is deadlock free? Explain your answer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n 個行程共用 m 個同類資源，每個最多同時要 k 個，求保證無死結的最小 m。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> m=n(k−1)+1（n,k≥1）。</p>
+<p>假設行程取得所需的最多 k 個後可完成並釋放，資源一次可分配一個。若全體未完成行程都持有至多 k−1，總持有至多 n(k−1)，故至少還有一個可分給某個等待者。更一般地若每個等待者都因請求高於剩餘而阻塞，且系統仍有 r 個空閒，則各持有 ≤k−r−1，得總數 ≤n(k−1)−(n−1)r≤n(k−1)，矛盾。反之 m=n(k−1) 時，每人持 k−1 並各等最後一個，可死結；更少時同樣可分配到全部持有少於 k 且耗盡庫存。因此界是緊的。</p>
+<h2 id="q05">Q5 編譯期預測與 OPT 置換</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (8%) A student in a compiler design course proposes to the professor a project of writing a
+compiler that will produce a list of page references that can be used to implement the
+optimal page replacement algorithm. Is this possible? Why or why not? Is there anything
+that could be done to improve paging efficiency at run time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>編譯器能否輸出參考序列供 OPT 換頁？為何？執行時可做哪些改進？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 一般程式無法在編譯時精確知道完整未來參考序列，但可用實測近似。</p>
+<p>分支、間接位址、輸入和排程會影響下一個頁號。OPT 要逐次知道各駐留頁的下一次使用時間，無法從一般程式碼預知；若程式與輸入固定且可先完整執行，才可事後產生 trace。執行時可用 reference bit 和 Clock 近似 LRU，用工作集或 page-fault frequency 調節頁框，依可辨識的循序模式預取並控制預取量，避免把活躍頁擠出去。</p>
+<h2 id="q06">Q6 分開觀察程式碼和資料工作集</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (6%) Is it possible for a process to have two working sets, one representing data and
+another representing code? Explain your answer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單一行程可否有一個資料工作集和一個程式碼工作集？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 可以，兩類都是同一個工作視窗中實際觸及的頁集合。</p>
+<p>在最近 Δ 次參考或時間視窗內，把 instruction fetch 涉及的頁計入 Wcode，資料 load/store 涉及的頁計入 Wdata。總需求是兩集合的聯集。若某頁同時含可執行指令與被資料存取的內容，兩集合可重疊，計實體頁時不能簡單相加。典型程式的 text 與資料段分離，分開估計也能看到不同的局部性。</p>
+<h2 id="q07">Q7 低頻中斷與高吞吐輪詢</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大106計算機系統原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7.
+( 6 % ) What is monolithic OS? What is microkernel OS? What is the kernel type of Apple&#x27;s
+iOS and GoogIe&#x27;s Android? PIease also give some examples to illustrate the services and/or
+functions found in a typical monolithic OS that may be external subsystems to a
+microkernel OS.
+( 4 % ) Please explain the concept oftransaction atomicity.
+( 1 5 % ) A commonly used process model shows processes operating in the following five
+states: new, ready, it g ()r blocked), 叨 g , and exit, and the state transition events
+include admitted, interrupt ()r timeout), completion, I/O ()r event wait), dispatch and exit.
+But when considering the need Of swapping, one suspend state and some state transition
+e 、 &#x27;ents will be newly added t0 the process model.
+(a) ( 4 % ) Please draw a six-state process model and indicate the types ofe 、 &#x27;ents that lead
+tO each state transition.
+(b) ( 7 % ) Please list all of the s / e transitions and explain 、 vhy.
+(c) ( 4 % ) For the six-state process model, please draw a queuing diagram. Note that the
+queue Obeys a First-In, First-Out (FIFO) rule.
+( 5 % ) Consider a system consisting of resources ofthe same type that are shared by &quot;
+processes, each Of which needs at most resources. What iS the minimum numbers Of
+instances Of resources tO guarantee that the system is deadlock free? Explain your answer.
+( 8 % ) A student in a compiler design course proposes to the professor a project of writing a
+compiler that will produce a list 0f page references that can be used to implement the
+optimal page replacement algorithm.ls this possible? Why or why not? ls there anything
+that could be done tO improve paging effciency at run time?
+( 6 % ) lsitpossible foraprocessto havetwoworking sets, one representing dataand
+anotherrepresenting code? Explainyour answer.
+( 6 % ) Why might a system use interrupt-driven I/O to manage a single serial po
+but polling I/O tO manage a highperformance network interface card?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>為何單一 serial port 適合中斷，高效網卡卻可能用 polling？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 低頻事件用中斷避免空轉；高頻事件以輪詢批次攤銷中斷成本。</p>
+<p>低速序列埠長時間無資料，CPU 可在中斷到來前做其他事或休眠。高負載 NIC 每個封包中斷會反覆進出 handler、污染快取並占用處理時間；可持續輪詢完成環並一批處理多個封包。常見混合方式由第一個中斷喚醒，繁忙期改批次 polling，空閒後再開中斷。</p>
+<h2 id="q08">Q8 八位元二補數的十進位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大106計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立清華大學 106 學年度碩士班考試入學試題
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+8.
+9 ,
+&#x27; 請在 【 答案卷 、 卡 】 作答
+共一 7 一頁 , 第一 2 一頁
+( 2 % ) What is the decimal value of “ 1 1 11 00 ll&quot;, a one-byte 2&#x27;s complement binary number?
+( 2 % ) For a c010r display using 8 bits for each of the primary colors (red, green, blue) per
+pixel and with a resolution Of 1280x800 pixels, what should be the size ()n bytes) 0f the
+frame bufferto store aframe?
+10. ( 4 % ) Determine the values of the labels ELSE and DONE Of the following segment 0f
+instructions. Assume that the first instruction is loaded intO memorylocation F0008000 x ,
+slt
+bne
+J
+addi
+$t2, $t0, $t0
+$t2, $zero, ELSE
+DONE
+$t2, $t2, 2
+ELSE:
+DONE:
+( 8 % ) TransIate the following C code into MIPS assembly code:
+Assume the following register assignment: f in $s 1 , the base address OfA is at $s2 and
+thatofB is at $s3.
+12. (8%)You areusingatoolthattransforms machine codethat is written fortheMlPS ISAt0
+code in a VLIW ISA. The VLIW ISA is identicalto MIPS except that multiple instructions
+can be grouped together i 0 one VLIW instruction. Up tO Ⅳ MIPS instructions can be
+grouped together ( Ⅳ is the machine width, which depends on the particular machlne). The
+transformation t001 can reorder MIPS instructions t0 1 VLIW instructions&#x27; as long as
+loads and stores are not reordered relative t0 each other (however, independent loads and
+stores can be placed in the same VLIW instruction). You give the t001the following MIPS
+program ()e have numbered the instructions for reference below):</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將 1111 0011 當 1 byte 二補數轉十進位。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> −13。</p>
+<p>以無號看為 0xF3=243。最高位是 1，二補數值等於 243−256=−13。也可逐位取反得 0000 1100，再加 1 得正 13。</p>
+<h2 id="q09">Q9 RGB 畫格緩衝區大小</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大106計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 ,
+&#x27; 請在 【 答案卷 、 卡 】 作答
+共一 7 一頁 , 第一 2 一頁
+( 2 % ) What is the decimal value of “ 1 1 11 00 ll&quot;, a one-byte 2&#x27;s complement binary number?
+( 2 % ) For a c010r display using 8 bits for each of the primary colors (red, green, blue) per
+pixel and with a resolution Of 1280x800 pixels, what should be the size ()n bytes) 0f the
+frame bufferto store aframe?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>1280×800，每個像素 RGB 各 8 bits，求單畫格的 bytes。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 3,072,000 bytes。</p>
+<p>每像素 3 bytes、共有 1,024,000 像素，相乘即得；以 KiB 計是 3000。依題給的三個通道，不加入 alpha、行對齊填充或第二個 frame。</p>
+<h2 id="q10">Q10 MIPS 的標籤位址</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大106計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">IO. (4%) Determine the values of the labels ELSE and DONE of the following segment of
+instructions. Assume that the first instruction is loaded into memory location F0008000hex.
+slt $0, $to, Sto
+bne $0, $zero, ELSE
+j DONE
+ELSE: addi
+DONE:</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>首指令位於 0xF0008000，求 ELSE 和 DONE 標籤的位址。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> ELSE=0xF000800C，DONE=0xF0008010。</p>
+<p>每條 MIPS 指令 4 bytes，slt、bne、j、ELSE、DONE 依序位於起點加 0、4、8、12、16 bytes。若另問編碼欄，bne 位移由 PC+4=0xF0008008 起算為 1 word；j 的 26-bit target 欄是 (0xF0008010&gt;&gt;2) 的低 26 位，即 0x2004。</p>
+<h2 id="q11">Q11 以 MIPS 轉譯間接陣列存取</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大106計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (8%) Translate the following C code into MIPS assembly code:
+f = A[B[2]] - 4;
+Assume the following register assignment: fin $sl, the base address of A is at $s2 and
+that of B is at $s3.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>把 f=A[B[2]]−4 轉 MIPS，f 在 $s1、A 的基址 $s2、B 的基址 $s3。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 假定 A、B 是 32-bit 整數陣列，並採教科書有硬體 interlock 的 MIPS。</p>
+<p><strong>答案：</strong> 依序 lw $t0,8($s3) → sll $t0,$t0,2 → addu $t0,$s2,$t0 → lw $t1,0($t0) → addiu $s1,$t1,−4。</p>
+<p>每個 int 4 B，B[2] 的 byte offset 為 8。載入的 B[2] 是索引，左移 2 轉成 byte offset，加到 A 基址得到有效地址，再載入資料並減 4。addiu 的 immediate 會符號擴充，名稱的 unsigned 指不觸發帶號 overflow trap。</p>
+<h2 id="q12">Q12 VLIW 資料流與最小包寬度</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大106計算機系統原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大106計算機系統原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大106計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+12. (8%)You areusingatoolthattransforms machine codethat is written fortheMlPS ISAt0
+code in a VLIW ISA. The VLIW ISA is identicalto MIPS except that multiple instructions
+can be grouped together i 0 one VLIW instruction. Up tO Ⅳ MIPS instructions can be
+grouped together ( Ⅳ is the machine width, which depends on the particular machlne). The
+transformation t001 can reorder MIPS instructions t0 1 VLIW instructions&#x27; as long as
+loads and stores are not reordered relative t0 each other (however, independent loads and
+stores can be placed in the same VLIW instruction). You give the t001the following MIPS
+program ()e have numbered the instructions for reference below):
+
+〔PDF 第 3 頁〕
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+( ) add
+( ) sub
+* 請在 【 答案卷 、 卡 】 作答
+( 05 )
+( 07 )
+共一 7 一頁 , 第一 3 一頁
+2 8(SaO)
+$tl 4 ( $ 0 )
+6 StO, 1
+$t3 ( $ aO )
+7 1 , $t2
+4 16 ( $ 40 )
+St5 - ( $ a0 )
+(OO) sr1v Sg2 $ 6 , $t7
+( 10 ) sub Sä1 $t4. $t5
+( ) add , 0 $t4
+( ! 2 ) 311v SE4 3t7 , $
+03 ) srlv S33 St6. $ 80
+$al
+( 14 ) 1v S35 $ ,
+05 ) add 6 甘 3 , $s4
+( ) add S87 S 甘 4 , $ 86
+srlv $tO +— Sg6, $ 87
+( 19 ) srlv St1
+(a) ( 2 % ) Draw the dataflow graph Ofthe program• Represent instructions as numbered nodes
+一 18 ) , and flow dependences as directed edges (arrows)•
+( 01
+(b) ( 1 % ) When you run the t001 with its settings targeted for a particular VLIW machine&#x27;
+you find that the resulting VLIW code has 9 VLIW instructions• What minimum value OfN
+must the target VLIW machine have?
+(d) ( 2 % ) Based on the code abO 、 &#x27;e and the minimum value 0f N in (b)&#x27; write d0 、 、 , n the MIPS
+instruction numbers corresponding tO each VLIW instruction in the table belO 、 Ⅵ If there is
+more than one MIPS instruction that could be placed intO a VLIW instruction&#x27; please
+choose the instruction that comes earliest in the original MIPS program•
+S
+lnst.
+VLIWInstruction 1 :
+VLN nstruct ion 2 :
+Ⅵ 」 、 V 】 nst 「 ion 3 :
+VLIW lnstruction 4 :
+VLIA.V lnstruction 5 :
+VLIW n t 6 :
+- 七 ㄇ t n
+VLIW nstruction 8 :
+VLIW lnstruction :
+IPS NIIPS IIPS
+MIPS
+lnst. lnst. lnst. lnst-
+No. No.
+No. No-
+1 P
+IIPS MIP
+. lnst.
+0 · No.
+1 t.
+No.
+
+〔PDF 第 4 頁〕
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+共一 7 一頁 , 第一 4 一頁
+* 請在 【 答案卷 、 卡 】 作答
+(e) ( 1 % ) You find that the code is still not fast enough when itruns on theVLIW machine, so
+you contact the VLIW machine vendor tO buy a machine with a larger machine width
+What minimum value ofNwould yield the maximum possible performance (i.e., the fewest
+VLIW instructions), assuming that all MIPS instructions (and thus VLIW instructions)
+complete 、 vith the same fixed latency and assuming no cache misses?
+(D ( 2 % ) Write the MIPS instruction numbers corresponding to each VLIW instruction, for this
+optimal value OfN. Again, as in part (c) above, pack instructions such that when more than
+one instruction can be placed in a given VLIW instruction, the instruction that comes 仆 t
+in the original MIPS code is chosen.
+lnst.
+0.
+MIPS
+lnst.
+No.
+MIPS
+\IIPS
+lnsl.
+No.
+MIPS
+lnst-
+No.
+MIPS
+lnst.
+lnst.
+VLIW lrsiruction 1.
+VLIW lnstn , ion 2 :
+VLIWInstructton 3 :
+VLIW ln&gt;truct ion 4 :
+VLIW lnsiruction 5 :
+VLIW lnstruct ion 6 :
+VLI\V lnstruction
+VLI\V ㄧ nstn h01 &amp;
+W.,IW lnstruction :
+lnst.
+No.
+lnst.
+No.
+hflPS
+No.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 18 條 MIPS 指令畫 RAW 資料流圖，對 9 包及最少包數求最小寬度與打包順序。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷小問缺 (c)，按 a,b,d,e,f 回答。假設等長單包延遲且獨立 loads 可在同包發射。</p>
+<p><strong>答案：</strong> (b) N=3；(d) 九包；(e) 最少 7 包且 N=6；(f) 七包排程如下。</p>
+<p>(a) 入邊列表為 04←01,03；06←02,03；09←04,06；10←07,08；11←05,07；12←06,10；13←04,11；14←10,11；15←12,13；16←12,15；17←15,16；18←16,17。01,02,03,05,07,08 是 loads，按原指令先後同包或後包。(b)(d) 18 最晚在包9，沿 15→16→17→18 推出 15 最晚包6。15 有 12 個不同的前置祖先 01,02,03,04,05,06,07,08,10,11,12,13，必須放進前五包，寬 2 只有 10 槽，故寬至少 3。依原序優先的 9 包為 (01,02,03) / (04,05,06) / (07,08,09) / (10,11) / (12,13,14) / (15) / (16) / (17) / (18)。(e) 08→10→12→15→16→17→18 是七級下界。若要 7 包，08 必須在包1，因 load 相對次序不可提前，所有六條 load 必在包1，寬至少6。(f) 寬 6 的最早可行原序為 (01,02,03,05,07,08) / (04,06,10,11) / (09,12,13,14) / (15) / (16) / (17) / (18)。晚期 17、18 對 $t0、$t1 的寫入也在較早讀者之後。</p>
+<h2 id="q13">Q13 Fine-grained multithreading 的最小執行緒數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大106計算機系統原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大106計算機系統原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大106計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+13 , ( 9 % ) Fine-Grained Multithreading (FGMT):
+Consider a design &quot;Machine I&quot; with five
+pipeline stages: fetch, decode, execute, memory, and 、 、 Tite back. Each stage takes 1 cycle.
+The instruction and data caches have 100 % hit rates 仜 e ” there is never a stall for a cache
+miss). Branch directions and targets are resolved in the execute stage. The pipeline stalls
+when a branch is fetched, until the branch is resolved. Dependency check logic is
+implemented in the decode stage tO detect flow dependences. The pipeline does not have
+any forwarding paths, so it must stall on detection 0f a flow dependence.
+ln order to avoid these stalls, we will consider modifying Machine Ⅰ tO use fine-grained
+multithreading.
+
+〔PDF 第 5 頁〕
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+共一 7 一頁 , 第
+國立清華大學 106 學年度碩士班考試入學試題
+5 一頁
+* 請在 【 答案卷 、 卡 】 作答
+(a) ( 2 % ) ln the five-stage pipeline of Machine I shown above, the machine&#x27;s designer first
+focuses on the branch stalls, and decides t0 use fine-grained multithreading t0 keep the
+pipeline busy no matter hOW many branch stalls occur• What is the minimum number Of
+threads required tO achieve this? Why?
+(b) ( 2 % ) The machine&#x27;s designer now decides to eliminate dependency-check logic and
+remove the need for flow-dependence stalls (while still avoiding branch stalls). HOW many
+threads are needed tO ensure that no flOW dependence ever occurs in the pipeline?
+A rival designer is impressed by the throughput improvements and the reduction in
+complexity that FGMT brought t0 Machine I. This designer decides t0 implement FGMT
+on another machine, Machine II. Machine Ⅱ is a pipelined machine with the following
+stages.
+Fetch
+Decode
+Executc
+Memory
+Writeback
+1 stage
+1 stage
+8 stages (branch direction/target are in the first execute stage)
+2 stages
+1 stage
+Assume everything else in Machine Ⅱ is the same as in Machine L
+(c) ( 2 % ) ls the number of threads required to eliminate branch-related stalls in Machine Ⅱ
+the same as in Machine I? IfYES, why? IfNO, how many threads are required?
+
+〔PDF 第 6 頁〕
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+共一 7 一頁 , 第一 6 一頁
+* 請在 【 答案卷 、 卡 】 作答
+(d) ( 3 % ) Now consider flo 、 v-dependence stalls. Does Machine Ⅱ require the same
+minimum number of threads as Machine I to avoid the need for flow-dependence stalls? If
+YES, why? If NO, how many threads are required?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Machine I 五級、Machine II 共十三級，皆在第一個 EX 解分支且無 forwarding，求避免控制與 RAW 停頓的最少 thread 數。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 主答允許同拍先寫後讀，再列不同時序與不重疊的數字。</p>
+<p><strong>答案：</strong> (a) 3；(b) 同拍先 WB 後 ID 時 3；(c) 是，仍 3；(d) 同樣時序下改需 11。</p>
+<p>採 round-robin，每 N 拍再次從同 thread fetch。分支在第 1 拍 IF、第 2 拍 ID、第 3 拍 EX 末得方向，下一條最早第 4 拍 IF，故兩機都需 N≥3。(b)(d) 後一條相依指令在第 N+2 拍 ID。Machine I 的生產者第 5 拍 WB，Machine II 第 13 拍 WB。允許該拍先寫後讀時，分別要求 N+2≥5、N+2≥13，即 3、11。若結果到 WB 末才可供下一拍 ID，則為 4、12。若把 no dependence in pipeline 強解成同一 thread 的兩條指令完全不重疊，而不只是無 RAW stall，足夠的保守配置是 5、13。</p>
+<h2 id="q14">Q14 MagicRAM 的層級位置與寫入耐久</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=7">PDF第7頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大106計算機系統原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="清大106計算機系統原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+14. ( 8 % ) Assume you developed the next greatest memory technology, MagicRAM. A
+MagicRAM cell is non-volatile. The access latency of a MagicRAM cell is 2 times that
+of an SRAM cell but the same as that of a DRAM cell. The read/write energy of
+MagicRAM is similar to the read/write energy of DRAM The cost of MagicRAM is
+similar to that of DRAM. MagicRAM has higher density than DRAM. MagicRAM has
+one shortcoming, however: a MagicRuAM cell stops functioning after 2000 、 vrites are
+performed to the cell.
+(a) ( 1 % ) ls there an advantage of MagicMM over DRAM? Why?
+(b) ( 1 % ) ls there an advantage of MagicRAM over SRAM?
+(c) ( 3 % ) Assume you have a system that has a 32KB LI cache made of SRAM, a 8MB L2
+cache made Of SRAM and 2GB main memory made of DRAM, as shown in Fig. l.
+processor CO
+LI cache ( 32 KB)
+L2 cache ( 8 MB)
+Main memory ( 2
+Fig. 1. Memory hierarchy ofthe system
+Assume you have complete design freedom and add structures to overcome the
+shortcoming of MagicRAM. You will be able to propose a way to reduce/overcome the
+shoncoming ofMagicRAM (note that yo can design the hierarchy in any way you like,
+but cannot change MagicRAM itself).
+
+〔PDF 第 7 頁〕
+系所班組別 : 資訊工程學系 ( 052D
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+共一 7 一頁 , 第一 7 一頁
+* 請在 【 答案卷 、 卡 】 作答
+Does it make sense to add MagicRAM somewhere in this memory hierarchy, given that
+you can potentially reduce its shortcoming? If so, where would you place MagicRAM?
+If not, why not? Explain below clearly and methodically. Depict in a figure clearly and
+describe why yo made this choice.
+(d) ( 3 % ) Propose a way to reduce/o 、 &#x27;ercome the shortcoming ofMagicRAM by modifying
+the given memory hierarchy. Be clear in your explanations and illustrate with drawings
+tO aid understanding.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較 MagicRAM、DRAM、SRAM，畫加入記憶體層級的方式，再設計降低每單元 2000 次寫入限制的機制。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 開放設計，假定能加耐寫後備記憶體及遷移控制器。</p>
+<p><strong>答案：</strong> (a) 非揮發且高密度；(b) 容量／成本及非揮發優勢；(c)(d) 作讀多寫少的主記憶體區，由耐寫層吸收熱寫。</p>
+<p>(a) 比 DRAM 可在同面積放更多容量，掉電保留內容，延遲相同。(b) 相對 SRAM，MagicRAM 較慢，但其 DRAM 級成本與高密度適合更大容量，且可保留資料。(c) 路徑可畫成「CPU → SRAM L1 → SRAM L2 → 記憶體控制器 → {DRAM 熱寫區 | MagicRAM 讀多區}」。保留快速 SRAM，將唯讀程式、冷頁或持久讀多資料放 MagicRAM。(d) 控制器流程可畫成「寫入 → DRAM write-back buffer → 合併更新 → 比較變動 → wear-leveling 映射 → MagicRAM」。以寫入計數遷移熱頁、只更新改變資料、以備援塊替換將耗盡的塊；對持久語意須以 flush/fence 或有掉電保護的 staging buffer 保證資料真正寫妥。這些措施降低特定單元的寫入頻率，超出全體總耐久仍須替換或回退到耐寫媒體。</p>
+<h2 id="q15">Q15 異質多核的 Amdahl 加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="清大106計算機系統原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. ( 9 % ) Consider the following three processors ( Ⅹ , Y, and Z) that are all of varying areas
+Assume that the single-thread performance Ofa coreincreaseswith the square root 0f
+itS area.
+Core area=A
+Core area=4A
+ProcessorZ
+Core area= 16A
+(a) (2%)You are given aworkloadwhere S fraction ofits work is serial and I-S fraction of
+its work is in infinitely parallelizable.lf executed on a die composed of 16 Processor X&#x27;s,
+what value of S would gi 、 &#x27;e a speedup 0f4 over the performance ofthe workload onjust one
+Processor X?
+(b) ( 2 % ) Given a homogeneous die of area 16A, which of the three processors would you
+use on your die tO achieve maximal speedup? What is that speedup over just a single
+Processor X? Assume the same workload as in part (a).
+(c) ( 2 % ) Now you are given a heterogeneous processor of area 16A to run the above
+workload. The die consists of 1 Processor Y and 12 Processor X&#x27;s. When running the
+workload, all sequential parts of the program will be run on the larger core while all parallel
+parts of the program run exclusively on the smaller cores. What is the overall speedup
+achieved over a single Processor X?
+(d) ( 2 % ) One ofthe programmers decides to optimize the given workload so that it has 10 %
+of its work in serial sections and 90 % of its work in parallel sections. Which configuration
+would you use to run the workload if given the choices between the processors from part
+(a), part (b), and part (c)? PIease write down the speedups for the three configurations.
+(e) ( 1 % ) Typically, for a realistic workload, the parallel fraction is not infinitely
+parallelizable. What are the three fundamental reasons?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>X/Y/Z 面積 A/4A/16A，效能比 1/2/4。依題給面積及工作比例，比較同質、異質配置並列有限平行度的原因。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) S=20%；(b) 四個 Y，5 倍；(c) 6 倍；(d) 6.4、80/13、8 倍，選異質。</p>
+<p>以單 X 耗時為 1。(a) S+(1−S)/16=1/4，得 S=1/5。(b) 16X、4Y、1Z 的時間依序 S+(1−S)/16、S/2+(1−S)/8、1/4。代 S=.2 得加速 4、5、4。(c) 1Y 只做序列，12X 只做平行，時間 .2/2+.8/12=1/6，得6倍。(d) 以 S=.1 代回 (a)(b)(c) 三個配置，時間 5/32、13/80、1/8。(e) 實際平行段的工作量與任務依賴使同時可執行的任務有限，分割不均使部分核心等待，通訊同步及共用記憶體頻寬則隨核心數增加而限制吞吐。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

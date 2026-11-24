@@ -1,0 +1,42 @@
+3. (20%)
+(a) (10%) Please finish the lost code for the choose function in the following Dijkstra shortest path implementation for a graph without negative-weight edges.
+
+void shortestPath(int v, int cost[][MAX_VERTICES], int distance[], int n, short int found[])
+{/*cost is the adjacency matrix*/
+    int i,u,w;
+    for (i=0; i<n; i++) {
+        found[i] = FALSE;
+        distance[i] = cost[v][i];
+    }
+    found[v] = TRUE;
+    distance[v] = 0;
+    for (i=0; i<n-2; i++){
+        u=choose(distance, n, found);
+        found[u] = TRUE;
+        for (w=0; w<n; w++)
+            if (!found[w])
+                if (distance[u]+cost[u][w] < distance[w])
+                    distance[w] = distance[u]+cost[u][w];
+    }
+}
+
+int choose (int distance[], int n, short int found[])
+{
+    int i, min, minpos;
+    min = INT_MAX;
+    minpos = -1;
+    [blank]
+    return minpos;
+}
+
+(b) (10%) In a directed graph without a cycle of negative length but with a negative-length edge, we can implement Bellman-Ford algorithm as follows to compute shortest paths. Please fill in the lost code.
+
+void BellmanFord (int n, int v){
+    for (int i=0; i<n; i++)
+        distance[i] = cost[v][i];
+    for (int k=2; k<=n-1; k++)
+        for(_______
+            for(_______
+                if (distance[u]> distance[i]+cost[i][u])
+                    distance[u]=distance[i]+cost[i][u];
+}

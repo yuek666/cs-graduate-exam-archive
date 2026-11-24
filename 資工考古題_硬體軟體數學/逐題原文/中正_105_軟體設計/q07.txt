@@ -1,0 +1,19 @@
+(5%) Choose the correct answer (as far as the syntax of C++ language is concerned). Consider the following code:
+
+    int a[2];
+    int* x = new int[3];
+    int* y = new int[5];
+    int* t = y;
+    y = x;
+    x = a;
+    delete t;
+    delete y;
+    delete x;
+
+This code compiles. However, what bug(s) does it have? Each item: (a) True (b) False.
+
+甲. cannot delete t, since it was not initialized using new
+乙. has memory leak
+丙. mixes arrays of different lengths
+丁. tries to deallocate a statically-allocated array
+戊. wrong deallocation syntax

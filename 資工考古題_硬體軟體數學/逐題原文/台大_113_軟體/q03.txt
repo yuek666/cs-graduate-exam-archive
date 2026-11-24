@@ -1,0 +1,21 @@
+﻿3. ( 5 points) A Dynamic Array (abbreviated as DArray) is a type of array that permits the insertion
+and delction of elcmcnts at the end dynamically adjust its 0. DArray D maintains thrce crucial
+attributes, including the underlying array D.data, the lo c data size D.size, and the actual array
+capacity D.capacity. The invariant D.size D.capacity holds at any given moment. The Insert(),
+operation appendstheelement ctothe end ofD.data. case D.size = D.capacity, it triggers acallto
+Ræize(D) before appendingc, whereResize(D) allocatesanewandlargerarray,movesallthedatato it,
+increases the value of D.capacity, sets up D data, and finally fi•ees the 01d array. wo implementations
+of Res e ( 刀 ) are provided: ResizeA(D) increases D.capacity by a constant (e.g., 10 ) while ResizeB(D)
+doublesD.capacityeach time.
+TO initialize DArray D, we set D.size to 0 , Dcapacity to 1 , 碰 0 te a size 1 array to
+Assuming that both oc g and freeing arrays of length take 0 ( ) time, and movrng a single
+element takes 0 ( 1 ) time, please select the correet descript.ion(s) below.
+A. DArray ot suitable for randomaccass bec 淞 emo may be relocated.
+B. DArray can 0 y be allocated the heap memory dueto dynamic memory natnre
+C. ResizeA(D) is considered, theamortized timecomplenty of Insert(), is 0 ( 1 ).
+Ⅱ ResizeB(D) is considered, the amortized time complcxity of 1nsert(), isO(1).
+E. the Delete(D) operation, if D.size > 0 · D.size is decreased by one. lf, at this stage,
+D.size < (D.capacity/21, wecreatc ancw r d with asize of 「 D.capacity/21, transferthe
+data to set up d the ncw data array for D.data, and subsequently free the old r
+Then, theamortizedtimecomplexityofmixedlnsortandDelctcoperationscanbcO(1),whcre
+Resize(D) can be either ResizcA(D) or ResizeB(D).

@@ -1,0 +1,14 @@
+9. There is a Linux server machine equipped with 16GB RAM running program P. The Linux kernel is patched so that it makes extensive use of on-demand paging. There is no support of pre-paging. Data is loaded from disk to memory either through explicit file system API calls or memory mapping (i.e. page fault handling). Assume that program P is the only major workload on the server and that program P is deterministic (e.g. P might be a benchmark program that applies the same workload on the server every time it gets executed).
+
+The page fault rate per memory access by P during its execution is shown in the following figure. Assume that we now upgrade the server to 512GB RAM and re-run program P. Which of the following outcomes are reasonable?
+[Figure transcription: page fault rate versus time in minutes, with three peaks and termination near minute 6.]
+(a) Adding memory has no effect at all because all the page faults were due to loading data from disk for the first time, and 16GB is sufficient for keeping all the data in memory.
+[Graph: unchanged three peaks and termination time.]
+(b) Page fault rate is reduced but the execution time is unaffected, because the execution time of a program is solely determined by the CPU clock rate.
+[Graph: lower peaks, with about the same termination time.]
+(c) Adding memory reduces page fault rate. Because program P is less frequently interrupted by page faults, the execution time is also reduced.
+[Graph: lower peaks and earlier termination.]
+(d) After adding a sufficient amount of memory, only first-time data loading will cause page faults. As a result, the page faults are concentrated at the beginning of P’s execution. The execution time remains the same because most of P’s page faults are due to first-time data loading. The page faults are shifted but not removed. There will be no time-saving.
+[Graph: a large initial peak, low later fault rate, and termination near the original time.]
+(e) Adding memory effectively removes all page faults. The execution time is reduced because program P’s execution is not interrupted by any page fault.
+[Graph: page fault rate = 0 until termination.]

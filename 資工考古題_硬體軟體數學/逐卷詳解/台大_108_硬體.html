@@ -1,0 +1,633 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大108｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大108｜硬體逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中4題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>五頁先核圖補記。8 原主題及全部小問，Arm 編碼與 vfork 限制依技術文件核對；原 vfork 分支按規範分析，未執行。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>(a) 假；(b) 假</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>(a) 4；(b) 4；(c) 2</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>A32 有真 post-index；pre/post 可合併記憶體與基底更新</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>按同步事件與精確狀態分類；難度排序須明定假設</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>指令／資料／記憶體／執行緒層次平行</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>6/2 依熱與負載；用跨叢集 coherence 協定</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>有效 UID；fork 父印 P、虛擬位址相同；原 vfork 程式無保證結果</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>分收益模型、接收序、原子庫存、持久交易日誌與防護五點作答</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 單發射排程與相依停頓</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大108硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 : 412
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+題號 : 412
+共頁之第 / 頁
+NOTE that in the question, it is intended to provide redundant or miss
+certain assumption to disguise you. Please make your own assumption
+if necessary tO answer the questions.
+1. True 0 False? Answer TRUE 0 「 FALSE fo 「 the following statements.
+a) 【 2 pt.] You must have multi-issue machines to benefit from software-
+pipelining 0 「 global instruction scheduling.
+b)[2 pt.] Two instructions with data dependencies will cause pipeline
+stall(s) in execution.
+2. MultipIe Choices (One correct answer only)
+a) 【 4 pt.] lncreasing the page size from 4 KB to 2048 KB on modern
+lntel/AMD x86 • 64 CPUs has reduced one application&#x27;s execution
+time by 40 %. The measured working set size of this application is
+about 2 GBytes. Assume the swap is disabled and this application
+randomly accesses 4 bytes at a time over the entire working set
+repeatedly. Select one main reason from below
+1 ) Prevents the need fo 「 pipeline bubbles.
+2 ) lmproves the efficiency of adjacent cache line prefetcher.
+3 ) Keeps data in a more continuous address in physical memory to
+reduce memory access latency.
+4 ) Reduces the number of completed page walks.
+5 ) Reduces the rate of page fault.
+b) 【 4 pt.] Which one is FALS E for an out-of-order execution superscalar
+CPU?
+ltis typically also pipelined.
+2 ) lt may execute multiple instructions per clock cycle
+3 ) lt will check data dependencies between instructions
+dynamically at run time.
+4 ) lt exploits data-level parallelism primarily by the out-of-order
+execution mechan ism.
+5 ) lt could be a RISC 0 「 CISC CPIJ.
+c) 【 4 pt.] Security architecture is important. Many smartphones support
+TE E (Trusted Execution Environment). What function below does
+NOT make sense to be put in the TEE secure area of your
+smartphone?
+1 ) Fingerprint authentication, which needs to access the fingerprint
+sensor hardware
+2 ) Blockchain cryptocurrency mini ng , as in the recent
+blockchain phone
+3 ) Storing my bitcoin wallet&#x27;s private key
+4 ) Supporting Android keystore system
+5 ) Random number generation
+3. ISA (lnstruction SetArchitecture)
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷：(a) 只有多發射才會受益於 software pipelining 或 global scheduling。(b) 有資料相依的兩條指令執行時就會停頓。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 假；(b) 假。</p>
+<p>(a) 單發射也可在前一迭代 load 尚未就緒時，先發射下一迭代的獨立 ALU 或 load。這填補原本空週期，改善吞吐。全域排程也能在保留控制和資料語意時跨 basic block 搬動獨立指令。(b) RAW 相依必須保留正確值，但若 producer 已完成、旁路及時把結果送到 consumer，或兩指令間已有足夠獨立指令，便無 stall。典型相鄰 load-use 才是可能須停的例子。</p>
+<h2 id="q02">Q2 大頁、亂序超純量與可信執行環境</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大108硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 : 412
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+題號 : 412
+共頁之第 / 頁
+NOTE that in the question, it is intended to provide redundant or miss
+certain assumption to disguise you. Please make your own assumption
+if necessary tO answer the questions.
+1. True 0 False? Answer TRUE 0 「 FALSE fo 「 the following statements.
+a) 【 2 pt.] You must have multi-issue machines to benefit from software-
+pipelining 0 「 global instruction scheduling.
+b)[2 pt.] Two instructions with data dependencies will cause pipeline
+stall(s) in execution.
+2. MultipIe Choices (One correct answer only)
+a) 【 4 pt.] lncreasing the page size from 4 KB to 2048 KB on modern
+lntel/AMD x86 • 64 CPUs has reduced one application&#x27;s execution
+time by 40 %. The measured working set size of this application is
+about 2 GBytes. Assume the swap is disabled and this application
+randomly accesses 4 bytes at a time over the entire working set
+repeatedly. Select one main reason from below
+1 ) Prevents the need fo 「 pipeline bubbles.
+2 ) lmproves the efficiency of adjacent cache line prefetcher.
+3 ) Keeps data in a more continuous address in physical memory to
+reduce memory access latency.
+4 ) Reduces the number of completed page walks.
+5 ) Reduces the rate of page fault.
+b) 【 4 pt.] Which one is FALS E for an out-of-order execution superscalar
+CPU?
+ltis typically also pipelined.
+2 ) lt may execute multiple instructions per clock cycle
+3 ) lt will check data dependencies between instructions
+dynamically at run time.
+4 ) lt exploits data-level parallelism primarily by the out-of-order
+execution mechan ism.
+5 ) lt could be a RISC 0 「 CISC CPIJ.
+c) 【 4 pt.] Security architecture is important. Many smartphones support
+TE E (Trusted Execution Environment). What function below does
+NOT make sense to be put in the TEE secure area of your
+smartphone?
+1 ) Fingerprint authentication, which needs to access the fingerprint
+sensor hardware
+2 ) Blockchain cryptocurrency mini ng , as in the recent
+blockchain phone
+3 ) Storing my bitcoin wallet&#x27;s private key
+4 ) Supporting Android keystore system
+5 ) Random number generation
+3. ISA (lnstruction SetArchitecture)
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) x86-64 反覆隨機讀 2 GiB 工作集的 4-byte 值，無 swap，4 KiB 頁改 2 MiB，時間降 40%。選主因：1 消除 bubbles、2 adjacent prefetch、3 實體位址連續、4 page walks 變少、5 page faults 變少。(b) OoO superscalar 錯項：1 通常管線、2 同週期可多指令、3 動態查相依、4 OoO 主要利用 DLP、5 RISC/CISC 都可。(c) 不宜放入 TEE：1 指紋、2 挖礦、3 私鑰、4 Android Keystore、5 亂數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 4；(b) 4；(c) 2。</p>
+<p><strong>(a)</strong> 2 GiB 可由 524288 個 4 KiB 頁，或 1024 個 2 MiB 頁涵蓋。每個大頁 TLB entry 涵蓋更多工作集，且大頁可提早終止多級 walk；穩態較少翻譯未命中時，完成的 page walks 會少。隨機 4-byte 讀不保證 cache line 預取，頁面有效也可有 TLB miss。40% 是觀測值，無法只憑容量算出。 <a href="https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html">Intel 記憶體管理手冊</a></p>
+<p><strong>(b)</strong> OoO 動態挑就緒指令，主要利用同一指令流中的 ILP。DLP 典型用向量 SIMD、SIMT。其餘四項都與 OoO superscalar 相容，故錯的是 4。</p>
+<p><strong>(c)</strong> 挖礦主要是大規模算力運算，通常不需讓核心運算進入受限的 TEE。指紋樣本或比對、私鑰與簽署、Keystore 的敏感操作、安全亂數可受隔離保護。若挖礦程式同時要使用錢包私鑰，可把私鑰操作獨立放在 TEE。 <a href="https://source.android.com/docs/security/features/keystore">Android 硬體支援的 Keystore</a></p>
+<h2 id="q03">Q3 偽指令、pre/post-index 與 ISA 取捨</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大108硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大108硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 : 412
+國立臺灣大學 108 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+題號 : 412
+共頁之第 / 頁
+NOTE that in the question, it is intended to provide redundant or miss
+certain assumption to disguise you. Please make your own assumption
+if necessary tO answer the questions.
+1. True 0 False? Answer TRUE 0 「 FALSE fo 「 the following statements.
+a) 【 2 pt.] You must have multi-issue machines to benefit from software-
+pipelining 0 「 global instruction scheduling.
+b)[2 pt.] Two instructions with data dependencies will cause pipeline
+stall(s) in execution.
+2. MultipIe Choices (One correct answer only)
+a) 【 4 pt.] lncreasing the page size from 4 KB to 2048 KB on modern
+lntel/AMD x86 • 64 CPUs has reduced one application&#x27;s execution
+time by 40 %. The measured working set size of this application is
+about 2 GBytes. Assume the swap is disabled and this application
+randomly accesses 4 bytes at a time over the entire working set
+repeatedly. Select one main reason from below
+1 ) Prevents the need fo 「 pipeline bubbles.
+2 ) lmproves the efficiency of adjacent cache line prefetcher.
+3 ) Keeps data in a more continuous address in physical memory to
+reduce memory access latency.
+4 ) Reduces the number of completed page walks.
+5 ) Reduces the rate of page fault.
+b) 【 4 pt.] Which one is FALS E for an out-of-order execution superscalar
+CPU?
+ltis typically also pipelined.
+2 ) lt may execute multiple instructions per clock cycle
+3 ) lt will check data dependencies between instructions
+dynamically at run time.
+4 ) lt exploits data-level parallelism primarily by the out-of-order
+execution mechan ism.
+5 ) lt could be a RISC 0 「 CISC CPIJ.
+c) 【 4 pt.] Security architecture is important. Many smartphones support
+TE E (Trusted Execution Environment). What function below does
+NOT make sense to be put in the TEE secure area of your
+smartphone?
+1 ) Fingerprint authentication, which needs to access the fingerprint
+sensor hardware
+2 ) Blockchain cryptocurrency mini ng , as in the recent
+blockchain phone
+3 ) Storing my bitcoin wallet&#x27;s private key
+4 ) Supporting Android keystore system
+5 ) Random number generation
+3. ISA (lnstruction SetArchitecture)
+見背面</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 108 學年度碩士班招生考試試題
+題號 :
+412
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Pre-increment and post-increment addressing modes are often adopted in
+processorISA such as x86 and ltanium.ln ARM, the post-increment load
+instruction iS like
+ldr 「 1 , 2 〕 , # 4 / / rl&lt;--mem[r2], r2 &lt; 一 「 2 + 4
+However, this is actually a pseudo instruction in ARM.ln x86 , push and pop
+are real pre-increment and post-increment instructions. The pre_increment
+instruction changes the base add ress in a register by the offset value, and
+then performs the data transfer using the new address in the register. The
+post-increment instruction performs the data transfer first, then changes the
+base address register.
+a) 【 2 pt.] What is a pseudo instruction? What is the advantage of having
+題號 : 412
+共 ( 頁之第 -z 頁
+b)
+c)
+d)
+生
+b)
+pseudo instructions?
+丨 3 pt.] What are the advantages to have pre-increment and post_
+increment real instructions? What type of high levellanguage code
+structures would benefit from them?
+阝 pt.] Why Intel/HP ltanium supports only post-increment instructions but
+not pre-increment instructions?
+pt.] What are the disadvantages of having such instructions in the
+Exceptions and lnterrupts.
+【 2 pt.] Which of the follow are considered as exceptions and which are
+considered as interrupts.?
+Page fault
+TLB miss
+FIoati ng point arithmetic underflow
+| / 0 device request
+Undefined instruction
+User defined interrupt
+Execution abort
+System call
+【 3 pt.] Some microarchitectures (implementation) are more difficult to
+handle exceptions, please rank the following implementations in terms of
+difficulties in handling exceptions, rank from the most difficult one to the
+simplest one.
+Pipelined implementation
+Superscalar i mplementation
+Out-of-order superscalar
+Speculative execution
+Hierarchical data caches
+Single issue ln-order processor
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原卷以 ldr r1,[r2],#4 表示先讀 mem[r2] 再將 r2 加 4，並稱其為偽指令。(a) 偽指令及優點。(b) 真 pre/post 更新指令的好處及程式結構。(c) Itanium 為何只支援 post。(d) ISA 加入這類指令的缺點。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷對 A32 post-index 的描述有誤，Itanium 取捨另標推論。</p>
+<p><strong>答案：</strong> A32 有真 post-index；pre/post 可合併記憶體與基底更新。</p>
+<p><strong>(a)</strong> 偽指令是組譯器接受的寫法，可能轉成現有 opcode 的別名或展開成數條機器指令，簡化讀寫組語且不需新增硬體 opcode。例如 Arm 的 <code>LDR r1,=constant</code> 可由組譯器選立即數或 literal pool。原卷的 <code>ldr r1,[r2],#4</code> 在有該形式的 A32 是真的 post-indexed load，有 A32 編碼（例如 <code>0xE4921004</code>）。部分指令子集不提供此模式，才要拆成 load 和 add。 <a href="https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/the-a64-isa-and-compilers">Arm A32 編碼說明</a> <a href="https://developer.arm.com/documentation/dui0204/h/arm-and-thumb-instructions/instruction-summary">Arm 指令與偽指令表</a></p>
+<p><strong>(b)</strong> 真指令同時描述資料傳輸與基底 writeback，省動態指令及編碼空間。以 byte pointer 掃陣列時，<code>*p++</code> 對應先讀再改 pointer，<code>*++p</code> 可先改再讀。串流迴圈、堆疊 push/pop 也受益。x86 的向下生長堆疊通常是 push 先減 SP、pop 後加 SP，皆屬自動更新。</p>
+<p><strong>(c)</strong> Itanium 的 memory-reference 形式提供 post-increment。其位址直接取舊 base，對下次迭代的更新值可與此次存取計算重疊。pre-increment 的 load 先依賴新位址加法。降低 address-generation 的依賴與編碼複雜度，是可提出的工程理由，手冊所證實的是支援的模式與操作效果。 <a href="https://www.intel.fr/content/dam/www/public/us/en/documents/manuals/itanium-architecture-vol-3-manual.pdf">Itanium 官方指令手冊</a></p>
+<p><strong>(d)</strong> load 可能有載入值和更新 base 兩個結果，增加解碼、暫存器改名、寫回埠及相依追蹤需求。pre-index 的新位址可能增加關鍵路徑，還要定義地址重疊、異常時 base 是否更新、如何精確重啟。微架構可拆成多個內部操作，因此省 ISA 指令不保證省同等週期。</p>
+<h2 id="q04">Q4 例外與中斷的來源和處理複雜度</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大108硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大108硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 108 學年度碩士班招生考試試題
+題號 :
+412
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+Pre-increment and post-increment addressing modes are often adopted in
+processorISA such as x86 and ltanium.ln ARM, the post-increment load
+instruction iS like
+ldr 「 1 , 2 〕 , # 4 / / rl&lt;--mem[r2], r2 &lt; 一 「 2 + 4
+However, this is actually a pseudo instruction in ARM.ln x86 , push and pop
+are real pre-increment and post-increment instructions. The pre_increment
+instruction changes the base add ress in a register by the offset value, and
+then performs the data transfer using the new address in the register. The
+post-increment instruction performs the data transfer first, then changes the
+base address register.
+a) 【 2 pt.] What is a pseudo instruction? What is the advantage of having
+題號 : 412
+共 ( 頁之第 -z 頁
+b)
+c)
+d)
+生
+b)
+pseudo instructions?
+丨 3 pt.] What are the advantages to have pre-increment and post_
+increment real instructions? What type of high levellanguage code
+structures would benefit from them?
+阝 pt.] Why Intel/HP ltanium supports only post-increment instructions but
+not pre-increment instructions?
+pt.] What are the disadvantages of having such instructions in the
+Exceptions and lnterrupts.
+【 2 pt.] Which of the follow are considered as exceptions and which are
+considered as interrupts.?
+Page fault
+TLB miss
+FIoati ng point arithmetic underflow
+| / 0 device request
+Undefined instruction
+User defined interrupt
+Execution abort
+System call
+【 3 pt.] Some microarchitectures (implementation) are more difficult to
+handle exceptions, please rank the following implementations in terms of
+difficulties in handling exceptions, rank from the most difficult one to the
+simplest one.
+Pipelined implementation
+Superscalar i mplementation
+Out-of-order superscalar
+Speculative execution
+Hierarchical data caches
+Single issue ln-order processor
+接次頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 108 學年度碩士班招生考試試題
+題號 : 412
+科目 : 計算機結構與作業系統 (B)
+節次 :
+2
+c)
+5.
+a)
+b)
+c)
+6 ,
+題號 : 412
+共頁之第 3 頁
+【 3 pt.] Which of the following are most difficultto handle interrupts
+please rank from the most difficult one to the simplest one.
+GPGPU
+Hyper-threaded processor
+Pipelined processor
+Superscalar processor
+Containers
+Virtual Machi nes
+Parallel Execution
+【 2 pt.] What are the meanings of the following acronyms?
+DLP
+MLP
+TLP
+【 4 pt.l Forthe above four items in (a), give at least one architecture/
+microarchitecture tech nique that can effectively exploit each of them.
+pt.] FO 「 the above four items in (a), give at least one software
+technique that can increase the degree of parallelism for each of them
+Multi-core
+【 9 pt. 〕 Many Of your smart phones use 8-core Qualcomm processors. For
+example, the recent Snapdragon 670 and 850 processors both have 8
+cores. Let us say the 8-core processor has B big cores and ㄩ e cores,
+where B + L = 8. For Snapdragon 670 , B670 = 2 and 70 = 6. For
+Snapdragon 850 , B850 = 4 and L850 = 4 , Big core: consumes more power
+and deliver higher performance than little cores. Assume you are in charge
+Of the desig n Of an 8-core Processor 2020 of Year 2020 and
+a) 心 suggest to you that B20 = 6 and L2020 = 2 , what will be your
+response? Agree tO 0 「 Object tO it? ExpIain the rationale behind your
+response. You get 0 point if you don&#x27;t explain.
+b) ln Processor 2020 , you will have a CPU_CLUSTERbig and a
+CPU CLUSTERlittle; Explain why and how to maintain cache coherence
+between the MO clusters.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 將 page fault、TLB miss、FP underflow、I/O device request、undefined instruction、user-defined interrupt、execution abort、syscall 分類。(b) 按例外難度排列 pipeline、superscalar、OoO superscalar、speculation、hierarchical data caches、single-issue in-order。(c) 按中斷難度排列 GPGPU、hyper-threading、pipeline、superscalar、container、VM。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 事件是否陷入依 ISA／遮罩，難度排序依實作假設，無通用唯一序。</p>
+<p><strong>答案：</strong> 按同步事件與精確狀態分類；難度排序須明定假設。</p>
+<p><strong>(a)</strong> 按來源，同步例外由當前指令引起，非同步中斷來自外部裝置或時鐘。page fault、undefined instruction、syscall 都是同步例外／trap。TLB miss 若軟體 refill，會成同步例外；硬體 page walker 可在硬體內處理而無 handler。FP underflow 在啟用 trap 時可成例外，遮罩時可能只設 flag。execution abort 若由指令或存取引起歸例外，外部不可恢復硬體錯誤可另有非同步報告。I/O device request 是典型外部中斷。user-defined interrupt 若指 <code>INT</code> 類指令，來源是同步軟體 trap；若指外部送達的 user interrupt 則是非同步。 <a href="https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html">Intel 例外與中斷手冊</a></p>
+<p><strong>(b)</strong> 以同等底座上「維護精確例外、要撤銷多少未提交狀態」排序，一個可辯護順序為 <code>推測執行 &gt; OoO superscalar &gt; 循序 superscalar &gt; 單寬 pipeline &gt; 單發射循序＋普通多層資料快取 ≳ 基本單發射循序</code>。推測要把錯路徑的例外隱藏，OoO 要找最舊故障與復原 rename，循序多發射同週期可有多個候選，管線要清除較年輕指令。一般快取層對架構不可見，但若加入延後的 store fault、非同步 ECC 等就有不同複雜度。題列特性可共存。</p>
+<p><strong>(c)</strong> 假設比較能提供暫停、隔離及恢復的路徑，可答 <code>GPGPU &gt; VM &gt; hyper-threaded &gt; superscalar &gt; pipeline &gt; container</code>。GPGPU 假定要暫停大量 warps 並保存狀態，VM 要處理 host IRQ、virtual interrupt 轉送與 guest 注入，SMT 需指向正確硬體執行緒，superscalar/pipeline 要在可恢復的指令邊界處理。普通 container 共用 host kernel，實體 IRQ 由 host 處理，無每 container 的虛擬硬體中斷。若 GPU 只需由 host 驅動接收一個完成 IRQ，或 VM 有硬體直送，排行可不同。</p>
+<h2 id="q05">Q5 ILP、DLP、MLP、TLP 的硬體與軟體技術</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大108硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 108 學年度碩士班招生考試試題
+題號 : 412
+科目 : 計算機結構與作業系統 (B)
+節次 :
+2
+c)
+5.
+a)
+b)
+c)
+6 ,
+題號 : 412
+共頁之第 3 頁
+【 3 pt.] Which of the following are most difficultto handle interrupts
+please rank from the most difficult one to the simplest one.
+GPGPU
+Hyper-threaded processor
+Pipelined processor
+Superscalar processor
+Containers
+Virtual Machi nes
+Parallel Execution
+【 2 pt.] What are the meanings of the following acronyms?
+DLP
+MLP
+TLP
+【 4 pt.l Forthe above four items in (a), give at least one architecture/
+microarchitecture tech nique that can effectively exploit each of them.
+pt.] FO 「 the above four items in (a), give at least one software
+technique that can increase the degree of parallelism for each of them
+Multi-core
+【 9 pt. 〕 Many Of your smart phones use 8-core Qualcomm processors. For
+example, the recent Snapdragon 670 and 850 processors both have 8
+cores. Let us say the 8-core processor has B big cores and ㄩ e cores,
+where B + L = 8. For Snapdragon 670 , B670 = 2 and 70 = 6. For
+Snapdragon 850 , B850 = 4 and L850 = 4 , Big core: consumes more power
+and deliver higher performance than little cores. Assume you are in charge
+Of the desig n Of an 8-core Processor 2020 of Year 2020 and
+a) 心 suggest to you that B20 = 6 and L2020 = 2 , what will be your
+response? Agree tO 0 「 Object tO it? ExpIain the rationale behind your
+response. You get 0 point if you don&#x27;t explain.
+b) ln Processor 2020 , you will have a CPU_CLUSTERbig and a
+CPU CLUSTERlittle; Explain why and how to maintain cache coherence
+between the MO clusters.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 解釋 ILP、DLP、MLP、TLP。(b) 各舉至少一項硬體技術。(c) 各舉至少一項增加並行的軟體技術。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 指令／資料／記憶體／執行緒層次平行。</p>
+<div class="tablewrap"><table><thead><tr><th>縮寫與含義</th><th>硬體怎麼用</th><th>軟體怎麼增加</th></tr></thead><tbody><tr><td>ILP，instruction-level parallelism，同一執行緒有獨立指令</td><td>superscalar 搭配 OoO 選發</td><td>迴圈展開及軟體排程，交錯不同迭代的獨立操作</td></tr><tr><td>DLP，data-level parallelism，同一操作可套多個資料元素</td><td>SIMD 或 GPU SIMT lanes</td><td>向量化迴圈，移除假的迭代相依，整理資料布局</td></tr><tr><td>MLP，memory-level parallelism，多個記憶體請求可同時等待</td><td>nonblocking cache、MSHR、並行 bank</td><td>將多條獨立 pointer chains 或 blocks 批次交錯，或提早軟體 prefetch</td></tr><tr><td>TLP，thread-level parallelism，多條獨立執行流</td><td>多核或 SMT</td><td>OpenMP 工作切分或工作佇列配合 thread pool</td></tr></tbody></table></div>
+<p>MLP 著重多筆記憶體未完成請求的重疊。增加局部性也能改善時間，但只降低 miss 數未必增加 MLP。</p>
+<h2 id="q06">Q6 大核小核配置及跨 cluster 快取一致性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大108硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 ,
+題號 : 412
+共頁之第 3 頁
+【 3 pt.] Which of the following are most difficultto handle interrupts
+please rank from the most difficult one to the simplest one.
+GPGPU
+Hyper-threaded processor
+Pipelined processor
+Superscalar processor
+Containers
+Virtual Machi nes
+Parallel Execution
+【 2 pt.] What are the meanings of the following acronyms?
+DLP
+MLP
+TLP
+【 4 pt.l Forthe above four items in (a), give at least one architecture/
+microarchitecture tech nique that can effectively exploit each of them.
+pt.] FO 「 the above four items in (a), give at least one software
+technique that can increase the degree of parallelism for each of them
+Multi-core
+【 9 pt. 〕 Many Of your smart phones use 8-core Qualcomm processors. For
+example, the recent Snapdragon 670 and 850 processors both have 8
+cores. Let us say the 8-core processor has B big cores and ㄩ e cores,
+where B + L = 8. For Snapdragon 670 , B670 = 2 and 70 = 6. For
+Snapdragon 850 , B850 = 4 and L850 = 4 , Big core: consumes more power
+and deliver higher performance than little cores. Assume you are in charge
+Of the desig n Of an 8-core Processor 2020 of Year 2020 and
+a) 心 suggest to you that B20 = 6 and L2020 = 2 , what will be your
+response? Agree tO 0 「 Object tO it? ExpIain the rationale behind your
+response. You get 0 point if you don&#x27;t explain.
+b) ln Processor 2020 , you will have a CPU_CLUSTERbig and a
+CPU CLUSTERlittle; Explain why and how to maintain cache coherence
+between the MO clusters.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>八核手機，大核效能與功耗較高。原卷例 2 大 6 小和 4 大 4 小。(a) 設計 6 大 2 小是否贊成，說明理由。(b) big/little 兩 cluster 為何要 coherence，如何維持？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 6/2 依熱與負載；用跨叢集 coherence 協定。</p>
+<p><strong>(a)</strong> 以一般續航優先的手機設計，我不會僅憑核心數採 6/2。前景重負載若多為短暫且平行性低，兩到四大核已可處理，更多大核可能占面積、漏電並迫使長時間負載熱降頻。小核可承接背景與輕量並行。若目標是大量可同時跑的低延遲重工作、散熱電力足夠，6/2 也有合理性。應以代表性負載比較持續 throughput、延遲與每任務能耗，並考慮 DVFS 與排程。</p>
+<p><strong>(b)</strong> 執行緒可跨 cluster 遷移，多核也會並讀寫同一物理 cache line。若不協調，little 可能讀到 big 改過前的副本。採一致性 interconnect 與 directory 或 snoop，追蹤 line 的 sharers/owner。寫入前取 exclusive ownership 並失效其他副本；讀 miss 向 owner 或共享 cache 取最新值。可用 MESI/MOESI 類協定。coherence 保障單一位置的可見次序，跨位址順序還要依 ISA memory model 和同步原語。</p>
+<h2 id="q07">Q7 UID、行程與執行緒、fork 及 vfork</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大108硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大108硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+7. ( 25 pt.) The logic and physical computation resources in computlng
+systems are shared among processes and threads.
+題號
+共頁之第
+412
+a)
+b)
+( 10 pt.) ln order tO control the access rights of the processes in a
+computer, process IDS are assigned tO every process. Please answer the
+following questions.
+1 ) ( 6 pt.) Please describe the property of the following three lDs of
+one process and their difference : ! effective , and
+2 ) ( 4 pt.) When one process requires additional permission to
+access certain resources, which Of the three aforementioned IDs
+should changed ?
+( 15 pt.) Multi-tasking is well supported in modern operating systems.
+Please answer the following questions.
+1 ) ( 5 pt.) PIease describe the difference of using multi-process and
+multi-thread for multi-tasks from the perspective of memory
+usages, CP U scheduling , and resource sharing.
+2 ) ( 3 pt.) PIease read the following code segment in C for multi-
+processing. WiII the variable printed on Line 24 ℃ &#x27; ? If yes,
+please describe the reason Of changing from &#x27;P&#x27; to ℃
+Otherwise, please describe the cause of having different values
+in tWO processes.
+1 #in clude &lt;stdio.h&gt;
+2 #include &lt;sys/types.h&gt;
+3
+4 int main(void)
+6
+7
+8
+9
+1 0
+1 1
+1 2
+14
+15
+1 7
+1 8
+20
+21
+22
+23
+24
+25
+26 )
+pid—t pid;
+char sharedVariable=&#x27;P&#x27;;
+char *ptrSharedVariabIe.
+ptrS haredVariable=&amp;sharedVaria ble,
+printf &quot; Address is %p\n&quot;,ptrSharedVariable);
+printf &quot; char value is %c\n&quot;,sharedVariable);
+pid = fer_k(l;
+sharedVariable=&#x27;C&#x27;,
+printf &quot; * * * Child process ***\n&quot;);
+printf &quot; Address %p\n&quot; , ptrSharedVariable);
+printf &quot; charvalue is %c\n&quot;,sharedVariable);
+sleep ( 5 ) :
+else (
+slee 5);
+p 「 in? &#x27;\n “ &#x27; parent process ***\n&quot; ) :
+printf &quot; Address is %p\n&quot; , ptrSharedVariable);
+printf &quot; char value is %c\n ” , sharedVariable);
+3 ) ( 3 pt.) Are the addresses printed on Line 16 and 23 same from
+each Other? If yes, please describe the reasons of having the
+same value. Otherwse, please describe the cause in details.
+接次頁
+
+〔PDF 第 5 頁〕
+題號 .
+節次 :
+國立臺灣大學 108 學年度碩士班招生考試試題
+412
+科目 : 計算機結構與作業系統 ( B )
+題號 : 412
+共 S 頁之第頁
+2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a1) 說明 real、effective、saved UID。(a2) 要額外權限通常改哪個？(b1) 從記憶體、排程、共享比較多行程與多執行緒。(b2) 原 C 區域變數 P，fork 後子改 C，父第24行印 C 嗎？(b3) 第16和23行虛擬位址是否相同？(b4) fork 換 vfork 後第24行結果？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷的子行程程式違反 vfork 使用約束，保留原文並分析未定義行為。</p>
+<p><strong>答案：</strong> 有效 UID；fork 父印 P、虛擬位址相同；原 vfork 程式無保證結果。</p>
+<p><strong>(a1)</strong> real UID 通常表示啟動行程的帳號。effective UID 是許多權限檢查採用的身分，在 Linux 檔案操作另有通常跟隨它的 fsuid。saved set-user-ID 保存可恢復的有效身分，讓 set-UID 程式能暫時降權後再切回。UID 是使用者身分，PID 識別行程本身。<strong>(a2)</strong> 要在授權範圍內用較高身分，調整 effective UID；一般程式不可任意設成別人的 UID，須有對應 saved ID 或特權等系統授權。 <a href="https://man7.org/linux/man-pages/man7/credentials.7.html">Linux credentials(7)</a></p>
+<p><strong>(b1)</strong> 多行程有各自位址空間、映射與描述元表，可透過 IPC 或明確共享頁交換資料；fork 後繼承的 fd 可指向相同 open file description。多執行緒共用同一行程的 heap、global、映射與開啟資源，各有 stack、暫存器與 PC。一般 1:1 核心執行緒模型以可執行 thread 為排程單位，兩種做法都能在多核並行。共享較多可少拷貝，但要同步資料。行程切換通常另有位址空間切換成本。</p>
+<p><strong>(b2)</strong> 假設 fork 成功並依程式意圖補上 <code>&lt;unistd.h&gt;</code> 與 <code>%p</code> 對應的 <code>(void*)</code> 轉型。父第24行仍印 <code>P</code>。父子有分開的位址空間，子改 <code>C</code> 只寫自己的副本，COW 是典型實作。sleep 不會使它變共享。<strong>(b3)</strong> 兩行列印的虛擬位址值相同，因 fork 時連同 stack 的虛擬配置及 pointer 值一起複製。兩個相同數值各自在各自頁表中翻譯，子寫後實體頁可以不同。 <a href="https://man7.org/linux/man-pages/man2/fork.2.html">Linux fork(2)</a></p>
+<p><strong>(b4)</strong> 傳統/Linux vfork 讓父暫停，子在 exec 或 <code>_exit</code> 前共用位址空間，包括 stack。但原子分支修改區域變數、呼叫 printf/sleep，且最後自 main 返回，違反 vfork 的使用約束，結果無定義。只把 vfork 當作共享變數而答 C，會忽略原碼的行為限制。 <a href="https://man7.org/linux/man-pages/man2/vfork.2.html">Linux vfork(2)</a></p>
+<h2 id="q08">Q8 高併發限量交易的順序、持久化與安全</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/108/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大108硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_108_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8.
+4 ) ( 4 pt.) Wha?s the results 0f Ltne 24 after fork() on Line 12 is
+replaced by 0 「 k ( ) ?
+( 25 pt.) On Singles Day ( 光棍節 ) , millions Of on-line shopping
+transactions are processed in a very short peri0d Of time. The supply Of
+each product is limited. We need tO make sure there is enough supply fO 「
+each commit transaction and processing should be as soon as possible•
+a)
+b)
+c)
+d)
+e)
+( 5 pt.) What kind Of transaction scheduling algorithm can generate
+the most revenue for the shopping service provider (such as
+PCHome)?
+( 5 pt.) HOW dO we guarantee that the earliertransaction is the earlier
+processed? Hint: The earlier sent 0 「 arrived? There is no glObal
+clock.
+( 5 pt.) If we would concurrently process the transactions in a
+distributed manner, hOW tO synchronize SO that the products are not
+over sold while the process time is minimized as possibie.
+( 5 pt.) The transactions might be cancelled by users f0 「 any reason
+0 「 by the system because there is no enough supply. HOW d0 we
+design the file system tO store transactions SO that it is bOth trustful
+and efficient?
+( 5 pt.) What attacks need tO handled at this high-speed
+transaction? HOW?
+試题隨繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>光棍節大量限量交易。(a) 怎麼排程使收益最大？(b) 無全域時鐘，怎麼保證先送或先到的先處理？(c) 分散並行如何防超賣並降低時間？(d) 交易可能取消，如何做可信且有效的檔案儲存？(e) 要防哪些攻擊及如何防？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 收益與公平條件未定，依不同工作負載和接收順序說明可達保證。</p>
+<p><strong>答案：</strong> 分收益模型、接收序、原子庫存、持久交易日誌與防護五點作答。</p>
+<p><strong>(a)</strong> 若同一商品且每單一件、成本和時限相同，有一批已知可做的交易，就按平台每單實收收入選最高 K 筆。若同 SKU 同價格，收入相同，可改依接收序。允許不同數量或多種 SKU 時，有限庫存下要選一組不超限而總收入最高的訂單，是整數容量最佳化；按單總額貪婪不保最優，例如只剩兩件，一張 2 件 $11 不如兩張單件 $6。線上還要定義等候上限、取消與公平，原題缺這些目標，沒有通用最高收益排程。</p>
+<p><strong>(b)</strong> 先定義「早」為服務端接收。集中入口可發單調序號，同一 SKU 依序仲裁或提交，平行工作先做可回滾的前置步驟。多入口若需要全域順序，可用單一邏輯排序服務或一致的複製日誌，明確以其接收／排序點為準。無共享時鐘、也無已知網路延遲上界時，無法可靠還原獨立客戶實際的送出先後。邏輯時鐘保因果順序，並行事件的 tie-break 是約定。</p>
+<p><strong>(c)</strong> 依 SKU 分片，不同商品可並行。同一庫存計數以可序列化交易或線性化原子條件扣減執行 <code>stock≥qty</code> 才扣。訂單 ID 去重，庫存預留與訂單狀態更新共同提交，重試／取消只完成一次狀態轉移。跨 SKU 的全有全無訂單用多鍵交易（可採一致鎖順序配合提交），或用明確預留／補償流程。熱點可預分 escrow 額度給不同副本，各自扣且各額度總和不超可售量，以換取更高並行度。</p>
+<p><strong>(d)</strong> 用 append-only WAL 或可恢復的交易儲存格式。記錄順序號、訂單 ID、舊新狀態或可重播變更、校驗及 commit 標記。先持久化 commit 才確認，group commit 合併 flush；checkpoint 定期縮短復原掃描。崩潰後只重播已提交操作，冪等去重。取消以另一條具唯一 ID 的狀態轉移或補償事件記錄，庫存只回補一次。權限控管、校驗與異地備份幫助稽核；若需抗具寫入權限者竄改，可把簽名或 hash 錨點存到獨立信任域。</p>
+<p><strong>(e)</strong> 流量洪水和機器人搶購可用邊緣限速、排隊、按帳號／設備的配額與背壓。帳號盜用靠安全登入、風險控管和必要的 MFA。重播和重複扣款靠具期限的請求識別碼與服務端冪等記錄。TLS 與服務端驗證保護傳輸；參數化查詢、嚴格授權與輸入驗證防注入及越權。價格、庫存、活動資格由服務端權威狀態計算，對競態與並行重試做檢查。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

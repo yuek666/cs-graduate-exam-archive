@@ -1,0 +1,1251 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山111｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山111｜硬體逐題詳解</h1>
+<p>本卷共18題，已逐題分析全部題號。 其中14題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>五大部分下18個獨立配分小數題號，保留1.1至5.3。原圖先補記入Markdown，cache計valid/dirty及2-way LRU；PTE/TLB格式未定另列4題條件疑義。新增可放大ALU架構圖；branch target adder與condition提早解算分開。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1.1</td><td>隔離/映射/保護；fault/translation成本</td><td>已詳解</td><td><a href="#q1-1">閱讀解析</a></td></tr><tr><td>Q1.2</td><td>大型TLB比較/功耗成本；set-assoc/分層</td><td>已詳解</td><td><a href="#q1-2">閱讀解析</a></td></tr><tr><td>Q1.3</td><td>write-back+dirty/protocol或write-through</td><td>已詳解</td><td><a href="#q1-3">閱讀解析</a></td></tr><tr><td>Q1.4</td><td>block words與ways獨立維度</td><td>已詳解</td><td><a href="#q1-4">閱讀解析</a></td></tr><tr><td>Q1.5</td><td>hit-under-miss與MSHR</td><td>已詳解</td><td><a href="#q1-5">閱讀解析</a></td></tr><tr><td>Q2.1</td><td>2²⁰PTE；20/21bits或alignment前提</td><td>疑義待確認</td><td><a href="#q2-1">閱讀解析</a></td></tr><tr><td>Q2.2</td><td>uniform iid約50%</td><td>已詳解</td><td><a href="#q2-2">閱讀解析</a></td></tr><tr><td>Q2.3</td><td>全references需2¹⁸entries；格式/分母另述</td><td>疑義待確認</td><td><a href="#q2-3">閱讀解析</a></td></tr><tr><td>Q3.1</td><td>212992bits</td><td>已詳解</td><td><a href="#q3-1">閱讀解析</a></td></tr><tr><td>Q3.2</td><td>151552bits</td><td>已詳解</td><td><a href="#q3-2">閱讀解析</a></td></tr><tr><td>Q3.3</td><td>153088bits含512LRU</td><td>已詳解</td><td><a href="#q3-3">閱讀解析</a></td></tr><tr><td>Q3.4</td><td>映射400；valid410/dirty420，PA/格式需假設</td><td>疑義待確認</td><td><a href="#q3-4">閱讀解析</a></td></tr><tr><td>Q3.5</td><td>2²⁰entries；2.5/2.625/2.75/4MiB依欄位</td><td>疑義待確認</td><td><a href="#q3-5">閱讀解析</a></td></tr><tr><td>Q4.1</td><td>2ns</td><td>已詳解</td><td><a href="#q4-1">閱讀解析</a></td></tr><tr><td>Q4.2</td><td>做不到；上限5/3</td><td>已詳解</td><td><a href="#q4-2">閱讀解析</a></td></tr><tr><td>Q5.1</td><td>無forwarding常規2stalls；讀寫時序另述</td><td>已詳解</td><td><a href="#q5-1">閱讀解析</a></td></tr><tr><td>Q5.2</td><td>AND/OR/共用ADD-SUB，附架構圖</td><td>已詳解</td><td><a href="#q5-2">閱讀解析</a></td></tr><tr><td>Q5.3</td><td>可搬target adder；提早比較需另加硬體</td><td>已詳解</td><td><a href="#q5-3">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q1-1">Q1.1 Virtual memory的目的與取捨</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明為何需要virtual memory，並解釋其優點與缺點。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：提供每process獨立的virtual address space、保護與彈性映射，並可用demand paging讓logical space大於可用DRAM。</strong>MMU依page table把VPN換成physical frame；OS只將目前需要的pages放memory，其他保留在backing store或待配置。</p>
+<p>優點包括隔離與access protection、程式不用依實體位置重定位、稀疏配置、sharing與copy-on-write、較簡單的programming model。代價包括page-table/TLB storage與translation latency、page faults的長I/O延遲、working set過大時thrashing，以及OS/MMU管理複雜度。Virtual memory不會讓disk與DRAM一樣快，也不是免除有限實體容量的成本。</p>
+<h2 id="q1-2">Q1.2 大型TLB的Associativity取捨</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>TLB通常比page table小很多，所以fully associative是合理設計。如果TLB容量擴大，fully associative仍是好選擇嗎？說明理由。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：TLB變大後不一定適合fully associative，常改用set-associative或分層TLB。</strong>小TLB可平行比較所有VPN tags，無conflict miss、找任意entry，硬體比較器數量仍可接受。</p>
+<p>Entry增加時，fully associative的parallel comparisons、wiring、match selection、power與critical-path latency一起增加。Set associative縮小每次比較的ways，在hit time/area與conflict misses間折衷；small fast L1 TLB配large L2 TLB也是合理設計。不是由「比page table小」這一點就能證明任意大小的TLB都該fully associative，仍需看工作負載與硬體預算。</p>
+<h2 id="q1-3">Q1.3 Multi-level cache的Write策略</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Modern systems通常有multi-level cache。寫入data時，哪類策略適合維護cache consistency？說明policy與所需配套。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：可採write-back配dirty bits與明確的write-back/invalidation protocol；若特別要求下一層立即取得每次寫入，也可採write-through配write buffer。</strong>這是設計申論題，沒有不依需求便唯一勝出的policy。</p>
+<p>例如L1 write-back：store先改L1並標dirty；evict dirty block前，將最新data寫到L2，再按L2的policy向下傳遞。下層若evict仍在上層的inclusive block，需先查/回收dirty owner並做必要back-invalidation，不能直接拿舊copy覆蓋新值。多core另需coherence protocol處理其他core持有的copies。</p>
+<p>Write-through使每次store也更新下一層，較容易維護該層copy，但增加頻寬需求，用write buffer減少CPU等待；write-back減少重複stores的traffic，但下層暫時可能較舊，需正確追蹤owner。<strong>正確性來自配套protocol，不能只說採write-back就使每層資料永遠相同。</strong></p>
+<h2 id="q1-4">Q1.4 Multi-word與Set-associative可同時存在</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解釋multi-word cache organization與set-associative organization有何差異，並說明兩者pros/cons。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：multi-word描述block包含多少words；set-associative描述每個index有多少候選blocks。兩者為不同設計維度。</strong>例如4-word block、2-way cache兩者兼具。</p>
+<p>較大block一次帶回鄰近words，可利用spatial locality、攤薄tag與transfer setup成本；但固定capacity下blocks變少，可能增加pollution/conflict，miss transfer量與penalty也可能增加。較高associativity讓相同index的不同blocks可同時留下，通常降低conflict misses；代價是更多tag comparators、result mux與replacement metadata，hit time/power可能提高。</p>
+<p>不能把「同block裡4 words」說成4-way：前者共用一個tag、由offset選word，後者每way有自己的tag、比較後選中哪一block。</p>
+<h2 id="q1-5">Q1.5 Nonblocking cache提高有效頻寬</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解釋nonblocking cache為何能提升cache bandwidth。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：在一個miss等待下層期間，仍可服務其他hit，甚至發出其他獨立miss。</strong>Blocking cache會讓後續access全部等前一miss完成；nonblocking採hit-under-miss及可能的miss-under-miss，重疊memory latency，提高一定時間可完成的requests數。</p>
+<p>需MSHR等結構追蹤未完成的block、接收目的與同block合併request，配合足夠ports、queues與下層bandwidth。它不會縮短每筆DRAM固有latency；若所有requests皆依賴前一結果或MSHR/下層飽和，效益有限。此區分latency與throughput，才說得清「提高cache bandwidth」的原因。</p>
+<h2 id="q2-1">Q2.1 4GiB程式的Page table容量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>第2部分共用：程式需要4GB memory space，但只分配2GB DRAM，page4KB，VM採write-back與LRU。(1)涉及的page table至少多大？原題未給PTE format與alignment。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：可確定完整flat table有2²⁰個PTE、PFN需19bits；實際bytes取決於valid/dirty等欄位、alignment與是否把metadata另存，題目未指定。</strong>以下先明說使用4GiB VA、2GiB可用實體frames、4KiB pages的packed flat table。</p>
+<p>Virtual pages=2³²/2¹²=2²⁰，frames=2³¹/2¹²=2¹⁹。因此每entry的PFN欄至少19bits。若再加present/valid1bit，每entry20bits，共<strong>20·2²⁰bits=2.5MiB</strong>；原題write-back若把dirty1bit也放在每PTE，則21bits，共<strong>2.625MiB</strong>。</p>
+<p>只計PFN array是19·2²⁰bits=2.375MiB，卻尚未說如何區分resident/nonresident；不能把它宣稱是完整可運作page table。常見若PTE對齊4bytes，則<strong>4MiB</strong>。Protection、backing-store位置、reference/LRU資料與多級table額外頁都可能增加，原題「at least」沒有定義哪些結構計入，故保留欄位表而非捏造唯一byte數。</p>
+<h2 id="q2-2">Q2.2 隨機無Locality的Page fault rate</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿第2部分4GB program/2GB DRAM/4KB page，CPU隨機存取資料，沒有locality。在quasi-stationary狀態估計page fault rate。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：約50%，採各virtual page獨立且均勻被存取的steady-state模型。</strong>2²⁰個virtual pages中，DRAM只能放2¹⁹頁，所以任一當下resident集合占全部一半。</p>
+<p>下一次uniform independent reference落在resident集合的機率為2¹⁹/2²⁰=1/2，故page fault rate≈1/2。LRU不能從無時間/空間locality的trace預測下一頁，因此不會把50%變小；write-back影響fault時可能需先寫回dirty victim的成本，不改此resident-hit比例。此結論依題意將random具體化為uniform iid；非均勻分布另需各頁probabilities。</p>
+<h2 id="q2-3">Q2.3 TLB Miss 75%的容量與分母</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿第2部分設定，若steady-state TLB miss rate為75%，TLB至少多大？原題未明列entry format或miss rate是否以全部references為分母。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若75%是全部references的unconditional miss rate，需至少2¹⁸=262,144 valid TLB entries；若只在resident references內量測，則為2¹⁷。實際bits還需TLB entry format。</strong></p>
+<p>沿上一小題uniform iid，TLB含T個不同有效VPN映射時，unconditional hit=T/2²⁰。Miss75%即hit25%，故T=0.25·2²⁰=<strong>2¹⁸ entries</strong>，小於2¹⁹ resident frames，容量上可行。</p>
+<p>每fully-associative entry至少要VPN20bits與PFN19bits；若另計valid1bit，為40bits，packed例子T·40=<strong>1.25MiB</strong>。若也存dirty1bit為41bits，即1.28125MiB，還未加permissions/ASID/replacement等。題問size若指entries則可給上面的數；若指bytes，格式未定不能只報某個數。</p>
+<p>若75%其實以「已resident」的references為分母，hit=T/2¹⁹，便得到<strong>2¹⁷ entries</strong>；page faults被另列，不屬該local miss rate。兩種分母不可混用；通常此題採第一種全部references解讀。</p>
+<h2 id="q3-1">Q3.1 Direct-mapped One-word block總Bits</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>第3部分共用32-bit processor、cache data capacity16KB、write-back、LRU。(1)採direct mapping、one-word block，cache總共需多少bits？詳解明列word4bytes、byte-address與valid/dirty假設。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：212,992bits，假設word=4bytes、32-bit byte address，並計每line valid1與dirty1。</strong>16KiB data有4096個4-byte lines，index12bits、offset2bits、tag32−12−2=18bits。</p>
+<p>總storage=4096·(data32+tag18+valid1+dirty1)=<strong>212,992bits</strong>。Direct mapping每set只有一line，沒有replacement choice，所以即使題幹說LRU，也不必另加LRU bits。此為data/tag/state之和，不含ECC與實體線路。</p>
+<h2 id="q3-2">Q3.2 Direct-mapped Four-word block總Bits</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿第3部分16KB data cache，改direct mapping、four-word block，總共需多少bits？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：151,552bits，沿用Q3.1的欄位假設。</strong>每block=4words=16bytes，lines=16384/16=1024，index10bits、byte offset4bits，tag=32−10−4=18bits。</p>
+<p>每line data128bits、tag18、valid1、dirty1，總1024·148=<strong>151,552bits</strong>。相較one-word case，總data固定131,072bits，但一個tag涵蓋更多words，tag/valid/dirty的份數減少，所以metadata下降。</p>
+<h2 id="q3-3">Q3.3 Two-way Four-word block與LRU</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿第3部分16KB data cache，改2-way set associative、four-word block，計write-back與LRU時總共需多少bits？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：153,088bits，計每set 1bit的exact 2-way LRU。</strong>Lines仍1024，但sets=512，index9bits，offset4bits，tag=32−9−4=19bits。</p>
+<p>Data/tag/valid/dirty共1024·(128+19+1+1)=152,576bits。每set有2way，只需1bit指出較舊way，共512bits，總<strong>153,088bits</strong>。不能每line都加一份set LRU，也不能因sets減半就把data capacity再減半。</p>
+<h2 id="q3-4">Q3.4 十Entry TLB的Storage</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以32-bit address存取有10 entries的TLB，每page4KB，TLB本身有多大？原印10不是2¹⁰；PA width與state fields未另列。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原印是10 entries，非2¹⁰；假設VA與PA皆32bits時VPN/PFN各20bits，但原題未明列PA width與entry欄位，因此實際總bits不唯一。</strong></p>
+<p>4KiB page使offset12bits；VA32給VPN20bits，若PA32也給PFN20bits。Fully associative TLB需存完整VPN tag與PFN：純映射部分10·(20+20)=<strong>400bits</strong>；含valid1bit/entry為<strong>410bits</strong>；若還有dirty1bit/entry為<strong>420bits</strong>。</p>
+<p>Permissions、ASID、replacement state、parity及alignment均未給，不另假造。若物理位址寬p，則將PFN改為p−12，純映射容量公式<strong>10[20+(p−12)]bits</strong>。TLB entry數與所cache的4KiB pages是不同單位，不能把10·4KiB當TLB本體大小。</p>
+<h2 id="q3-5">Q3.5 Page table的Entry數與欄位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿前小題32-bit VA與4KB page，相關page table有多大？分開計entry數與每entry storage。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：完整flat table可確定有2²⁰ entries；總bytes要知道PFN width、state bits與alignment。</strong>32-bit VA、4KiB pages給2^(32−12)=2²⁰個virtual pages，與TLB只有10 entries無關。</p>
+<p>沿PA32的例子，每PTE的PFN20bits。純PFN array為20·2²⁰bits=<strong>2.5MiB</strong>；加valid1bit為<strong>2.625MiB</strong>；再加dirty1bit共22bits，為<strong>2.75MiB</strong>。若採常見4-byte PTE，則為<strong>4MiB</strong>。</p>
+<p>Page table的index已是VPN，所以<strong>不必像fully associative TLB再逐entry重存完整VPN tag</strong>。若採sparse multilevel table，allocated pages取決於實際映射；原題無layout，以上明列flat模型與欄位，不把特定alignment當唯一答案。</p>
+<h2 id="q4-1">Q4.1 Average memory access time</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Clock cycle1ns，只有一level cache，所有data可在main memory找到；cache access1cycle、miss penalty20cycles、miss rate5%。求average memory access time。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：2ns。</strong>Clock1ns，hit time1cycle=1ns，miss penalty20cycles=20ns，miss rate5%。由AMAT=hit time+miss rate·miss penalty，得1+0.05·20=<strong>2ns</strong>。</p>
+<p>原印是miss <strong>penalty</strong>，表示在已付cache access之外的額外成本；不能再把hit time重複加進20。題明說所有data都在main memory，無需另加page fault或disk時間。</p>
+<h2 id="q4-2">Q4.2 40%平行部分無法達整體兩倍</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山111硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+Problem 1 : ( 10 % )
+題號 : 434001
+共 2 頁第 1 頁
+2 ,
+4.
+5.
+( 2 % ) Please explain why we need virtual memory and explmn its pros and cons.
+( 2 % ) TLB is usually much smaller than the page table. Hence, 11y associative is a good chOice tO
+design the TLB.Is it still a good chOice tO use fully associative if we enlarge the TLB size? Please
+explain your reasons.
+( 2 % ) The multi-level cache is usually applied i11 modern systems. Please determine what kind 0
+sfrategy is proper for cache consistency in writing data•
+( 2 % ) Please explain the difference between the multi-word cache organization and set-associative
+orgamzation and explain their pros and cons•
+( 2 % ) Please explain why the nonblocking cache can improve the cache bandwidth•
+Problem 2 : ( 30 % )
+You have to run a program, which requires 4GB Of memory space• Unf01tunatelY&#x27; your computer system
+only allocates 2GB DRAM tO this program. Hence, applying the virtual memory technique IS necessary&#x27;
+and we assume that the tOtal page size is 4KB. Besides, you also implement the write-back consistency
+policy and the LRU replacement policy in this virtual memory technique•
+( 10 % ) How large is the involved page table at least?
+2. ( 10 % ) We assume thattheCPU inyour system accesses the data inthisprogram randomly (i.e., no data
+locality). At the quasi-stationary, please show the approximated page fault rate•
+(10%) lfwehave a TLB inthis system and theTLB miss rate is 75 % at the quasi-stationary hOW large
+is the involved TLB at least?
+Problem 3 : ( 25 % )
+NOW, yo have a 32-bit processor, including a cache with 16KB data• We assume that the write-back
+consistency policy and the LRI-J replacement policy are bOth implemented in this cache as well• Please
+analyze the different architecture designs below.
+1.
+2.
+3.
+4 ,
+5.
+( 5 % ) How many total bits are required if the direct-mapping strategy is in 、 and the one-word
+block is considered?
+( 5 % ) How many tOtal bits are required if the direct-mapping strategy is involved, and the four-word
+block is considered?
+( 5 % ) How many tOtaI bits are reqmred if the two-way set-associative strategy is involved&#x27; and the four-
+word block is considered?
+( 5 % ) TLB is usually adopted in modern systems.lf we use the 32-bit address tO access the TLB with
+10 entries and each page size is 4KB hOW large is the involved TLB?
+( 5 % ) By following the previous question, hOW large is the involved page table?
+Problem 4 : ( 20 % )
+The clock cycle time Of a given processor is 1 ns. we assume only one level cache is installed in this system
+and every data can be found in the main memory• B esides&#x27; we know the miss penalty is 20 clock cycles;
+the average miss rate is 5 % ; the cache access time is one clock cycle• TOdaY&#x27; we have a program&#x27; and 40 %
+Of codes can be executed parallelly.
+( 10 % ) Please find the average memory access time Of th1S system.
+1.
+2. ( 10 % ) How many cores dO you have tO use tO double the performance Of this system? Please explain
+your answer.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿第4部分系統，程式有40%可parallel execution。要使整個系統performance加倍，需要幾個cores？解釋理由。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：任何有限或無限cores都做不到。</strong>採40%是原execution time可理想平行的比例，Amdahl speedup S(N)=1/(0.6+0.4/N)。</p>
+<p>令S(N)≥2，需0.6+0.4/N≤0.5，左邊已至少0.6，矛盾。即使N→∞，S上限1/0.6=5/3≈1.667&lt;2。增加cores不會把60%的serial work消除；此結論甚至在忽略同步與memory contention的最理想條件下仍成立。</p>
+<h2 id="q5-1">Q5.1 無Forwarding的RAW需要Stall</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山111硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+題號 : 434001
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+共 2 頁第 2 頁
+Problem 5 : ( 15 % )
+Figure 1 shows a 5-stage pipelined MIPS CPU to support a simple code Figure 2 · We need to spend one
+clock cycle tO complete all tasks in each pipeline stage.
+PCSrc
+丨 0 X
+EXTM E M
+Add
+Add
+granch
+Shåt
+AL S 「 0
+Read
+Address
+R ead
+Read
+on
+Registers
+ALL•J ALLJ
+Read
+Address
+01
+阝 5-0 |
+Sign
+ALU
+extend
+! 21 一 1
+A LU 0
+lnsttuction
+R410
+Figure 1
+sub $ 2 , $ 1 , $ 3
+and $ 12 , $ 2 , $ 5
+or $ 13 , $ 6 , $ 2
+add $ 14 , $ 2 , $ 2
+sw $ 15 , 100 ( $ 2 )
+Figure 2
+( 5 % ) DO we need to stall this architecture in Figure 1 to run the code in Figure 2 ? lfyes, please determine
+hOW many cycles we should stall and explain your reasons.lf not, please describe your reason.
+2.
+( 5 % ) TO support the code in Figure 2 , please design a minimum viable product (MVP) of the ALU in
+Figure l. YO need tO shOW the ALU architecture.
+( 5 % ) ls it possible to move the Adder from the third pipeline stage to the second pipeline stage? If yes,
+please explain your re-design strategy.lf not, please describe your reason.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原圖為five-stage MIPS，每stage1cycle。程式為sub $2,$1,$3；and $12,$2,$5；or $13,$6,$2；add $14,$2,$2；sw $15,100($2)。依圖中的datapath是否需要stall？若需要，幾cycles並說明；否則說明理由。圖沒有畫forwarding/hazard detection unit。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：圖中沒有forwarding，採WB前半寫、ID後半讀的classic register-file時序，需2個stall cycles。</strong>sub產生$2，緊接and在ID讀$2，不能直接進EX使用舊值。</p>
+<div class="tablewrap"><table><thead><tr><th>instruction</th><th>IF</th><th>ID／等待</th><th>EX</th><th>MEM</th><th>WB</th></tr></thead><tbody><tr><td>sub $2,$1,$3</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>and $12,$2,$5</td><td>2</td><td>3、4等待；5讀新值</td><td>6</td><td>7</td><td>8</td></tr><tr><td>or $13,$6,$2</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>add $14,$2,$2</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>sw $15,100($2)</td><td>7</td><td>8</td><td>9</td><td>10</td><td>—</td></tr></tbody></table></div>
+<p>Stall時freeze PC與IF/ID、往EX插bubble；表中的or在解除stall後的cycle5完成有效fetch，之後各consumer都已讀得到$2。圖沒有hazard unit，若硬體不會自動停，須在sub後插2個NOP取得同樣間距。</p>
+<p>若register file不允許同cycle WB寫後ID讀，and要等到cycle6讀，則需3stalls。若另加EX/MEM與MEM/WB forwarding則此純ALU producer序列可0stalls，但那是修改圖，不能直接拿來回答原架構。此處把採用的register時序清楚列出。</p>
+<h2 id="q5-2">Q5.2 支援五條指令的ALU最小功能架構</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山111硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+題號 : 434001
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+共 2 頁第 2 頁
+Problem 5 : ( 15 % )
+Figure 1 shows a 5-stage pipelined MIPS CPU to support a simple code Figure 2 · We need to spend one
+clock cycle tO complete all tasks in each pipeline stage.
+PCSrc
+丨 0 X
+EXTM E M
+Add
+Add
+granch
+Shåt
+AL S 「 0
+Read
+Address
+R ead
+Read
+on
+Registers
+ALL•J ALLJ
+Read
+Address
+01
+阝 5-0 |
+Sign
+ALU
+extend
+! 21 一 1
+A LU 0
+lnsttuction
+R410
+Figure 1
+sub $ 2 , $ 1 , $ 3
+and $ 12 , $ 2 , $ 5
+or $ 13 , $ 6 , $ 2
+add $ 14 , $ 2 , $ 2
+sw $ 15 , 100 ( $ 2 )
+Figure 2
+( 5 % ) DO we need to stall this architecture in Figure 1 to run the code in Figure 2 ? lfyes, please determine
+hOW many cycles we should stall and explain your reasons.lf not, please describe your reason.
+2.
+( 5 % ) TO support the code in Figure 2 , please design a minimum viable product (MVP) of the ALU in
+Figure l. YO need tO shOW the ALU architecture.
+( 5 % ) ls it possible to move the Adder from the third pipeline stage to the second pipeline stage? If yes,
+please explain your re-design strategy.lf not, please describe your reason.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>為支援第5部分上述五條指令，設計原圖ALU的minimum viable product，必須畫出ALU architecture。完整datapath與code仍見原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：32-bit AND、OR與可加減的adder，最後以MUX選結果；sw用加法計effective address。</strong>可共用adder算A+B或A−B，B′=B XOR {32{SUB}}，Cin=SUB。</p>
+<p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1111_ALU.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1111_ALU.svg" alt="AND OR與共用加減Adder的ALU架構" loading="lazy"></a></p>
+<p><a href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1111_ALU.svg">放大ALU圖</a></p>
+<div class="tablewrap"><table><thead><tr><th>instruction</th><th>ALU input A</th><th>ALU input B</th><th>operation</th></tr></thead><tbody><tr><td>sub</td><td>Reg[$1]</td><td>Reg[$3]</td><td>A+~B+1</td></tr><tr><td>and</td><td>Reg[$2]</td><td>Reg[$5]</td><td>A AND B</td></tr><tr><td>or</td><td>Reg[$6]</td><td>Reg[$2]</td><td>A OR B</td></tr><tr><td>add</td><td>Reg[$2]</td><td>Reg[$2]</td><td>A+B</td></tr><tr><td>sw</td><td>Reg[$2]</td><td>sign-extend(100)</td><td>A+B，寫入data另取Reg[$15]</td></tr></tbody></table></div>
+<p>只支援這段code時不需multiplier、divider、shifter或SLT；branch target用圖中獨立adder也非此ALU的必需功能。若要求完整MIPS add/sub的signed-overflow trap，可另產生Overflow=(carry into MSB XOR carry out MSB)，交由exception控制處理；最低資料路徑功能仍如圖。已枚舉65536組8-bit operands驗證此32-bit add/sub公式的mod2³²結果。</p>
+<h2 id="q5-3">Q5.3 將Branch target adder從EX移到ID</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山111硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 111 學年度碩士班暨碩士在職專班招生考試試題
+科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
+題號 : 434001
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+共 2 頁第 2 頁
+Problem 5 : ( 15 % )
+Figure 1 shows a 5-stage pipelined MIPS CPU to support a simple code Figure 2 · We need to spend one
+clock cycle tO complete all tasks in each pipeline stage.
+PCSrc
+丨 0 X
+EXTM E M
+Add
+Add
+granch
+Shåt
+AL S 「 0
+Read
+Address
+R ead
+Read
+on
+Registers
+ALL•J ALLJ
+Read
+Address
+01
+阝 5-0 |
+Sign
+ALU
+extend
+! 21 一 1
+A LU 0
+lnsttuction
+R410
+Figure 1
+sub $ 2 , $ 1 , $ 3
+and $ 12 , $ 2 , $ 5
+or $ 13 , $ 6 , $ 2
+add $ 14 , $ 2 , $ 2
+sw $ 15 , 100 ( $ 2 )
+Figure 2
+( 5 % ) DO we need to stall this architecture in Figure 1 to run the code in Figure 2 ? lfyes, please determine
+hOW many cycles we should stall and explain your reasons.lf not, please describe your reason.
+2.
+( 5 % ) TO support the code in Figure 2 , please design a minimum viable product (MVP) of the ALU in
+Figure l. YO need tO shOW the ALU architecture.
+( 5 % ) ls it possible to move the Adder from the third pipeline stage to the second pipeline stage? If yes,
+please explain your re-design strategy.lf not, please describe your reason.
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>可否將原圖第3個pipeline stage的Adder移到第2個stage？若可，解釋redesign策略；若不可，說明理由。此指EX中的branch-target adder，不是IF的PC+4 adder或主ALU。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：可以，搬移的是PC+4加branch offset的adder；branch condition若仍在原階段，並不自動提早resolution。</strong>IF/ID本來已保存該instruction的PC+4，ID也可由instruction immediate sign-extend後shift-left2，所以可在ID直接算target=(PC+4)+(imm&lt;&lt;2)。</p>
+<p>將此target隨ID/EX、EX/MEM傳到原本選PC的位置，同時保留各instruction的Branch control與condition對齊即可。原EX的target adder可移除；ID增加的組合路徑需重新檢查clock period，不能只因功能可行就保證仍是同一clock。</p>
+<p>若還要<strong>在ID就決定branch</strong>，另需在ID放register comparator、提早decode branch並接PCSrc，加入對尚未write-back operands的ID forwarding或stalls；flush被誤fetch的instruction。這些是額外改造，不是移adder本身就完成。題給code沒有branch，移target adder不會解決Q5.1的$2 RAW，仍須處理原資料相依。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

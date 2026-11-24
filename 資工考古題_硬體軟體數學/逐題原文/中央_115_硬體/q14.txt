@@ -1,0 +1,34 @@
+﻿14 ,
+What specific OS features ate critical for high-performance AI/Machine Learning
+workloads?
+B.
+C.
+Huge Pages / Large Pages suppolf reduces TLB miss rates when training
+models with massive datasets.
+NUMA (Non-Uniform Memory Access) awareness allows the OS to schedule
+threads on CPU cores that are physically closer to the memory bank holding the
+training data.
+GPUDirect ()r sim ilar RDMA technologies) enables network adapters to move
+data directly to/from GPU memory, bypassing the CPU and system RAM
+AI WorkIoads typically prefer Fine-Grained Context Switching (frequent
+switching) tO maxi mize CPU responsiveness during training.
+Containerization (e.g., Docker/Kubernetes) is preferred over full Virtual
+Machines for AI deployment due to lower overhead and direct access to
+hardware driverS.
+How does OS design adapt for SoIid State Drives (SSDs) compared to HDDs?
+A.
+B.
+C.
+D.
+SSDs perform "in-place updatest'just like HDDs, allowing data to be
+overwritten physically in the same location without erasure.
+The Flash TransIation Layer (FTL) maps logical block addresses (LBA) to
+physical pages, hiding the complexity 0f erase blocks from the OS.
+The TRIM command allows the OS to inform the SSD which data blocks are no
+longer considered in use (e.g., after file deletion), aiding internal Garbage
+Collection.
+Write Amplification is a phenomenon where the actual amount of data written
+to the flash chips is greater than the amount of data written by the host OS ,
+Wear LeveIing algorithms are implemented by the OS kernel to ensure all SSD
+cells effectively have the same | ifespan
+, 王面有試

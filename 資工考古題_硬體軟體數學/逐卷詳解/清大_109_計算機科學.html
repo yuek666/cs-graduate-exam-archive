@@ -1,0 +1,309 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大109｜計算機科學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大109｜計算機科學逐題詳解</h1>
+<p>本卷共12題，已逐題分析全部題號。 其中10題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 4 題，補齊其餘 8 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>見逐步解答</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>AD、CE、DF、AB、BE、EG，總權重 39</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>見逐步解答</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>通常為 24；若座位各有固定標號則 120</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>見逐步解答</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>9 天，且可達</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>(a) O(n²)，(b) O(2ⁿ)，均為緊界</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>見逐步解答</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>把總和為 2B 的正整數實例加上一個 B 作第三組</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>(a) 假、(b) 假、(c) 假、(d) 假</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>(a) 15(4(∅,12),20(18(17,19),25))；(b) 15(4(∅,12),19(18,20))</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>三問都可以。前兩問用單位三角形，第三問用一邊中分的等邊四環</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 清大109計算機科學Q1：否定量詞敘述</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大109計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10 points) Consider L = {an b n} and the statement
+S= :3 integer m (Vstring w E L, lwl 2:m (:3xy z = w (Vn (xy n z EL)))) .
+Write the statement of ,s (the negation of S).
+Hint:-, S= (_ integer m ( :3 string w E L, lwl2:m (_xy z = w (_ n (_ ))))</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>L={aⁿbⁿ}，命題S=∃整數m [∀字串w∈L，|w|≥m (∃xyz=w [∀n，xyⁿz∈L])]。寫¬S，亦即S的否定。提示保留原文括號骨架，替換量詞與內部條件。</p>
+<h3>4. 詳解</h3>
+<p>原卷主檔在軟體：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
+<p><strong>答案：依序填∀、∀、∃、xyⁿz∉L。</strong>以原題的限制量詞寫成：</p>
+<pre><code data-language="text">∀ integer m,
+  ∃ w∈L with |w|≥m,
+    ∀ decompositions xyz=w,
+      ∃ n such that xy^n z∉L.</code></pre>
+<p>原句先說存在某個m，使所有足夠長的w都存在一種分解，對每個n都仍在L。逐層否定就是：任給m，都找得到某個足夠長w，讓所有分解都至少有某個n失敗。</p>
+<p>若不用限制量詞，最後一層可寫∀x,y,z [xyz=w ⇒ ∃n(xyⁿz∉L)]。不存在分解等其他定義問題不需額外改寫；這裡僅對原式做邏輯否定。</p>
+<p><strong>易錯點：</strong>不要自行補上常見pumping lemma中的|y|&gt;0、|xy|≤m等原式沒有列出的條件。題目要求原敘述的否定，不是重寫另一個定理。</p>
+<h2 id="q02">Q2 生成樹與 Kruskal</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大109計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (5 points) (a) What is a spanning tree?
+(5 points) (b) Given an undirected, weighted graph in Figure 1, what is the
+minimum spanning tree (MST)?
+( 5 points) ( c) Describe the sequence of adding edges to form the MST of the graph
+in Figure 1 using the greedy Kruskal&#x27;s algorithm.
+C
+Figure 1 A weighted Graph
+Hint: (1) AD (2) _ (3) _ (4) · _ (5) _ (6) _</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>（a）定義生成樹。（b）求圖 1 的最小生成樹。（c）從 AD 開始，列出 Kruskal 加邊次序。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> AD、CE、DF、AB、BE、EG，總權重 39。</p>
+<p>(a) 生成樹是含原圖所有頂點的連通無環子圖，有 |V|−1 條邊。</p>
+<p>(b)(c) 依權重升序逐邊檢查，只有兩端在不同連通分量才加。5 的 AD、CE 均加入；6 的 DF 把 F 接到 AD；7 的 AB 把 B 接到 ADF，BE 再連到 CE。此時除了 G 外皆已連通，8 的 BC、EF 及 9 的 BD 都會成環；EG 以 9 接入 G。六條邊總重 5+5+6+7+7+9=39。AD 與 CE 同權，AB 與 BE 同權；在不違背題目指定 AD 先選時，同權次序可交換，邊集合相同。</p>
+<h2 id="q03">Q3 清大109計算機科學Q3：Euclidean algorithm</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大109計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (8 points) Use the Euclidean algorithm to find the greatest common divisor of
+167,076 and 1,928,737.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以Euclidean算法求167,076與1,928,737的最大公因數。</p>
+<h3>4. 詳解</h3>
+<p>原卷主檔在軟體：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
+<p><strong>答案：gcd(167076,1928737)=1。</strong>依題意列歐幾里得過程：</p>
+<pre><code data-language="text">1928737 = 11×167076 + 90901
+167076  = 1×90901 + 76175
+90901   = 1×76175 + 14726
+76175   = 5×14726 + 2545
+14726   = 5×2545 + 2001
+2545    = 1×2001 + 544
+2001    = 3×544 + 369
+544     = 1×369 + 175
+369     = 2×175 + 19
+175     = 9×19 + 4
+19      = 4×4 + 3
+4       = 1×3 + 1
+3       = 3×1 + 0</code></pre>
+<p>每步使用gcd(a,b)=gcd(b,a mod b)，答案保持不變，最後非零餘數1即為gcd。只寫1而沒有過程，未完整回應題目要求使用Euclidean algorithm。</p>
+<h2 id="q04">Q4 五人圓排列</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大109計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (5 points) Five people occupy five seats. If five seats are arranged in a circle, how
+many different ways can the five people select their seats?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五人坐圓桌的五張椅子，有多少種安排？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 圓排列慣例視旋轉相同。座位若有固定標號，答案不同。</p>
+<p><strong>答案：</strong> 通常為 24；若座位各有固定標號則 120。</p>
+<p>以一個指定的人作基準，順時針依序排其他四人。每個旋轉等價類剛好有一個這樣的代表，故為 4!=24。題目沒有把鏡射視為相同。若固定座位的標號也要計入，基準人物可坐五個位置，乘 5 得 120。</p>
+<h2 id="q05">Q5 清大109計算機科學Q5：握手定理</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大109計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (4 points) Let G = (V, E) be a graph. If Vhas twelve members, in which four
+members each has a degree of three, and the degree of each remaining member is
+five, how many members does E have?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>圖G=(V,E)有12個頂點，其中4點各度3，其餘各度5，求E的元素數（邊數）。</p>
+<h3>4. 詳解</h3>
+<p>原卷主檔在軟體：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
+<p><strong>答案：26條邊。</strong>12個頂點中4個degree為3，其餘8個degree為5，度數和4×3+8×5=52。無向圖每條邊貢獻兩個端點度數，因此2|E|=52，得|E|=26。</p>
+<p><strong>易錯點：</strong>不是每個degree為3的點產生3條「獨立新邊」；同一條邊在兩端會被重複算，所以最後除2。</p>
+<h2 id="q06">Q6 19 人每天更換兩位鄰座</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大109計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (8 points) A class at a college consists of 19 students who sit at a circular table.
+The instructor wants each student to sit next to two different classmates each day.
+For how many days can they do this?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>19 名同學圍圓桌，每人每天的兩位鄰座都要是從未坐過自己旁邊的人。最多安排幾天？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 9 天，且可達。</p>
+<p>每個人只有 18 名其他同學可當鄰居，每天用掉 2 名，故最多 9 天。編號 0…18，第 d 天按 0,d,2d,…,18d（mod 19）順時針坐，d=1,…,9。19 是質數，每種 d 都走過 19 個不同位置；編號 x 的鄰居為 x+d、x−d（mod 19），九組 ±d 互斥且覆蓋全部 18 個非零差值。</p>
+<h2 id="q07">Q7 兩條一階遞迴的緊上界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大109計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (2 x 5 points) Please find the tight asymptotic upper bounds of the following
+recurrences in big-0 notation and also justify your answers.
+(a) T(n) = T(n-1) + 2n
+(b) T(n) = 2T(n-1) + n</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求（a）T(n)=T(n−1)+2n 和（b）T(n)=2T(n−1)+n 的緊漸近上界並說明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) O(n²)，(b) O(2ⁿ)，均為緊界。</p>
+<p>以非負常數 T(0) 為基底。(a) 展開得 T(0)+Σ₂ᵢ，其中 i=1…n，亦即 T(0)+n(n+1)。(b) 除以 2ⁿ，每輪加 n/2ⁿ；級數 Σᵢ₌₁ⁿ i/2ⁱ=2−(n+2)/2ⁿ。因此 T(n)=(T(0)+2)2ⁿ−n−2。非負基底使指數係數為正，兩式各達到相應 Θ 界。</p>
+<h2 id="q08">Q8 清大109計算機科學Q8：LIS的O(n²)動態規劃</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大109計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (8 points) Given a sequence of n integers A = ( a11 a 2, ••• , a1i), the longest
+increasing subsequence problem is to find a longest subsequence
+( ai1 , ai2, .•. , aik) of A such that i1 &lt; i2 &lt; ··· &lt; ik and ai1 &lt; ai 2 &lt; ··· &lt; aik·
+For example, (1,2,5,8) is a longest increasing subsequence of (4,1,7,5,2,5,8,4).
+Please use the dynamic programming technique to design an O(n 2 ) time
+algorithm for solving the longest increasing subsequence problem. Please also
+justify your algorithm and its time complexity.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>整數序列A=(a₁,…,aₙ)的最長嚴格遞增子序列須索引i₁&lt;…&lt;iₖ且值aᵢ₁&lt;…&lt;aᵢₖ。例如(4,1,7,5,2,5,8,4)的LIS可為(1,2,5,8)。請用DP設計O(n²)演算法，並證正確性及時間複雜度。</p>
+<h3>4. 詳解</h3>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。</p>
+<p><strong>答案：以dp[i]代表以A[i]作最後一項的最長嚴格遞增子序列長度。</strong></p>
+<pre><code data-language="text">for i = 1..n:
+    dp[i] = 1
+    parent[i] = NONE
+    for j = 1..i-1:
+        if A[j] &lt; A[i] and dp[j]+1 &gt; dp[i]:
+            dp[i] = dp[j]+1
+            parent[i] = j
+answer = max_i dp[i]</code></pre>
+<p>以原題A=(4,1,7,5,2,5,8,4)追蹤，dp依序為(1,1,2,2,2,3,4,3)，最長長度4，可回溯得到(1,2,5,8)。嚴格遞增用&lt;，不能用≤把相等的5也接上。</p>
+<p>正確性：以i結尾的最優序列，若長度大於1，倒數第二項一定是某個j&lt;i且A[j]&lt;A[i]。去掉A[i]後的前綴若不是以j結尾的最優解，就能換成更長前綴而矛盾；枚舉所有合法j便涵蓋所有可能。依i遞增，所需dp[j]已算好。總比較Σ(i−1)=n(n−1)/2，時間O(n²)，dp與parent空間O(n)。</p>
+<p><strong>易錯點：</strong>子序列可跳過元素，與必須連續的substring／subarray不同。</p>
+<h2 id="q09">Q9 從兩等和分割歸約到三等和分割</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大109計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (7 points) Given a set S of n numbers, the k-partition problem is to determine
+whether or not S can be partitioned into k subsets of the same sum. For
+example, let S = {1,2,9,12,18}. Then for the two-partition problem, we indeed
+can partition S into two subsets S1 = {1,2,18} and S2 = {9,12} such that the
+sum of all elements in S1 equals to the sum of all elements in S2 • In fact, it can
+be proved that the two-partition problem is NP-complete. In the situation where
+the two-partition problem is already NP-complete, please prove that the
+three-partition problem is also NP-complete.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>給 n 個數，判斷能否分成 k 組等和。已知 k=2 為 NP 完全，證明 k=3 也為 NP 完全。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以二進位編碼的正整數為輸入，k 是分組數。題目未限定每組恰有三個數。</p>
+<p><strong>答案：</strong> 把總和為 2B 的正整數實例加上一個 B 作第三組。</p>
+<p>先驗證三組的組別標籤：掃描各數恰分配一次，計算三組總和，多項式時間可完成。若原總和為 2B，加入 B 得總和 3B，故每組和必為 B。若可二分，直接加一組 {B}；反向因原元素皆正，新增的 B 單獨占一組，剩下就是原實例的二分。若原總和為奇數，映到固定否例 {1,2,4}。若題意嚴格要求集合且 B 已在原集合內，正數條件保證原題為是例（{B} 和剩餘數），映到固定是例 {1,2,3,4,5,6}，以 (1,6)、(2,5)、(3,4) 分組。運算及輸出位元長度皆為多項式。</p>
+<h2 id="q10">Q10 四項演算法判斷</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大109計算機科學原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大109計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+10. (4 x 2 points) True or False Questions. If your answer is False, please briefly
+justify. (No point is given without justification if the answer is False)
+(a) Iff(n) = O(g(n)), we can say that g(n) 2: f(n) for n &gt; 1.
+(b) Merge Sort has worst-case time complexity O(n log n), while the worst-case
+time complexity of Insertion Sort is O(n 2). One weakness of Merge Sort is
+that it requires additional space. Therefore, if space allows, we should always
+use Merge Sort for better efficiency.
+( c) Searching a specific key in a binary search tree takes O(log n) time, where n
+is the number of keys in the binary search tree.
+
+〔PDF 第 4 頁〕
+~~~•*•l®•~&amp;~±-~~A·~~
+*IWJ¾tUitl: £ti!tt~~#*
+~~# 13 ( ft~~ ) : 2301
+#_4_1{ , J_3_J{
+(d) Given the pre-order and level-order traversal sequences, we can construct a
+unique binary tree.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷（a）f=O(g) 則 n&gt;1 時 g≥f；（b）空間充足總應用 merge sort 勝過 insertion sort；（c）任何 BST 查找 O(log n)；（d）前序和層序可唯一重建二元樹。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 假、(b) 假、(c) 假、(d) 假。</p>
+<p>(a) O(g) 容許常數倍，且只在足夠大的 n 以後成立；f=2n、g=n 便是反例。</p>
+<p>(b) 原述最壞上界成立，但已排序陣列上的 insertion sort 可以只做 Θ(n) 次檢查，而標準 merge sort 仍 Θ(n log n)。</p>
+<p>(c) 需 O(h)，例如依遞增鍵插入普通 BST 形成右鏈，查最大鍵須 Θ(n)；平衡時才保證 O(log n)。</p>
+<p>(d) 根 r 的唯一兒子 s 放左或右，前序和層序都是 r,s，兩棵有序二元樹不同。</p>
+<h2 id="q11">Q11 AVL 插入及刪除</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大109計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (2x4 points) Given the A VL tree below, please answer the following
+sub-problems.
+Figure 2. The given A VL tree.
+(a) Please sequentially insert the following keys into the given AVL tree: 17, 19,
+18. Please show the final result of the A VL tree after all the keys are inserted.
+Only the final result is needed, no step-by-step illustration is required.
+(b) Continue with the previous sub-problem. After the keys in sub-problem (a)
+are inserted, please sequentially delete keys 25 and 17 (when deleting a
+non-leaf node from the AVL tree, please replace it by the node with the
+largest key in its left subtree). Please show the final AVL tree only (no
+step-by-step illustration is required).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以原圖的 AVL 為起點。（a）依序插入 17、19、18。（b）依序刪 25、17，非葉替換用左子樹最大鍵。各畫最終樹。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 15(4(∅,12),20(18(17,19),25))；(b) 15(4(∅,12),19(18,20))。</p>
+<p>用「鍵(左,右)」記錄樹形，∅ 表示無子點。先插 17 到 20 左側，19 到 17 右側，18 到 19 左側，17 因右左型失衡，先右旋 19 再左旋 17，20 的左子樹改為 18(17,19)。</p>
+<p>刪 25 後，20 左重而左兒 18 平衡，對 20 右旋，使 18 的左右為 17 與 20(19,∅)。再刪葉 17，18 右重而右兒 20 左重，先右旋 20 再左旋 18，得到 19(18,20)。根 15 左子樹保持 4(∅,12)，各點左右高差均至多 1。</p>
+<h2 id="q12">Q12 頂點中心與絕對中心</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/109/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大109計算機科學原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大109計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_109_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+12. Given a connected and weighted graph G = (V, E), where all the edge weights
+are positive integers. The eccentricity e( v) of a vertex v E V is the greatest
+shortest path distance between v and any other vertex. That is,
+e(v) = maxuevd(v, u) , where d(v, u) denotes the shortest path distance
+between vertices v and u. For example, in the following figure,
+e(b) = max{d(b,a1d(b,c),d(b,d)} = 9.
+
+〔PDF 第 5 頁〕
+~~*•*•l~•~&amp;~±-~~A.~4
+~ ;,1rJ)Im&gt;i1J : £~it~~#*
+~~# § ( ~~~ ) : 2301
+#_4_J{ , J_4_J{
+Please answer the following questions.
+(a) (3 points) A center of a graph is a vertex that incurs the minimum eccentricity.
+That is, a center c is defined as: c = argminvevE(v). Is it possible for a graph to
+have more than one center? If yes, please provide an example; If no, please
+provide a proof.
+(b) (2 x 3 points) In contrast to the center, which must be a vertex, an absolute center
+is a point that can be on an edge or on a vertex, such that its maximum shortest
+path distance to all vertices is minimum. Take the following graph as an example,
+the point x is an absolute center, because the shortest path distances from x to
+vertices a, b, c, dare 6.5, 2.5, 6.5, 2.5, respectively. That is, the maximum
+shortest path distance fromx to all the other vertices is 6.5, which is minimum
+among all possible cases.
+Given the definition of the absolute center, we know that there may be multiple
+absolute centers in a graph. So, please answer the following questions.
+(b-i) If there are multiple absolute centers in a graph, can all of them be on vertices,
+i.e., no absolute center is on an edge? If yes, please provide an example; If no,
+please provide a proof.
+(b-ii) If there are multiple absolute centers in a graph, can some of them be on vertices,
+and some of them be on edges at the same time? If yes, please provide an
+example; If no, please provide a proof.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>（a）可有多個頂點中心嗎？（b-i）多個絕對中心可否全位於頂點？（b-ii）可否同時有頂點與邊內的絕對中心？給例或證明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 三問都可以。前兩問用單位三角形，第三問用一邊中分的等邊四環。</p>
+<p>(a)(b-i) 每邊長 1 的三角形，任一頂點到其他頂點的最大距離為 1，所以三個頂點都是中心。任一邊內點距離第三頂點為 1+min(t,1−t)&gt;1，故絕對中心也恰是三頂點。</p>
+<p>(b-ii) 取四環 A–B–C–D–A，每邊長 2。從任何邊內點（含端點）到對邊的兩個頂點，距離為 2+t 與 4−t，其中 t∈[0,2]，最大值至少 3；各邊中點達到 3。現在在 AB 中點增設頂點 M，把 AB 分成兩段長 1。原四頂點的距離及上述下界仍有效。M 到原四點的最大距離為 3；BC、DA 的中點到原四點的最大距離亦為 3，到 M 的距離各為 2。因此 M 是頂點絕對中心，BC、DA 的中點是邊內絕對中心。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

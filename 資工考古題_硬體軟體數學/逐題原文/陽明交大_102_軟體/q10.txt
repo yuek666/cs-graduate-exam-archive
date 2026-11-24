@@ -1,0 +1,56 @@
+(5%) Figure 7 presents the code for computing the number of connected components in an undirected graph. In the code, the undirected graph is stored in the form of adjacency lists. The graph has N vertices, which correspond to vertices[N] at Line 25. Each vertex is a tVertex structure as given at Line 9~20. The function ConnectUndirected(v1, v2) is used for creating an undirected edge between vertex v1 and vertex v2. The function NumberOfComponents() at Line 36 will return the number of connected components in the graph.
+ 
+Please complete the code by filling the blanks in Figure 7. There are a total of three blanks at Line 30, 32, and 43 to be filled.
+ 
+Figure 7. Code for computing the number of connected components of an undirected graph
+ 
+```cpp
+#define N 10
+ 
+struct tListNode
+{
+    int v;
+    tListNode *pNext;
+};
+ 
+struct tVertex
+{
+    bool visited;
+    tListNode* pAdjList;
+    tVertex() { pAdjList = 0; visited = false;}
+ 
+    void Connect (int v)
+    {
+        tListNode *pNeighbor = new tListNode;
+        pNeighbor->v = v;
+        pNeighbor->pNext = pAdjList;
+        pAdjList = pNeighbor;
+    }
+};
+ 
+tVertex vertices[N];
+ 
+void DFS (int v)
+{
+    tListNode *pN;
+    vertices[v].visited = ______;                // line 30
+    for (pN = vertices[v].pAdjList; pN; ______)  // line 32
+        if (!vertices[pN->v].visited) { DFS(pN->v); }
+}
+ 
+int NumberOfComponents ()
+{
+    int k;
+    int cnt = 0;
+    for (k = 0; k < N; k++) vertices[k].visited = false;
+    for (k = 0; k < N; k++) {
+        if (!vertices[k].visited) { ______ }     // line 43
+    }
+    return cnt;
+}
+ 
+void ConnectUndirected(int v1, int v2)
+{
+    vertices[v1].Connect(v2); vertices[v2].Connect(v1);
+}
+```

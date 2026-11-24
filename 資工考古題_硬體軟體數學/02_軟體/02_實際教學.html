@@ -1,0 +1,203 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>軟體實際教學：程式語意、資料結構與演算法</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>軟體實際教學：程式語意、資料結構與演算法</h1>
+<p>本冊依 S01–S14 教學。程式片段須依標示的語言與前提理解；所有帶做與練習均為自編，原考古題另以章末連結銜接。重點是能追蹤狀態、建立成本模型，並解釋正確性。</p>
+<p><a href="../08_實際教學.html">課程總入口</a> · <a href="00_範圍與重點.html">範圍與原題</a> · <a href="../04_讀書與教學順序.html">12階段安排</a></p>
+<h2 id="s01">S01 C／C++基礎與程式追蹤</h2>
+<p><a href="03_考古題詳解.html#s01">閱讀對應原題詳解</a></p>
+<h3>先理解：物件、位址、指標與值</h3>
+<p>陣列存放一串元素；指標的值是一個位址。C中常見的<code>a[i]</code>等同<code>*(a+i)</code>，但這個運算必須仍指向合法範圍。<code>p+1</code>跨一個p所指型別的元素，若int佔4 bytes，就移動4 bytes，而非1 byte。</p>
+<p>字串以null character結尾，<code>&quot;123456&quot;</code>有6個可見字元，但以C字串儲存至少需7個char位置。能放6個字元不代表能安全當成有終止符號的字串使用。</p>
+<h3>帶做：把每一行的副作用分開</h3>
+<p>以下片段位於函式內，並假設有可用的printf宣告：</p>
+<pre><code data-language="c">int a[] = {2, 5, 8};
+int *p = a;
+*p = *p + 1;
+p = p + 1;
+printf(&quot;%d %d %d\n&quot;, a[0], *p, *(p + 1));</code></pre>
+<p>初始p指向a[0]。第三行改的是a[0]，因此a變為[3,5,8]；第四行才改p，讓它指向a[1]。最後依序印出3、5、8。畫圖時要分開「p內存的位址」與「該位址上的值」。</p>
+<p>若題目用了未初始化指標、越界存取、錯誤format specifier，或在沒有適當sequencing下多次改動同一變數，可能是undefined behavior。此時不能只依某次編譯結果硬算唯一答案。安全解題先判語意合法性，再做追蹤。</p>
+<h3>自己做</h3>
+<p><code>int b[]={4,9,16}; int *q=b+1;</code>之後執行<code>*q=7;</code>，b與<code>*(q-1)</code>分別為何？儲存<code>&quot;ABC&quot;</code>作C字串至少要幾個char？</p>
+<details class="answer"><summary>展開練習解析</summary><p>q指向b[1]，所以b變成[4,7,16]；q−1指向b[0]，值為4。<code>&quot;ABC&quot;</code>需A、B、C、終止字元四個位置，至少char[4]。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s01">S01代表題</a>。</p>
+<h2 id="s02">S02 物件導向、泛型與記憶體管理</h2>
+<p><a href="03_考古題詳解.html#s02">閱讀對應原題詳解</a></p>
+<h3>先理解：介面行為與資源擁有權</h3>
+<p>C++ constructor建立物件初始狀態，沒有返回型別；<code>this</code>是指向目前物件的指標。template描述可依型別產生的程式，而不是單靠一個關鍵字就讓所有型別都可運作：型別仍需支援實際用到的操作。</p>
+<p>動態資源要有清楚的owner。配置後失去所有可回收它的途徑可能memory leak；釋放後繼續使用是dangling access；兩個owner重複釋放同一資源會出問題。<code>new[]</code>須配<code>delete[]</code>，單物件<code>new</code>配<code>delete</code>；實務可用RAII容器及智慧指標管理資源。</p>
+<h3>帶做：正確實作會修改左操作數的加法指定</h3>
+<pre><code data-language="cpp">struct Vec2 {
+    double x, y;
+    Vec2&amp; operator+=(const Vec2&amp; rhs) {
+        x += rhs.x;
+        y += rhs.y;
+        return *this;
+    }
+};</code></pre>
+<p><code>a += b</code>修改a的兩個分量；<code>const Vec2&amp;</code>避免不必要複製，也表示本函式不透過rhs修改b。返回<code>Vec2&amp;</code>並<code>return *this</code>，讓<code>(a += b) += c</code>繼續操作同一個a。若a初值(1,2)、b為(3,4)，完成後a為(4,6)，b仍是(3,4)。</p>
+<p>若類別持有raw pointer且destructor會delete，預設淺複製可能把同一位址複製到兩個物件，造成重複釋放。這時要定義正確複製／移動語意，或改用能表達擁有權的標準元件。</p>
+<h3>自己做</h3>
+<p>上面程式中a=(1,1)、b=(2,3)、c=(4,5)，執行<code>(a += b) += c</code>，三個向量各為何？把返回型別改成<code>Vec2</code>值返回，第二個<code>+=</code>會繼續修改原a嗎？</p>
+<details class="answer"><summary>展開練習解析</summary><p>原版本a=(7,9)，b=(2,3)，c=(4,5)。若值返回，第一次仍修改a成(3,4)，但回傳一個副本；第二次修改的是那個回傳物件，原a不會因此成(7,9)。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s02">S02代表題</a>。</p>
+<h2 id="s03">S03 複雜度、遞迴與分治</h2>
+<p><a href="03_考古題詳解.html#s03">閱讀對應原題詳解</a></p>
+<h3>先理解：界與精確值不同</h3>
+<p>O是漸近上界、Ω是下界、Θ是同時成立的緊界。n是O(n²)，但說n的緊界為Θ(n²)就錯。分析時先定義輸入大小、基本操作、最好／最壞／期望情境，以及要算時間還是空間。</p>
+<p>遞迴式必須從工作分配建立：T(n)=aT(n/b)+f(n)表示a個大小約n/b的子問題，外加本層f(n)。Master方法只適用其要求的型態與條件，不能對T(n−1)硬套。</p>
+<h3>帶做：為何merge sort是Θ(n log n)</h3>
+<p>假設n為2的冪，T(1)=1，T(n)=2T(n/2)+n。把遞迴攤開：第0層做n，第1層有2個n/2、總成本仍n；一直到log₂n層的葉子。內部各層共n log₂n，n個葉子各花1，所以精確為n log₂n+n，緊界Θ(n log n)。</p>
+<p>同樣的「遞迴」不一定都是n log n。若T(n)=T(n−1)+n，每層工作為n,n−1,…,1，加總Θ(n²)。若每層分成3個大小n/2子問題且本層n，葉子成長約n^(log₂3)，大於每層線性部分，因此為Θ(n^(log₂3))。</p>
+<p>時間之外也要追蹤呼叫stack；遞迴深度log n不表示整個演算法只用log n空間，還須算合併緩衝等配置。</p>
+<h3>自己做</h3>
+<p>求T(n)=4T(n/2)+n、T(1)=1的漸近緊界。並解釋為什麼二層巢狀迴圈不一定是Θ(n²)：外圈n次、內圈每次只有3次時為何？</p>
+<details class="answer"><summary>展開練習解析</summary><p>前者n^(log₂4)=n²，f(n)=n較低階，故Θ(n²)。後者總操作3n，是Θ(n)；巢狀層數本身不是答案，要實際計算各層迭代次數。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s03">S03代表題</a>。</p>
+<h2 id="s04">S04 攤銷分析</h2>
+<p><a href="03_考古題詳解.html#s04">閱讀對應原題詳解</a></p>
+<h3>先理解：允許偶爾很貴，但整串成本有界</h3>
+<p>worst-case單次成本觀察最貴的一次；average/expected分析需要輸入分布或隨機性；amortized則對指定操作規則下的整串操作給界，不需要假設每種輸入等可能。常用aggregate、accounting與potential三種方法。</p>
+<h3>帶做：兩stack queue的昂貴dequeue</h3>
+<p>enqueue把元素push進Sin。dequeue時若Sout空，將Sin全部搬到Sout，再pop Sout。一次dequeue可能搬n個元素，所以單次最壞Θ(n)。但每個元素最多經過push Sin、pop Sin、push Sout、pop Sout各一次，完成N次入隊及N次出隊，最多4N個stack基本操作。因此2N個queue操作的平均分攤是常數，得到攤銷O(1)。</p>
+<p>用potential可看得更細：令Φ=2|Sin|，基本stack操作成本1。enqueue實際成本1，ΔΦ=2，攤銷成本3；不搬移的dequeue實際1、ΔΦ=0，成本1。若搬k個元素，實際2k+1、ΔΦ=−2k，攤銷仍1。初始Φ=0且之後非負，便可控制總實際成本。</p>
+<p>動態陣列也靠間隔累積「便宜操作」支付搬移。滿了擴成2倍，刪到1/4才縮成1/2，留出緩衝。若半滿就縮，可能在門檻附近來回擴縮，破壞常數攤銷界。</p>
+<h3>自己做</h3>
+<p>Sin初始有3個元素、Sout空。一次dequeue需幾個stack基本操作？以Φ=2|Sin|求其攤銷成本。</p>
+<details class="answer"><summary>展開練習解析</summary><p>搬3個元素需3次pop加3次push，再pop一次，共7。Φ由6降到0，ΔΦ=−6，所以攤銷成本7−6＝1。這不表示該次真的只做一個操作，而是先前累積的potential支付了其餘成本。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s04">S04代表題</a>。</p>
+<h2 id="s05">S05 線性資料結構與表示</h2>
+<p><a href="03_考古題詳解.html#s05">閱讀對應原題詳解</a></p>
+<h3>先理解：抽象規則與底層表示分開</h3>
+<p>stack是LIFO，queue是FIFO；array與linked list是可能的實作方式。陣列以索引取得元素可為O(1)，但中間插入常需搬動；linked list已知前驅位置時可O(1)調整連結，但從頭找第i個位置仍是O(i)。不要把「已知節點」與「先搜尋節點」的成本混算。</p>
+<p>單向鏈結串列刪除一般節點通常需要前驅以改其next；雙向串列若已知節點，則可直接調整相鄰連結。特別的「複製下一節點資料」技巧不適用所有情況，例如尾節點或有外部參照的節點。</p>
+<h3>帶做：用stack計算postfix</h3>
+<p>中序式(2+3)×4的後序表示為<code>2 3 + 4 *</code>。從左到右：讀2 push，讀3 push，遇+ pop右值3與左值2，算5再push；讀4 push；遇*取右4、左5，算20。最後stack恰剩一個答案。</p>
+<p>遇到減法、除法，左右順序非常重要：<code>8 2 -</code>是8−2，不是2−8。若操作符時不足兩個數，或結束還剩多個數，表示輸入式不合法。</p>
+<p>圖的表示也是同樣思路。adjacency matrix需Θ(V²)空間、查某條邊O(1)；adjacency list需Θ(V+E)空間，適合遍歷鄰居，查特定邊未必O(1)。演算法複雜度要跟表示一起分析。</p>
+<h3>自己做</h3>
+<p>用stack算<code>8 2 - 3 *</code>。一張100個頂點、只有120條無向邊的圖，若每條無向邊存兩次鄰接項，adjacency list會存幾個邊項？</p>
+<details class="answer"><summary>展開練習解析</summary><p>先8−2＝6，再6×3＝18。無向邊各對應兩個鄰接項，共240個，另需各頂點的索引／表頭；不是100²個矩陣欄位。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s05">S05代表題</a>。</p>
+<h2 id="s06">S06 樹、平衡樹、heap與B-tree</h2>
+<p><a href="03_考古題詳解.html#s06">閱讀對應原題詳解</a></p>
+<h3>先理解：不同結構維護不同不變量</h3>
+<p>BST要求左子樹key較小、右子樹較大（重複鍵規則需另定）；min-heap只要求父節點不大於子節點，並維持complete binary tree形狀，不保證中序排序。AVL額外要求每個節點左右高度差至多1；red-black透過著色約束維持對數高度。</p>
+<h3>帶做：AVL插入30、20、10</h3>
+<p>插30為根，20在左，10又在20左邊，30出現left-left失衡。以30為軸做right rotation，得到根20、左10、右30。中序序列仍是10,20,30，因此旋轉修高度卻不破壞BST排序。</p>
+<p>若順序30、10、20，是left-right失衡：先對10做left rotation，再對30做right rotation。判斷旋轉前先畫key關係，別只背四個縮寫。</p>
+<p>BST刪除有兩個孩子的節點時，可用inorder successor（右子樹最小）取代，再在右子樹刪掉該key。heap的bottom-up build則從最後一個內部節點往上sift-down；大量節點高度很小，所以build-heap是Θ(n)，不是把每個節點都當成log n而得到緊界n log n。</p>
+<p>B-tree的minimum degree t定義下，非根節點key數為t−1到2t−1。刪除時常先確保要往下走的child至少有t個keys，必要時向兄弟借或合併，避免走下去後難以修補。</p>
+<h3>自己做</h3>
+<p>在空AVL依序插10、30、20，最後根、左、右各為何？若min-heap根為最小值，能否保證第二小一定是陣列最後一格？</p>
+<details class="answer"><summary>展開練習解析</summary><p>屬right-left：先右旋30，再左旋10，結果根20、左10、右30。第二小必定在根的某個孩子中（若至少兩節點），不是保證在最後一格；heap只有偏序約束。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s06">S06代表題</a>。</p>
+<h2 id="s07">S07 雜湊與碰撞處理</h2>
+<p><a href="03_考古題詳解.html#s07">閱讀對應原題詳解</a></p>
+<h3>先理解：碰撞是正常情況</h3>
+<p>hash function把大的key空間映到有限slots，通常無法保證所有keys都不同槽。chaining用每槽的集合／串列容納碰撞；open addressing在同一陣列沿probe sequence找空位。load factor是元素數除以槽數，對兩種設計的意義和限制略不同。</p>
+<h3>帶做：linear probing的聚集</h3>
+<p>表長7，h(k)=k mod 7，依序插10、17、24。三者h都是3，因此10放3，17因3占用放4，24依序試3、4後放5。</p>
+<p>搜尋24不能只看h(24)=3就宣告找不到，而要沿相同probe sequence找。若刪17後直接把slot4改成「從未使用」的空位，搜尋24可能在4提前停止。open addressing常用tombstone表示被刪除的位置，讓搜尋能繼續，或用正確的重新整理策略。</p>
+<p>double hashing使用(h₁(k)+i h₂(k)) mod m。想遍歷全部m個槽，步長與m須互質。例如m=10、步長4只能走到5個槽；步長3可遍歷10個。m為質數只是方便設計的方法之一，真正的數學條件是gcd(step,m)=1。</p>
+<p>在合適的雜湊假設及控制負載下，期望查找可為O(1)；最壞仍可能O(n)。rehash本身也有成本，不能把所有單次插入都宣稱最壞O(1)。</p>
+<h3>自己做</h3>
+<p>m=8、起點1、double-hash步長2，重複前會訪問哪些槽？改為步長3呢？</p>
+<details class="answer"><summary>展開練習解析</summary><p>步長2：1,3,5,7後回1，只訪問4槽，gcd(2,8)=2。步長3：1,4,7,2,5,0,3,6後回1，全部8槽，gcd(3,8)=1。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s07">S07代表題</a>。</p>
+<h2 id="s08">S08 排序、搜尋與選擇</h2>
+<p><a href="03_考古題詳解.html#s08">閱讀對應原題詳解</a></p>
+<h3>先理解：先問需要什麼保證</h3>
+<p>比較排序對任意互異元素的最壞比較次數有Ω(n log n)下界；counting/radix等利用key結構的演算法不受同一比較模型限制。stable表示相等key的原相對順序保留，in-place則關心額外空間；兩者和漸近時間是不同維度。</p>
+<p>merge sort最壞Θ(n log n)，常見陣列版需額外Θ(n)緩衝；heap sort最壞Θ(n log n)，常見版本不stable；quicksort最壞Θ(n²)，隨機pivot在相應模型下期望Θ(n log n)。</p>
+<h3>帶做：quicksort差在哪個分割</h3>
+<p>假設每次恰分成0個與n−1個元素，且partition要Θ(n)，遞迴T(n)=T(n−1)+Θ(n)，所以最壞Θ(n²)。若每次都均衡，T(n)=2T(n/2)+Θ(n)，則Θ(n log n)。隨機pivot降低持續極差分割的機會，但不消除最壞輸入／隨機結果。</p>
+<p>要找第k小，不必把兩邊都排序。quickselect只遞迴包含答案的一側，期望線性、最壞仍可平方。median-of-medians以5個一組取局部中位數，再遞迴找這些中位數的中位數，能保證丟掉常數比例元素，得到T(n)≤T(⌈n/5⌉)+T(7n/10+O(1))+O(n)=O(n)。</p>
+<h3>自己做</h3>
+<p>一個有序陣列用binary search，每次把候選數量約減半；n=1024時需要多少次「減半」才能剩1個？這是否代表所有實作的比較次數都精確為10？</p>
+<details class="answer"><summary>展開練習解析</summary><p>1024＝2¹⁰，因此10次減半剩1。不同實作可能還需一次等值比較或有其他常數差異；因此漸近為Θ(log n)，不能把10當作所有binary search程式的精確比較數。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s08">S08代表題</a>。</p>
+<h2 id="s09">S09 圖搜尋、最短路與MST</h2>
+<p><a href="03_考古題詳解.html#s09">閱讀對應原題詳解</a></p>
+<h3>先理解：最短路和最小生成樹的目標不同</h3>
+<p>BFS用queue逐層探索，在每條邊成本相同的圖得到來源到各點的最少邊數；DFS沿一條路深入，常用於拓樸排序、分量與low值分析。以adjacency list實作，完整BFS/DFS通常為O(V+E)。</p>
+<p>Dijkstra在非負邊權條件下，反覆確定目前距離最小的未確定點；有負邊時這項保證可能失效。MST則要讓所有點連通、總邊權最小，不保證來源到各點的路徑最短。Prim與Kruskal分別以擴展樹和合併分量實作貪婪選邊。</p>
+<h3>帶做：同一張圖，兩種問題</h3>
+<p>無向圖有A–B權1、A–C權4、B–C權2、B–D權5、C–D權1。Dijkstra從A：初始d(B)=1、d(C)=4；取B後把C降為3、D設6；取C後把D降為4；最後距離為A0、B1、C3、D4。</p>
+<p>Kruskal按權重選A–B(1)、C–D(1)、B–C(2)，將兩個分量接起來，總權4。對MST中來源A到D的路徑，本例剛好也是4，但一般不保證最短。cut property說的是：對尊重已選森林的cut，跨cut的最輕邊是可安全加入的邊；不能漏掉「尊重已選邊」的前提。</p>
+<h3>自己做</h3>
+<p>三角形邊權A–B=2、B–C=2、A–C=3。MST總權多少？從A到C在MST中的距離，是否等於原圖最短距離？</p>
+<details class="answer"><summary>展開練習解析</summary><p>MST選A–B和B–C，總權4；樹上A到C走4，但原圖直接A–C只需3。這個反例清楚顯示MST不等於shortest-path tree。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s09">S09代表題</a>。</p>
+<h2 id="s10">S10 貪婪與動態規劃</h2>
+<p><a href="03_考古題詳解.html#s10">閱讀對應原題詳解</a></p>
+<h3>先理解：DP儲存的是定義清楚的子問題</h3>
+<p>寫DP先回答：狀態代表什麼、最後一步有幾種選擇、轉移依賴哪些較小狀態、初值與答案在哪裡。optimal substructure支持由子問題組合最優解；有重疊子問題時，記憶化或填表可避免重算。貪婪則每步直接固定一個選擇，還需證明這樣做不排除最優解。</p>
+<h3>帶做：0/1 knapsack不能直接照價重比拿</h3>
+<p>物品A重量2、價值3；B重量3、價值4；C重量4、價值5，容量5，每物品至多一次。定義dp[i][w]為只用前i件、容量不超過w的最大價值：</p>
+<pre><code data-language="text">dp[0][w] = 0
+若weight[i] &gt; w: dp[i][w] = dp[i-1][w]
+否則 dp[i][w] = max(dp[i-1][w], value[i]+dp[i-1][w-weight[i]])</code></pre>
+<p>第一個選項是不拿第i件，第二個是拿後只用前i−1件，避免重複拿。容量5時A+B重量5、價值7，優於C的5，因此答案7。若壓成一維且每件只能拿一次，容量須由大到小更新；由小到大可能重複使用同一物品。</p>
+<p>LCS也依最後字元拆：相同時1+dp[i−1][j−1]，不同時取max(dp[i−1][j],dp[i][j−1])。若要數「不同LCS字串」，不能直接把所有達最優的路徑數相加，因為多條路徑可能產生同一字串。</p>
+<h3>自己做</h3>
+<p>硬幣面額1、3、4，每種可用無限次，湊6。一直先選最大面額需幾枚？真正最少幾枚？這說明什麼？</p>
+<details class="answer"><summary>展開練習解析</summary><p>貪婪先4再1再1，共3枚；最優3+3只要2枚。這是「最大面額先拿」不適用任意面額的反例。DP可設f[0]=0、f[x]=1+min(f[x−c])，取所有c≤x的合法面額。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s10">S10代表題</a>。</p>
+<h2 id="s11">S11 NP、歸約與證明</h2>
+<p><a href="03_考古題詳解.html#s11">閱讀對應原題詳解</a></p>
+<h3>先理解：難度與答案驗證是不同問題</h3>
+<p>P是可在多項式時間決定的decision problems；NP可用多項式長的certificate在多項式時間驗證yes實例。NP-hard表示所有NP問題可多項式歸約到它，不要求它本身屬於NP；NP-complete則同時NP-hard且在NP中。NP不是「non-polynomial」的縮寫，P與NP是否相等仍未解。</p>
+<h3>帶做：歸約方向必須把已知難題送到目標題</h3>
+<p>已知A是NP-hard，想證B也難，要建A≤pB：把任意A輸入x在多項式時間轉成B輸入f(x)，並證明x∈A當且僅當f(x)∈B。若B有快速解法，就先做轉換再解B，得到A的快速解法。</p>
+<p>用一個實際建構示範：把一般整數SUBSET-SUM轉成0/1 KNAPSACK decision。每個正整數aᵢ設一件物品，重量和價值都等於aᵢ；容量與要求最低價值都設目標t。若某子集和恰t，就重量≤t且價值≥t；反之因重量和值相同，兩個不等式逼使總和恰t。建構線性於項目數，數字也不需指數擴大。</p>
+<p>這個等價性證明兩個方向都不能省。若再證knapsack decision的certificate可用物品選取集合並快速驗證，才能結合已知起點得出NP-complete。</p>
+<h3>自己做</h3>
+<p>已知A為NP-complete、B在NP，且只知道B≤pA，能推出B為NP-complete嗎？若有A≤pB，又能推出什麼？</p>
+<details class="answer"><summary>展開練習解析</summary><p>前者不能，容易問題也可能歸約到難問題；那只說B不比A難。後者表示B至少和A一樣難，再加B在NP，才能推出B是NP-complete。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s11">S11代表題</a>。</p>
+<h2 id="s12">S12 進階圖、網路流與關鍵路徑</h2>
+<p><a href="03_考古題詳解.html#s12">閱讀對應原題詳解</a></p>
+<h3>先理解：residual edge表示可以怎麼修改目前答案</h3>
+<p>有向容量邊u→v的capacity為c、目前flow為f，向前residual為c−f，向後residual為f。向後邊允許撤回已送流量，不是「負容量的實體管線」。增廣路徑上可增加的流量由最小residual capacity決定。</p>
+<h3>帶做：先追蹤一次增廣</h3>
+<p>網路s→a容量3、a→t容量2、s→t容量1，初始flow為0。先沿s-a-t增廣min(3,2)=2，再沿s-t增廣1，總flow＝3。此時s→a還剩1，但a→t已滿，不能只看到來源仍有剩容量就宣稱能再送。</p>
+<p>割S={s,a}到T={t}的總容量為2+1=3，提供flow的上界；目前已達3，故可證最優。一般沒有s到t的residual path時，可由可達集合形成對應最小割。</p>
+<p>DFS的low則記錄某節點子樹可透過tree edges及適當back edge到達的最小discovery time。無向圖中，非根u若有child v滿足low[v]≥disc[u]，u是articulation point；DFS根需另看是否至少兩個DFS children。原圖degree大不代表一定是articulation point。</p>
+<p>project network若是DAG，最早事件時間按拓樸順序取所有前驅完成的最大值；反向計算最晚時間，再找slack為0的活動。critical path是最長工期路徑，不是最短路。</p>
+<h3>自己做</h3>
+<p>DAG活動A→B長3、A→C長2、B→D長4、C→D長6，A時刻0開始。D最早何時發生，critical path是哪條？</p>
+<details class="answer"><summary>展開練習解析</summary><p>B最早3，C最早2，D需等兩條前驅：max(3+4,2+6)=8。critical path為A-C-D，總長8；A-B-D長7，有1單位餘裕。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s12">S12代表題</a>。</p>
+<h2 id="s13">S13 字串、FFT與隨機化</h2>
+<p><a href="03_考古題詳解.html#s13">閱讀對應原題詳解</a></p>
+<h3>先理解：先固定failure function的定義</h3>
+<p>不同教材的KMP表可能採−1起始或prefix長度起始。這裡定義π[i]為pattern[0..i]的最長proper prefix、且也是suffix的長度。proper不能等於整段本身，因此π[0]=0。</p>
+<h3>帶做：算ABABACA的prefix表</h3>
+<p>逐格答案為[0,0,1,2,3,0,1]。前五格依A、B交替增長；第6個字元C要延續長度3的border ABA，期待下一字元B卻不符，因此退到π[2]=1，再比較仍不符，退至0，C也不等於A，所以為0；最後A重新得到1。退回既有border，避免把已比過的內容全部重算，是線性時間的關鍵。</p>
+<p>FFT在這一章則是另一種「重用結構」。離散傅立葉轉換把多項式在roots of unity上求值，分偶數與奇數係數兩個子問題；利用根的對稱，把n點工作拆成兩個n/2點，再用O(n)合併，得到T(n)=2T(n/2)+O(n)=O(n log n)。理解分治式以前，先確定複數根與偶奇拆分的關係。</p>
+<p>均勻隨機排列可用Fisher–Yates：i由n−1降到1，每次均勻選j∈[0,i]並swap。每個結果可對應一串選擇，機率為1/n!；如果每次都在整個[0,n−1]隨機swap，不能因此保證均勻。</p>
+<h3>自己做</h3>
+<p>用本章π定義算AAAA的表。Fisher–Yates對3個元素，兩次選擇各有幾種可能，每個排列機率多少？</p>
+<details class="answer"><summary>展開練習解析</summary><p>π=[0,1,2,3]，每增加一個A就能延長border。3個元素先有3種選擇，再有2種，共6條等機率選擇序列，各排列機率1/6。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s13">S13代表題</a>。</p>
+<h2 id="s14">S14 軟體與其他兩類交叉</h2>
+<p><a href="03_考古題詳解.html#s14">閱讀對應原題詳解</a></p>
+<h3>先理解：依問題的數學結構選方法</h3>
+<p>試卷的科目名稱是行政分組，題目不會因此只使用一類工具。OS排程可能需要DP，矩陣分解可能要算演算法複雜度，狀態機可出現在數學卷。讀題先列「輸入、允許的操作、狀態、目標、限制」，再選工具，不要看見系統故事就只背OS名詞。</p>
+<h3>帶做：兩個佇列的任務排程如何變DP</h3>
+<p>有兩個任務序列S與T，各自順序不能改；單一CPU執行，每件任務1單位時間、全部已到達，無搶占。從同一序列接下一件切換成本0，換序列成本2；第一件沒有啟動切換成本。S有2件、T有1件。</p>
+<p>定義F(i,j,last)為已完成S前i件、T前j件，最後任務來源為last時的最早完成時間。從last=S狀態接S只加1，接T加2+1；從last=T同理。必須把last放進狀態，因為即使i、j相同，下一步切換成本也可能不同。</p>
+<p>手列三種可行來源順序：SST需3個執行時間+一次切換2，共5；STS有兩次切換，共7；TSS一次切換，共5。DP就是在較大輸入下，用狀態保存這些比較，避免枚舉所有交錯。</p>
+<p>若任務另有release time，且允許在等待該任務到達前先完成切換，接下一件的開始時間取max(前次完成時間+切換成本, 該件到達時間)，再加執行時間。若題目規定任務到達後才可切換，就要改成max(前次完成時間, 該件到達時間)+切換成本+執行時間。先明確寫出模型假設，才有正確的狀態轉移。</p>
+<h3>自己做</h3>
+<p>S與T各2件，仍每件1、換序列成本2、皆已到達。SS TT與S T S T的完成時間各多少？忽略last而只存F(i,j)可能漏掉什麼資訊？</p>
+<details class="answer"><summary>展開練習解析</summary><p>SSTT只切換一次，共4+2=6；STST切換3次，共4+6=10。last決定下一件是否需付切換成本，因此單存最早F(i,j)可能丟掉對後續更有利的另一個末尾來源狀態。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#s14">S14跨類代表題</a>。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,62 @@
+﻿〔PDF 第 8 頁〕
+2 ,
+(a). Before starång the DMA write, the CPU must invalidate the cache lines Of the destinatlon buffer; after DMA
+completion, no cache maintenance is needed because DMA writes update memory directly•
+(b). The CPU should clean (write back) the cache lines after DMA completion, because wnting back ensures the
+cache and memory match the device output.
+(c). No cache maintenance is required as long as the buffer is aligned t0 cache-line boundaries and the D length
+is a multiple Ofthe cache-line size.
+(d). After DMA completion, the CPU must invalidate ()r otherwise ensure invalidafion (f) the cache lines covering
+the buffer before reading it, because the CPU cache may still hold stale copies.
+、 簡答題 : ( 共 20 分 )
+( 8 % ) An orphan process is a process whose parent process 10 longer existS' either it has finished or terminated
+W1thout waiting for its child processes tO terminate. Please finish the following code within the b0X' which can create
+an orphan process.
+#include <sys/types.h>
+#include <unistd.h>
+#include <stdio.h>
+#include <stdlib.h>
+int main ( )
+int pid = fork();
+if (pid > Ø)
+/ / this is parent process
+else if (pid = =
+/ / this is child process
+return ;
+( 12 % ) Read thefollowing descriptionabouttheLSM tree and answerthe questions•
+A 】 1 LSM-tree is a disk-oriented data structure that improves write efficiency bY buffering updates in memory and
+flushing them tO disk in batches. By dOing $ 0 , it tums many small random wrltes mt0 fewer sequential writes' which
+is especially beneficial for write-heavy workloads•
+
+〔PDF 第 9 頁〕
+編號 : 138
+第 8 頁 , 共 8 頁
+LevelDB is popular open-source LSM-tree based key-value store. New updates are first appended t0 a write-ahead
+10g (WAL) for crash recovery, then inserted intO an in-memory MemTable (typically a sk1P list)• When the MemTable
+becomes 川 it is frozen as an lmmutable MemTable, and a new MemTable is created for incoming writes• The
+玩 ble MemTabIe is then flushed tO disk as an SSTable, where keys are stored in sorted order•
+Ondisk,LevelDB organizes SSTabIesintomuItiplelevels(L0,L1, … )Dataisfirstflushedint0LO'whereSSTables
+may overlap in key ranges. LO grows beyond a threshold, LevelDB triggers compaction• it selects one or more
+SSTables from levelLi and merges them withoverlapping SSTables in IevelLi+l using a merge-sort• The merged
+0 p iswritten as new SSTables in Li+1, From LI onward, SSTables are maintainedto be non-overlappingwithin
+each level.
+DeIetes are handled using tombstones. A delete inserts a marker rather than unmediately removmg data• During
+compaction, entries covered by tombstones are dropped' which permanently removes the data• Reads search for the
+newest version first, checking the MemTable, then the lmmutable MemTable' then SSTables om LO down t0 deeper
+levels untilthe key is found or confirmed absent.
+Memory
+0 F1ush
+Disk
+Lowest
+1eve1
+WAL
+0 Compa tiO
+Highest
+level LeveI L6 | SSTab1e
+(a) , ( 4 % ) ExpIain where write amplification comes from in an LSM-tree KV store such as LevelDB• Your answer
+should connect amplification tO the maintenance workflow described above•
+(b) ( 4 % ) Explain where read amplification comes om in an LSM-tree KV store•ln paråcular' can LO
+increase the number Of files a lOOkup must examine?
+(c) ( 4 % ) Under what conditions does compaction become the bottleneck and lead t0 higher talllatency or write
+stalls? Describe the situation using the LSM maintenance workflow (MemTabl%Immutable MemTable' flush
+tO LO, and compaction across levels).

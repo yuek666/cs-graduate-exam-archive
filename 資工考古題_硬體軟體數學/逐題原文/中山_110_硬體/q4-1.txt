@@ -1,0 +1,26 @@
+﻿〔共用題幹〕
+4. (40%) You are a system engineer. Today, you need to design a memory hierarchical system,
+including one CPU, one or two-level cache, one main memory, and one hard disk. Currently, you
+have the following design policies for the cache-level design.
+Policy 1: With only LI cache by using 2-way associativity
+Policy 2: With direct mapping LI cache and 2-way associative L2 cache
+Policy 3: With 2-way associative LI and L2 caches
+Assume that there is one embedded TLB in each cache level and one embedded page table in the
+main memory (i.e., we do not need extra memory to store the TLB and page table). On the other
+hand, the specifications of this memory hierarchical system are
+This is a 32-bit machine.
+The base CPI is 1.0 and the clock rate is 5GHz.
+Each cache block is a single-word block.
+The LI cache can contain 8KB data.
+The L2 cache can contain 16KB data.
+The page size is 212 bytes.
+In the TLB and page table, we need to involve an extra one dirty bit to implement the write-back
+policy; one reference bit to approximate the LRU replacement policy; one valid bit to judge the
+data hit/miss.
+The number of the TLB entries in LI and L2 caches are IO and 20 respectively. Besides, the
+number of entries in the page table is 30. To reduce the miss rate, the fully associative policy is
+adopted to implement the TLB and page table.
+
+〔PDF 第 3 頁〕
+4.1 (10%) Please determine the number of bits required in the page table, TLB in the LI cache, and
+TLB in the L2 cache.

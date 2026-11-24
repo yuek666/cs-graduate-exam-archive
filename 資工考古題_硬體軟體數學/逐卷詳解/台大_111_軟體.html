@@ -1,0 +1,465 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大111｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大111｜軟體逐題詳解</h1>
+<p>本卷共22題，已逐題分析全部題號。 其中19題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>E：Θ(n²)</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>D：Θ(nlogn)</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>B為修復上界；合法heap時A</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>E：Θ(n²)</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>C需均勻分桶；僅桶數不足</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>C：merge</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>D：5</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>B：2</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>B：18、30</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>C：left≤p≤right</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>E：n−f(2n)</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>B</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>D：Ω(n)，expected模型</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>A：n/2上界</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>B：6</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>B：7125</td><td>已詳解</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>B：Θ(n³)</td><td>已詳解</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>D預期；A的BFS用語亦有問題</td><td>疑義待確認</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>D；MST50，改23後46</td><td>已詳解</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>A：Θ(n²)space</td><td>已詳解</td><td><a href="#q20">閱讀解析</a></td></tr><tr><td>Q21</td><td>C；integral時A/D亦鬆界</td><td>已詳解</td><td><a href="#q21">閱讀解析</a></td></tr><tr><td>Q22</td><td>A；價值238/5</td><td>已詳解</td><td><a href="#q22">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Selection sort的Expected time</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. For each ofthe following algorithms in the next five problems what is the tlghtest asymptotic upper bound
+for its runtime complexity forn numbers? PIease use the following table of (A)-(E) choices when answering.
+(A) (B)
+(C) (D)
+(E)
+0(1) O(1gn) 0 0 ( g 0 ( 几 2 )
+( 3 points) SeIection sort: expected time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>第1–5題選最緊的漸近上界，共同選項(A)O(1)、(B)O(lg n)、(C)O(n)、(D)O(n lg n)、(E)O(n²)。本題問n個數做selection sort的expected time。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：E，Θ(n²)。</strong>標準selection sort每輪在未排序區找最小，comparisons固定(n−1)+(n−2)+⋯+1=n(n−1)/2，不隨原始排列改變。因此best/average/worst的time皆Θ(n²)，至多n−1次swap不會把整體改成線性。</p>
+<h2 id="q02">Q2 Merge sort的Expected time</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , ( 3 points) Merge sort: expected time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n個數做merge sort的expected time？共同選項(A)O(1)、(B)O(lg n)、(C)O(n)、(D)O(n lg n)、(E)O(n²)，取最緊上界。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，Θ(n log n)。</strong>標準array merge sort做兩個n/2子問題，再以Θ(n) merge：T(n)=2T(n/2)+Θ(n)。遞迴log₂n層，每層合計Θ(n)，故expected與worst皆Θ(n log n)。這問time，下一題組的in-place是不同性質。</p>
+<h2 id="q03">Q3 MAX-HEAPIFY的Expected model未指定</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 3 points) MAX-HEAPIFY for a max-heap. expected time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對max-heap做MAX-HEAPIFY的expected time？共同選項(A)O(1)、(B)O(lg n)、(C)O(n)、(D)O(n lg n)、(E)O(n²)，取最緊上界。原文未另給被修改節點或輸入分布。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：通常預期B，O(log n)的sift-down上界；若輸入本來就是完整合法max-heap，該次call卻是A，Θ(1)。</strong></p>
+<p>標準MAX-HEAPIFY假設左右subtrees已是heaps，但root可能違規。每步把root和較大的child交換、往下一層，最多height=⌊log₂n⌋，故worst-case Θ(log n)，在常見root被移除後由末端小key替補的模型也可能有此expected階。</p>
+<p>然而原文寫「for a max-heap: expected time」，沒有指明被修改的root或輸入分布；若整棵原本就合法，檢查兩child後立即停止，是Θ(1)。若隨機選一個node呼叫，其平均高度亦可為constant。不能把已知worst-case bound當成所有分布下唯一的tight expected bound；作答需寫明採一般可能root違規、向下修復的題意。</p>
+<h2 id="q04">Q4 Quicksort的Worst case</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 , ( 3 pomts) Quick sort: worst-case time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Quicksort排序n個數的worst-case time？共同選項(A)O(1)、(B)O(lg n)、(C)O(n)、(D)O(n lg n)、(E)O(n²)，取最緊上界。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：E，Θ(n²)。</strong>每輪partition花Θ(n)，若pivot始終為最小或最大，剩一個size n−1的非空子問題，T(n)=T(n−1)+Θ(n)，加總Θ(n²)。Randomized pivot降低遇到此情況的機率，expected可為Θ(n log n)，但沒有把worst-case本身刪除。</p>
+<h2 id="q05">Q5 Bucket sort需要輸入分布前提</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 3 points) Bucket sort when there are @(n) buckets: expected time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Bucket sort有Θ(n)個buckets，排序n個數的expected time？共同選項(A)O(1)、(B)O(lg n)、(C)O(n)、(D)O(n lg n)、(E)O(n²)，取最緊上界。原文未另寫分布條件。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：在獨立且近均勻分配到Θ(n)個buckets的標準假設下，C，Θ(n)；僅有bucket數量不足保證。</strong>令第i桶有nᵢ筆、桶內用insertion sort，總時間Θ(n+k+Σnᵢ²)。均勻分桶時EΣnᵢ²=O(n+n²/k)，k=Θ(n)便為Θ(n)。</p>
+<p>反例：所有keys獨立取自第一桶的小區間，仍可全為distinct且次序random；n筆都進同桶，桶內expected inversions為n(n−1)/4，總expected Θ(n²)，即E。題目沒明列分布，詳解保留這個條件，不把「有n個桶」本身當成均勻保證。</p>
+<h2 id="q06">Q6 哪種標準排序不是In-place</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 5 points) Which ofthe following is NOT in-placesorting algorithm ()n their standard implementations)?
+(A) bubble sort
+(B) insertion sort
+(C) merge sort
+(D) heap sort
+(E) all choices are in-place sorting algorithms</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在standard implementations中，何者不是in-place sorting？(A)bubble；(B)insertion；(C)merge；(D)heap；(E)以上皆in-place。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，merge sort。</strong>標準array merge需Θ(n)額外output/buffer；bubble與insertion只用constant temporaries，heap sort也可在原array內swap及sift。</p>
+<p>某些特殊in-place merging或linked-list merge variants存在，但題目已限standard implementations，不能用它們取代一般array merge sort來選E。</p>
+<h2 id="q07">Q7 逐筆Max-heap insertion</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 5 pornts) amac-heapstored in an array, after these 6 numbers have been mserted this exact sequence:
+5 , 4 , 2 , 6 , 1 , 3 , what is the value ofthe node at index 2 (with the root being the node at index 1 ) ?
+(A) 1
+(B) 2
+(C) 4
+(D) 5
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Max-heap存在array，root index1。按5,4,2,6,1,3順序逐筆insert後，index2的node value為何？(A)1、(B)2、(C)4、(D)5、(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，index2的值5。</strong>從空heap依序插入，不是對原array做一次bottom-up heapify：</p>
+<div class="tablewrap"><table><thead><tr><th>插入值</th><th>1-based層序array</th></tr></thead><tbody><tr><td>5</td><td>5</td></tr><tr><td>4</td><td>5,4</td></tr><tr><td>2</td><td>5,4,2</td></tr><tr><td>6</td><td>6,5,2,4</td></tr><tr><td>1</td><td>6,5,2,4,1</td></tr><tr><td>3</td><td>6,5,3,4,1,2</td></tr></tbody></table></div>
+<p>最後index1=6、index2=5，故D。插3時原末端2被往下移至index6，這點會影響下一題。</p>
+<h2 id="q08">Q8 值3的Left child</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 · ( 5 points) FoIIowing the previous problem, what is the value of the le child of the node with value 3 ?
+(A) 1
+(B) 2
+(C) 4
+(D) 5
+(E) none Of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承接前題insert後的max-heap，值3之node的left child值為何？(A)1、(B)2、(C)4、(D)5、(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，2。</strong>前題heap中3在index3，left child index2×3=6，array[6]=2；right child index7超過size6，只有right child不存在。</p>
+<p>不能因3在倒數幾個位置就誤判leaf；在1-based heap，最後internal index=floor(n/2)=3，index3恰仍有一個left child。</p>
+<h2 id="q09">Q9 Partition後可能的Pivot</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 , ( 5 points) Consider an r of 8 elements being sorted using quicksort. lt has just finished the first pass of
+partitioning and pivot swapping, thus changmg the original array to the following array:
+11 , 16 , 10 , 17 , 1 , 18 , 30 亅
+HOW many elements could have been the pivot?
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) none ofthe other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>8element array做quicksort，剛完成第一次partition與pivot swapping，結果[7,11,16,10,17,1,18,30]。有幾個elements可能是剛才pivot？(A)1、(B)2、(C)3、(D)4、(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，2個：18與30。</strong>Pivot交換到最後位置後，左側全部比它小，右側全部比它大。18的左側7,11,16,10,17,1皆小，右側30大；30在末位，前面全部小，也符合。</p>
+<p>其他值右側皆有更小元素，例如17右側還有1；1左側又有更大元素。故不能只看pivot左側是否已局部sorted，也不用要求兩個partition內部各自排序完成。</p>
+<h2 id="q10">Q10 Binary search的Loop invariant</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 · ( 5 po ) Consider an integer array ofsize &gt; 0 with elements 丨 1], … 。 , where the first p elements
+are POS1tive and the other ( &quot; 一 p) elements are negative. The following algorithm calculates p correctly by
+calling COMPUTE-P(A,n). What loop invariant is maintained for the while 100p ofthe algorithm?
+COMPUTE-P(A,ten)
+1 if 囯 &lt;0return0
+2 = 1 , = &quot;
+3 while &lt; 9
+4
+5
+6
+7
+8
+if &gt; 0
+left =
+else
+r = m 一 1
+9 return
+(A) 十 1 p r
+(B) left 十 1 p r 一 1
+(C) teft sp
+(D) left p - 1
+(E) none ofthe other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Array A[1..n]前p筆positive、其餘negative。COMPUTE-P先若A[1]&lt;0回0，否則left=1,right=n；while left&lt;right，m=ceil((left+right)/2)，A[m]&gt;0時left=m，否則right=m−1，最後return left。哪個loop invariant被維持？(A)left+1≤p≤right；(B)left+1≤p≤right−1；(C)left≤p≤right；(D)left≤p≤right−1；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，left≤p≤right。</strong>若A[1]&lt;0先回0，處理p=0；進while時p≥1，初始left1≤p≤n=right。</p>
+<p>m取上中位ceil((left+right)/2)。若A[m]&gt;0，前p個為正表示m≤p，改left=m仍包住p；否則m&gt;p，改right=m−1也仍包住p。終止left=right時，invariant強迫left=p。上中位讓left&lt;right時m&gt;left，所以正數branch不會卡住。</p>
+<p>A/B排除p=left，D排除p=right，都會在合法邊界失敗。已對n≤40的每一個p核對結果與每輪不變量。</p>
+<h2 id="q11">Q11 KMP最長Palindromic prefix</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 5 points) Consider a string oflength n, e.g., cbaabcba. We want to add the smallest number of characters
+tO the front of the string to make it a palindrome, e.g., @cbaabcba. This problem can be solved by first
+concatenating the string with its inverse with a delimiter # , e.g. cbaabcba#abcbaabc. Then, run the pre_
+processing routine of the Knuth-Morris-Pratt algorithm 0 the new string … oflength ( 2 十 1 ) to
+get a f 1 e function fs(j), which computes the length of the 10 gest prefix of the strmg 1 … . that
+is so a suffx. After running the pre-processing algorithm, how can we calculate the smallest number of
+characters that should be added to the front of the original string to make a palindrome?
+(B) 一 fs(n)
+(C) n 一 max ( ( 力 )
+max ( (
+十 1 jS2
+(E) none ofthe other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>要在長n字串前加最少字元使其palindrome。先形成T=原字串#反轉字串，長2n+1、index0..2n；例如s=cbaabcba時，T=cbaabcba#abcbaabc；目標回文例為abcbaabcba。跑KMP preprocessing取得fₛ(j)，為T[0..j]最長prefix也是suffix之長度。如何算最少新增字元數？(A)n−fₛ(n−1)+1；(B)n−fₛ(n)；(C)n−max_(0≤j≤n−1)fₛ(j)；(D)n−max_(n+1≤j≤2n)fₛ(j)；(E)皆非。#為分隔字元，採通常KMP failure definition。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：E；正確公式是n−fₛ(2n)。</strong>令T=s#reverse(s)，#不在原alphabet，f按標準KMP proper-prefix/suffix長度。T末端匹配其prefix的長度L，正好是s的最長palindromic prefix；剩餘n−L個字元反轉後加到前方即可，且不能更少。</p>
+<p>最後一項f(2n)才是在整個reverse(s)結尾對齊，D用後半段全部failure values的最大值，可能抓到只在中途出現的匹配，未必是原字串prefix的palindrome。</p>
+<p>反例s=aababbaa，n8，最長palindromic prefix為aa，L2，正解6；整段T failure array為[0,1,0,1,0,0,1,2,0,1,2,3,0,1,0,1,2]，D取後半max3而誤得5。A/B/C也不等於正確公式，例如s=a時答案0，但A=2、B=C=1。已枚舉510個長1至8的binary strings驗證末項公式。</p>
+<h2 id="q12">Q12 NP-complete的Reduction定義</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. ( 5 points) Which of the following statement has been proved to be true?
+(A) An NP problem of size must take more than poly(n) time to solve.
+(B) Any NP problem is polnomial-reducible to any NP-comp1ete problem
+(C) Any NP-complete problem is polnomial-reducible to any NP problem.
+(D) If an NP-complete problem can be solved by an approximation algorithm with ratio 2 , any other
+NP-compIete problem can also be solved by an approximation algorithm with a constant ratio.
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>何者已被證明為真？(A)size n的NP problem必花超過poly(n)時間；(B)任何NP problem皆可polynomial-reduce至任何NP-complete problem；(C)任何NP-complete皆可reduce至任何NP problem；(D)若一個NP-complete problem能2-approx，其他每個NP-complete也都能constant-ratio approx；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B。</strong>NP-complete problem同時屬NP且NP-hard，而NP-hard定義就是每個NP decision problem皆可polynomial-time many-one reduce到它。</p>
+<p>A錯：NP包含P，不能說每個NP problem必superpolynomial。C反向過強，例如trivial language不可能接收所有非trivial decision problems的many-one reduction。D錯：一般decision reductions不保留optimization objective與approximation ratio，不能由某一個可2-approx就保證全部可constant-approx；還需approximation-preserving reduction等額外條件。</p>
+<h2 id="q13">Q13 Hash table容量與Load factor</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13 , ( 5 points) Consider a hash table with entries with a hash function that can uniformly dispatch items
+tO those entries. Which property below ensures that a successful search can be done in 0(1)?
+(D) f(n) = O(n)
+(E) none of the other choices
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Hash table有f(n)entries，hash function可uniformly dispatch items。何者保證successful search O(1)？(A)f(n)=O(√n)；(B)O(n)；(C)Ω(√n)；(D)Ω(n)；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，f(n)=Ω(n)。</strong>以n為已存items、separate chaining與uniform hashing的通常模型，expected successful search為Θ(1+α)，α=n/f(n)。若f(n)≥cn，則α≤1/c為constant，expected O(1)。</p>
+<p>B只給upper bound，f(n)=1也屬O(n)，卻使search可能Θ(n)；C只保證Ω(√n)，選f(n)=√n會有load factor√n；A更不足。這是expected保證，單次worst case仍可能所有items碰撞；若採open addressing，還要表未滿、load factor嚴格小於1等條件。</p>
+<h2 id="q14">Q14 黑Parent配紅Child的數量上界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14 · ( 5 points) Consider a red-black tree with internal nodes, where &quot; is even. At most how many ofthem can
+be a black node with one red chlld?
+(A)
+(B)
+(C) 卩 。 g2 ( + 1 ) 亅
+(D) 卩 。 g2 + 1 ) 亅
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Red-black tree有n個internal nodes，n為偶數，其中最多幾個可為有一個red child的black node？(A)n/2；(B)n；(C)floor(log₂(n+1))−1；(D)floor(log₂(n+1))；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，最多不超過n/2。</strong>每個被計數的black node選它的一個red child配對。不同black parents不會選到同一個child，且black parents與red children本身不同色、不重疊；k個這種parents至少需要2k個internal nodes，故k≤n/2。</p>
+<p>這是全體n的上界，不表示每個偶數n都必能恰達n/2；red-black的black-height平衡還有限制。下一題特別用n26，確可由13個black nodes各配一red child達此界。NIL葉不算題目的internal nodes。</p>
+<h2 id="q15">Q15 達配對上限的26-node RB高度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15 , ( 5 points) ln the red-black tree with 26 nodes that reaches the solution of the problem above, what is the
+maximum height of the tree? A tree with one node is assumed to have height 1.
+(A) 5
+(B) 6
+(C) 7
+(D) 8
+(E) 9</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>26nodes的RB tree達到前題上限，這棵tree最大height為何？一個node的tree定義height1。(A)5、(B)6、(C)7、(D)8、(E)9。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，高度6。</strong>達前題上限13，意味26個nodes恰由13black parents及13red children組成；每個black node恰有一個red child，沒有多餘nodes。</p>
+<p>把每一對black/red合併，得到每個node有2keys、3個child slots的2–3–4 tree節點。Red-black的相同black height使其所有leaf depth相同，每層皆為3-way branching。因此13=1+3+9，是3個black層的完整3-ary tree。</p>
+<p>展開每個合併node後，一條最長root-to-leaf path每層可經black→red，故3×2=<strong>6個internal nodes</strong>，依題設單node高度1。動態列舉所有n≤26的合法RB狀態，n26配對數最大13、在此限制下最大height6，並未用一般RB高度上界直接當本題答案。</p>
+<h2 id="q16">Q16 Matrix-chain的m[2,5]</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. ( 5 points) Dynarmc programming can be used to solve the matrix-chain multiplication problem. suppose
+we hope to compute the matrix product 1 2 … 6 with the matrix dimensions follows.
+matrix
+dimension 30 × 35 35 × 15 15 × 5 5 × 10 10 × 20 20 × 25
+Let m be the minimum number of scalar multiplications needed to compute the matrix •
+What is , 2 , 司 ?
+(A) 4375
+(B) 7125
+(C) 5375
+(D) 8500
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>要用DP算matrix-chain A₁⋯A₆，dimensions依序30×35、35×15、15×5、5×10、10×20、20×25。m[i,j]為Aᵢ⋯Aⱼ最少scalar multiplications，求m[2,5]。(A)4375、(B)7125、(C)5375、(D)8500、(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，7125。</strong>只求A₂A₃A₄A₅，dimensions35×15、15×5、5×10、10×20，不是六矩陣整串。</p>
+<p>以最後split k=2,3,4比較，DP候選成本依序13000、7125、11375。最佳k3，括號為<strong>(A₂A₃)(A₄A₅)</strong>：左乘成本35×15×5=2625，右乘5×10×20=1000，再35×5乘5×20成本3500，共2625+1000+3500=7125。</p>
+<h2 id="q17">Q17 Matrix-chain DP的Time</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. ( 5 points) What is the time complexity of finding the mimmum number ofscalar multiplications needed for
+1 2 • .An using dynamic programming?
+(A) 0 • 5 )
+(B) 0 3 )
+(C) 0 )
+(D) O(n)
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用標準DP找A₁⋯Aₙ的最少scalar multiplication count，time complexity為何？(A)O(n²·⁵)、(B)O(n³)、(C)O(n²)、(D)O(n)、(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，Θ(n³)。</strong>m[i,j]有Θ(n²)個區間，每個試j−i個split。總候選次數Σ(l=2..n)(n−l+1)(l−1)=n(n−1)(n+1)/6=Θ(n³)。Table space為Θ(n²)，不能把這個space階誤選成time。</p>
+<h2 id="q18">Q18 Dijkstra與BFS用語的單選疑義</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18 , ( 5 points) When using D1jkstra&#x27;s algorithm to solve the single-source shortest problem for a graph having
+vertices and edges, which is INCORRECT?
+(A) The search principle is breadth-first.
+(B) lt is a greedy algorithm.
+(C) When using array to rmplement the min-priority queue, the time complexity is 0(V2).
+(D) For a dense graph where = ( 72 ) , the algorithm can run 0 ( v2 ) when using the binary min_heap
+t0 implement the min priority queue.
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Dijkstra解V vertices、E edges的single-source shortest paths，何者錯？(A)search principle為breadth-first；(B)greedy algorithm；(C)用array做min-priority queue為O(V²)；(D)dense graph E=Θ(V²)，binary min-heap可跑O(V²)；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：通常預期D；若breadth-first嚴格指FIFO BFS，A也錯。</strong>Binary min-heap標準界O((V+E)log V)，dense E=Θ(V²)時為O(V²log V)，不能由此保證題目的O(V²)。用array線性找minimum，則O(V²+E)=O(V²)，C對；選最小tentative distance的greedy原則使B對。</p>
+<p>A稱breadth-first，若只是非正式說「由近而遠擴張weighted distance」，可理解出題想表達的方向；但標準BFS是按edge count、FIFO擴張，Dijkstra是priority/best-first，兩者不是同一演算法。例如s→u10、s→v1、v→u1，普通BFS會先看到一條edge的u，Dijkstra會先settle v再u。</p>
+<p>另外D的「can run」按通常complexity題意是對該類graphs的保證界；若只解作存在某個特別簡單dense instance跑得快，則又不能據此比較一般worst-case bounds。解答保留此用語限制，不替原文悄悄補tightest。</p>
+<h2 id="q19">Q19 MST邊權下降的敏感度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大111軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. ( 5 points) Co ” ide ” the fo Ⅱ 0 ” i ” g undirected graph G. Let T be the ” ” i , &quot; &quot; ” span ” ing t 「 00 (MST) of the
+graph. Which is INCORRECT?
+20
+4 &gt; 2
+1
+21
+3
+36
+8
+1
+6
+25
+28
+6
+15
+(A) Edge ( Ⅵ , is in T
+(B) Edge ( is T
+(C) Let · , 5 be the weight of ( , ). If 、 0 u, 」 , 5 by 16 (i.e., 4 , 5 becomes 5 ) , then T remains to
+be the MST of G
+(D) Let 、 2 , 3 be the weight of ( , ). If ” 0 d00 : 0 “ e , 3 by 10 (i 丶 , 2 , 3 becomes 4 ) , then T : 0 ” · i to
+be the MST of C
+(E) none ofthe other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原無向圖的MST為T，問錯項。Edges及weights：(1,4)1、(1,3)3、(1,2)8、(1,5)36、(1,6)25、(1,7)16、(4,3)20、(4,5)21、(5,6)28、(6,7)15、(7,2)2、(2,3)14。(A)(1,4)∈T；(B)(4,5)∈T；(C)(4,5)由21降16至5，原T仍MST；(D)(2,3)由14降10至4，原T仍MST；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D。</strong>Kruskal依序取(1,4)1、(2,7)2、(1,3)3、(1,2)8、(6,7)15、(4,5)21，總權重<strong>50</strong>，全部edge weights相異，MST唯一。故A/B對。</p>
+<p>C降低已在T中的(4,5)由21到5，同一T仍為MST，總權34：任何其他tree若不含該edge沒有同等降價優勢，若含也同減16。</p>
+<p>D降低非tree edge(2,3)14到4，把它加到T會沿2→1→3形成cycle；cycle上最大為(1,2)8，所以換掉8、加入4得到權46，比原T50小，同一T不再MST。已枚舉12條edges中所有924個6-edge subsets，確認三種權重設定的最小樹與唯一性。</p>
+<h2 id="q20">Q20 In-place Floyd–Warshall的Space</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大111軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20 , ( 5 points) Given a graph G = ( ) with the adjacent matrix = with an × &quot; The
+followmg algorithm can compute the All-Pairs Shortest path of G.
+FLOYD-WARSHALL&#x27; ( Ⅳ )
+1 D = Ⅳ
+2 for 為 = 1 , 2 ,
+3
+1 , 2 , ·
+4
+for
+5
+What is the SPACE complexity ofthis algorithm?
+(A) 9(n2)
+(B) e 3 )
+(C) €(n)
+(D) €(n4)
+(E) none of the other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n×n adjacency-weight matrix W，FLOYD-WARSHALL&#x27;先D=W；for k=1..n, i=1..n, j=1..n，直接更新dᵢⱼ=min(dᵢⱼ,dᵢₖ+dₖⱼ)。求SPACE complexity。(A)Θ(n²)、(B)Θ(n³)、(C)Θ(n)、(D)Θ(n⁴)、(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，Θ(n²)。</strong>原碼只有一個n×n矩陣D，三個loop indices用constant space，每次dᵢⱼ=min(dᵢⱼ,dᵢₖ+dₖⱼ)直接寫回。所有k並沒有另存一張D^(k)，所以不是Θ(n³)。</p>
+<p>三重loop的Θ(n³)是time。即使D=W共用同一個matrix buffer，包含input/output的總儲存仍Θ(n²)；若只問額外auxiliary且允許覆寫W，才可說O(1)額外，但本題選項與「space complexity」按總矩陣模型為A。</p>
+<h2 id="q21">Q21 Edmonds–Karp的容量無關界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q21及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大111軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">21. ( 5 points) When using the Edmonds-Karp algorithmtofind the maximum flow ofaflownetwork G
+which is CORRECT?
+(A) The time complexity O(Elf*l), where denotes a maximum flow the network.
+(B) The algorithm uses the depth-first search pnnciple.
+(C) The time complexity is 0 ( 2 ).
+(D) The time complexity is O(VElf*l).
+(E) none ofthe other choices</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Edmonds–Karp求flow network最大流，何者正確？(A)time O(E|f*|)，f*為maximum flow；(B)採DFS；(C)time O(VE²)；(D)time O(VE|f*|)；(E)皆非。原文未另寫capacities為integers。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，O(VE²)。</strong>每次用BFS找residual graph中edge count最少的augmenting path，花O(E)；距離的單調性可界augmentations為O(VE)，相乘O(VE²)，不依賴capacity數值大小。</p>
+<p>B寫DFS，錯。A是常見integral-capacity Ford–Fulkerson的O(E|f*|)界：若cap皆整數，每次flow至少加1，EK也符合此較鬆界，而D再乘V更鬆也有效。但原題沒給integrality，任意非負real capacities不保證每次增量至少1；C是無需此額外前提的標準保證。若課堂一律預設integer capacities，單選應補「標準容量無關界」或「tightest」，否則A/D不能一概視為錯。</p>
+<h2 id="q22">Q22 Fractional knapsack的Density order</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大111軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E8%BB%9F%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">22. ( 5 points) Consider a fractional knapsack problem of 6 items. The i_th item is worth dollars and weights
+pounds
+itemi 1 2 3 4 5 6
+POndSWi 4 2 8 5 5 8
+dollors 3 8 16 7 9 20
+Suppose that at most = 20 pounds can be carried in the knapsack. The sequence ofpicking the items is
+(A) 2 , 6 , 3 , 5
+(B) 2 , 6 , 5 , 3
+(C) 2 , 6 , 5 , 4 , 3
+(D) 6 , 3 , 5 , 2 , 4
+(E) 0 e ofthe other choices
+試題隨卷繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Fractional knapsack有6items，weights依序4,2,8,5,5,8，values依序3,8,16,7,9,20，capacity20。Picking sequence何者正確？(A)2,6,3,5；(B)2,6,5,3；(C)2,6,5,4,3；(D)6,3,5,2,4；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，2→6→3→5。</strong>每pound價值v/w依序item1=3/4、2=4、3=2、4=7/5、5=9/5、6=5/2。由大至小為2,6,3,5,4,1。</p>
+<p>先完整取2（2lb,8）、6（8lb,20）、3（8lb,16），共18lb、價值44；剩2lb取item5的2/5，價值18/5，總<strong>238/5=47.6</strong>。題目允許fraction，不能因第5項無法整件放入就改選其他物品；可用交換論證，若低density物品先占重量而高density尚未取滿，交換同重量便能增加價值。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

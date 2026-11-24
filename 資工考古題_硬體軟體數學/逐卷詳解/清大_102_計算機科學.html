@@ -1,0 +1,307 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大102｜計算機科學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大102｜計算機科學逐題詳解</h1>
+<p>本卷共18題，已逐題分析全部題號。 其中17題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 18 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1.1</td><td>(a) 同構。可取 a→z、b→x、c→y、d→v、e→w。(b) 不同構。</td><td>已詳解</td><td><a href="#q1-1">閱讀解析</a></td></tr><tr><td>Q1.2</td><td>∏(1−1/i²) = (n+1)/(2n)。</td><td>已詳解</td><td><a href="#q1-2">閱讀解析</a></td></tr><tr><td>Q1.3</td><td>214。</td><td>已詳解</td><td><a href="#q1-3">閱讀解析</a></td></tr><tr><td>Q1.4</td><td>(a) 假，x=2。(b) 真，x=6。(c) 真，x=1。(d) 真。(e) 假，x=6。</td><td>已詳解</td><td><a href="#q1-4">閱讀解析</a></td></tr><tr><td>Q2.1</td><td>Gₖ = (3·6ᵏ + 4·(−1)ᵏ)/7。</td><td>已詳解</td><td><a href="#q2-1">閱讀解析</a></td></tr><tr><td>Q2.2</td><td>(i) 35 條。(ii) 凸十邊形有 210 個內部交點。</td><td>疑義待確認</td><td><a href="#q2-2">閱讀解析</a></td></tr><tr><td>Q2.3</td><td>161,700。</td><td>已詳解</td><td><a href="#q2-3">閱讀解析</a></td></tr><tr><td>Q2.4</td><td>73。</td><td>已詳解</td><td><a href="#q2-4">閱讀解析</a></td></tr><tr><td>Q3.1</td><td>(a) (2)。(b) A B C − D + / C *。</td><td>已詳解</td><td><a href="#q3-1">閱讀解析</a></td></tr><tr><td>Q3.2</td><td>(a) [31,29,19,8,16,14,13]。(b) [27,3,30,2,15,∅,∅]。(c) [27,3,30,2,15,29,31]。</td><td>已詳解</td><td><a href="#q3-2">閱讀解析</a></td></tr><tr><td>Q4.1</td><td>選 d。</td><td>已詳解</td><td><a href="#q4-1">閱讀解析</a></td></tr><tr><td>Q4.2</td><td>(a) 30。(b) 5。(c) 把 R 與 RRR 染紅，其餘實體節點與外部 NIL 全黑。</td><td>已詳解</td><td><a href="#q4-2">閱讀解析</a></td></tr><tr><td>Q4.3</td><td>二分圖為 (a)、(b)、(d)。雙連通圖只有 (c)。例如要求任一單一交換器故障後其餘交換器仍能互通的網路。</td><td>已詳解</td><td><a href="#q4-3">閱讀解析</a></td></tr><tr><td>Q5.1</td><td>(a) 10,240 行。(b) T(n)=2T(⌊n/2⌋)+Θ(n)（n&gt;1），T(n)=Θ(1)（n≤1）。(c) Θ(n log n)。</td><td>已詳解</td><td><a href="#q5-1">閱讀解析</a></td></tr><tr><td>Q5.2</td><td>(a) dist[i][j]。(b) dist[i][k] + dist[k][j]。兩引數互換亦可。</td><td>已詳解</td><td><a href="#q5-2">閱讀解析</a></td></tr><tr><td>Q5.3</td><td>給定有向網路、各邊非負容量、源點 s 與匯點 t，求最大化 s 淨流出量的可行流。</td><td>已詳解</td><td><a href="#q5-3">閱讀解析</a></td></tr><tr><td>Q6.1</td><td>A 更新後為 [[3,3,−3],[1,4,3],[−1,1,5]]。</td><td>已詳解</td><td><a href="#q6-1">閱讀解析</a></td></tr><tr><td>Q6.2</td><td>(a) 5。(b) 30。</td><td>已詳解</td><td><a href="#q6-2">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q1-1">Q1.1 圖同構與度數誘導子圖</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大102計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (17%) Answer the following questions.
+(A) (4%) Prove or disprove whether the two graphs in each subproblem are isomorphic. No point will be given without a formal proof.
+(a) (2%) [Figure. Left edges: ab, ac, bc, bd, be, cd, ce, de. Right edges: vw, vx, vy, wx, wy, xy, xz, yz.]
+(b) (2%) [Figure. Left edges: ab, bc, cd, da, ef, fg, gh, he, bf, dh. Right edges: st, tu, uv, vs, wx, xy, yz, zw, uy, vz.]</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>證明或反證 (a)、(b) 各組左右兩張圖是否同構。需給正式證明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 同構。可取 a→z、b→x、c→y、d→v、e→w。(b) 不同構。。</p>
+<p>(a) 左圖 b,c,d,e 與右圖 x,y,v,w 都各自構成 K₄，而剩餘唯一頂點 a 與 z 各連對應的 b,c 與 x,y。此雙射保存全部邊及非邊。原圖左側兩線交叉處無頂點。(b) 左圖度數 3 頂點 b,d,f,h 誘導兩條不相交的邊 bf、dh。右圖度數 3 頂點 u,v,y,z 誘導 4-環 u–v–z–y–u。任何同構保存度數與這些頂點之間的相鄰關係，兩誘導子圖的邊數不同。</p>
+<h2 id="q1-2">Q1.2 望遠鏡連乘</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大102計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(B) (4%) Prove that if n ∈ Z⁺ and n ≥ 3, then ∏_{i=2}^n (1 − i⁻²) = (n+1)/(2n).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>證明正整數 n≥3 時，所給連乘等於 (n+1)/(2n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> ∏(1−1/i²) = (n+1)/(2n)。。</p>
+<p>拆成 (i−1)/i × (i+1)/i。第一組連乘為 (1/2)(2/3)…((n−1)/n)=1/n，第二組為 (3/2)(4/3)…((n+1)/n)=(n+1)/2。相乘得結論。</p>
+<h2 id="q1-3">Q1.3 排容與冗餘除數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大102計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q1-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(C) (4%) How many n &lt; 801, n ∈ Z⁺ are not divisible by 2, 3, 4, 5, 6, 8, and 10?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在 1 至 800 之中，有多少正整數無法被列出的任一數字整除？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 214。。</p>
+<p>4、6、8、10 的倍數已包含於 2 的倍數，故只須排除 2、3、5 的倍數。以排容計算保留數量為 800−(400+266+160)+(133+80+53)−26=214。133、80、53 分別是 6、10、15 的倍數個數，26 是 30 的倍數個數。</p>
+<h2 id="q1-4">Q1.4 蘊含與量詞</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大102計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q1-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(D) (5%) Define p(x), q(x), and r(x) as follows:
+p(x): x²−26x+120=0
+q(x): x is even
+r(x): x&lt;0
+Determine the truth or falsity of the following statements, for the universe of integers. For a false statement, give a counter example.
+(a) (1%) ∀x [q(x) → p(x)]
+(b) (1%) ∃x [q(x) → p(x)]
+(c) (1%) ∃x [p(x) → (q(x) ∧ r(x))]
+(d) (1%) ∀x [¬q(x) → ¬p(x)]
+(e) (1%) ∀x [(p(x) ∨ q(x)) → r(x)]</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>整數為論域。p 表示給定二次式為零，q 表示偶數，r 表示負數。判斷 (a) 至 (e) 的真假，並為假命題給反例。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 假，x=2。(b) 真，x=6。(c) 真，x=1。(d) 真。(e) 假，x=6。。</p>
+<p>(x−6)(x−20)=0，故 p 僅在 6、20 成立，兩者都為正偶數。2 是偶數卻非根，推翻 (a)。6 使 (b) 的前後件均真。(c) 的 x=1 使前件 p 為假，因此蘊含成立。(d) 任何奇數皆非兩根。(e) 的 x=6 使前件真而後件假。</p>
+<h2 id="q2-1">Q2.1 線性齊次遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大102計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (17%) Answer the following questions.
+(A) (5%) Solve the following recurrence:
+G₀ = 1, G₁ = 2, Gₖ = 5Gₖ₋₁ + 6Gₖ₋₂ for k ≥ 2.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求指定初值下二階遞迴的封閉解。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> Gₖ = (3·6ᵏ + 4·(−1)ᵏ)/7。。</p>
+<p>特徵方程 λ²−5λ−6=(λ−6)(λ+1)=0，通解為 A6ᵏ+B(−1)ᵏ。代 k=0、1 得 A+B=1、6A−B=2，解出 A=3/7、B=4/7。</p>
+<h2 id="q2-2">Q2.2 多邊形對角線與交點</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大102計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(B) (4%) In a 10-sided polygon,
+(i) How many diagonals are there?
+(ii) Suppose that no three diagonals meet at one point. How many intersections will the diagonals form?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>十邊形有幾條對角線？若沒有三條對角線共於同一個內部交點，共有幾個內部交點？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 第 (ii) 小題採通常的凸多邊形及只計內部交點。若容許凹十邊形，原條件不足以固定答案。</p>
+<p><strong>答案：</strong> (i) 35 條。(ii) 凸十邊形有 210 個內部交點。。</p>
+<p>(i) 從 10 個頂點任取兩點，扣除 10 條邊，得到 C(10,2)−10=35。(ii) 在凸多邊形中，每組四頂點按邊界順序為 a,b,c,d 時，唯一的內部交叉是 ac 與 bd。每個內部交點對應四個端點，且無三線共點保證不同四元組不會重複計數，故為 C(10,4)=210。</p>
+<h2 id="q2-3">Q2.3 鬆弛變數與隔板法</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大102計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q2-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(C) (4%) How many positive integral solutions (x, y, z) for the following inequality?
+x + y + z ≤ 100</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求 x+y+z≤100 的正整數三元組數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 161,700。。</p>
+<p>置 a=x−1、b=y−1、c=z−1 並令 d=100−x−y−z。四變數皆非負，且 a+b+c+d=97。隔板法得 C(97+4−1,4−1)=C(100,3)=161700，每組解與原三元組一一對應。</p>
+<h2 id="q2-4">Q2.4 歐幾里得演算法</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大102計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q2-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(D) (4%) Find the greatest common divisor of 41537 and 248419.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求 41537 和 248419 的最大公因數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 73。。</p>
+<p>從 (248419,41537) 開始，逐次以較大數除以較小數，商依序是 5、1、50、1、2、1、2，餘數依序為 40734、803、584、219、146、73、0。最後非零餘數為 73。</p>
+<h2 id="q3-1">Q3.1 運算式樹與後序走訪</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q3.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大102計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q3-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (17%) Answer the following questions.
+(A) Consider the infix expression (A/(B-C+D))*C and answer the following two questions:
+(a) (3%) Which of the following is the expression tree of the given expression?
+[Four figures, encoded as operator(left,right):
+(1) *(/(A,−(B,+(C,D))),C)
+(2) *(/(A,+(−(B,C),D)),C)
+(3) *(+(−(/(A,B),C),D),C)
+(4) +(−(/(A,B),C),*(D,C))]
+(b) (4%) Write down the equivalent postfix expression.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依中序式選出運算式樹，並寫出等價的後序式。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) (2)。(b) A B C − D + / C *。。</p>
+<p>加減同優先且左結合，所以分母是 (B−C)+D。外層乘法左子樹為 A 除以整個分母，右子樹為 C。按左、右、根順序走訪，先輸出 A，再輸出 B C − D +，接 /，最後接 C *。</p>
+<h2 id="q3-2">Q3.2 最大堆與二元搜尋樹的陣列表示</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q3.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大102計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q3-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(B) Consider using arrays as the underlying representations of binary trees. Answer the following questions.
+(a) (4%) Insert a set of keys 8, 29, 14, 16, 31, 19, 13 in this order into an initially empty max heap H. Show the content of the array that stores H.
+(b) (3%) Insert a set of keys 27, 3, 15, 2, 30 into an initially empty binary search tree T. Show the content of the array that stores T.
+(c) (3%) Treat H as a priority queue, pop two keys from it, and then insert the two keys into T. Show the content of the array that stores T again.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用陣列表示二元樹。(a) 依序插入到空最大堆。(b) 依序插入到空二元搜尋樹。(c) 取出堆的兩個最大值，依取出順序插入搜尋樹，列出各小題陣列。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) [31,29,19,8,16,14,13]。(b) [27,3,30,2,15,∅,∅]。(c) [27,3,30,2,15,29,31]。。</p>
+<p>以索引 1 為根，i 的左右子節點在 2i、2i+1。最大堆每次插在尾端再向上交換，前四次依序為 [8]、[29,8]、[29,8,14]、[29,16,14,8]，接著 31 上浮為根，19 上浮至索引 3，13 留在索引 7。搜尋樹 27 的左右為 3、30，3 的左右為 2、15。取出 31、29 後，31 進 30 的右子節點，29 進其左子節點。</p>
+<h2 id="q4-1">Q4.1 雜湊負載與探測成本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q4.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" alt="清大102計算機科學原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (17%) Answer the following questions.
+(A) (2%) Please choose an answer that best completes the following sentence: The number of comparisons required to find an element in a hash table with N buckets, of which M are full,
+a. is approximately log₂M.
+b. is approximately log₂N.
+c. is usually only slightly less than N.
+d. may be large if M is only slightly less than N.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>在有 N 個桶、其中 M 個已滿的雜湊表中，查找一個元素所需的比較次數，選出最適合的敘述。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 選 d。。</p>
+<p>以開放定址的線性探測為例，若 N−1 個連續位置被占滿，而欲找的鍵雜湊到長群集起點但實際存於群集末端，便可能比較 N−1 次。比較次數依雜湊與碰撞處理而變，故 d 的「可能很大」最適合。</p>
+<h2 id="q4-2">Q4.2 Catalan 樹形與紅黑性質</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q4.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" alt="清大102計算機科學原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q4-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(B) (9%)
+a. How many different binary trees can be made from three nodes that contain the key values 1, 2, and 3? Explain why.
+b. How many different binary search trees can be made from three nodes that contain the key values 1, 2, and 3? Explain why.
+c. Color the nodes in the following tree so that it is a red-black tree.
+[Figure using L/R paths from the root: ε, L, R, LL, LR, RL, RR, RLL, RLR, RRL, RRR, RRRL, RRRR.]</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 三個具相異鍵值的節點可組成多少二元樹？(b) 可組成多少二元搜尋樹？兩者皆說明理由。(c) 將圖中樹染成合法紅黑樹。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 30。(b) 5。(c) 把 R 與 RRR 染紅，其餘實體節點與外部 NIL 全黑。。</p>
+<p>一個根帶兩個葉子的形狀有 1 種，單支三節點鏈的兩條邊各有左右選擇，共 4 種。一般二元樹每種形狀有 3! 種標記，BST 的中序必是 1,2,3，每形狀僅一種。染色中 R、RRR 的子節點都黑，且每條根到外部 NIL 的路徑都經過 3 個黑色實體節點，例如 ε–L–LL、ε–R–RL–RLL、ε–R–RR–RRR–RRRL。</p>
+<h2 id="q4-3">Q4.3 二分性與頂點雙連通</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q4.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" alt="清大102計算機科學原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q4-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(C) (6%)
+a. Which of the following graphs are bipartite?
+b. Which of the following graphs are biconnected?
+c. What are the real-world applications that would use the biconnected graph? Please give an example.
+[Figures: (a) 4-cycle through upper-left, upper-right, lower-right, center, plus isolated lower-left; (b) path through upper-right, upper-left, lower-left, center, lower-right; (c) K₄; (d) square plus isolated center.]</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判定 (a) 至 (d) 中哪些是二分圖，哪些是雙連通圖，並舉一個雙連通圖的實際用途。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 二分圖為 (a)、(b)、(d)。雙連通圖只有 (c)。例如要求任一單一交換器故障後其餘交換器仍能互通的網路。。</p>
+<p>(a)、(d) 的四環可交替染兩色，孤立點可任選一色。(b) 路徑也能交替染色。(c) 含三角形，無法二染。雙連通要求連通且移除一個頂點仍連通。(a)、(d) 含孤立點，(b) 的內點是割點，(c) 移除任一點後仍是 K₃。</p>
+<h2 id="q5-1">Q5.1 遞迴樹每層成本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q5.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" alt="清大102計算機科學原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (17%) Answer the following questions.
+(A) (9%) Consider the following C program of a recursive function:</code></pre>
+<p>void f(int n) { int i; if (n&gt;1) { for (i=1; i&lt;=n; i++) { printf(&quot;Computer Science.\n&quot;); } f(n/2); f(n/2); } }</p>
+<pre><code data-language="">(a) How many lines does the program print if we call f(1024)?
+(b) Write a recurrence relation for the time complexity.
+(c) How many lines, as a function of n in Θ(·) form, does the program print? Assume n is a power of 2.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 呼叫 f(1024) 印出幾行？(b) 寫出時間的遞迴式。(c) n 為 2 的冪時，用 Θ 表示列印行數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 10,240 行。(b) T(n)=2T(⌊n/2⌋)+Θ(n)（n&gt;1），T(n)=Θ(1)（n≤1）。(c) Θ(n log n)。。</p>
+<p>n=2ᵐ 時，第 j 層有 2ʲ 次呼叫，各印 n/2ʲ 行。j=0,…,m−1 每層共印 n 行，葉層 n=1 無輸出。所以精確行數 n log₂n，取 n=1024 就是 1024×10。</p>
+<h2 id="q5-2">Q5.2 Floyd–Warshall 轉移</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q5.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" alt="清大102計算機科學原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(B) (6%) The following code block is an implementation of Floyd’s algorithm for finding all-pairs shortest paths. Initially, dist[i][j] is the length of the directed edge from vertex i and vertex j if it exists, and is infinity otherwise. Please write down the missing code for (a) and (b).</code></pre>
+<p>for (k=1; k&lt;=N; k++) for (i=1; i&lt;=N; i++) for (j=1; j&lt;=N; j++) dist[i][j] = min((a), (b));</p>
+<pre><code data-language=""></code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>補出 Floyd 全點對最短路徑程式中的兩個 min 引數。初始 dist 表示有向邊長，無邊時為無窮大。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) dist[i][j]。(b) dist[i][k] + dist[k][j]。兩引數互換亦可。。</p>
+<p>第 k 輪允許 1 至 k 作為內部頂點。最短路徑若不經 k，沿用原 dist[i][j]；經 k 則把 i→k 和 k→j 的距離相加。標準初始化另外令 dist[i][i]=0（空路徑），不同頂點間沒有邊時才設 ∞。有限整數模擬 ∞ 時，先判斷兩段可達以免加總溢位。</p>
+<h2 id="q5-3">Q5.3 容量限制與流量守恆</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q5.3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" alt="清大102計算機科學原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q5-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(C) (2%) Please describe the maximum-flow problem.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>描述最大流量問題。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 給定有向網路、各邊非負容量、源點 s 與匯點 t，求最大化 s 淨流出量的可行流。。</p>
+<p>每邊滿足 0≤f(u,v)≤c(u,v)。所有非 s,t 頂點的流入總量等於流出總量，因此 s 淨流出量等於 t 淨流入量。目標是在這兩類限制下把該值最大化。</p>
+<h2 id="q6-1">Q6.1 就地 Cholesky 分解</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q6.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p08.webp" alt="清大102計算機科學原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q6-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (15%) Answer the following questions.
+(A) (10%) Let A(1:n,1:n) be a positive definite matrix. The following algorithm takes a positive definite matrix A, as input and decomposes A into the product of L and Lᵗ (the transpose of matrix L), where L is a lower triangular matrix stored in the diagonal and lower part of A.</code></pre>
+<p>for j=1,2, …,n {  t=A(j,j); for r=1,2, …,j-1 { t=t-A(j,r)*A(j,r); } A(j,j)=√t; for i=j+1, j+2, …,n {  s=A(i,j); for r=1,2, …, j-1 { s=s-A(i,r)*A(j,r); } A(i,j)=s/A(j,j); } }</p>
+<pre><code data-language="">Given the following matrix A(1:3, 1:3) as input
+A = [[9,3,−3], [3,17,3], [−3,3,27]]
+What is the result of A after running the algorithm? (show only the integer part)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>演算法把正定矩陣分解為 LLᵗ，並將 L 寫入 A 的對角線與下三角。對給定 3×3 矩陣求執行後 A，只顯示整數部分。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> A 更新後為 [[3,3,−3],[1,4,3],[−1,1,5]]。。</p>
+<p>第 1 欄算 √9=3，3/3=1，−3/3=−1。第 2 欄對角為 √(17−1)=4，下方為 [3−(−1)·1]/4=1。第 3 欄對角為 √(27−(−1)²−1²)=5。程式沒有寫入上三角，所以保留輸入的 3、−3、3。要獨立寫 L 時上三角填零。</p>
+<h2 id="q6-2">Q6.2 模冪與乘法階</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q6.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p08.webp" alt="清大102計算機科學原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q6-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(B) (5%) Let a and n be positive integers with 1&lt;a&lt;n and gcd(a,n)=1, that is, they are relatively prime. The order of a mod n is the smallest positive integer r such that aʳ ≡ 1 (mod n), we denote r=ordₙ(a). For example, ord₄(3)=2.
+(a) (2%) What is ord₁₁(3)?
+(b) (3%) What is ord₃₁(3)?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依乘法階定義，求 3 對模 11 與模 31 的乘法階。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 5。(b) 30。。</p>
+<p>模 11 的前五次冪依序為 3、9、5、4、1。模 31 有 3⁵≡−5，故 3¹⁰≡25、3¹⁵≡−1，且 3⁶≡16。由費馬小定理，階整除 30。若階是 30 的真因數，必整除 30/2=15、30/3=10 或 30/5=6 其中之一，但這三個次方都不等於 1，故階為 30。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

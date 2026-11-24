@@ -1,0 +1,285 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大104｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大104｜硬體逐題詳解</h1>
+<p>本卷共10題，已逐題分析全部題號。 其中4題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 10 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>堆疊式 ISA；1024 個需權衡編碼與硬體；葉程序用 caller-save，跨呼叫長存活值用 callee-save；分離可配合不同寬度及埠</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>1064304640、0.9375；opcode 15 但 rs=27；大端 “?p”，小端空字串；浮點可得 1 與 0</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>靜態後跳取、前跳不取；動態兩位元飽和計數；return、函式指標、虛呼叫、跳躍表</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>(A) 16 B，CPI 3.240；(B) 32 B，首字 4 B 時 CPI 2.176</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>固定 N 時為 strong scaling；輸出按完整快取線分區、輸入唯讀，可避免共享寫入失效</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>裝置很快完成時，短輪詢可省中斷、喚醒及排程的固定成本</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>短片使更多工作交錯並增加切換；親和性重用暖快取</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>每回合唯一落選者輪流為 round mod 5，五人都結束後才開放下一回合</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>讓熱頁超過頁框；局部替換有助隔離但無必然恢復；工作集管控總頁框；共享資源仍會受影響</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>單次系統呼叫處理多個 buffer；驗證向量、長度與權限，依序處理短讀寫和部分錯誤</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 ISA 暫存器數量、呼叫慣例與檔案分組</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大104硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Computer Architecture
+
+ISA (INSTRUCTION SET ARCHITECTURE) (10%)
+
+    ISA               Number of General registers   Number of FP registers
+    Intel X86 (80386)  8 (eax to esp)                8 (ST0 to ST7)
+    Intel X86-64      16                            32 ZMM registers
+    Intel Itanium     128                           128
+    ARMv7 (VPFv2)     16                            16
+    ARMv8             31                            32
+
+The above table shows the number of registers provided by Intel x86, Intel/HP Itanium, and ARM ISA (Instruction Set Architecture).
+
+A. (1 point) Please list one or more ISAs that provide no registers at all.
+B. (5 points) Registers are usually used to hold temporaries. Modern compilers also use registers to hold frequently used local variables, pointers, and so on. Ideally, the more the registers, the more objects could be allocated to registers and memory references to those objects could be saved. The trend of ISA has clearly shown that new architectures tend to have more registers. So is it a good idea to take a quantum leap to go for 1024 registers in an ISA. You must argue for your answer, just say yes or no will get no credits.
+C. (2 points) In each ISA’s calling convention, the set of general purpose registers is usually divided into caller-save and callee-save two subsets. Which type of procedures could benefit most from such a register partition?
+D. (2 points) Most ISAs have separate register files: general purpose registers, floating point registers, and SIMD (e.g. Intel SSE/ZMM and ARM Neon) registers. Why do most modern ISAs provide different set of registers? Would it be better to use just one set of general purpose registers? For example, we could have instructions such like:
+
+    Add   R1, R2, R3    /* integer add */
+    FADD  R1, R2, R3    /* Floating point add */
+    PADD  R1, R2, R3    /* SIMD Add */
+
+Although these are different type of instructions, they could use the same general purpose registers.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 舉沒有顯式通用暫存器的 ISA。(B) 評估 ISA 設計 1024 個暫存器。(C) 哪些程序可從 caller/callee-save 分組受益？(D) 比較分離與統一的整數、浮點、SIMD 暫存器檔。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 無暫存器依算術指令不指定通用暫存器理解；比較保留不同暫存器集的成本。</p>
+<p><strong>答案：</strong> 堆疊式 ISA；1024 個需權衡編碼與硬體；葉程序用 caller-save，跨呼叫長存活值用 callee-save；分離可配合不同寬度及埠。</p>
+<p>(A) 堆疊式 ISA 的算術可完全不指定通用暫存器，例如 JVM 的 iadd 從 operand stack 取兩項並把結果放回。這種描述仍容許 PC 或實體實作的內部暫存器。<a href="https://docs.oracle.com/en/java/javase/26/docs/specs/jvms/jvms-6.html#jvms-6.5.iadd">JVM iadd 規格</a></p>
+<p>(B) 更多架構暫存器可保留更多活躍值，減少 spill。但 1024 個需每個運算元 10 個編號位，三運算元就用去 30 位，可能迫使指令更長，影響程式大小及取指頻寬。大而多埠的暫存器檔也增加面積、功耗和讀寫延遲，保存上下文可能更貴。活躍值數量通常有限，收益遞減。可用較小的架構名稱空間配合較多物理暫存器做重新命名，或只在有需求的領域增加可用狀態。</p>
+<p>(C) 葉程序只需暫存值時可使用 caller-save 集，不必為這些值做自己的保存／恢復。需要讓值跨多次子呼叫活著的非葉程序可用 callee-save 集，在本程序進出時保存及恢復一次，免去每個 call 周圍重存。</p>
+<p>(D) 整數、浮點、SIMD 的常用寬度、埠數及功能單元位置不同。分開可讓普通整數指令使用較窄較快的檔，且整數與向量管線可同時取運算元；統一則讓未用到的容量可互通，且跨類運算可能少搬移。若全部用 SIMD 的最大寬度設計，高頻整數路徑也付出面積和讀寫成本；若用窄欄位組合向量，又需管理多欄讀取及相依。</p>
+<h2 id="q02">Q2 同一字組的整數、浮點、指令與字串</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大104硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">DATA REPRESENTATION (7%)
+
+On a MIPS machine (Fig. 1) running UNIX, we observed the following binary string stored in memory location x.
+
+    0011 1111 0111 0000 0000 0000 0000 0000
+
+This binary could mean many different things,
+
+A. (1 point) If this is an integer number, what value is it?
+B. (1 point) If this is a single precision floating point number, what value is it?
+C. (1 point) If this is an instruction, what instruction is it?
+D. (1 point) If this is a C string, what string is it?
+E. (1 point) If this binary string was observed on your x86 desktop, what would be your answer for (D)?
+F. (2 points) Suppose we have three variables a, b and c. Give a case where (a+b)+c computes a different value than a+(b+c) on a MIPS microprocessor.
+
+Fig 1. MIPS Reference Data for Computer Architecture question 2. Relevant entries: opcode 15 is lui; ASCII hex 3F is “?” and hex 70 is “p”; IEEE single precision uses an 8-bit exponent with bias 127 and a 23-bit fraction; the data alignment reference is labeled Big Endian. See original PDF page 2 for the full reference chart.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將 0x3F700000 分別讀成整數、單精度、MIPS 指令及大／小端 C 字串，再給有限精度加法不具結合律的例。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 傳統 LUI 固定 rs=0，但題字的 rs=27；另列只查 opcode 和 MIPS32 Release 6 的解法。</p>
+<p><strong>答案：</strong> 1064304640、0.9375；opcode 15 但 rs=27；大端 “?p”，小端空字串；浮點可得 1 與 0。</p>
+<p>(A) 十六進位 0x3F700000 的符號位為 0，32 位元帶符號與無號整數皆為 1064304640。</p>
+<p>(B) 符號 0，指數欄 126，尾數欄開頭 111，故 (1+1/2+1/4+1/8)×2⁻¹=15/16=0.9375。</p>
+<p>(C) 位元欄為 opcode=15、rs=27、rt=16、imm=0。只按題附表辨 opcode，預期填 lui $16,0；傳統 LUI 的 rs 欄須為 0，故這個完整字不是傳統合法 LUI 編碼。在 MIPS32 Release 6 此 opcode 改用 AUI，rs=0 才是 LUI 慣用寫法；依 Release 6 解碼為 aui $16,$27,0。<a href="https://www.ece.lsu.edu/ee4720/doc/mips32-r6-2a.pdf">MIPS32 指令手冊</a></p>
+<p>(D) 以大端方式儲存此 32 位元字，從低位址起依序為 3F 70 00 00，字串是 ?p。(E) 同一個 32 位元值以 x86 小端儲存時為 00 00 70 3F，首位元組就是 NUL，故為空字串。若題意是低到高位址的實際位元組已固定為 3F 70 00 00，換架構不會重新排序這些位元組，字串仍為 ?p。</p>
+<p>(F) 以 IEEE 754 單精度、向最近值捨入，取 a=2³⁰、b=−2³⁰、c=1。(a+b)+c=1；b+c 的 1 太小而被捨掉，得到 −2³⁰，所以 a+(b+c)=0。</p>
+<h2 id="q03">Q3 直接和間接分支預測</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大104硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">BRANCH PREDICTION (8%)
+
+For pipelined processors, control hazards could significantly decrease the performance. Dynamic branch prediction techniques have been successfully adopted in many modern processors to reduce performance penalty caused by control hazards. However, unlike direct branches (e.g. BEQ L1 in ARM or BEQ $t0,$t1, L1 in MIPS), indirect branches are usually difficult to predict.
+
+A. (2 points) Please give at least one static and one dynamic branch prediction scheme used for direct branches in microprocessors.
+B. (4 points) List conditions where indirect branches, instead of direct branches, are used? Which one of the listed cases is most frequent?
+C. (2 points) Please explain why indirect branches are hard to predict?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 各給直接分支的靜態與動態預測方案。(B) 舉間接分支的使用情況及通常最頻繁類型。(C) 解釋預測難度。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 間接分支最常見類型依程式而變，傳統教材通常以 return 為主要例。</p>
+<p><strong>答案：</strong> 靜態後跳取、前跳不取；動態兩位元飽和計數；return、函式指標、虛呼叫、跳躍表。</p>
+<p>A. 靜態可依位移方向把向後的迴圈分支預測為 taken，向前預測 not taken。動態可為分支 PC 配兩位元飽和計數器，按前次結果增減，以高位決定方向。B. 返回要讀呼叫者留下的位址，函式指標和虛方法依執行期對象決定目標，switch 跳躍表依輸入索引讀出目標。典型程序呼叫密集程式中，return 常是最常見的一類，實際比例依工作負載。C. 直接分支的目標固定，可由指令立即數求得；間接分支同一 PC 可對應許多目標，目標值可能要等暫存器或記憶體。單目標 BTB 在多目標交替時常猜錯，return 可另用 return-address stack 對應巢狀呼叫。</p>
+<h2 id="q04">Q4 快取區塊最佳 CPI 與 critical word</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大104硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%)
+
+Cache block size is an important design parameter for cache architecture. Assume a 1-CPI (Cycle-per-Instruction) machine with an average of 1.4 memory references (both instruction and data) per instruction. Assume the CPU stalls for cache misses. Answer the following questions using the cache miss rates for different block sizes listed in the following table.
+
+    Block Size (Bytes)   8    16   32
+    Miss rate            8%   4%   3%
+
+A. (5 points) If the miss penalty is 24+B (block size in bytes) cycles, what is the optimal cache block size? Please show how you derive the answer.
+B. (5 points) If critical-word-first is implemented in the cache, what is the optimal cache block size? Please show how you derive the answer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>基礎 CPI 1，每指令 1.4 次存取。8、16、32 B 區塊的 miss rate 為 8%、4%、3%。(A) 代價 24+B，求最佳區塊。(B) 改 critical-word-first 後再求。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 假定 critical-word-first 可在 4 B 首字送達後立即恢復，並說明未重疊的後續代價。</p>
+<p><strong>答案：</strong> (A) 16 B，CPI 3.240；(B) 32 B，首字 4 B 時 CPI 2.176。</p>
+<p>依 CPI=1+1.4·miss rate·penalty，比較全部候選。(A) penalty 依序 32、40、56 拍，CPI 為 4.584、3.240、3.352，故 16 B 最小。(B) 取 MIPS 字為 4 B、下層傳輸每位元組 1 拍，先送所需字並立即恢復時，CPU 可見代價為 24+4=28 拍，不隨區塊大小變。CPI 依序 4.136、2.568、2.176，故 32 B 最小。若後續存取需要尚未回填的字或受回填頻寬阻塞，需另計等待；題面沒有給該序列。</p>
+<h2 id="q05">Q5 矩陣乘法的縮放與快取一致性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%)
+
+You are given a task to parallelize the following problem in a multi-core architecture:
+
+    for (i = 0; i &lt; N; i = i+1)
+        for (j = 0; j &lt; N; j = j+1) {
+            r = 0;
+            for (k = 0; k &lt; N; k = k+1)
+                r = r + y[i][k]*z[k][j];
+            x[i][j] = r;
+        };
+
+A. (5 points) Is this a weak-scaling or strong-scaling problem? Please explain your answer.
+B. (5 points) Is it possible to partition this problem among cores such that there are no cache coherency misses? Please explain your answer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>平行化題給 N×N 矩陣乘法。(A) 判斷 strong 或 weak scaling。(B) 是否能分派工作使一致性 miss 消失？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 固定 N 為 strong scaling；矩陣演算法本身也可選不同 N 做 weak scaling。</p>
+<p><strong>答案：</strong> 固定 N 時為 strong scaling；輸出按完整快取線分區、輸入唯讀，可避免共享寫入失效。</p>
+<p>A. 若固定 N，總算術工作 Θ(N³) 不變，量測加核心後時間的下降，屬 strong scaling。若另讓 N 隨核心數 P 約按 P^(1/3) 成長，保持每核心算術量，則可設計 weak-scaling 實驗；題給程式本身未規定實驗方式。B. 將輸出 x 按行區塊或 tile 分配，讓不同核心寫入的位址不落在同一快取線。可將資料對齊，並在行跨度不足整線時加 padding 或選對齊的分區邊界。y、z 在計算期間唯讀，r 由各工作私有化。這樣輸出沒有真正共享寫入或 false sharing，輸入讀共享也不相互失效。仍可能有冷、容量與衝突失誤。</p>
+<h2 id="q06">Q6 超低延遲儲存的輪詢與中斷</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大104硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) In current disk storages, the operating system generally completes all I/Os asynchronously via interrupts. But recent studies show that for future NVM (Non-Volatile Memory) storage system, which has significantly lower access latency than disks, the synchronous approach (i.e., polling) could be more efficient than the interrupt approach. Please provide rationale behind this.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>為何裝置 I/O 延遲非常低時，輪詢完成有時比非同步中斷路徑更有效率？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 裝置很快完成時，短輪詢可省中斷、喚醒及排程的固定成本。</p>
+<p>中斷路徑可能需要睡眠、重新排程、進入中斷處理、喚醒原工作再切回；這些固定成本在慢磁碟的長等待中相對小，且睡眠可讓 CPU 做別的事。低延遲裝置可能在相同量級或更短時間完成，原工作在同一核心短暫檢查完成佇列，減少完成通知延遲、切換和快取擾動。若等待變長或 CPU 很忙，輪詢消耗的 CPU 時間可能超過所省成本，可按裝置與負載切換策略。<a href="https://www.usenix.org/conference/fast12/when-poll-better-interrupt">FAST 2012 原研究</a></p>
+<h2 id="q07">Q7 Round Robin 時間片與處理器親和性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大104硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Operating System (15%)
+
+Consider short-term process scheduling. Please answer the following two problems:
+
+A. (10 points) The Round Robin scheduling algorithm (RR) lets every process run for a given time quantum and then switch to another process so as to have more fair sharing of the CPU time. Please give me your argument why a small time quantum is bad to the average turnaround time, where the turnaround time of a process is the difference between its completion time and its ready time of the process.
+B. (5 points) Why having processor affinity is good to processes in using data or instruction cache.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 論證短時間片何以可能增加平均周轉時間。(B) 說明 processor affinity 對指令與資料快取的效益。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 用同時就緒且等長的工作舉例；量子與平均 turnaround 的關係依工作負載而變。</p>
+<p><strong>答案：</strong> 短片使更多工作交錯並增加切換；親和性重用暖快取。</p>
+<p>A. 兩個同時到達、CPU burst 各 10 的工作，忽略切換開銷。q=10 時完工於 10、20，平均 15；q=1 時交替，完工於 19、20，平均 19.5。片越短還增加切換次數，須付保存、恢復與快取擾動的成本。短片通常能改善首次回應時間；平均周轉的實際變化取決於到達及 burst 分布。B. 在相同 CPU／核心續跑，可沿用先前填入的 L1/L2 指令、資料與部分 TLB 狀態。遷移可能需重新暖機或跨快取搬資料，帶來額外延遲；在負載嚴重不均時，親和性需和可用運算量權衡。</p>
+<h2 id="q08">Q8 五人四椅的輪替及 round barrier</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大104硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Consider a process synchronization problem, in which we have 5 people competing for 4 chairs, and each chair can be used by one person at a time. Let the competing go by rounds. That is, 5 people compete for 4 chairs in the beginning of each round, and the 4 winners release their chairs at the end of each round so that the next round starts. Please use semaphores to write programs for the entry and exit sections of the 5 people so that every person will win at least one time in competing the chairs for every 3 consecutive rounds.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用 semaphore 寫五個參與者的進入與離開區，每回合四人坐、結束後全數釋放，保證每人在任三連續回合至少贏一次。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 每回合唯一落選者輪流為 round mod 5，五人都結束後才開放下一回合。</p>
+<pre><code data-language="text">shared:
+    semaphore chairs = 4, mutex = 1
+    semaphore go[5] = {1,1,1,1,1}
+    semaphore leave[5] = {0,0,0,0,0}
+    round = 0
+    ready_to_leave = 0
+    done = 0
+
+person(id):                       # id = 0..4
+    forever:
+        P(go[id])
+        P(mutex)
+        winner = (id != round % 5)
+        V(mutex)
+
+        if winner:
+            P(chairs)
+            sit_for_this_round()
+
+        P(mutex)
+        ready_to_leave = ready_to_leave + 1
+        if ready_to_leave == 5:
+            ready_to_leave = 0
+            for j = 0 to 4:
+                V(leave[j])
+        V(mutex)
+
+        P(leave[id])
+        if winner:
+            V(chairs)
+
+        P(mutex)
+        done = done + 1
+        if done == 5:
+            done = 0
+            round = (round + 1) % 5
+            for j = 0 to 4:
+                V(go[j])
+        V(mutex)</code></pre>
+<p>每回合每人只消耗自己的 go 票一次，只有被選定的四人取 chairs。所有人抵達第一道屏障後才開放 leave，確保放椅發生在本回合結尾。第二道屏障等所有椅子都已釋放才發下輪 go 票，故新舊回合不重疊。每人只在五個回合循環中的一輪落選，任意連續三輪至少贏兩輪，比題目要求更強。活性假定每人持續獲排程，且坐椅段會結束。</p>
+<h2 id="q09">Q9 分頁抖動、工作集與虛擬機隔離</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大104硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15%) If the number of frames allocated to a low-priority process falls below the minimum number required by the computer architecture, we must suspend the execution of that process. We should then page out its remaining pages, freeing all its allocated frames. A process is thrashing if it is spending more time paging than execution.
+
+A. (3 points) For a system supporting virtual memory with unlimited swap space, how do we make a process to be thrashing?
+B. (3 points) If we do not allow a thrashing process to steal frames from other processes, will the other processes finish soon and the thrashing process eventually get enough frames to run? Why?
+C. (3 points) Why does working set model prevent thrashing?
+D. (3 points) Would working set model prevent thrashing totally? Why?
+E. (3 points) If processes in a virtual machine are thrashing, how does it affect the performance of the other virtual machines?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依序回答如何讓行程抖動、局部替換後它是否終可改善、工作集如何降低及是否完全消除抖動、單一 VM 抖動對其他 VM 的影響。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 讓熱頁超過頁框；局部替換有助隔離但無必然恢復；工作集管控總頁框；共享資源仍會受影響。</p>
+<p>A. 例：在 LRU 且分配 F 個頁框時反覆循環存取 F+1 個頁面。再次使用任何頁前已觸及 F 個不同頁，暖機後幾乎次次缺頁。無限 swap 只放得下資料，並未提高駐留頁框數或分頁 I/O 速度。</p>
+<p>B. 局部替換使抖動者不直接逐出其他行程的頁面，別人的工作集較能留住，但共用磁碟或記憶體頻寬仍可能拖慢它們。其他行程退出後，若有重新分配且頁框足以容納抖動者的工作集，才會好轉；若配額不變或單一工作集已超過可用 RAM，不能保證。</p>
+<p>C. 估計每個行程最近 Δ 次所用的相異頁，為活動行程保留所需頁框。需求總量過大時暫停部分行程以釋出頁框，降低彼此把對方熱頁逐出的機率。</p>
+<p>D. 工作集可能因階段切換而突然變大，估計窗口有滯後，單一工作集也可能超過 RAM，故仍可能短暫或持續抖動。</p>
+<p>E. 在資源共享時，大量缺頁可爭用主機儲存佇列、記憶體／快取頻寬或 CPU；若 VMM 還觸發主機層換頁，可能更嚴重。頁框配額、儲存限速或資源隔離可限制對其他 VM 的影響。</p>
+<h2 id="q10">Q10 scatter-gather I/O 的用途及正確實作</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大104硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Vectored I/O or scatter-gather I/O allows one system call to perform multiple I/O operations involving multiple locations.
+
+A. (5 points) Please describe the advantages using vectored I/O with a real application scenario.
+B. (5 points) When we implement a system call for vectored I/O, such as readv or writev in POSIX, what need to be considered to avoid the disadvantages using a vectored I/O.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(A) 用實際情境說明 vectored I/O 優點。(B) 實作 readv/writev 時應處理哪些成本與失敗情形？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 單次系統呼叫處理多個 buffer；驗證向量、長度與權限，依序處理短讀寫和部分錯誤。</p>
+<p>A. 例如伺服器的訊息標頭和 payload 位於不同 buffer，可一次 writev 依序送出，省多次系統呼叫及先把兩者複製到連續 buffer 的成本。readv 可將資料按向量順序散布到應用程式指定區域。資料仍屬同一檔案描述符上的連續串流。B. 先安全複製及檢查 iovec 陣列、向量上限、使用者緩衝區存取權，以及總長的整數溢位／SSIZE_MAX；裝置有 scatter-gather 或對齊限制時應分批處理。依序處理向量並依已傳送的位元組更新狀態，支援 EOF、非阻塞、訊號及局部錯誤。單次呼叫不保證傳完，呼叫者應依回傳的位元組數從首個未完成的位置重試；適用的原子性保證由描述符類型和規格決定。太多很小的向量會增加驗證與 DMA 映射開銷。<a href="https://man7.org/linux/man-pages/man2/readv.2.html">Linux readv/writev 手冊</a></p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

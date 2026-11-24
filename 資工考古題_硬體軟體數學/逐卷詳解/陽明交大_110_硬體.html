@@ -1,0 +1,1988 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陽明交大110｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大110｜硬體逐題詳解</h1>
+<p>本卷共33題，已逐題分析全部題號。 其中23題提供答案與詳解，10題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>33原題號：複選1–20及四題組21–33，9頁先核原圖補記入Markdown；跨頁題幹/圖表均完整附回。12組獨立核算含OPT枚舉、原碼fib刪save反例、兩除法版本、binary32、機器碼與65536 signed SLT。PCB/ISA/記憶體埠/AMAT等未定條件與單選重疊另標；Q20保留NOT方向、Q24保留原錯碼。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>ABD，root/DAG/refcount模型</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>BC；LRU6/OPT5</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>ABC；2^18與2^26B</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>B確定／教材BD；slab仍可能碎片</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>AC；C-SCAN低端仍上升</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>ABCD傳統trap與DMA支援模型</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>BC須搶先/阻塞I/O前提</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>B，先recv可等後send</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>PCB字面C；混指TCB則CD</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>BCD，互動排程常見策略</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>AC確定；D的likely無法單憑指標推定</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>ABC；刪a0保存fib3得0</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>ABD；常數0120001A／jumpAFFFFFFC</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>BD，LL/SC以失敗重試保原子</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>B；4輪/5輪除法表見解</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>C確定；B指兩路存取則BC</td><td>疑義待確認</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>AD；and00C82024/swAD25FFF9</td><td>已詳解</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>BCD按rename目的；unroll本身非必需</td><td>疑義待確認</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>C確定／簡化BCD，AMAT需lower模型</td><td>疑義待確認</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>錯項BCD；普通cache miss非page fault</td><td>已詳解</td><td><a href="#q20">閱讀解析</a></td></tr><tr><td>Q21</td><td>C：ABCDE</td><td>已詳解</td><td><a href="#q21">閱讀解析</a></td></tr><tr><td>Q22</td><td>B：AB/CDE</td><td>已詳解</td><td><a href="#q22">閱讀解析</a></td></tr><tr><td>Q23</td><td>A：2^10+2^22B</td><td>已詳解</td><td><a href="#q23">閱讀解析</a></td></tr><tr><td>Q24</td><td>B；應!=EATING，兩種錯誤trace</td><td>已詳解</td><td><a href="#q24">閱讀解析</a></td></tr><tr><td>Q25</td><td>預期B；A同描述筷子可用，單選疑義</td><td>疑義待確認</td><td><a href="#q25">閱讀解析</a></td></tr><tr><td>Q26</td><td>A；逆時針編號之左鄰居</td><td>已詳解</td><td><a href="#q26">閱讀解析</a></td></tr><tr><td>Q27</td><td>D，S1為sum，set須xor overflow</td><td>已詳解</td><td><a href="#q27">閱讀解析</a></td></tr><tr><td>Q28</td><td>B：0/1/11/1</td><td>已詳解</td><td><a href="#q28">閱讀解析</a></td></tr><tr><td>Q29</td><td>A；NOTa ORNOTb為NAND</td><td>已詳解</td><td><a href="#q29">閱讀解析</a></td></tr><tr><td>Q30</td><td>A：2^32B</td><td>已詳解</td><td><a href="#q30">閱讀解析</a></td></tr><tr><td>Q31</td><td>D：2^(32−pf)</td><td>已詳解</td><td><a href="#q31">閱讀解析</a></td></tr><tr><td>Q32</td><td>C：2^pfB</td><td>已詳解</td><td><a href="#q32">閱讀解析</a></td></tr><tr><td>Q33</td><td>32bit時C；PA mm時另式</td><td>疑義待確認</td><td><a href="#q33">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 目錄圖、懸空連結與回收</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大110硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. For different directory structures, which of following statements are true?
+(a) A tree-structured directory prohibits the sharing of files or subdirectories by
+symbolic links.
+(b) General graph directory structures may suffer from the problem of having
+dangling pointers to non-existent files.
+(c) Acyclic-graph directory structures may have the problem that file&#x27;s reference
+count is not 0, but it cannot be accessed.
+(d) Garbage collection is to recover unused disk space. It is necessary only when
+there are possible cycles in the directory structures.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>不同目錄結構中哪些正確？(a)樹狀目錄禁止藉符號連結共享檔案或子目錄。(b)一般圖目錄可能有指向不存在檔案的懸空指標。(c)無環圖目錄可能有檔案引用計數不為0卻不可達。(d)垃圾回收用來回收未使用磁碟空間，只有可能存在循環時才有其必要。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、D；依傳統的樹、無環圖、一般圖目錄及引用計數模型。</strong>A：嚴格樹狀目錄每個非根節點只有一個父；若把符號連結的共享也納入邊，結構便擴展為圖，不再是嚴格樹。B：符號連結保存目標路徑，目標刪除後可留下dangling link。</p>
+<p>C錯：在所有物件均由根建立、刪除時正確遞減引用計數的有限DAG模型，沒有不可達而正引用數的孤立循環；失去根可達性後，零引用物件可逐層刪除。D對應此模型：若一般圖有循環，整個不可達環內各點計數仍正，需由根追蹤等回收機制找出不可達空間。</p>
+<p>D的only限本題比較的目錄模型，不是說所有電腦程式的垃圾回收技術只有循環時才可使用。實際檔案系統的權限限制也不等於圖論上的不可達。</p>
+<h2 id="q02">Q2 四個頁框的LRU與OPT</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大110硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Assume there are four frames in the system. Given the memory reference patterns as
+follows (in terms of frame number): 50, 40, 80, 20, 50, IO, 80, 40. Which of
+following statements are true?
+(a) There are 5 page faults if LR U (least recently used) replacement algorithm is
+used.
+(b) There are 5 page faults if optimal page-replacement algorithm is used.
+(c) LRU can never exhibit Belady&#x27;s anomaly.
+(d) A process is thrashing if it spends more time in paging than execution. The effects
+of thrashing can be limited by using a global replacement algorithm.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>系統有4個頁框，初始為空，參照序列50,40,80,20,50,10,80,40。哪些正確？(a)LRU有5次缺頁。(b)OPT有5次缺頁。(c)LRU不會有Belady異常。(d)分頁時間超過執行時間即為thrashing，可用global replacement限制其影響。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C；LRU有6次fault，OPT有5次。</strong>頁框起初為空。</p>
+<div class="tablewrap"><table><thead><tr><th>存取</th><th>LRU命中？</th><th>由最舊到最新的頁</th></tr></thead><tbody><tr><td>50</td><td>否</td><td>50</td></tr><tr><td>40</td><td>否</td><td>50,40</td></tr><tr><td>80</td><td>否</td><td>50,40,80</td></tr><tr><td>20</td><td>否</td><td>50,40,80,20</td></tr><tr><td>50</td><td>是</td><td>40,80,20,50</td></tr><tr><td>10</td><td>否，淘汰40</td><td>80,20,50,10</td></tr><tr><td>80</td><td>是</td><td>20,50,10,80</td></tr><tr><td>40</td><td>否，淘汰20</td><td>50,10,80,40</td></tr></tbody></table></div>
+<p>OPT在10進來時淘汰後面再也不用的20或50，保留80及40，所以只有最初4次及10那次共5次。已另用枚舉所有淘汰選擇的動態規劃驗證最優值。</p>
+<p>C正確：LRU有stack inclusion性質，頁框增加不會增加缺頁數。D前半thrashing定義正確，但global replacement會讓一個process搶其他process的頁框而擴散問題；通常以local replacement及working-set/load control限制影響，故整個D為錯。</p>
+<h2 id="q03">Q3 索引配置容量與碎片</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大110硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Assume both index block and data block use the same block size of 1K bytes and
+assume each entry of the index block consists of 4 bytes. Which of following
+statements are true?
+(a) The maximum file size that can be supported for single-level indexed allocation
+is 218 bytes.
+(b) Two-level indexed allocation uses a first-level index block to point to a set of
+second-level index blocks. The maximum file size that can be supported by a two-
+level indexed allocation is 226 bytes.
+(c) Both linked allocation and indexed allocation do not suffer from external
+fragmentation.
+(d) For an application requiring direct access, it is better to use linked allocation
+than indexed allocation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>資料塊及索引塊都1KiB，索引entry4B。哪些正確？(a)單層索引配置支援最大檔案2¹⁸B。(b)兩層索引的第一層指向第二層索引塊，最大檔案2²⁶B。(c)鏈結與索引配置都無外部碎片。(d)需要直接存取時，鏈結配置比索引配置好。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、C。</strong>每塊1KiB=2¹⁰B，每個指標4B，一個索引塊可存2⁸個指標。</p>
+<p>單層可指向2⁸個資料塊，檔案資料容量2⁸·2¹⁰=<strong>2¹⁸B</strong>。兩層根索引有2⁸個第二層索引塊，各指向2⁸個資料塊，故為2⁸·2⁸·2¹⁰=<strong>2²⁶B</strong>。這裡最大檔案大小計資料，不把索引塊本身加進去。</p>
+<p>鏈結及索引配置都可使用不連續的固定區塊，因此沒有連續配置的external fragmentation，但最後一塊仍可能有internal fragmentation。D錯：直接存取第k塊時，鏈結配置通常須沿前k個連結，索引配置可由索引直接定位，更適合direct access。</p>
+<h2 id="q04">Q4 Buddy與Slab的碎片敘述</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大110硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. Buddy system and Slab allocation are two techniques for allocating memory for
+kernel processes. Which of following statements are true?
+(a) With the buddy system, memory requests can be satisfied very quickly because
+objects are created in advance.
+(b) In Slab allocation scheme, a slab may consist of both used and free objects.
+(c) Using the buddy system, a request for 29K B memory will be satisfied with a
+36K B segment of memory.
+(d) Using the Slab allocation scheme, no memory is wasted due to fragmentation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Buddy與Slab供核心配置記憶體。哪些正確？(a)Buddy很快，因為物件預先建立。(b)同一slab可同時含已用與空閒物件。(c)Buddy收到29KB請求會給36KB。(d)Slab不會因碎片浪費任何記憶體。保留原36KB與no memory wasted字樣。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：B確定；D若採教材的「同型物件不另作buddy向上取整」簡化可列入而選BD，字面完全沒有碎片浪費則不成立。</strong></p>
+<p>A錯：預先建立並保留初始化物件是slab/object cache的特性，不能移植為buddy的理由。B對：一個partial slab本來就同時有已使用與空閒物件。C錯：二元buddy配置29KiB通常向上至32KiB，原文印36KiB，不是32KiB。</p>
+<p>D原寫「no memory is wasted due to fragmentation」，太強。Slab減少不同大小物件反覆分割造成的浪費，但可能有對齊、大小類別取整、頁尾及部分空slab等空間成本；不能推論記憶體完全不浪費。<a href="https://www.kernel.org/doc/html/latest/trace/events-kmem.html">Linux原始kmem追蹤文件</a>也明確提到kmalloc slab pages的internal fragmentation。因此保留B與教材可能BD兩種口徑，非自行把原句改成「減少碎片」。</p>
+<h2 id="q05">Q5 SSTF與C-SCAN服務順序</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大110硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+5 ,
+For different directory structures, which of following statements are true?
+(a) A tree-structured directory prohibits the sharing of files or subdirectories by
+symbolic links.
+(b) GeneraI graph directory structures may suffer from the problem of having
+dangling pointers tO non-existent files.
+(c) Acyclic-graph directory structures may have the problem that file&#x27;s reference
+count is not 0 , but it cannot be accessed.
+(d) Garbage collection is to recover unused disk space. lt is necessary only when
+there are possible cycles in the directory structures.
+Assume there are four frames in the system. Given the memory reference patterns as
+f0110ws (interms offrame number): 50 , 40 , 80 , 20 , 50 , 10 , 80 , 40. Which of
+following statements are true?
+(a) There are 5 page faults if LRU (least recently used) replacement algorithm is
+used.
+(b) There are 5 page faults if optimal page-replacement algorithm is used.
+(c) LRU can never exhibit Belady&#x27;s anomaly.
+(d) A process is thrashing if it spends more time in paging than execution. The effects
+of thrashing can be limited by using a global replacement algorithm.
+Assume bOth index block and data block use the same block size of IK bytes and
+assume each entry Ofthe index block consists of 4 bytes. Which of following
+statements are true?
+(a) The maximum file size that can be supported for single-level indexed allocation
+is 218 bytes.
+(b) Two-level indexed allocation uses a first-level index block to point to a set of
+second-level index blocks. The maximum file size that can be supported by a two-
+level indexed allocation is 226 bytes.
+(c) BOth linked allocation and indexed allocation do not suffer from external
+fragmentation.
+(d) For an application requiring direct access, it is better to use linked allocation
+than indexed allocation.
+Buddy system and Slab allocation are two techniques for allocating memory for
+kernel processes. Which Of following statements are true?
+(a) With the buddy system, memory requests can be satisfied very quickly because
+objects are created in advance.
+(b) ln Slab allocation scheme, a slab may consist of both used and free objects.
+(c) Using the buddy system, a request for 29KB memory will be satisfied with a
+36KB segment of memory.
+(d) Using the Slab allocation scheme, no memory is wasted due tO fragmentation.
+Consider a disk queue with requests for blocks on cylinders in the listed order:
+1 20 , 2 5 , 5 , 1 1 , 8 0 , 1 8 5 , 9 0 , 8
+If the disk head is initiall at c linder 88 and is movin u ward to next service
+
+〔PDF 第 2 頁〕
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第 z 頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>磁碟請求依序120,25,5,11,80,185,90,85；磁頭起於88、往上且下一筆先服務90。哪些正確？(a)SSTF順序90,85,80,120,185,25,11,5。(b)C-SCAN順序90,120,185,85,80,25,11,5。(c)SSTF可能飢餓。(d)C-SCAN是為減少SCAN尋道時間設計的變形。題幹跨第1至2頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、C。</strong>原請求最後一項為<strong>85</strong>，完整為120,25,5,11,80,185,90,85；磁頭從88向上，下一個先服務90。</p>
+<p>SSTF每次選最近者：<strong>90→85→80→120→185→25→11→5</strong>，故A對。向上的C-SCAN只在向上移動時服務：<strong>90→120→185→5→11→25→80→85</strong>，從高端回到低端後仍按上升順序；B把低端段寫成下降，屬SCAN式回程服務，不是C-SCAN。</p>
+<p>C對，若附近持續來請求，SSTF可能使遠處請求飢餓。D錯，C-SCAN主要提供較均勻的等待時間，回繞還可能增加seek distance，並不保證比SCAN總尋道更少。原題未給磁碟兩端，不額外捏造總移動距離。</p>
+<h2 id="q06">Q6 系統呼叫入口與DMA能力</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第 z 頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+6.
+7.
+8 .
+9 ,
+10.
+cylinder 90. Which Of following statements are true?
+(a) If SSTF (Shortest seek-time first) is used, the requests will be serviced in the
+order 0 f 9 0 , 8 5 , 8 0 , 1 2 0 , 1 8 5 , 2 5 , 1 1 , 5.
+(b) If C-SCAN (Circular SCN) is used, the requests will be serviced in the order of
+90 , 1 20 , 1 8 5 , 8 5 , 8 0 , 2 5 , 1 1 , 5.
+(c) SSTF may suffer from the problem of starvation
+(d) C-SCAN is a variant of SCAN, designed to reduce the disk seek time needed by
+SCAN.
+System calls are the interface between application programs and kernel. What
+descriptions about system calls are correct?
+(a) Just like hardware devices that generate interrupts, system calls alSO generate
+interrupts and jump tO the kernel.
+(b) Just like hardware devices, there are alSO vector entries for system calls and they
+point tO interrupt service routines for bOth hardware and software interrupts.
+(c) If there are many parameters tO a system call, the user program can store a11
+parameters in a table and pass the address Ofthe table as a parameter tO the
+system call.
+(d) If memory copy between kernel and user program is heavy, it can be offloaded t0
+D MA.
+State Of a process switches between ready, running, and waiting, when device
+interrupt, clock interrupt, or system call happens. Suppose now a process is in the
+running state.
+(a) When a device interrupt happens, the process enters the waiting state first.
+(b) When a clock interrupt happens, the process enters the ready state first.
+(c) When an I/O system call is invoked, the process enters the waiting state first.
+(d) When a non-I/O system call is invoked, the process enters the ready state first.
+ln message passing for inter-process communication, with send() and receive() being
+tWO system calls, if send() in sender is non-blocking but receive() in receiver is
+blocking.
+(a) lfreceive() happens before send(), the receiver will not get the message.
+(b) If receive() happens after send(), the receiver will get the message.
+(C) lfnow reversed, send() in sender iS blocking and receive() in receiver iS non-
+blocking. lfreceive() happens before send(), the receiver will get the message.
+(d) Continued from (c), ifreceive() happens after send(), the receiver will not get the
+message.
+For a user thread there can be a corresponding kernel thread. DO they bOth maintain
+stack and PCB (process control block)? SeparateIy orjointly? What possibilities
+below are valid?
+(a) User thread has its stack and PCB, but the corresponding kernel thread does not
+have.
+(b) User thread and kernel thread share the same stack and PCB.
+(c) User thread and kernel thread have their own stack separately but PCB jointly.
+(d) User thread and kernel thread have their own stack and PCB separately.
+Modern operating systems adjust priority in scheduling processes. What strategies
+are commonly used?
+(a) lncrease priority when a process uses up its quantum•
+(b) lncrease priority when a process has frequent I/O.
+(c) lncrease priority when a process wakes up from a long sleep•
+d lncrease riorit for a fore round rocess.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>系統呼叫是應用程式與核心介面。哪些正確？(a)像硬體裝置產生中斷一樣，系統呼叫也產生中斷進核心。(b)系統呼叫也有向量表項，指向硬體/軟體中斷服務程式。(c)參數多時可存在表中並傳表的位址。(d)大量user/kernel記憶體複製可卸載給DMA。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：傳統軟體中斷入口模型下可選A、B、C、D；A、B不是所有ISA的共同實作，D是有支援硬體時的可行能力。</strong></p>
+<p>A、B：傳統trap/software-interrupt指令可透過向量表進入核心，再依system-call number分派服務。這與裝置中斷的共同點是受控切換到核心；system call是同步請求，硬體中斷通常非同步。現代平台也可能有專用SYSCALL入口與登錄暫存器，並非每個syscall各有硬體中斷向量。<a href="https://cdn.kernel.org/doc/html/latest/core-api/entry.html">Linux核心入口文件</a>將入口架構狀態、syscall number與分派分開描述，故不能無條件把A、B當跨平台定理。</p>
+<p>C對：參數多時可傳一個參數結構的使用者位址；核心必須驗證範圍及安全存取，不可把它當可信核心指標。</p>
+<p>D原用can，可行：有memory-to-memory DMA engine時能卸載大筆copy；須建立合法DMA映射、維持頁面生命週期及一致性，且小筆資料可能不划算。<a href="https://kernel.org/doc/html/latest/driver-api/dmaengine/provider.html">Linux DMAengine原始文件</a>列有記憶體複製卸載能力。DMA不是自動跨過user/kernel保護邊界的通行證。</p>
+<h2 id="q07">Q7 中斷與Process狀態轉移</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第 z 頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+6.
+7.
+8 .
+9 ,
+10.
+cylinder 90. Which Of following statements are true?
+(a) If SSTF (Shortest seek-time first) is used, the requests will be serviced in the
+order 0 f 9 0 , 8 5 , 8 0 , 1 2 0 , 1 8 5 , 2 5 , 1 1 , 5.
+(b) If C-SCAN (Circular SCN) is used, the requests will be serviced in the order of
+90 , 1 20 , 1 8 5 , 8 5 , 8 0 , 2 5 , 1 1 , 5.
+(c) SSTF may suffer from the problem of starvation
+(d) C-SCAN is a variant of SCAN, designed to reduce the disk seek time needed by
+SCAN.
+System calls are the interface between application programs and kernel. What
+descriptions about system calls are correct?
+(a) Just like hardware devices that generate interrupts, system calls alSO generate
+interrupts and jump tO the kernel.
+(b) Just like hardware devices, there are alSO vector entries for system calls and they
+point tO interrupt service routines for bOth hardware and software interrupts.
+(c) If there are many parameters tO a system call, the user program can store a11
+parameters in a table and pass the address Ofthe table as a parameter tO the
+system call.
+(d) If memory copy between kernel and user program is heavy, it can be offloaded t0
+D MA.
+State Of a process switches between ready, running, and waiting, when device
+interrupt, clock interrupt, or system call happens. Suppose now a process is in the
+running state.
+(a) When a device interrupt happens, the process enters the waiting state first.
+(b) When a clock interrupt happens, the process enters the ready state first.
+(c) When an I/O system call is invoked, the process enters the waiting state first.
+(d) When a non-I/O system call is invoked, the process enters the ready state first.
+ln message passing for inter-process communication, with send() and receive() being
+tWO system calls, if send() in sender is non-blocking but receive() in receiver is
+blocking.
+(a) lfreceive() happens before send(), the receiver will not get the message.
+(b) If receive() happens after send(), the receiver will get the message.
+(C) lfnow reversed, send() in sender iS blocking and receive() in receiver iS non-
+blocking. lfreceive() happens before send(), the receiver will get the message.
+(d) Continued from (c), ifreceive() happens after send(), the receiver will not get the
+message.
+For a user thread there can be a corresponding kernel thread. DO they bOth maintain
+stack and PCB (process control block)? SeparateIy orjointly? What possibilities
+below are valid?
+(a) User thread has its stack and PCB, but the corresponding kernel thread does not
+have.
+(b) User thread and kernel thread share the same stack and PCB.
+(c) User thread and kernel thread have their own stack separately but PCB jointly.
+(d) User thread and kernel thread have their own stack and PCB separately.
+Modern operating systems adjust priority in scheduling processes. What strategies
+are commonly used?
+(a) lncrease priority when a process uses up its quantum•
+(b) lncrease priority when a process has frequent I/O.
+(c) lncrease priority when a process wakes up from a long sleep•
+d lncrease riorit for a fore round rocess.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>目前process為running，中斷或系統呼叫發生時：(a)裝置中斷使它先進waiting。(b)時鐘中斷使它先進ready。(c)I/O系統呼叫使它先進waiting。(d)非I/O系統呼叫使它先進ready。判斷哪些正確。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：標準「時間片到期搶先＋阻塞I/O」模型答案B、C；題目未限制這兩項前提，不能把任意clock interrupt或任意I/O call都當成強制轉移。</strong></p>
+<p>A錯：裝置中斷通常使正在等該裝置的另一process由waiting轉ready；當前running process不因此必先waiting。B在時間片到期並被搶先時，running→ready；若只是計時tick而繼續執行，就不必改成ready。</p>
+<p>C在當前process請求尚未完成的blocking I/O時，running→waiting；若I/O已可立即完成或採non-blocking，就未必等待。D錯：非I/O system call可在原process的核心模式處理後直接返回，不必先加入ready queue。user/kernel模式切換與running/ready/waiting的排程狀態是兩回事。</p>
+<h2 id="q08">Q8 阻塞與非阻塞訊息傳遞</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第 z 頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+6.
+7.
+8 .
+9 ,
+10.
+cylinder 90. Which Of following statements are true?
+(a) If SSTF (Shortest seek-time first) is used, the requests will be serviced in the
+order 0 f 9 0 , 8 5 , 8 0 , 1 2 0 , 1 8 5 , 2 5 , 1 1 , 5.
+(b) If C-SCAN (Circular SCN) is used, the requests will be serviced in the order of
+90 , 1 20 , 1 8 5 , 8 5 , 8 0 , 2 5 , 1 1 , 5.
+(c) SSTF may suffer from the problem of starvation
+(d) C-SCAN is a variant of SCAN, designed to reduce the disk seek time needed by
+SCAN.
+System calls are the interface between application programs and kernel. What
+descriptions about system calls are correct?
+(a) Just like hardware devices that generate interrupts, system calls alSO generate
+interrupts and jump tO the kernel.
+(b) Just like hardware devices, there are alSO vector entries for system calls and they
+point tO interrupt service routines for bOth hardware and software interrupts.
+(c) If there are many parameters tO a system call, the user program can store a11
+parameters in a table and pass the address Ofthe table as a parameter tO the
+system call.
+(d) If memory copy between kernel and user program is heavy, it can be offloaded t0
+D MA.
+State Of a process switches between ready, running, and waiting, when device
+interrupt, clock interrupt, or system call happens. Suppose now a process is in the
+running state.
+(a) When a device interrupt happens, the process enters the waiting state first.
+(b) When a clock interrupt happens, the process enters the ready state first.
+(c) When an I/O system call is invoked, the process enters the waiting state first.
+(d) When a non-I/O system call is invoked, the process enters the ready state first.
+ln message passing for inter-process communication, with send() and receive() being
+tWO system calls, if send() in sender is non-blocking but receive() in receiver is
+blocking.
+(a) lfreceive() happens before send(), the receiver will not get the message.
+(b) If receive() happens after send(), the receiver will get the message.
+(C) lfnow reversed, send() in sender iS blocking and receive() in receiver iS non-
+blocking. lfreceive() happens before send(), the receiver will get the message.
+(d) Continued from (c), ifreceive() happens after send(), the receiver will not get the
+message.
+For a user thread there can be a corresponding kernel thread. DO they bOth maintain
+stack and PCB (process control block)? SeparateIy orjointly? What possibilities
+below are valid?
+(a) User thread has its stack and PCB, but the corresponding kernel thread does not
+have.
+(b) User thread and kernel thread share the same stack and PCB.
+(c) User thread and kernel thread have their own stack separately but PCB jointly.
+(d) User thread and kernel thread have their own stack and PCB separately.
+Modern operating systems adjust priority in scheduling processes. What strategies
+are commonly used?
+(a) lncrease priority when a process uses up its quantum•
+(b) lncrease priority when a process has frequent I/O.
+(c) lncrease priority when a process wakes up from a long sleep•
+d lncrease riorit for a fore round rocess.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>訊息傳遞中send為non-blocking、receive為blocking：(a)先receive再send會收不到。(b)先send再receive會收到。改成send為blocking、receive為non-blocking後：(c)先receive再send會收到。(d)先send再receive會收不到。哪些正確？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B；採題目的可靠訊息傳遞及可保存非阻塞send結果的模型。</strong></p>
+<p>先討論non-blocking send、blocking receive。A錯，receive先發生會等到訊息到達，後續send仍可把訊息交給它。B對，send先發生則訊息待收，後續receive可取得。</p>
+<p>改為blocking send、non-blocking receive後，C錯，receive先發生而當時沒有訊息時，會立即回傳沒有可收訊息，不會先取得尚未送出的內容。D錯，send先發生並等待接收，後到的receive正可取得訊息並解除sender等待。non-blocking表示不等待，不表示永久收不到，也不表示send一定遺失資料。</p>
+<h2 id="q09">Q9 User與Kernel執行緒的Stack及控制塊</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第 z 頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+6.
+7.
+8 .
+9 ,
+10.
+cylinder 90. Which Of following statements are true?
+(a) If SSTF (Shortest seek-time first) is used, the requests will be serviced in the
+order 0 f 9 0 , 8 5 , 8 0 , 1 2 0 , 1 8 5 , 2 5 , 1 1 , 5.
+(b) If C-SCAN (Circular SCN) is used, the requests will be serviced in the order of
+90 , 1 20 , 1 8 5 , 8 5 , 8 0 , 2 5 , 1 1 , 5.
+(c) SSTF may suffer from the problem of starvation
+(d) C-SCAN is a variant of SCAN, designed to reduce the disk seek time needed by
+SCAN.
+System calls are the interface between application programs and kernel. What
+descriptions about system calls are correct?
+(a) Just like hardware devices that generate interrupts, system calls alSO generate
+interrupts and jump tO the kernel.
+(b) Just like hardware devices, there are alSO vector entries for system calls and they
+point tO interrupt service routines for bOth hardware and software interrupts.
+(c) If there are many parameters tO a system call, the user program can store a11
+parameters in a table and pass the address Ofthe table as a parameter tO the
+system call.
+(d) If memory copy between kernel and user program is heavy, it can be offloaded t0
+D MA.
+State Of a process switches between ready, running, and waiting, when device
+interrupt, clock interrupt, or system call happens. Suppose now a process is in the
+running state.
+(a) When a device interrupt happens, the process enters the waiting state first.
+(b) When a clock interrupt happens, the process enters the ready state first.
+(c) When an I/O system call is invoked, the process enters the waiting state first.
+(d) When a non-I/O system call is invoked, the process enters the ready state first.
+ln message passing for inter-process communication, with send() and receive() being
+tWO system calls, if send() in sender is non-blocking but receive() in receiver is
+blocking.
+(a) lfreceive() happens before send(), the receiver will not get the message.
+(b) If receive() happens after send(), the receiver will get the message.
+(C) lfnow reversed, send() in sender iS blocking and receive() in receiver iS non-
+blocking. lfreceive() happens before send(), the receiver will get the message.
+(d) Continued from (c), ifreceive() happens after send(), the receiver will not get the
+message.
+For a user thread there can be a corresponding kernel thread. DO they bOth maintain
+stack and PCB (process control block)? SeparateIy orjointly? What possibilities
+below are valid?
+(a) User thread has its stack and PCB, but the corresponding kernel thread does not
+have.
+(b) User thread and kernel thread share the same stack and PCB.
+(c) User thread and kernel thread have their own stack separately but PCB jointly.
+(d) User thread and kernel thread have their own stack and PCB separately.
+Modern operating systems adjust priority in scheduling processes. What strategies
+are commonly used?
+(a) lncrease priority when a process uses up its quantum•
+(b) lncrease priority when a process has frequent I/O.
+(c) lncrease priority when a process wakes up from a long sleep•
+d lncrease riorit for a fore round rocess.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>一個user thread可有對應kernel thread，兩者如何保存stack及PCB（原文明指process control block）？哪些可能？(a)僅user有stack及PCB，kernel沒有。(b)共用同一stack及PCB。(c)各自stack，共同PCB。(d)stack及PCB皆各自獨立。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：分開stack是核心重點；PCB若嚴格指process資料結構，選C；若題目以PCB統稱user/kernel thread的控制塊，則C、D可描述不同實作，需核授課定義。</strong></p>
+<p>A錯，核心執行路徑不能沒有保存執行脈絡的資源。B把使用者及核心stack混成同一個一般可寫區域，與通常的保護設計不符。C描述同一process的user/kernel執行脈絡使用不同stack，並共用process級資源資訊，是標準解讀。<a href="https://www.kernel.org/doc/html/latest/arch/x86/kernel-stacks.html">Linux x86核心stack文件</a>明列每個active thread有核心stack。</p>
+<p>D若兩個「PCB」實指使用者執行緒函式庫的TCB與核心排程執行緒的TCB，兩者各自保存控制資料是可行的。但這不代表一個process被憑空拆成兩個不同process級PCB。題幹明展開process control block，卻問user/kernel thread各自PCB，名稱層級混淆，不能只給CD而略過定義。</p>
+<h2 id="q10">Q10 動態優先權調整</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10.
+cylinder 90. Which Of following statements are true?
+(a) If SSTF (Shortest seek-time first) is used, the requests will be serviced in the
+order 0 f 9 0 , 8 5 , 8 0 , 1 2 0 , 1 8 5 , 2 5 , 1 1 , 5.
+(b) If C-SCAN (Circular SCN) is used, the requests will be serviced in the order of
+90 , 1 20 , 1 8 5 , 8 5 , 8 0 , 2 5 , 1 1 , 5.
+(c) SSTF may suffer from the problem of starvation
+(d) C-SCAN is a variant of SCAN, designed to reduce the disk seek time needed by
+SCAN.
+System calls are the interface between application programs and kernel. What
+descriptions about system calls are correct?
+(a) Just like hardware devices that generate interrupts, system calls alSO generate
+interrupts and jump tO the kernel.
+(b) Just like hardware devices, there are alSO vector entries for system calls and they
+point tO interrupt service routines for bOth hardware and software interrupts.
+(c) If there are many parameters tO a system call, the user program can store a11
+parameters in a table and pass the address Ofthe table as a parameter tO the
+system call.
+(d) If memory copy between kernel and user program is heavy, it can be offloaded t0
+D MA.
+State Of a process switches between ready, running, and waiting, when device
+interrupt, clock interrupt, or system call happens. Suppose now a process is in the
+running state.
+(a) When a device interrupt happens, the process enters the waiting state first.
+(b) When a clock interrupt happens, the process enters the ready state first.
+(c) When an I/O system call is invoked, the process enters the waiting state first.
+(d) When a non-I/O system call is invoked, the process enters the ready state first.
+ln message passing for inter-process communication, with send() and receive() being
+tWO system calls, if send() in sender is non-blocking but receive() in receiver is
+blocking.
+(a) lfreceive() happens before send(), the receiver will not get the message.
+(b) If receive() happens after send(), the receiver will get the message.
+(C) lfnow reversed, send() in sender iS blocking and receive() in receiver iS non-
+blocking. lfreceive() happens before send(), the receiver will get the message.
+(d) Continued from (c), ifreceive() happens after send(), the receiver will not get the
+message.
+For a user thread there can be a corresponding kernel thread. DO they bOth maintain
+stack and PCB (process control block)? SeparateIy orjointly? What possibilities
+below are valid?
+(a) User thread has its stack and PCB, but the corresponding kernel thread does not
+have.
+(b) User thread and kernel thread share the same stack and PCB.
+(c) User thread and kernel thread have their own stack separately but PCB jointly.
+(d) User thread and kernel thread have their own stack and PCB separately.
+Modern operating systems adjust priority in scheduling processes. What strategies
+are commonly used?
+(a) lncrease priority when a process uses up its quantum•
+(b) lncrease priority when a process has frequent I/O.
+(c) lncrease priority when a process wakes up from a long sleep•
+d lncrease riorit for a fore round rocess.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>現代OS動態調整優先權，哪些是常用策略？(a)用完時間片時提高。(b)頻繁I/O時提高。(c)長睡眠醒來時提高。(d)前景process提高。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、D；指常見互動式排程策略，並非所有OS必須一致。</strong>用完時間片通常代表CPU-bound傾向，在多層回饋佇列常降級，故A提高優先權的方向不對。</p>
+<p>B頻繁I/O的工作通常短CPU burst，優先讓它發出下一筆I/O可提高重疊與互動性。C長睡眠後喚醒可提高優先權，避免互動工作回來後久等。D前景互動工作可獲優先權加成，改善使用者感受。實際加成、上限與衰減政策依OS決定，不是永久優待到讓背景工作飢餓。</p>
+<h2 id="q11">Q11 CPU時間與MIPS不能識別ISA</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大110硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. Consider the CPU performance, which of the following statements are correct?
+(a) If you want to decrease the response time of a task,you can promote your PC by
+replacing the old single-core CPU with a new multi-core CPU and using a new
+operating system that can partition a task into several load-balanced sub-tasks
+and execute all sub-tasks on all cores concurrently. Assume the performance of
+the single-core CPU is the same as that of each core of new multi-core CPU.
+(b) If we run two programs on two CPUs of different ISAs to perform the same task,
+the CPU with smaller CPI must have less CPU time than the other CPU since
+smaller CPI also implies that the required number of cycles to complete a task is
+also less than that of the other CPU.
+(c) The CPU time of performing a program on a CPU is determined by the instruction
+count, the CPI, and the clock rate of the CPU.
+(d) Consider using the metric of Millions of Instructions per Second (MIPS) to
+measure the CPU performance. Two programs are run on single-core CPUs CA and
+CB of different ISAs to solve the same task. CA requires less time than CB to
+complete the task while CA has less MIPS than CB. The abovementioned facts
+implies that CA is likely a CISC-based CPU and is a RISC-based CPU.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>CPU效能判斷：(a)原單核心與新多核心各core同效能，且OS能把工作拆成負載平衡子工作並行，可降低回應時間。(b)不同ISA做同工作，較小CPI必有較少cycles及較短時間。(c)CPU時間由指令數、CPI、時脈決定。(d)不同ISA的A比B用時少但MIPS也少，表示A較可能CISC、B較可能RISC。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：A、C確定；D可能是教材的CISC/RISC經驗推測，但僅由時間與MIPS不能推定ISA，保留AC與可能預期ACD的差異。</strong></p>
+<p>A已明設可拆成負載平衡子工作、在同等效能的多核心並行，忽略額外通訊與序列部分時，可降低回應時間；不能擴張成任意程式換多核心就必加速。B錯，CPI較小不能獨立比較不同ISA的CPU時間，因指令數與時脈亦不同。</p>
+<p>C公式為<strong>CPU time=IC×CPI/clock rate</strong>。D的MIPS=IC/(10⁶·time)：C_A用時較短且MIPS較少，只能算出其指令數較少。例如A用1秒、100MIPS，B用2秒、200MIPS，指令數分別100M與400M。兩台完全可能是同類ISA或因編譯與演算法不同產生此結果；這個資料無法給出「likely」的統計機率。複雜指令有時以較少指令完成工作是教學直覺，不是可由兩指標確證的分類。</p>
+<h2 id="q12">Q12 MIPS格式與遞迴Fibonacci保存</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大110硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. Consider the instruction set of 32-bit MIPS CPU, which of the following statements
+are correct?
+LI: EXIT:
+addi $sp,$sp, -12 addi $aO,$aO. -1 lw Sra.O($sp)
+sw O(Ssp) jal fib
+sw Ssl, 4(Ssp) addi $s1.Svo.o
+sw $aO, 8($sp) addi Sao.$ao,-l addi Ssp.Ssp, 12
+siti Sto.$ao,2 jal fib jr Sra
+beq add
+addi $vo.$ao,o
+EXIT
+(a) One of the reason why there are only 32 Tegisters in the CPU is that the use of
+more registers will decrease the number of instructions that can be encoded in an
+instruction.
+(b) As generating a MIPS instruction, a compiler generally assigns a register to the
+most frequently used variable to diminish memory access time.
+(c) The reason why MIPS does not support the instructions of bit (branch less than)
+and bgt (branch greater than) is that the hardware design of &quot;greater than&quot; or
+&quot;less than&quot; is more complex than &quot;equal&quot; and &quot;not equal&quot;, which may make the
+design of supporting blt and bgt have less clock rate.
+(d) The above figure shows a MIPS assembly program. In the procedure prologue,
+three registers were saved: $ra; $sl, and Sao. In fact,&#x27; only Sra and Ss I need to be
+stored and Sao does not.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32-bit MIPS：(a)限制32個register的理由之一，是更多register會壓縮固定指令格式可編碼操作的空間。(b)編譯器通常讓常用變數用register以減少memory access。(c)比較大/小比相等/不等硬體複雜，加入blt/bgt可能降低時脈。(d)圖中fib保存$ra、$s1、$a0，其實只需前兩個，$a0不用存。完整遞迴程式保留原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、C；依固定32-bit格式取捨與圖中的傳統MIPS模型。</strong>A：更多可直接編碼的register需更寬register fields，在固定指令寬度下壓縮opcode、function或immediate等格式資源，限制可表達操作與欄位組合。不能把此句誤讀為一個machine word能塞任意多條MIPS指令。</p>
+<p>B：編譯器優先把常用變數留register，能減少昂貴的記憶體存取。C：等值可用各位XOR再判零；大小比較涉及位元間的先後/借位關係，若置於branch關鍵路徑可能降低時脈，所以經典基本ISA以slt加beq/bne組合，而blt/bgt可作pseudo instructions。</p>
+<p>D錯，不能直接刪去原程式保存/還原$a0。第一次遞迴前$a0=n−1；該呼叫返回時，靠callee還原$a0，caller才可再減1成n−2。若完全刪去$a0的save/restore而不改其他碼，回來的$a0可能已是深層遞迴的值，第二次呼叫會用錯參數。</p>
+<p>已模擬原碼：保存時fib(0..8)=0,1,1,2,3,5,8,13,21；刪除後fib(3)就變成0，原應2。雖可改寫演算法用其他方式保存n，但那不是選項聲稱的直接不必存。</p>
+<h2 id="q13">Q13 浮點暫存器、常數與Jump範圍</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大110硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大110硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+13. Consider the 32-bit MIPS CPU, which of the following statements are correct?
+(a) Floating-point instructions have different register set from integer instructions.
+(b) The code sequence (lui Stl, 288; ori $tl, $tl, 26) performs the operation of
+loading a constant Ox 0120 00 IA into register $tl.
+(c) Consider the addition of three floating-point numbers (a+b+c) on a parallel
+program. The addition results of (a+b)+c and a+(b+c) are always the same, i.e.,
+floating-point number addition holds the associativity.
+d Assume the value of re ister PC is 0xAB05FF84, the &#x27;hi hest address of
+
+〔PDF 第 4 頁〕
+110
+: &quot;(1103)
+instruction j can go to is Ox A FFF FFFC.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32-bit MIPS：(a)浮點與整數指令使用不同暫存器組。(b)lui $t1,288；ori $t1,$t1,26可載入0x0120001A。(c)浮點加法具有結合律，(a+b)+c與a+(b+c)永遠相同。(d)PC=0xAB05FF84時，j可跳到的最高位址為0xAFFFFFFC。d原句跨第3至4頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、D。</strong>A：經典MIPS的整數與浮點暫存器組分開。B：288為十進位=0x0120，lui放到高16位，再ori低位26=0x001A，得到<strong>0x0120001A</strong>。</p>
+<p>C錯：浮點加法受捨入影響，不具結合律。以binary32取a=2²⁵、b=−2²⁵、c=1，(a+b)+c=1，而b+c捨入回b，a+(b+c)=0。已用float32實際核算。</p>
+<p>D：pseudo-direct jump使用{(PC+4)[31:28],index26,00}。PC=0xAB05FF84，其PC+4高4位仍A；index全1時最高位址為<strong>0xAFFFFFFC</strong>，故選項正確。不是整個32-bit空間的任意位址，也不是以PC全部高位作基底。</p>
+<h2 id="q14">Q14 遠分支、Subnormal與LL/SC</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大110硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. Consider the 32-bit MIPS CPU. Which of the folloying statements are correct?
+(a) The reason why sometimes the assembler replaces the following instructions (beq
+$s2, $s3, LI; add $tO, $sl, $s2) with the following code sequence (bne $s2, $s3,
+L2;j LI; L2: add StO, $sl, $s2) is that the hardware to realize beq is slower than
+that to realize bne and j is also a faster instruction than beq due to no need to
+access registers.
+(b) Consider the 32-bit floating-point numbers using IEEE Std. 754, the smallest
+positive single-precision denormalized number is 1.0x2 149
+(c) The concept of sticky bit is to use two bits to record the number of Is in the
+already •rounded bits.
+(d) Consider the following code sequence (try: add $t0, $zero, $s0; II $tl, 0($s2); sc
+$tO, O($s2); beq $tO, $zero, try; add $s0, $zero, Stl;) running on one core of a
+multi-core CPU. The atomic pair of instructions (II, sé) in the code sequence
+protects the data at memory O($s2) from memory write of another core during the
+data swap of register $s0 and memory O($s2).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32-bit MIPS：(a)把beq加下一條add改成反向bne、j、原add，是因bne與j比beq快。(b)IEEE binary32最小正subnormal為1.0×2⁻¹⁴⁹。(c)sticky bit用兩個bits記錄已捨棄bits中1的個數。(d)圖中LL/SC迴圈以原子交換$s0與0($s2)，保護交換不受其他core寫入干擾。原碼的SC成功/失敗與重試見詳解。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、D；D指完成的swap有原子效果，不表示禁止其他core在LL與SC之間寫入。</strong></p>
+<p>A錯，beq改成反向bne跳過一條j，是branch位移範圍不足時的遠分支展開，不是因為bne硬體一定比beq快。B對，binary32最小正subnormal為2⁻¹²⁶·2⁻²³=<strong>2⁻¹⁴⁹</strong>。C錯，sticky通常為所有更低被丟棄bits的OR，只表示其中是否有1；不是用兩個bits計算1的個數。</p>
+<p>D程式先把新值放$t0，ll讀舊值至$t1，sc嘗試把新值寫回且把成功狀態存$t0；若0就重試，成功後把舊值移到$s0。若其他core的寫入破壞reservation，sc失敗，正是靠重試維持交換原子性。LL/SC不是鎖住記憶體讓其他核心不能寫；若把原句protects讀成這種實體排他保護就不成立，通常考點應為上述原子swap語意。</p>
+<h2 id="q15">Q15 乘除器暫存器、Booth與CLA</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大110硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. Consider the arithmetic operation unit in the following figure for 32-bit MIPS CPU.
+Which of the following statement are correct?
+(a) As the operation unit performs a multiplication, the Divisor register acts as a
+multiplicand register and the Remainder register acts as a Product register. The
+lower word of Remainder register accommodates the dividend and the higher word
+of Product register accommodates the multiplier.
+(b) The performance gain of Booth&#x27;s algorithm comes from consecutive Os or Is in the
+multiplier.
+(c) Using the non-restoring division algorithm (NRDA) and restoring division
+algorithm (RDA) to perform a division of 7 divided by 2 that is represented by a
+signed 4-bit binary number. N RDA requires 5 subtractions and 3 additions while
+RDA requires 2 subtractions and 3 additions.
+(d) If we want to improve the performance of 32-bit ALU, we can use carry look-ahead
+adder to avoid waiting for carry propagation. To exploit the hierarchical design
+concept, we also can apply group propagate and group generate to design a multi-
+level carry look-ahead adder. The multi-level design owns the benefit of using
+systematic way to deal with the adder of large bit number in a simple way without
+the other benefit such as delay.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32-bit MIPS乘除與ALU：(a)乘法時Divisor作Multiplicand、Remainder作Product，Remainder低word放dividend、Product高word放multiplier。(b)Booth效益來自乘數連續0或1。(c)以signed4-bit作7÷2，NRDA需5減3加，RDA需2減3加。(d)多層CLA的group propagate/generate只便於階層設計，沒有延遲等其他效益。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B。</strong>A前半暫存器重用方向可行：divisor可重作multiplicand，remainder可重作product；但乘法的multiplier應放合併product的<strong>低半部</strong>，不是題目說的高半部，且dividend是除法角色，整項錯。</p>
+<p>B對：Booth由相鄰位元的轉換決定加減，長串1可由邊界的一次減與一次加取代多次加法，連續0/1時可省部分運算；交錯位元不保證獲益。</p>
+<p>C的加減次數反了。明定4位逐bit版本，7/2的restoring每步先減、負時還原，共4次減與2次加；non-restoring依前餘數正負決定減/加，共2次減與2次加，商3餘1。若使用含前置0的5輪教學版本，restoring為5減3加，non-restoring為2減3加，仍與原選項所列「NRDA5減3加、RDA2減3加」相反。兩種輪數都已逐步模擬，避免不同表格計數慣例造成誤判。</p>
+<p>D錯：分組generate/propagate不只提供組織方便，亦可在實際有限fan-in下控制進位路徑與延遲，不能說毫無delay上的效益。也不表示任一階層CLA都必比理想無限fan-in的單層電路更快。</p>
+<h2 id="q16">Q16 單周期、多周期與記憶體埠</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大110硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. Using MIPS processor design and implementation for example, which of the
+following statements are correct?
+(a) A control signal generally called a &quot;clock&quot; is used widely to control what most
+combinational components (such as ALU, multiplexer, etc.) should do.
+(b) If every instruction must be executed in one clock cycle, the implementation must
+include at least two independently operable memory units.
+(c) If every instruction can be executed using multiple clock cycles and the execution
+is not pipelined, this can result in the cheapest-possible hardware design (even
+considering the may-be-required stage latches).
+(d) For pipelined processor design, at least two independently operable memory units
+are a must.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>MIPS設計：(a)clock廣泛控制ALU、mux等組合元件做何事。(b)所有指令單周期完成必至少有兩個獨立操作的記憶體單元。(c)非管線多周期可得到最低硬體成本，即使加中間latches。(d)管線設計必至少有兩個獨立操作的記憶體單元。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：C確定；把B的「兩個獨立記憶體單元」解成兩路可並行存取資源時，通常答案B、C。嚴格區分memory unit與port時，B不是必要條件。</strong></p>
+<p>A錯：clock主要協調PC、暫存器、latch等狀態元件何時更新；ALU和mux的功能由各自control/select決定，組合邏輯不靠clock指定本次做何種運算。</p>
+<p>B的單周期lw/sw需在同一周期取指令及存取data，典型圖用分離I-memory/D-memory。但一個有兩個獨立埠的統一memory也能滿足，故真正必需的是<strong>足夠的並行存取能力</strong>，不必一定兩顆實體memory units。</p>
+<p>C對，非管線多周期可在不同cycles重用同一ALU及單一memory，以時間換硬體，即使加上中間暫存器仍可比大量複製的設計省成本；原句用can，非保證所有製程都最便宜。D錯，管線有單埠衝突時可stall；為了滿速才常分I/D或多埠，否則不是不能正確運作。</p>
+<h2 id="q17">Q17 機器碼與單周期控制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大110硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大110硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+17. Given following figures and tables for a few MIPS sample instructions, which of the
+followin statements are correct?
+
+〔PDF 第 5 頁〕
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第 C 瓦共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+0
+rd
+shamt
+fu n ct
+R-type
+「 S
+31 : 26
+25 : 21
+20 ; 16
+15 : 11
+10 : 6
+5 : 0
+Load 0 「
+35 0 「 43
+rt
+add ress
+Store
+31 : 26
+25 : 21
+20 : 16
+15 : 0
+4
+add ress
+rS
+Branch
+31 : 26
+25 : 21
+20 : 16
+15 : 0
+opcode
+ALUOp
+Operation
+funct
+ALIJ function
+ALIJ control
+00
+load word
+XXXXXX
+add
+0010
+00
+store word
+XXXXXX
+add
+0010
+beq
+01
+branch equal
+XXXXXX
+subtract
+0110
+R-type
+10
+add
+100000
+add
+0010
+subtract
+subtract
+100010
+0110
+AND
+100100
+AND
+0000
+OR
+OR
+100101
+0001
+set-on-less-than
+101010
+set•on-less-than
+0111
+Add
+ALu
+Add
+Shift
+left 2
+n , 一 26
+CO 「 0 |
+ALUO
+ALUSvc
+丨 , , s 爪 , 5 一 2 町
+Read
+Read
+「 : er 1 Read
+PC
+addreSS
+丨 n uc 晌 28 司
+data 1
+Road
+rC9istCr 2
+| truc OR
+At-u ALU
+| 3 卜剑
+R 心
+Ad 0
+W 0
+resull
+register data2
+lnstruetion
+ln31n : 1
+n , n10 y
+W 0
+data R i 0 「
+0
+ALU
+extend
+lnstruetion
+(a) The binary machine instruction encoding for &quot;and Sr4, $r6, $ r8 ” (Sr4=$r6and$r8)
+is 0000 0 0 0 0 1 1 0 0 1 00 0 0010 0000 0 0 1 0 0 1 0 0
+(b) The binary machine instruction encoding for &quot;sw $r5, · 7 ( $ r9 ) ” is 1010 1101 0010
+0 1 0 1 1 0 0 0 0 00 0 00 0 0 0 1 1 1
+(c) The instruction &quot;beq
+can result in a next PC (program counter) value Of [(the
+address Of &quot;beq
+&#x27; )+(the address field in 2&#x27;s complement form)].
+d The instruction R-t e &quot;sub
+” has a Branch=0, Re Dst=1, ALUSrc=0, &quot;ALU
+
+〔PDF 第 6 頁〕
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+control ” output=0110 , and MemtoReg=O.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依共用MIPS指令格式、ALU控制表及單周期datapath判斷：(a)and $r4,$r6,$r8編碼為0000 0000 1100 1000 0010 0000 0010 0100。(b)sw $r5,−7($r9)編碼為1010 1101 0010 0101 1000 0000 0000 0111。(c)beq的下一PC可直接等於branch位址加二補數address field。(d)R-type sub的Branch0、RegDst1、ALUSrc0、ALUcontrol0110、MemtoReg0。原題含第4至6頁圖表與句尾。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、D。</strong>共用格式、ALU控制表在第5頁，D結尾在第6頁，三頁均附於原文。</p>
+<p>A的and $r4,$r6,$r8欄位為opcode000000、rs00110、rt01000、rd00100、shamt00000、funct100100，合併為<strong>0000 0000 1100 1000 0010 0000 0010 0100</strong>=0x00C82024，正確。</p>
+<p>B的sw $r5,−7($r9)應為opcode101011、rs01001、rt00101、imm1111111111111001，機器碼<strong>0xAD25FFF9</strong>。原選項低16位0x8007代表−32761，不是−7，所以錯。</p>
+<p>C錯：taken branch的下一PC為<strong>PC+4+(signExtend(imm16)≪2)</strong>，原式只有branch位址加上address field，漏+4與word位移縮放。D正確：R-type sub使用Branch=0、RegDst=1、ALUSrc=0、ALUcontrol=0110、MemtoReg=0；另有RegWrite=1、MemRead=MemWrite=0。</p>
+<h2 id="q18">Q18 管線Hazard與重新命名</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. We study the MIPS processor hazards using pipelined designs for a few typical
+instructions, 、 vhich Ofthe following statements are correct?
+(a) If there are structural hazards, any contended hardware must be duplicated many
+copies tO satisfy any possible needs, or else the pipelined processor cannot work
+properly.
+(b) For sequentially fetched instructions, with .a single pipeline, in-order issue and
+in-order completion Of instructions are both guaranteed.
+(c) For true-data dependence (read-after-write), data dependence detection and
+forwarding can effectively alleviate the hazards, while stalls are many times still
+required.
+(d) For sequentially fetched instructions with a single pipeline, in-order issue can be
+designed tO never cause anti-dependencies (write-after-read), while in doing 100p
+unrolling, one must rename registers tO remove Other name-dependencies.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>MIPS管線hazards：(a)結構衝突一定要複製硬體到能滿足所有需求，否則無法正確工作。(b)順序取指且單管線保證順序issue與completion。(c)RAW可由偵測及forwarding減輕，但仍常須stall。(d)順序issue可設計成不生WAR；展開迴圈時須rename registers以移除其他名稱相依。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：通常固定五階MIPS及「為移除展開後的名稱相依而rename」解讀，預期B、C、D；D若被讀為單純unrolling必須rename則過強。</strong>A錯，資源不足可透過stall維持正確，不一定要複製到涵蓋所有需求。</p>
+<p>B：固定IF/ID/EX/MEM/WB、每指令同序經過各階時，issue及completion皆維持原順序。這個結論不能擴張到有可變長除法/浮點單元的任意「單發射」機器，後者仍可能亂序完成。</p>
+<p>C對，RAW是真資料相依，forwarding能縮短等待，但緊接load-use等情況資料尚未產生，仍需stall。D前半可設計成不生WAR是對的，例如所有讀在ID、寫在WB；後半原文把rename與「to remove other name-dependences」相連。若意指展開後要移除WAR/WAW以跨迭代重排或重疊，rename就是通常的正確方法，D可列入。若把它讀成unrolling本身無論目的都必rename，則不對：單純複製原迴圈、保持次序即可正確執行。保留這個目的條件，不能把必要條件施加在不同動作上。</p>
+<h2 id="q19">Q19 L1設計與AMAT公式的適用模型</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. Memory design is typically hierarchical. Which ofthe following statements are
+correct?
+(a) The purpose of such design is to make memory 100k both large and fast. Any
+application running with a hierarchical memory system will have faster average
+memory accesses compared With a flat, non-hierarchical memory system.
+(b) Let the LI cache LI$ be the closest-to-processor hierarchy of the memory system.
+ln considering itS role and performance, the hit time is a more important factor
+than the hit rate.
+(c) A processor-issued memory address will be partitioned by the LI$ into three
+fields: tag, index, and byte offset. Only one of these fields, the tag, needs to be
+stored in a proper cache line ()r block) together with a valid bit, the
+corresponding data, and other helpful information such as a dirty bit.
+(d) Since processor accesses to LI$ will miss, the average memory access time Of a
+program is expressed as 〔 ( LI $ hit time)+(next lower hierarchy hit time)*(LI$
+miss rate)].</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>階層記憶體：(a)目的是兼具大與快，任一application都會比flat memory有更快平均存取。(b)L1的hit time比hit rate重要。(c)地址分tag/index/byte offset，只有tag須連同valid、data、可能dirty等存入line。(d)平均存取時間=L1 hit time＋下一層hit time×L1 miss rate。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：C確定；通常二層簡化及L1設計經驗下預期B、C、D。B不是普遍的效益排序，D未處理下一層仍miss的情況。</strong></p>
+<p>A錯，階層希望兼得大容量與低平均延遲，但不是每個application都保證比任意flat memory快；沒有locality的串流或每次miss的工作可付出額外查詢成本。</p>
+<p>B是常見設計考量：L1每次都查詢，hit latency可能直接影響CPU時脈，所以常優先壓低它。但效益仍依miss penalty與工作負載，例如miss penalty極大時，提高hit rate也可能更重要，不能視為不需數值的定理。</p>
+<p>C對：index決定哪個set，offset決定block內byte，兩者可從位置與本次位址取得；line需額外保存tag來辨認是否同一block，再保存valid、data及視政策需要的dirty等metadata。</p>
+<p>D在所有L1 miss都由下一層命中、且兩層序列查詢時，有AMAT=h₁+m₁h₂。多層的一般式則為<strong>h₁+m₁·AMAT₂</strong>，若L2可能miss，AMAT₂=h₂+m₂p₂，不能只填「next lower hit time」。原文未明定終止層，所以保留公式條件。</p>
+<h2 id="q20">Q20 Cache與虛擬記憶體的錯誤選項</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+control ” output=0110 , and MemtoReg=O.
+18. We study the MIPS processor hazards using pipelined designs for a few typical
+instructions, 、 vhich Ofthe following statements are correct?
+(a) If there are structural hazards, any contended hardware must be duplicated many
+copies tO satisfy any possible needs, or else the pipelined processor cannot work
+properly.
+(b) For sequentially fetched instructions, with .a single pipeline, in-order issue and
+in-order completion Of instructions are both guaranteed.
+(c) For true-data dependence (read-after-write), data dependence detection and
+forwarding can effectively alleviate the hazards, while stalls are many times still
+required.
+(d) For sequentially fetched instructions with a single pipeline, in-order issue can be
+designed tO never cause anti-dependencies (write-after-read), while in doing 100p
+unrolling, one must rename registers tO remove Other name-dependencies.
+19. Memory design is typically hierarchical. Which ofthe following statements are
+correct?
+(a) The purpose of such design is to make memory 100k both large and fast. Any
+application running with a hierarchical memory system will have faster average
+memory accesses compared With a flat, non-hierarchical memory system.
+(b) Let the LI cache LI$ be the closest-to-processor hierarchy of the memory system.
+ln considering itS role and performance, the hit time is a more important factor
+than the hit rate.
+(c) A processor-issued memory address will be partitioned by the LI$ into three
+fields: tag, index, and byte offset. Only one of these fields, the tag, needs to be
+stored in a proper cache line ()r block) together with a valid bit, the
+corresponding data, and other helpful information such as a dirty bit.
+(d) Since processor accesses to LI$ will miss, the average memory access time Of a
+program is expressed as 〔 ( LI $ hit time)+(next lower hierarchy hit time)*(LI$
+miss rate)].
+20. Ⅰ a computer system, cache memory and memory are tWO intermediate memory
+hierarchies. Which Ofthe following statements are not correct?
+(a) BOth hierarchies are designed based on the same principle of typical applications:
+The PrincipIe of Locality.
+(b) The locality in a cache design is based on spatial locality and temporal locality;
+while the locality in the main memory design is based on only spatial locality,
+excluding temporal locality.
+(c) For typical computer systems, the cache controller and virtual memory manager
+are bOth software tO better lower their miss rates.
+(d) Upon cache misses, to better utilize available hardware resources, CPU usually
+switches tO execute other ready and waiting jobs.
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 23 , 題組 B 包含題號 24 ~ 26 , 題組 c 包
+含題號 27 ~ 29 , 題組 D 包含題號 3 0 ~ 33 。
+A. Consider the system with a 32-bit logical address space, a page size of 4K bytes, and
+physical memory Of size 256M bytes. For all the questions below, assume each entry
+in the a e table consists 0f4 b tes.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Cache與main memory作為中間階層，哪些不正確？(a)兩者都依locality原理。(b)Cache利用空間與時間區域性，但main memory只用空間、不用時間。(c)Cache controller與virtual memory manager皆為軟體以降低miss rate。(d)Cache miss時CPU通常改執行其他ready及waiting工作。原題問NOT correct。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、D；題目問NOT correct。</strong>A正確，cache及以main memory當較低儲存層快取的虛擬記憶體都利用locality。</p>
+<p>B錯，main-memory/page replacement也利用temporal locality，近期用過的頁常會再用，並非只有spatial locality。C錯，cache controller通常由硬體實作，page-fault處理與頁面策略常由OS搭配MMU；不能把兩者都說成software。</p>
+<p>D錯，一般cache miss由硬體等待、亂序執行或硬體多執行緒等機制處理，通常不會為每次cache miss進OS切換process；而且waiting的工作尚未滿足等待條件，本來就不能直接拿來執行。page fault可能阻塞並換工作，不能和普通cache miss混同。</p>
+<h2 id="q21">Q21 單層頁表的VPN</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q21及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q21及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大110硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+control ” output=0110 , and MemtoReg=O.
+18. We study the MIPS processor hazards using pipelined designs for a few typical
+instructions, 、 vhich Ofthe following statements are correct?
+(a) If there are structural hazards, any contended hardware must be duplicated many
+copies tO satisfy any possible needs, or else the pipelined processor cannot work
+properly.
+(b) For sequentially fetched instructions, with .a single pipeline, in-order issue and
+in-order completion Of instructions are both guaranteed.
+(c) For true-data dependence (read-after-write), data dependence detection and
+forwarding can effectively alleviate the hazards, while stalls are many times still
+required.
+(d) For sequentially fetched instructions with a single pipeline, in-order issue can be
+designed tO never cause anti-dependencies (write-after-read), while in doing 100p
+unrolling, one must rename registers tO remove Other name-dependencies.
+19. Memory design is typically hierarchical. Which ofthe following statements are
+correct?
+(a) The purpose of such design is to make memory 100k both large and fast. Any
+application running with a hierarchical memory system will have faster average
+memory accesses compared With a flat, non-hierarchical memory system.
+(b) Let the LI cache LI$ be the closest-to-processor hierarchy of the memory system.
+ln considering itS role and performance, the hit time is a more important factor
+than the hit rate.
+(c) A processor-issued memory address will be partitioned by the LI$ into three
+fields: tag, index, and byte offset. Only one of these fields, the tag, needs to be
+stored in a proper cache line ()r block) together with a valid bit, the
+corresponding data, and other helpful information such as a dirty bit.
+(d) Since processor accesses to LI$ will miss, the average memory access time Of a
+program is expressed as 〔 ( LI $ hit time)+(next lower hierarchy hit time)*(LI$
+miss rate)].
+20. Ⅰ a computer system, cache memory and memory are tWO intermediate memory
+hierarchies. Which Ofthe following statements are not correct?
+(a) BOth hierarchies are designed based on the same principle of typical applications:
+The PrincipIe of Locality.
+(b) The locality in a cache design is based on spatial locality and temporal locality;
+while the locality in the main memory design is based on only spatial locality,
+excluding temporal locality.
+(c) For typical computer systems, the cache controller and virtual memory manager
+are bOth software tO better lower their miss rates.
+(d) Upon cache misses, to better utilize available hardware resources, CPU usually
+switches tO execute other ready and waiting jobs.
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 23 , 題組 B 包含題號 24 ~ 26 , 題組 c 包
+含題號 27 ~ 29 , 題組 D 包含題號 3 0 ~ 33 。
+A. Consider the system with a 32-bit logical address space, a page size of 4K bytes, and
+physical memory Of size 256M bytes. For all the questions below, assume each entry
+in the a e table consists 0f4 b tes.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第亻頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+21. Assuming that the single-level page-table scheme is used, for a logical address
+Oxabcdef12, the value used to index the page table is
+(a) 0xf12 ,
+(b)
+0xabc,
+(c) Oxabcde,
+(d) Oxabcd.
+22. Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, for a logical address Oxabcdef12, the values used to index the outer and
+inner page tables are A and B
+, respectively. (a) A=Oxab, B=Oxcdef12,
+(b) A =0xab , B =0xcde, (c) A=0xabcd, B=Oxef12, (d) A=Oxab, B=Oxcd.
+2 王 Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, each process may need up to
+bytes Of memory space for the page
+table? (a) 210 + 2 22
+(b) 28 + 2 | 2
+(c) 2 + 214
+(d) 213 + 225
+Consider the following monitor solution to the 5 dining philosophers problem where
+there are 5 chopsticks between 5 philosophers who sit on a round table. A
+philosopher needs to get both chopsticks on the right and left sides to eat. Suppose
+the index is incremented counterclockwise. With the monitor defined below, each
+philosopher ~ invokes the operations pickup() and putdown() in the following
+sequence:
+DiningPhilosophers.pickup(i);
+EAT
+DiningPhiIosophers.putdown(i);
+monitor DiningPhilosophers
+enum THINKING; HUNGRY, EATING) state 〔 习 ,
+condition self 阝 1 ;
+void pickup (int i)
+state[i] =HUNGRY;
+test(i);
+if (state[i] ! = HUNGRY) sel 帀 1 .wait();
+voidputdown (int i) (
+state[i] = THINKING;
+test()i + 4 ) % 5 ) ;
+test()i + 1 ) % 5 ) ;
+void test (int i)
+if((state[(i + 4 ) % 习 ! = EATING) &amp; &amp;
+(state[i] - HIJNGRY) &amp; &amp;
+(state[(i + 1 ) % 习 ! = EATING) ) (
+state[i] = EATING ;
+selfli] signal() ;
+initialization code() {
+for(inti=0;i&lt;5; i4+)
+state[i] = THINKING;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>題組A共用：32-bit logical address、page4KiB、實體記憶體256MiB、PTE4B。單層頁表下，logical address 0xABCDEF12的頁表index為何？(a)0xF12。(b)0xABC。(c)0xABCDE。(d)0xABCD。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，0xABCDE。</strong>共用條件：32-bit logical address、4KiB page、256MiB physical memory、PTE4B。</p>
+<p>page offset佔log₂4096=12bits，VPN佔32−12=20bits。0xABCDEF12拆成<strong>VPN 0xABCDE｜offset 0xF12</strong>，因此索引單層頁表的值是0xABCDE，不是offset也不是較短的高位片段。實體頁框數2²⁸/2¹²=2¹⁶不會把virtual page index改成16bits。</p>
+<h2 id="q22">Q22 兩層頁表的索引</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大110硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+control ” output=0110 , and MemtoReg=O.
+18. We study the MIPS processor hazards using pipelined designs for a few typical
+instructions, 、 vhich Ofthe following statements are correct?
+(a) If there are structural hazards, any contended hardware must be duplicated many
+copies tO satisfy any possible needs, or else the pipelined processor cannot work
+properly.
+(b) For sequentially fetched instructions, with .a single pipeline, in-order issue and
+in-order completion Of instructions are both guaranteed.
+(c) For true-data dependence (read-after-write), data dependence detection and
+forwarding can effectively alleviate the hazards, while stalls are many times still
+required.
+(d) For sequentially fetched instructions with a single pipeline, in-order issue can be
+designed tO never cause anti-dependencies (write-after-read), while in doing 100p
+unrolling, one must rename registers tO remove Other name-dependencies.
+19. Memory design is typically hierarchical. Which ofthe following statements are
+correct?
+(a) The purpose of such design is to make memory 100k both large and fast. Any
+application running with a hierarchical memory system will have faster average
+memory accesses compared With a flat, non-hierarchical memory system.
+(b) Let the LI cache LI$ be the closest-to-processor hierarchy of the memory system.
+ln considering itS role and performance, the hit time is a more important factor
+than the hit rate.
+(c) A processor-issued memory address will be partitioned by the LI$ into three
+fields: tag, index, and byte offset. Only one of these fields, the tag, needs to be
+stored in a proper cache line ()r block) together with a valid bit, the
+corresponding data, and other helpful information such as a dirty bit.
+(d) Since processor accesses to LI$ will miss, the average memory access time Of a
+program is expressed as 〔 ( LI $ hit time)+(next lower hierarchy hit time)*(LI$
+miss rate)].
+20. Ⅰ a computer system, cache memory and memory are tWO intermediate memory
+hierarchies. Which Ofthe following statements are not correct?
+(a) BOth hierarchies are designed based on the same principle of typical applications:
+The PrincipIe of Locality.
+(b) The locality in a cache design is based on spatial locality and temporal locality;
+while the locality in the main memory design is based on only spatial locality,
+excluding temporal locality.
+(c) For typical computer systems, the cache controller and virtual memory manager
+are bOth software tO better lower their miss rates.
+(d) Upon cache misses, to better utilize available hardware resources, CPU usually
+switches tO execute other ready and waiting jobs.
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 23 , 題組 B 包含題號 24 ~ 26 , 題組 c 包
+含題號 27 ~ 29 , 題組 D 包含題號 3 0 ~ 33 。
+A. Consider the system with a 32-bit logical address space, a page size of 4K bytes, and
+physical memory Of size 256M bytes. For all the questions below, assume each entry
+in the a e table consists 0f4 b tes.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第亻頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+21. Assuming that the single-level page-table scheme is used, for a logical address
+Oxabcdef12, the value used to index the page table is
+(a) 0xf12 ,
+(b)
+0xabc,
+(c) Oxabcde,
+(d) Oxabcd.
+22. Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, for a logical address Oxabcdef12, the values used to index the outer and
+inner page tables are A and B
+, respectively. (a) A=Oxab, B=Oxcdef12,
+(b) A =0xab , B =0xcde, (c) A=0xabcd, B=Oxef12, (d) A=Oxab, B=Oxcd.
+2 王 Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, each process may need up to
+bytes Of memory space for the page
+table? (a) 210 + 2 22
+(b) 28 + 2 | 2
+(c) 2 + 214
+(d) 213 + 225
+Consider the following monitor solution to the 5 dining philosophers problem where
+there are 5 chopsticks between 5 philosophers who sit on a round table. A
+philosopher needs to get both chopsticks on the right and left sides to eat. Suppose
+the index is incremented counterclockwise. With the monitor defined below, each
+philosopher ~ invokes the operations pickup() and putdown() in the following
+sequence:
+DiningPhilosophers.pickup(i);
+EAT
+DiningPhiIosophers.putdown(i);
+monitor DiningPhilosophers
+enum THINKING; HUNGRY, EATING) state 〔 习 ,
+condition self 阝 1 ;
+void pickup (int i)
+state[i] =HUNGRY;
+test(i);
+if (state[i] ! = HUNGRY) sel 帀 1 .wait();
+voidputdown (int i) (
+state[i] = THINKING;
+test()i + 4 ) % 5 ) ;
+test()i + 1 ) % 5 ) ;
+void test (int i)
+if((state[(i + 4 ) % 习 ! = EATING) &amp; &amp;
+(state[i] - HIJNGRY) &amp; &amp;
+(state[(i + 1 ) % 习 ! = EATING) ) (
+state[i] = EATING ;
+selfli] signal() ;
+initialization code() {
+for(inti=0;i&lt;5; i4+)
+state[i] = THINKING;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用題組A。兩層頁表，外層有256 entries。0xABCDEF12的outer index A、inner index B為何？(a)AB/CDEF12。(b)AB/CDE。(c)ABCD/EF12。(d)AB/CD；數值皆十六進位。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，A=0xAB、B=0xCDE。</strong>外層256=2⁸ entries，故outer index取最高8bits；總VPN20bits，inner index取接下來12bits，最後12bits仍為offset。</p>
+<p>32bits的完整切分是<strong>0xAB｜0xCDE｜0xF12</strong>，位元數8｜12｜12。原選項A把offset也混入inner index，C、D則切分長度不符。</p>
+<h2 id="q23">Q23 兩層頁表的最大空間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q23及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大110硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q23及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大110硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+control ” output=0110 , and MemtoReg=O.
+18. We study the MIPS processor hazards using pipelined designs for a few typical
+instructions, 、 vhich Ofthe following statements are correct?
+(a) If there are structural hazards, any contended hardware must be duplicated many
+copies tO satisfy any possible needs, or else the pipelined processor cannot work
+properly.
+(b) For sequentially fetched instructions, with .a single pipeline, in-order issue and
+in-order completion Of instructions are both guaranteed.
+(c) For true-data dependence (read-after-write), data dependence detection and
+forwarding can effectively alleviate the hazards, while stalls are many times still
+required.
+(d) For sequentially fetched instructions with a single pipeline, in-order issue can be
+designed tO never cause anti-dependencies (write-after-read), while in doing 100p
+unrolling, one must rename registers tO remove Other name-dependencies.
+19. Memory design is typically hierarchical. Which ofthe following statements are
+correct?
+(a) The purpose of such design is to make memory 100k both large and fast. Any
+application running with a hierarchical memory system will have faster average
+memory accesses compared With a flat, non-hierarchical memory system.
+(b) Let the LI cache LI$ be the closest-to-processor hierarchy of the memory system.
+ln considering itS role and performance, the hit time is a more important factor
+than the hit rate.
+(c) A processor-issued memory address will be partitioned by the LI$ into three
+fields: tag, index, and byte offset. Only one of these fields, the tag, needs to be
+stored in a proper cache line ()r block) together with a valid bit, the
+corresponding data, and other helpful information such as a dirty bit.
+(d) Since processor accesses to LI$ will miss, the average memory access time Of a
+program is expressed as 〔 ( LI $ hit time)+(next lower hierarchy hit time)*(LI$
+miss rate)].
+20. Ⅰ a computer system, cache memory and memory are tWO intermediate memory
+hierarchies. Which Ofthe following statements are not correct?
+(a) BOth hierarchies are designed based on the same principle of typical applications:
+The PrincipIe of Locality.
+(b) The locality in a cache design is based on spatial locality and temporal locality;
+while the locality in the main memory design is based on only spatial locality,
+excluding temporal locality.
+(c) For typical computer systems, the cache controller and virtual memory manager
+are bOth software tO better lower their miss rates.
+(d) Upon cache misses, to better utilize available hardware resources, CPU usually
+switches tO execute other ready and waiting jobs.
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 23 , 題組 B 包含題號 24 ~ 26 , 題組 c 包
+含題號 27 ~ 29 , 題組 D 包含題號 3 0 ~ 33 。
+A. Consider the system with a 32-bit logical address space, a page size of 4K bytes, and
+physical memory Of size 256M bytes. For all the questions below, assume each entry
+in the a e table consists 0f4 b tes.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第亻頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+21. Assuming that the single-level page-table scheme is used, for a logical address
+Oxabcdef12, the value used to index the page table is
+(a) 0xf12 ,
+(b)
+0xabc,
+(c) Oxabcde,
+(d) Oxabcd.
+22. Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, for a logical address Oxabcdef12, the values used to index the outer and
+inner page tables are A and B
+, respectively. (a) A=Oxab, B=Oxcdef12,
+(b) A =0xab , B =0xcde, (c) A=0xabcd, B=Oxef12, (d) A=Oxab, B=Oxcd.
+2 王 Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, each process may need up to
+bytes Of memory space for the page
+table? (a) 210 + 2 22
+(b) 28 + 2 | 2
+(c) 2 + 214
+(d) 213 + 225
+Consider the following monitor solution to the 5 dining philosophers problem where
+there are 5 chopsticks between 5 philosophers who sit on a round table. A
+philosopher needs to get both chopsticks on the right and left sides to eat. Suppose
+the index is incremented counterclockwise. With the monitor defined below, each
+philosopher ~ invokes the operations pickup() and putdown() in the following
+sequence:
+DiningPhilosophers.pickup(i);
+EAT
+DiningPhiIosophers.putdown(i);
+monitor DiningPhilosophers
+enum THINKING; HUNGRY, EATING) state 〔 习 ,
+condition self 阝 1 ;
+void pickup (int i)
+state[i] =HUNGRY;
+test(i);
+if (state[i] ! = HUNGRY) sel 帀 1 .wait();
+voidputdown (int i) (
+state[i] = THINKING;
+test()i + 4 ) % 5 ) ;
+test()i + 1 ) % 5 ) ;
+void test (int i)
+if((state[(i + 4 ) % 习 ! = EATING) &amp; &amp;
+(state[i] - HIJNGRY) &amp; &amp;
+(state[(i + 1 ) % 习 ! = EATING) ) (
+state[i] = EATING ;
+selfli] signal() ;
+initialization code() {
+for(inti=0;i&lt;5; i4+)
+state[i] = THINKING;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用題組A與外層256 entries，每個process的兩層頁表最多占多少bytes？(a)2¹⁰+2²²。(b)2⁸+2¹²。(c)2¹⁰+2¹⁴。(d)2¹³+2⁵。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，2¹⁰+2²² bytes=4,195,328B。</strong>外層256 entries，每entry4B，占2⁸·4=2¹⁰B。</p>
+<p>內層每表2¹² entries，占2¹⁴B；若全部256個內層表都需要配置，總2⁸·2¹⁴=2²²B。加上外層即為答案。只配置實際使用的內層表時可更小，但題目問up to，須算全虛擬空間皆建表的最大值，不可只按實體256MiB能同時住多少頁來截短。</p>
+<h2 id="q24">Q24 哲學家Monitor的錯誤等待條件</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q24及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大110硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q24及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大110硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第亻頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+21. Assuming that the single-level page-table scheme is used, for a logical address
+Oxabcdef12, the value used to index the page table is
+(a) 0xf12 ,
+(b)
+0xabc,
+(c) Oxabcde,
+(d) Oxabcd.
+22. Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, for a logical address Oxabcdef12, the values used to index the outer and
+inner page tables are A and B
+, respectively. (a) A=Oxab, B=Oxcdef12,
+(b) A =0xab , B =0xcde, (c) A=0xabcd, B=Oxef12, (d) A=Oxab, B=Oxcd.
+2 王 Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, each process may need up to
+bytes Of memory space for the page
+table? (a) 210 + 2 22
+(b) 28 + 2 | 2
+(c) 2 + 214
+(d) 213 + 225
+Consider the following monitor solution to the 5 dining philosophers problem where
+there are 5 chopsticks between 5 philosophers who sit on a round table. A
+philosopher needs to get both chopsticks on the right and left sides to eat. Suppose
+the index is incremented counterclockwise. With the monitor defined below, each
+philosopher ~ invokes the operations pickup() and putdown() in the following
+sequence:
+DiningPhilosophers.pickup(i);
+EAT
+DiningPhiIosophers.putdown(i);
+monitor DiningPhilosophers
+enum THINKING; HUNGRY, EATING) state 〔 习 ,
+condition self 阝 1 ;
+void pickup (int i)
+state[i] =HUNGRY;
+test(i);
+if (state[i] ! = HUNGRY) sel 帀 1 .wait();
+voidputdown (int i) (
+state[i] = THINKING;
+test()i + 4 ) % 5 ) ;
+test()i + 1 ) % 5 ) ;
+void test (int i)
+if((state[(i + 4 ) % 习 ! = EATING) &amp; &amp;
+(state[i] - HIJNGRY) &amp; &amp;
+(state[(i + 1 ) % 习 ! = EATING) ) (
+state[i] = EATING ;
+selfli] signal() ;
+initialization code() {
+for(inti=0;i&lt;5; i4+)
+state[i] = THINKING;</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+24.
+One statement in the above program is wrong. Name which statement.
+(a) state[i] = HUNGRY,
+(b) if (state ! = HUNGRY) selfli]. 、 vait()
+(c) state[i] = EATING
+(d) self.signal()
+25 , What is the purpose ofthe function test(i)?
+(a) Check whetherboth right and left chopsticks are available.
+(b) Check whetherboth neighbors are not EATING, and ifbothnot, eat.
+(c) Checkwhether bOth right neighbors are HUNGRY, and ifbOth not, eat.
+( d ) Check 、 vhether either right neighbor or le neighbor is HUNGRY, and if yes, wake it up t0 eat.
+26.
+What is the purpose Of the function test((i+4)%5)?
+(a) Check whether my left neighbor is HIJNGRY and its both neighbors are not EATING, and if b0th
+not EATING, wake it up to eat.
+(b) Check whether my right neighbor is HUNGRY and its both neighbors are not EATING, and ifboth
+not EATING, wake it up to eat.
+( c) Check whether my le neighbor is HUNGRY and its both neighbors are not HUNGRY, and if both
+notHUNGRY, wake it up to eat.
+(d) Checkwhether my right neighbor is HUNGRYand its both neighbors are n0tHIJNGRY, and ifboth
+not HUNGRY, wake it up to eat.
+Consider tWO one-bit ALIJ designs and a 32-bit ALU design for 32-bit MIPS CPU
+design.
+S2 一 SI
+ALU31
+27. Which of the following statements is correct?
+(a) The left figure is the most significant bit (MSB) ALU and the set signal comes
+from S2.
+(b) The middle figure is the MSB ALU and the set signal comes from CarryOut.
+(c) The concept tO realize slt is that a subtraction iS performed first and then the
+CarryOut Of the MSB ALU is the set signal that is connec!ed tO the least
+significant bit ALU.
+d The set si nal comes from the SI ofthe ALU in the left fi ure.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>題組B：5哲學家、5筷子，編號逆時針增加；每人先pickup(i)、EAT、putdown(i)。第7頁monitor有一行錯誤，指出：(a)state[i]=HUNGRY。(b)if(state[i]!=HUNGRY)self[i].wait()。(c)state[i]=EATING。(d)self.signal()。原碼保留self[i]及錯誤等待條件，詳解說明修正。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B。</strong>原pickup依序寫state[i]=HUNGRY、test(i)、<strong>if(state[i]!=HUNGRY) self[i].wait()</strong>。最後條件反了，應改成</p>
+<pre><code data-language="c">if (state[i] != EATING) self[i].wait();</code></pre>
+<p>在原先的Hoare-style monitor教學模型，也可寫if(state[i]==HUNGRY)。若採允許喚醒後條件改變或spurious wakeups的實際condition-variable模型，應用while重新檢查state[i]!=EATING，而非只靠一次if。</p>
+<p>後果一：若左右均未吃，test已設EATING並signal；但自己尚未wait，signal沒有累積，原錯條件此時成立，竟讓已獲許可者等待，可能無人再喚醒。後果二：若鄰居正在吃，test維持HUNGRY，原錯條件反而不wait，pickup返回後直接EAT，違反相鄰互斥。</p>
+<p>A設HUNGRY、C設EATING、D對自己的condition signal都各有正確用途，真正需改的是B，不是拿掉test中的signal。</p>
+<h2 id="q25">Q25 Test函式的目的與重複選項</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q25及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大110硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q25及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大110硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第亻頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+21. Assuming that the single-level page-table scheme is used, for a logical address
+Oxabcdef12, the value used to index the page table is
+(a) 0xf12 ,
+(b)
+0xabc,
+(c) Oxabcde,
+(d) Oxabcd.
+22. Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, for a logical address Oxabcdef12, the values used to index the outer and
+inner page tables are A and B
+, respectively. (a) A=Oxab, B=Oxcdef12,
+(b) A =0xab , B =0xcde, (c) A=0xabcd, B=Oxef12, (d) A=Oxab, B=Oxcd.
+2 王 Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, each process may need up to
+bytes Of memory space for the page
+table? (a) 210 + 2 22
+(b) 28 + 2 | 2
+(c) 2 + 214
+(d) 213 + 225
+Consider the following monitor solution to the 5 dining philosophers problem where
+there are 5 chopsticks between 5 philosophers who sit on a round table. A
+philosopher needs to get both chopsticks on the right and left sides to eat. Suppose
+the index is incremented counterclockwise. With the monitor defined below, each
+philosopher ~ invokes the operations pickup() and putdown() in the following
+sequence:
+DiningPhilosophers.pickup(i);
+EAT
+DiningPhiIosophers.putdown(i);
+monitor DiningPhilosophers
+enum THINKING; HUNGRY, EATING) state 〔 习 ,
+condition self 阝 1 ;
+void pickup (int i)
+state[i] =HUNGRY;
+test(i);
+if (state[i] ! = HUNGRY) sel 帀 1 .wait();
+voidputdown (int i) (
+state[i] = THINKING;
+test()i + 4 ) % 5 ) ;
+test()i + 1 ) % 5 ) ;
+void test (int i)
+if((state[(i + 4 ) % 习 ! = EATING) &amp; &amp;
+(state[i] - HIJNGRY) &amp; &amp;
+(state[(i + 1 ) % 习 ! = EATING) ) (
+state[i] = EATING ;
+selfli] signal() ;
+initialization code() {
+for(inti=0;i&lt;5; i4+)
+state[i] = THINKING;</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+24.
+One statement in the above program is wrong. Name which statement.
+(a) state[i] = HUNGRY,
+(b) if (state ! = HUNGRY) selfli]. 、 vait()
+(c) state[i] = EATING
+(d) self.signal()
+25 , What is the purpose ofthe function test(i)?
+(a) Check whetherboth right and left chopsticks are available.
+(b) Check whetherboth neighbors are not EATING, and ifbothnot, eat.
+(c) Checkwhether bOth right neighbors are HUNGRY, and ifbOth not, eat.
+( d ) Check 、 vhether either right neighbor or le neighbor is HUNGRY, and if yes, wake it up t0 eat.
+26.
+What is the purpose Of the function test((i+4)%5)?
+(a) Check whether my left neighbor is HIJNGRY and its both neighbors are not EATING, and if b0th
+not EATING, wake it up to eat.
+(b) Check whether my right neighbor is HUNGRY and its both neighbors are not EATING, and ifboth
+not EATING, wake it up to eat.
+( c) Check whether my le neighbor is HUNGRY and its both neighbors are not HUNGRY, and if both
+notHUNGRY, wake it up to eat.
+(d) Checkwhether my right neighbor is HUNGRYand its both neighbors are n0tHIJNGRY, and ifboth
+not HUNGRY, wake it up to eat.
+Consider tWO one-bit ALIJ designs and a 32-bit ALU design for 32-bit MIPS CPU
+design.
+S2 一 SI
+ALU31
+27. Which of the following statements is correct?
+(a) The left figure is the most significant bit (MSB) ALU and the set signal comes
+from S2.
+(b) The middle figure is the MSB ALU and the set signal comes from CarryOut.
+(c) The concept tO realize slt is that a subtraction iS performed first and then the
+CarryOut Of the MSB ALU is the set signal that is connec!ed tO the least
+significant bit ALU.
+d The set si nal comes from the SI ofthe ALU in the left fi ure.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用哲學家monitor，test(i)的目的為何？(a)檢查左右筷子都可用。(b)檢查左右鄰居都不是EATING，若都不是則吃。(c)檢查兩個右鄰居為HUNGRY，若都不是則吃。(d)檢查任一左右鄰居HUNGRY並喚醒它。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：預期B，但A也是同一檢查的資源層描述；若要求唯一單選，兩項的抽象層級未區分清楚。</strong></p>
+<p>test(i)精確條件為「i自己HUNGRY，且左右兩鄰居都不是EATING」，滿足就先把i設EATING保留使用權，再signal self[i]。B以鄰居state描述最接近程式，但仍須補上自己的HUNGRY前提。</p>
+<p>A說檢查左右兩根筷子是否都可用；在此每根筷子只可能被i或對側鄰居使用的模型，兩鄰居不EATING正對應兩根筷子可用，所以不能說A本質錯誤。C把鄰居HUNGRY當作條件、D把test(i)當作喚醒鄰居，都與程式不符。若考試必填一項，通常選B；本解析保留A/B語意重疊，待官方核定。</p>
+<h2 id="q26">Q26 Putdown檢查哪個鄰居</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q26及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大110硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q26及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大110硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第亻頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+21. Assuming that the single-level page-table scheme is used, for a logical address
+Oxabcdef12, the value used to index the page table is
+(a) 0xf12 ,
+(b)
+0xabc,
+(c) Oxabcde,
+(d) Oxabcd.
+22. Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, for a logical address Oxabcdef12, the values used to index the outer and
+inner page tables are A and B
+, respectively. (a) A=Oxab, B=Oxcdef12,
+(b) A =0xab , B =0xcde, (c) A=0xabcd, B=Oxef12, (d) A=Oxab, B=Oxcd.
+2 王 Assuming that the two-level page-table scheme is used and the outer page table has
+256 entries, each process may need up to
+bytes Of memory space for the page
+table? (a) 210 + 2 22
+(b) 28 + 2 | 2
+(c) 2 + 214
+(d) 213 + 225
+Consider the following monitor solution to the 5 dining philosophers problem where
+there are 5 chopsticks between 5 philosophers who sit on a round table. A
+philosopher needs to get both chopsticks on the right and left sides to eat. Suppose
+the index is incremented counterclockwise. With the monitor defined below, each
+philosopher ~ invokes the operations pickup() and putdown() in the following
+sequence:
+DiningPhilosophers.pickup(i);
+EAT
+DiningPhiIosophers.putdown(i);
+monitor DiningPhilosophers
+enum THINKING; HUNGRY, EATING) state 〔 习 ,
+condition self 阝 1 ;
+void pickup (int i)
+state[i] =HUNGRY;
+test(i);
+if (state[i] ! = HUNGRY) sel 帀 1 .wait();
+voidputdown (int i) (
+state[i] = THINKING;
+test()i + 4 ) % 5 ) ;
+test()i + 1 ) % 5 ) ;
+void test (int i)
+if((state[(i + 4 ) % 习 ! = EATING) &amp; &amp;
+(state[i] - HIJNGRY) &amp; &amp;
+(state[(i + 1 ) % 习 ! = EATING) ) (
+state[i] = EATING ;
+selfli] signal() ;
+initialization code() {
+for(inti=0;i&lt;5; i4+)
+state[i] = THINKING;</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+24.
+One statement in the above program is wrong. Name which statement.
+(a) state[i] = HUNGRY,
+(b) if (state ! = HUNGRY) selfli]. 、 vait()
+(c) state[i] = EATING
+(d) self.signal()
+25 , What is the purpose ofthe function test(i)?
+(a) Check whetherboth right and left chopsticks are available.
+(b) Check whetherboth neighbors are not EATING, and ifbothnot, eat.
+(c) Checkwhether bOth right neighbors are HUNGRY, and ifbOth not, eat.
+( d ) Check 、 vhether either right neighbor or le neighbor is HUNGRY, and if yes, wake it up t0 eat.
+26.
+What is the purpose Of the function test((i+4)%5)?
+(a) Check whether my left neighbor is HIJNGRY and its both neighbors are not EATING, and if b0th
+not EATING, wake it up to eat.
+(b) Check whether my right neighbor is HUNGRY and its both neighbors are not EATING, and ifboth
+not EATING, wake it up to eat.
+( c) Check whether my le neighbor is HUNGRY and its both neighbors are not HUNGRY, and if both
+notHUNGRY, wake it up to eat.
+(d) Checkwhether my right neighbor is HUNGRYand its both neighbors are n0tHIJNGRY, and ifboth
+not HUNGRY, wake it up to eat.
+Consider tWO one-bit ALIJ designs and a 32-bit ALU design for 32-bit MIPS CPU
+design.
+S2 一 SI
+ALU31
+27. Which of the following statements is correct?
+(a) The left figure is the most significant bit (MSB) ALU and the set signal comes
+from S2.
+(b) The middle figure is the MSB ALU and the set signal comes from CarryOut.
+(c) The concept tO realize slt is that a subtraction iS performed first and then the
+CarryOut Of the MSB ALU is the set signal that is connec!ed tO the least
+significant bit ALU.
+d The set si nal comes from the SI ofthe ALU in the left fi ure.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用哲學家monitor，test((i+4)%5)的目的為何？(a)左鄰居HUNGRY且它的兩鄰居都非EATING時喚醒它。(b)改為右鄰居的同樣檢查。(c)左鄰居HUNGRY且它的兩鄰居都非HUNGRY時喚醒。(d)改為右鄰居的(c)檢查。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A。</strong>j=(i+4)%5即i−1 mod5。題目說編號沿逆時針增加，哲學家面向桌心時，i−1是自己的左鄰居。</p>
+<p>test(j)會先確認<strong>左鄰居j自己HUNGRY</strong>，且它的左右鄰居j−1與j+1都不是EATING，才設j為EATING並喚醒。剛putdown的i已設THINKING，因此不再阻擋左鄰居，但左鄰居的另一側仍須檢查。B把左右方向倒置；C、D把not EATING誤成not HUNGRY。飢餓但尚未吃的人並不占用這個monitor的筷子使用權。</p>
+<h2 id="q27">Q27 Signed SLT的Set來源</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q27及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大110硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+24.
+One statement in the above program is wrong. Name which statement.
+(a) state[i] = HUNGRY,
+(b) if (state ! = HUNGRY) selfli]. 、 vait()
+(c) state[i] = EATING
+(d) self.signal()
+25 , What is the purpose ofthe function test(i)?
+(a) Check whetherboth right and left chopsticks are available.
+(b) Check whetherboth neighbors are not EATING, and ifbothnot, eat.
+(c) Checkwhether bOth right neighbors are HUNGRY, and ifbOth not, eat.
+( d ) Check 、 vhether either right neighbor or le neighbor is HUNGRY, and if yes, wake it up t0 eat.
+26.
+What is the purpose Of the function test((i+4)%5)?
+(a) Check whether my left neighbor is HIJNGRY and its both neighbors are not EATING, and if b0th
+not EATING, wake it up to eat.
+(b) Check whether my right neighbor is HUNGRY and its both neighbors are not EATING, and ifboth
+not EATING, wake it up to eat.
+( c) Check whether my le neighbor is HUNGRY and its both neighbors are not HUNGRY, and if both
+notHUNGRY, wake it up to eat.
+(d) Checkwhether my right neighbor is HUNGRYand its both neighbors are n0tHIJNGRY, and ifboth
+not HUNGRY, wake it up to eat.
+Consider tWO one-bit ALIJ designs and a 32-bit ALU design for 32-bit MIPS CPU
+design.
+S2 一 SI
+ALU31
+27. Which of the following statements is correct?
+(a) The left figure is the most significant bit (MSB) ALU and the set signal comes
+from S2.
+(b) The middle figure is the MSB ALU and the set signal comes from CarryOut.
+(c) The concept tO realize slt is that a subtraction iS performed first and then the
+CarryOut Of the MSB ALU is the set signal that is connec!ed tO the least
+significant bit ALU.
+d The set si nal comes from the SI ofthe ALU in the left fi ure.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>題組C共用第8頁兩種1-bit ALU及32-bit串接圖。何者正確？(a)左圖為MSB，set來自S2。(b)中圖為MSB，set來自CarryOut。(c)slt先減，再把MSB CarryOut當set送LSB。(d)set來自左圖S1。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D；S1為減法結果的sign，完整signed比較還須考慮overflow。</strong>原左圖為有overflow detection的MSB ALU；放大核圖可見<strong>S1來自full adder的sum線，S2來自carry-out線</strong>。</p>
+<p>slt先作a−b，將「a&lt;b」的1bit回送LSB的Less，其餘位Less=0。對signed整數，正確set為<strong>S1 XOR overflow</strong>；無overflow時就是S1，因此D指出正確的來源，A、C用carry錯，B也錯把中間的一般bit slice說成MSB。</p>
+<p>不能把圖理解成直接接raw S1就處理所有signed輸入。例如32-bit a=0x80000000、b=1，a−b溢位成0x7FFFFFFF，S1=0但a其實小於b；overflow=1後XOR才得1。已對8-bit全部65,536對運算元驗證修正式，並保留這個32-bit反例。若圖未畫出XOR，應補在set路徑，不可把carry當修正。</p>
+<h2 id="q28">Q28 SLT與SUB的ALU控制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q28及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大110硬體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q28及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大110硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+24.
+One statement in the above program is wrong. Name which statement.
+(a) state[i] = HUNGRY,
+(b) if (state ! = HUNGRY) selfli]. 、 vait()
+(c) state[i] = EATING
+(d) self.signal()
+25 , What is the purpose ofthe function test(i)?
+(a) Check whetherboth right and left chopsticks are available.
+(b) Check whetherboth neighbors are not EATING, and ifbothnot, eat.
+(c) Checkwhether bOth right neighbors are HUNGRY, and ifbOth not, eat.
+( d ) Check 、 vhether either right neighbor or le neighbor is HUNGRY, and if yes, wake it up t0 eat.
+26.
+What is the purpose Of the function test((i+4)%5)?
+(a) Check whether my left neighbor is HIJNGRY and its both neighbors are not EATING, and if b0th
+not EATING, wake it up to eat.
+(b) Check whether my right neighbor is HUNGRY and its both neighbors are not EATING, and ifboth
+not EATING, wake it up to eat.
+( c) Check whether my le neighbor is HUNGRY and its both neighbors are not HUNGRY, and if both
+notHUNGRY, wake it up to eat.
+(d) Checkwhether my right neighbor is HUNGRYand its both neighbors are n0tHIJNGRY, and ifboth
+not HUNGRY, wake it up to eat.
+Consider tWO one-bit ALIJ designs and a 32-bit ALU design for 32-bit MIPS CPU
+design.
+S2 一 SI
+ALU31
+27. Which of the following statements is correct?
+(a) The left figure is the most significant bit (MSB) ALU and the set signal comes
+from S2.
+(b) The middle figure is the MSB ALU and the set signal comes from CarryOut.
+(c) The concept tO realize slt is that a subtraction iS performed first and then the
+CarryOut Of the MSB ALU is the set signal that is connec!ed tO the least
+significant bit ALU.
+d The set si nal comes from the SI ofthe ALU in the left fi ure.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+28 , Which ofthe following statements is correct?
+(a) The control signal setting tO realize a slt instruction is: AInvert=l; 召 / e = 1 ;
+Operation=10; Carryln=1.
+(b) The control signal setting tO realize a slt instruction is: 一 4 、 , ert = 0 ; Blnvert=l;
+Operation=11 ; Carryln=l.
+(C) The control signal setting tO realize a sub instruction is: AInvert=O; 召 e = 1 ;
+Operation=00; Carryln=l.
+(d) The control signal setting tO realize a sub instruction is: 一 4 7 ert = 0 ; BInvert=l;
+Operation=10; CarryIn=O.
+29. Which ofthe following statements is correct?
+(a) The control signal setting tO realize a bne instruction is: 一 4 / 、 rt = 0 ; BInvert=l;
+Operation—10; CarryIn=l.
+(b) The control signal setting tO realize a nor instruction is: 一亻 , ert = 1 ; BInvert=l
+Operation=01; CarryIn=0.
+(c) The control signal setting tO realize a lw instruction is: 一亻 &quot; ve = 1 ; BInvert=1;
+Operation=10; Carryln=l.
+(d) The control signal setting tO realize a sw instruction is: 」 41nvert=1; BInvert=1;
+Operation=00; CarryIn=0.
+Given that ( 1 ) memory space is 32-bit byte addressabl% ( 2 ) main memory size is 2m
+D.
+C a C h e
+bytes, and ( 5 ) cache
+bytes, ( 3 ) page frame size is 2Pf bytes&#x27; ( 4 ) cache size is 2
+block size is 2Cb bytes:
+mm-l bytes
+32 , (b) 231
+, (c) 2 灬 , (d) 2
+30. The memory space available tO a program is (a) 2
+32-cache (d) 232 叩 f
+3 2 m m
+, (c) 2
+灬 , (b) 2 - 2
+31. The number Of virtual pages is (a) 2
+3 ㄥ The page size is (a) 232 / 2 &#x27; &quot; (b) 2 &quot; ” 、 / 2Pf , (c) (d) 2Pf/2Cb
+33 · The size of the cache block tag in bits is (choose the most proper one) (a) 【 &lt; ( 32- cb 月 ,
+(b) 32-cache, (c) (32-cache)—[&lt;(32-cb)], ( d ) 2 ( 32 - 。 “ h 。 ) ~ 2 【 , ( 32 - 。 b ) 〕</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用ALU圖，控制序列為Ainvert/Binvert/Operation/最低位CarryIn。何者正確？(a)slt=1/1/10/1。(b)slt=0/1/11/1。(c)sub=0/1/00/1。(d)sub=0/1/10/0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B。</strong>依共用ALU mux，Operation00=AND、01=OR、10=加法器結果、11=Less。CarryIn指最低位元的初始進位。</p>
+<p>slt先作a+(NOT b)+1，再選Less，因此<strong>Ainvert=0、Binvert=1、Operation=11、CarryIn=1</strong>，為B。一般sub應為0、1、10、1；C用Operation00選錯邏輯運算，D雖Operation10卻CarryIn0，得到a−b−1而非a−b。A又把a反相並選加法器，不是slt。</p>
+<h2 id="q29">Q29 BNE與De Morgan的NOR控制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大110硬體原卷第8頁" loading="lazy"></a></p>
+<p>原卷PDF第9頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大110硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+考試日期 : 110 年 2 月 3 日第 3 節
+系所班別 : 資訊聯招
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+24.
+One statement in the above program is wrong. Name which statement.
+(a) state[i] = HUNGRY,
+(b) if (state ! = HUNGRY) selfli]. 、 vait()
+(c) state[i] = EATING
+(d) self.signal()
+25 , What is the purpose ofthe function test(i)?
+(a) Check whetherboth right and left chopsticks are available.
+(b) Check whetherboth neighbors are not EATING, and ifbothnot, eat.
+(c) Checkwhether bOth right neighbors are HUNGRY, and ifbOth not, eat.
+( d ) Check 、 vhether either right neighbor or le neighbor is HUNGRY, and if yes, wake it up t0 eat.
+26.
+What is the purpose Of the function test((i+4)%5)?
+(a) Check whether my left neighbor is HIJNGRY and its both neighbors are not EATING, and if b0th
+not EATING, wake it up to eat.
+(b) Check whether my right neighbor is HUNGRY and its both neighbors are not EATING, and ifboth
+not EATING, wake it up to eat.
+( c) Check whether my le neighbor is HUNGRY and its both neighbors are not HUNGRY, and if both
+notHUNGRY, wake it up to eat.
+(d) Checkwhether my right neighbor is HUNGRYand its both neighbors are n0tHIJNGRY, and ifboth
+not HUNGRY, wake it up to eat.
+Consider tWO one-bit ALIJ designs and a 32-bit ALU design for 32-bit MIPS CPU
+design.
+S2 一 SI
+ALU31
+27. Which of the following statements is correct?
+(a) The left figure is the most significant bit (MSB) ALU and the set signal comes
+from S2.
+(b) The middle figure is the MSB ALU and the set signal comes from CarryOut.
+(c) The concept tO realize slt is that a subtraction iS performed first and then the
+CarryOut Of the MSB ALU is the set signal that is connec!ed tO the least
+significant bit ALU.
+d The set si nal comes from the SI ofthe ALU in the left fi ure.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 0 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 110 年 2 月 3 日第 3 節
+第頁 , 共 9 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+28 , Which ofthe following statements is correct?
+(a) The control signal setting tO realize a slt instruction is: AInvert=l; 召 / e = 1 ;
+Operation=10; Carryln=1.
+(b) The control signal setting tO realize a slt instruction is: 一 4 、 , ert = 0 ; Blnvert=l;
+Operation=11 ; Carryln=l.
+(C) The control signal setting tO realize a sub instruction is: AInvert=O; 召 e = 1 ;
+Operation=00; Carryln=l.
+(d) The control signal setting tO realize a sub instruction is: 一 4 7 ert = 0 ; BInvert=l;
+Operation=10; CarryIn=O.
+29. Which ofthe following statements is correct?
+(a) The control signal setting tO realize a bne instruction is: 一 4 / 、 rt = 0 ; BInvert=l;
+Operation—10; CarryIn=l.
+(b) The control signal setting tO realize a nor instruction is: 一亻 , ert = 1 ; BInvert=l
+Operation=01; CarryIn=0.
+(c) The control signal setting tO realize a lw instruction is: 一亻 &quot; ve = 1 ; BInvert=1;
+Operation=10; Carryln=l.
+(d) The control signal setting tO realize a sw instruction is: 」 41nvert=1; BInvert=1;
+Operation=00; CarryIn=0.
+Given that ( 1 ) memory space is 32-bit byte addressabl% ( 2 ) main memory size is 2m
+D.
+C a C h e
+bytes, and ( 5 ) cache
+bytes, ( 3 ) page frame size is 2Pf bytes&#x27; ( 4 ) cache size is 2
+block size is 2Cb bytes:
+mm-l bytes
+32 , (b) 231
+, (c) 2 灬 , (d) 2
+30. The memory space available tO a program is (a) 2
+32-cache (d) 232 叩 f
+3 2 m m
+, (c) 2
+灬 , (b) 2 - 2
+31. The number Of virtual pages is (a) 2
+3 ㄥ The page size is (a) 232 / 2 &#x27; &quot; (b) 2 &quot; ” 、 / 2Pf , (c) (d) 2Pf/2Cb
+33 · The size of the cache block tag in bits is (choose the most proper one) (a) 【 &lt; ( 32- cb 月 ,
+(b) 32-cache, (c) (32-cache)—[&lt;(32-cb)], ( d ) 2 ( 32 - 。 “ h 。 ) ~ 2 【 , ( 32 - 。 b ) 〕</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用ALU圖與同控制序列。何者正確？(a)bne=0/1/10/1。(b)nor=1/1/01/0。(c)lw=1/1/10/1。(d)sw=1/1/00/0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A。</strong>bne可用a−b的Zero結果，當Zero=0時取branch；減法控制0、1、10、1正確。完整branch判斷還需主控制把等值分支的Zero條件反向，ALU減法本身不需另做bne算術。</p>
+<p>B錯：兩輸入反相後選OR，得(NOT a) OR (NOT b)=NOT(a AND b)，是<strong>NAND</strong>。若要NOR，應兩輸入反相後選AND，即Ainvert=1、Binvert=1、Operation00；也可對原OR結果另取反，但圖未提供此額外輸出反相。</p>
+<p>C、D錯，lw/sw都須以base+signed immediate計地址，應Ainvert=0、Binvert=0、Operation10、CarryIn0，不能把兩輸入反相。已逐位驗證兩個De Morgan式，避免把NAND/NOR對調。</p>
+<h2 id="q30">Q30 程式可見位址空間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大110硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q30.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">30. The memory space available tO a program is (a) 2
+32-cache (d) 232 叩 f
+3 2 m m
+, (c) 2
+灬 , (b) 2 - 2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>題組D：32-bit byte-addressable空間、main memory2^mm B、page frame2^pf B、cache2^cache B、block2^cb B。程式可用記憶體空間為多少bytes？(a)2³²。(b)2³¹。(c)2^mm。(d)2^(mm−1)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，2³²bytes=4GiB；依題目32-bit byte-addressable的程式位址模型。</strong>每個位址代表1byte，共2³²個不同位址，不是2³¹，也不因實體RAM只有2^mm bytes就縮成該大小。實際OS可能保留部分範圍給核心等用途，但本題未另給使用者/核心切分，不能自行只算一半。</p>
+<h2 id="q31">Q31 虛擬頁面數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q31及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大110硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q31.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">31. The number of virtual pages is (a) 2 mm (b) 2 -2 32-cache (d) 232-pf</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用題組D，virtual pages個數為何？(a)2^mm。(b)2³²−2^mm。(c)2^(32−cache)。(d)2^(32−pf)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，2^(32−pf)。</strong>虛擬空間2³²B除以page size 2^pf B，即2^(32−pf)個virtual pages。2^mm是實體記憶體容量；2³²−2^mm是容量相減，都不是頁數。cache大小也不改變虛擬頁數。</p>
+<h2 id="q32">Q32 Page與Frame大小</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q32及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大110硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q32.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">32. The page size is (a) 232/2mm, (b) 2mm/2pf, (c) 2Pf, (d) 2Pf/2Cb</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用題組D，page size為何？(a)2³²/2^mm。(b)2^mm/2^pf。(c)2^pf。(d)2^pf/2^cb。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，2^pf bytes。</strong>分頁模型中一個virtual page映射到同大小的physical page frame，題目已給frame大小2^pf B，因此page亦同。2^mm/2^pf算的是實體frame個數，不能把個數當成page的byte大小；除以cache block size只會得到每page的block數。</p>
+<h2 id="q33">Q33 Cache Tag範圍與位址寬度</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q33及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大110硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q33.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">33 · The size of the cache block tag in bits is (choose the most proper one) (a) 【 &lt; ( 32- cb 月 ,
+(b) 32-cache, (c) (32-cache)—[&lt;(32-cb)], ( d ) 2 ( 32 - 。 “ h 。 ) ~ 2 【 , ( 32 - 。 b ) 〕</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用題組D，cache block tag的bit數，選最適當者。(a)小於32−cb。(b)32−cache。(c)介於32−cache至不超過32−cb。(d)把(c)上界再放入2的次方的範圍。符號排印完整保留原頁；虛擬/實體有效位寬的差異見解析。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：Cache以32-bit位址作tag/index/offset時選C，即32−cache至32−cb bits；若使用截短成mm位的實體位址，則須改mm，原題未明定tag採哪種位址。</strong></p>
+<p>令s-way set associative、s=2ᵏ。cache容量2^cache B、block2^cb B，總lines2^(cache−cb)，sets2^(cache−cb−k)，所以index bits=cache−cb−k，offset bits=cb，<strong>tag bits=32−cache+k</strong>。</p>
+<p>direct mapped時k=0，最少32−cache；fully associative時k=cache−cb，最多32−cb。這是位元數的範圍，對應C，不是把上界再放進2的次方。</p>
+<p>題幹又給main memory=2^mm B。若系統實際以mm-bit physical address進cache並省去永遠為0的高位，公式則為mm−cache+k，範圍mm−cache至mm−cb。若仍保存完整32-bit地址，高位即使固定仍可算入tag。故C是通常題意，不能在未區分虛擬/實體/有效位寬時宣稱唯一跨實作數值。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

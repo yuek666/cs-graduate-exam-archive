@@ -1,0 +1,12 @@
+1. (14% total) The following table shows the percentage of MIPS instructions executed by category for average of SPEC2000 integer programs and SPEC2000 floating point programs.
+
+Instruction class   | MIPS examples           | Average CPI      | Integer | Floating point
+Arithmetic          | add, sub, addi          | 1.0 clock cycles | 24%     | 48%
+Data transfer       | lw, sw, lb, sb, lui     | 1.4 clock cycles | 36%     | 39%
+Logical             | and, or, nor, andi, ori | 1.0 clock cycles | 18%     | 5%
+Conditional branch  | beq, bne, slt, slti     | 1.7 clock cycles | 18%     | 6%
+Jump                | j, jr, jal              | 1.2 clock cycles | 4%      | 2%
+
+1.1 (4%) Using the average instruction mix information for the program SPEC2000fp, find the percentage of all memory accesses (both data and instruction) that are for reads. Assume that two-thirds of data transfers are loads.
+1.2 (4%) Compute the effective CPI for MIPS. Average the instruction frequencies for SPEC2000int and SPEC2000fp to obtain the instruction mix.
+1.3 (6%) Consider an architecture that is similar to MIPS except that it supports update addressing for data transfer instructions. If we run SPEC2000int using this architecture, some percentage of the data transfer instructions will be able to make use of the new instructions, and for each instruction changed, one arithmetic instruction can be eliminated. If 25% of the data transfer instructions can be changed, which will be faster for SPEC2000int, the modified MIPS architecture or the unmodified architecture? How much faster? (Assume that both architectures have CPI values as given in the above table and that the modified architecture has its cycle time increased by 20% in order to accommodate the new instructions.)

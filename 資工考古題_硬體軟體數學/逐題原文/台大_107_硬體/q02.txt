@@ -1,0 +1,28 @@
+﻿2.
+Nowyou knowthat knowledge about computer architecture is important tO understand hOW
+Meltdown works. You can trytO read the paper afterthis examination ifyou are interested•
+( 12 points) Suppose thatyou are developing a big data application which needsto process 1
+Petabytes ( 1015 ) ofdata. Assume the application consists ofmostly independent data parallel
+computing tasks, and your program only has tO add the results Ofthe taskstogether in the end• TO
+speed up the application as much as possible' you are thinking about renting a high-performance
+computing clusterwith Ncomputers.
+(f) [3 points] First, let us estimate thetime required tO load the data from storage tO the memory•
+Each ind ependent operatio n accesses 1 Kilobytes Of data · Each data block on the storage is 1
+KiIobyte. Suppose each computer hasD d'sks. Each disk can transferdata at 250MBYte/sec with
+an average seektime Of 5 ms. estimate the minimum and maximum time required tO read
+all the 1 Petabyte of data from the disks intO the computers•
+(g) 阝 points] We would like tO accelerate the computation with GPU'S• SUPPOSe each computer has 8
+GPU cards connected via the PCle links. Each link can transfer data atabout 16GB/sec• Assume
+that the computation time is smallerthan the data transfertime, sothe data transfertime
+dominates, andthe computation can be overlapped with the data transfer• Please estimate the
+time required tO have the data processed by the GPU'S•
+(h) [3 points]lttakes time forthe program tO add the results together by performinga reduction
+operation. Assume that the time needed totransferthe results from one GPU tO another GPU or
+tothe CPU within the same computer is negligible. However, ittakes 100 microseconds tO transfer
+the results from one computerto another computer. Please calculatethe time required forthe
+reduction operation.
+(i) points] Estimate the minimum tOtal execution time• NOte that some Ofthe moving data from
+storage and sending data tO the GPU could be done in parallel. Which part is mostly likelYtO be
+the performance bottleneck? What hardware changes can you make tO improve the
+performance?
+接次頁

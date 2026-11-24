@@ -1,0 +1,547 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大109｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大109｜軟體逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中11題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>15原主題號及全部小問三段，6頁先補記；跨頁選項與題組完整附回。little-o／多變數Ω／rank與position仔細區分，heap第三敘述、revenue誤植與optimization/decision另列條件。450 cafe實例、1441 weighted trees、全permutations及minmax n≤8核驗PASS；weighted centers三小問完整證明。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>345；C(n+2,3)</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>none；min(n,m)</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>245；little-o</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>1245；second-largest可非leaf</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>12確定；3鬆O正確但原理由需修</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>position字面35／rank修正345</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>13；pop先讀後free</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>1245；E=n+n(n−1)/4</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>145；普通BST不保balanced</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>45；100000非2^h−1</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>ceil(3n/2)−2&lt;1.67n</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>revenue誤植；p嚴格&gt;T，spacing1 O(n)</td><td>疑義待確認</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>DSU O(m+nlogm)；height/size皆log</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>a存在3diam/2center；b不可能3；c每D皆含center</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>greedy3&gt;opt2；decision NPC／optimization NP-hard</td><td>疑義待確認</td><td><a href="#q15">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 三重迴圈的Big-O複選</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 1 頁〕
+1. ( 3 points) Let f(n) be the number ofadditions the following algorithm.
+for i = 1 to n do
+for j 1 to i do
+for k = 1 to j dO
+C[i][jllkl = Alilül[k] + B ;
+end for
+end for
+end for
+2 , f(n) = 0 ( 勺 。 g
+3 • =0(n3)
+4. f(n) 0 ( 3</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選1–10每題可0..5個正確。i1..n、j1..i、k1..j，每次C[i][j][k]=A[i][j][k]+B[i][j][k]，令f為addition次數，判(1)O(n²√n)、(2)O(n²logn)、(3)O(n³)、(4)O(n³logn)、(5)O(n¹⁰⁰)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：3、4、5。</strong>Addition次數f(n)=Σᵢ₌₁ⁿΣⱼ₌₁ⁱj=Σᵢi(i+1)/2=n(n+1)(n+2)/6=Θ(n³)。</p>
+<p>選項1的n²√n與2的n²log n都比n³小，不是上界；3 O(n³)正確，4 O(n³log n)及5 O(n¹⁰⁰)也都是合法但較鬆的上界。題目選所有正確，不是只選tightest。分母6或低次項不影響漸近階，但精確次數已保留。</p>
+<h2 id="q02">Q2 Merge的最少比較次數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 1 頁〕
+2 , ( 3 points) Given two sorted list and B ()n increasing key order), the following recursive algorithm
+mergesA and B intO a sorted C ( a 0 increasing keyorder).
+· lfezther or B is emptythen the result the other list.
+· lfboth or are notempty, we compare the ys ofthe first 0d8 of and B, and select the
+smallerone (denoted , and remove it from the list. Then we recursivelymerge the remaining
+partsofA and 召 to anew sorted list C&#x27;, then weconcatenate W1th into the sorted list
+C.
+Let , m ) be the mtnimumnumberofcomparisonsoftkusalgorithm, where and m are the numbers
+ofnodes and B respectively. m )
+2 • Q(m)
+5 Q(mn(logm+logn))</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>已排序lists A/B長n/m，用比較兩head、取較小再recursive merge，任一empty即直接接另list。f(n,m)為minimum comparisons，判(1)Ω(n)、(2)Ω(m)、(3)Ω(n+m)、(4)Ω(mn)、(5)Ω(mn(logm+logn))。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：none；精確最少為min(n,m)。</strong>兩個list各自排序，直到其中一個空就直接接上另一個，故最少可讓較短list的每個key都小於另一list，恰做較短長度次比較便結束。</p>
+<p>對獨立可變的n,m，min(n,m)不一定Ω(n)（令m1）、也不一定Ω(m)（令n1），更不會普遍是Ω(n+m)、Ω(mn)或Ω(mn(log m+log n))。若另假設n/m被上下常數夾住，前幾個選項會改變，但原題沒有給。不能把maximum n+m−1拿來答minimum，也不能默認n=m。</p>
+<h2 id="q03">Q3 Merge Sort的Little-o</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大109軟體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 1 頁〕
+3. ( 3 pomts) Wenow usethemergealgorithmintheprewous question tosortaset ofkeys. We first make
+each key ahst ofa singlenode. Then we merge the first and the second lists intoa sorted list oflength
+two, the third andthe fourthlists into asorted listoflengthtwo, and so 。 lfwestart withn keys
+we have roughfyn/2 sorted list oflengthtwo now. Wethen merge theselistsoflength 0 intoroughly
+/ 4 sorted list oflength four, andso on. Finally we will have a sorted list oflength Let denote
+the 皿 a m po total number ofcomparisons of this algorithm, then ? Note that all the
+answers are in little-o notation.
+
+〔PDF 第 2 頁〕
+1
+2 • o(nvR)
+3 , 0 log
+國立臺灣大學 109 學年度碩士班招生考試試題
+共
+題號 · 407
+頁之第亠頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>由singleton lists兩兩merge成2/4/…長度，f(n)為maximum comparisons。全部選項是little-o：(1)o(n)、(2)o(n√n)、(3)o(nlogn)、(4)o(n(logn)²)、(5)o(n²)，選項跨下一頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：2、4、5。</strong>Bottom-up merge sort的maximum comparisons為Θ(nlog n)。n為2的冪時，worst-case recurrence C(n)=2C(n/2)+n−1，解C(n)=nlog₂n−n+1。</p>
+<p>Little-o要求比值趨0：f/(n√n)約log n/√n→0；f/[n(log n)²]約1/log n→0；f/n²約log n/n→0，故選2/4/5。f/n不趨0，f/(nlog n)亦不趨0，所以1/3錯。原題明講全部是little-o；若把小o誤當大O，會多選3。</p>
+<h2 id="q04">Q4 Binary Min-Heap性質</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 2 頁〕
+4 , ( 3 points) A b minimum heap is a binary tree in which every v is completely full, except the
+lastlevel, which is filled fromtheleft tO rrght. Here the levelofanode is its distanceto theroot, SO the
+root has level 0 andthe childrenofthe root will have level 1 , 5d80 on. A 0 the keyofa parent less
+than those ofits children. Forease ofdiscussionwe assume that all keys in the heap are di Now
+whichofthe followingdescriptions about binary mmimumheap of 10nodes (seethefigure below) are
+correct?
+The second srnallest key is always in level 1.
+2 , The largest key isalways i.e., anode without any children
+3 , The second largest key is always a
+4. Let be the number ofnodes aud we consider the case ofarbitrary n, then the height ofthe tree
+is 9 (
+5 , Let n be the number ofnodes and we consider the Of arbitrary then we can find the i
+srn t key ofthe heap by 0 ( 1 ) keycompurisons.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>互異keys的10-node complete binary min-heap，root level0，最後一層左起填。(1)第二小必level1；(2)最大必leaf；(3)第二大必leaf；(4)一般n時height Θ(logn)；(5)一般n時第三小可O(1)key comparisons找出。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：1、2、4、5。</strong>互異keys的第二小值一定是root兩個children中較小者，故在level1；最大值若有child就違反parent&lt;child，所以必leaf。</p>
+<p>選項3錯，<strong>第二大可以有一個child</strong>。合法10-node level-order heap例如[1,2,3,4,9,5,6,7,8,10]，node5值9有唯一child10，因此非leaf。4正確：complete binary tree高度floor(log₂n)=Θ(log n)。5正確：第三小值只需比較第二小節點的children與root另一個child，至多3個候選，固定常數comparisons；不是任意第k小都O(1)。</p>
+<h2 id="q05">Q5 Bottom-Up Build Heap</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大109軟體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大109軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 2 頁〕
+5. ( 3 points) We WIII foflow the notations fromthe previous question. We can build bheap frorn array
+of keys by the following algorithm. A operution for a binary minimum heap combines two
+heaps and aroot i 址 0 a new heap. For ease ofdiscussion we assume that the array indexed om
+and the left/right child ofanodewith mdex i have array indices 2i and 2i+ 1 respectively.
+We firstseteachkeyofthesecond halfofthe array (indexed om 2t0 / 2 heaps, each has one
+node. Then we combinetwo ofthem and theirparent into aheap oft 8n0 , and so on. lfthe root
+is smalterthantherootsofbothsubtreesthenwestop. Otherwise weexchangetheroot withthesmaller
+root fromthesubtrees, and repeatedly heapi&amp; the subtreewhere theroot been replaced. Next
+we heapi{y the key at / 2 一 1 and all the way back to the root ()t index 1 ). The finalresult will be a
+binary rmnimum heap 0f &quot; nodes•
+1. The minimum number ofkey compansons 6(n).
+2. Themaximum number ofkey comparisons €(n).
+3. Since each heapifr on a key may compare it with all the keys down t0 a leaf, number Of
+comparisons is more than the height Ofthe heap, whichis O(logn). AISO we have O(n) keys
+heapi&amp;, so the total numberofkey comparisons 0 gn ) ,
+4. Thenumberofkeycompansons is inthesameorderasthesumof(ongtnal, he levels
+( defined in theprevious question, the distance to the root) of keys.
+接次頁
+
+〔PDF 第 3 頁〕
+1
+國立臺灣大學 109 學年度碩士班招生考試試題
+共
+題號 : 407
+頁之第一 3 頁
+5 , The numberofkey comparisonsis macimizedifandonly ifthe 叨 2 keys are in thefirsthalf
+ofthe array and in d gorder.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>1-based array以bottom-up heapify建min-heap，比root與children、必要時與較小child交換後繼續。(1)minimum comparisons Θ(n)；(2)maximum Θ(n)；(3)原稱每heapify比較不超height O(logn)，共O(n)keys所以總O(nlogn)；(4)比較數與原levels總和同階；(5)比較數最大iff最大n/2個keys在前半且遞減。5跨下一頁，保留原推論文字。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：1/2正確，4/5錯；3的最終Big-O正確，但其中「比較次數不超過Height」字面漏常數。</strong>若按漸近概念只判最終上界，教材預期可選1/2/3；若要求整段每句均正確，3須修正，選1/2。</p>
+<p>最少也要對約n/2個internal nodes檢查child，Ω(n)，已是heap時O(n)可達。最多比較數以<strong>subtree heights</strong>加總，ΣₕO(n/2^(h+1))·O(h)=O(n)，所以min/max都Θ(n)。每下沉一層通常先比兩children再比root與較小child，最多約2次；因此3的「不超過height」不精確，但2h仍是O(log n)，全n個heapify用粗估得O(nlog n)確是合法鬆界，不能只因tight bound是Θ(n)就說那個O錯。</p>
+<p>4用原本到root的levels總和Θ(nlog n)，混淆level與subtree height。5的iff錯，許多不把最大半數遞減放前半的arrays也達同樣maximum comparisons；最小反例n2的[1,2]與[2,1]都恰1次，原條件卻只容[2,1]。此題的第三項歧義已保留，不默改原敘述。</p>
+<h2 id="q06">Q6 Randomized Quicksort的Rank與Position</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大109軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 3 頁〕
+6. ( 3 poi ) A miz i 0 wor asfollows. For easeofdiscussion weassumethatthesequence
+we want to sort, K ( , … ) , a pe io of 1 to We randomly and uniformly pick a key
+k from K. Then we partition K i 0 two subsets— KI that haskeys than k and K2 that has keys
+greater than Then we recurswely sort KI and K2, and combine the results with get the sorted
+sequence.
+I. The number ofkey comparisons will alwaysbe maximizedwhenthe keys in K are already sorted.
+2 · Let 丨 KI 亅 and lK21 be the number Of keys in KI and K2 respectively. The expected value of
+max(lK11,lK21)
+3 , The algorithm will two keys and at most 0 e , so the number ofkeycotnparisons is
+0 ( n2 ).
+2
+4. The probability that the algorithm will compare ki and (n 2i &gt; ~ 1 ) is
+一 j 十 1 &#x27;
+5 , LetP— 巜 i , ) 丨 1 i,j 孓 j 卜 Theexpectedt0talnumberofkeycomparisonsis</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>K=(k₁,…,kₙ)為1..n的permutation；每輪uniform random pivot分小／大兩subset再recursive sort。(1)已排序K總比較必最大；(2)Emax左右大小=2n/3；(3)pair最多比一次所以總O(n²)；(4)對n≥i&gt;j≥1，Pr比較kᵢ/kⱼ=2/(i−j+1)；(5)P所有ordered i≠j，expected comparisons=Σ_P1/(|kᵢ−kⱼ|+1)。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：依原K=(k₁,…,kₙ)是Permutation的位置index解讀，答案3、5；若4另把i/j改成Order-Statistic Ranks，才加選4。</strong></p>
+<p>1錯：pivot是均勻隨機選key，輸入先排好並不保證最大比較數。2錯：E[max(|K₁|,|K₂|)]=(1/n)Σᵣ₌₁ⁿmax(r−1,n−r)約3n/4，不是2n/3。3正確：一對keys最多比較一次，總數≤C(n,2)=O(n²)，即使expected更緊Θ(nlog n)亦不衝突。</p>
+<p>4必須用<strong>值在排序後的rank間距</strong>：由1..n互異整數，Pr(kᵢ與kⱼ比較)=2/(|kᵢ−kⱼ|+1)。只有當kᵢ=i、kⱼ=j時才是原印2/(i−j+1)。例如K=(5,1,4,2,3)，位置1/2相鄰但值5/1相差4，機率2/5而非1；已枚舉120種pivot priorities核驗。</p>
+<p>5正確：P含所有ordered pairs i≠j，每個unordered pair被數兩次，所以Σ_P 1/(|kᵢ−kⱼ|+1)恰等於Σ_unordered 2/(值差+1)，即expected comparisons。不能看到分子1就忽略ordered-pair重複計數而判錯。</p>
+<h2 id="q07">Q7 Linked-List Stack與Free順序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大109軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 3 頁〕
+7 , ( 3 points) We can use a linked list tO implement astack. We assume that we use structure Node with
+two members t0 represent nodeofthe linked list. The member datastores the data, and the rnember
+next points t0 the next node the linked st. AI weuse avariubleheadto point t0 thefirstnodeof
+the linked list. head is initialized tO NULI»
+1. Pushmgthe valueofa variable i mto the k can be implemented follows.
+nevHead ma110c (sizeof (N0de)) ;
+nevHead—&gt;data
+head;
+nevHead—&gt;next
+head nevHead;
+2. Popping the top ofthe stack intO a variable i can be implemented follows.
+free(head) ;
+i head—&gt;data,
+head = head—&gt;next ;
+3 , %test ifthestack isempty wecan check ifthe head is b NULL pointer.
+4. We can improve the push/pop effciency ofthis stack by adding another pointer tail that points
+to the endofthe linked list, we can access the node in the li in 0 ( 1 ) time
+5. Wecan improvethe push/popeffciency ofthß a by addmganother pointermemberintoevery
+node, so it b80m8 a linked That is, we can traverse in bo directions in this k</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Node含data/next、head初NULL實作stack。(1)malloc新node、data=i、next=head、head=new；(2)free(head)後才讀data及next作pop；(3)empty可head==NULL判；(4)加tail能改善push/pop；(5)加prev成double linked list能改善push/pop。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：1、3，採malloc成功的通常操作前提。</strong>1的新node存i、next指舊head、再更新head即可O(1)push；3以head==NULL檢查empty正確。</p>
+<p>2先free(head)再讀head-&gt;data／next是use-after-free，非合法pop，空stack也要先檢查。正確流程：</p>
+<pre><code data-language="c">Node *old = head;          /* 先確認 head != NULL */
+i = old-&gt;data;
+head = old-&gt;next;
+free(old);                /* 最後才釋放 */</code></pre>
+<p>4/5錯：在head端push/pop原本已O(1)，增tail或prev pointer無法再改善其漸近複雜度，反而增加維護成本。生產版push也須檢查malloc回NULL；這不把題目想考的head操作改成tail操作。原錯誤pop未執行。</p>
+<h2 id="q08">Q8 隨機順序插入Sorted Linked List</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大109軟體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大109軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 3 頁〕
+8. ( 3 points) A randomized linked list sorting algorithm works follows We want t0 build a linked list
+in which the keys are cre order. That every node has a smallerkey its s c or
+the list. For ease ofdiscussion we assumethat thekeys are distinctintegers 丘 om 1 tO The algorithm
+m picks a key from the remainingkeys, and inserts it int0 the li . Thisprocess repeats until
+keys are inserted The inserted key k will sEP those the be9 n ofthe that are smatlerthan
+and at the first keyp that are rth We then insert the key k befoæp• Toensure
+that all keys will op we assume that initially the list has only one key, &quot; 十 l• After we insert keys
+we wdlhave asorted linked list from 1 ton-i-l.
+1. Every inserted key will stop exactly once•
+2 · The smallest key 1 will notskip any keys.
+3. Thelargest key n will always sk1P 一 1 keys•
+
+〔PDF 第 4 頁〕
+題號 · 407
+節次 :
+國立臺灣大學 109 學年度碩士班招生考試試題
+科目 : 資料結構與演算法 ( A )
+1
+共
+題號 •
+頁之第
+407
+4. The expected number ofkeys that the key i willskip is Q(i)•
+5. The keyi Ⅶ Ⅱ skipj ifand only ifi &gt; and iis inserted a is mserted, so the expected value
+ofthe totalnumber ofkeycomparisons 9(n2)•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>隨機從剩下1..n keys取一個，自head掃過比它小的keys，在第一個較大者前插入；初有sentinel n+1。(1)每key恰stop一次；(2)key1不skip任何；(3)keyn總skip n−1；(4)Eskip(i)=Ω(i)；(5)i skip j iff i&gt;j且i較晚insert，故expected total comparisons Θ(n²)。4/5跨下一頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：1、2、4、5。</strong>Sentinel n+1一直存在，所以每個inserted key恰停一次，1真；key1前面不可能有更小值，skip0，2真。key n若第一個插入也skip0，故3的always n−1錯。</p>
+<p>對每個j&lt;i，i會skip j當且僅當j比i先insert；兩者在均勻隨機排列中的先後各1/2，所以E[skip(i)]=(i−1)/2=Ω(i)，4真（i作漸近變數）。總comparisons=全部skips+每次停止的n次，E=n+Σᵢ(i−1)/2=n+n(n−1)/4=Θ(n²)，5真。</p>
+<p>已枚舉n1..7所有insertion permutations核每個i的expected skip與總比較數；不是把linked-list insertion誤當可binary search的array。</p>
+<h2 id="q09">Q9 普通BST與刪除</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大109軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 4 頁〕
+9. (3 points) A binary search tree is a tree where every node has at most two children. For ease of discussion
+we assume that every node has a distinct key. In addition, all keys in the left subtree are smaller than
+the key of root, and all keys in the right subtree are larger than the key of the root. A tree node is a leaf
+if it does not have any children. The height of the tree is the length of the longest path from the root to
+a leaf. The successor of a node is the node right after a; in increasing order, and the predecessor of a
+node is the node right before in increasing order.
+I. We can locate the smallest key in a binary search tree in O(h) time in the worst case, where h is
+the height of the tree.
+2. The height of a binary search tree of n nodes is O(logn).
+3. We can locate the largest key in a binary search tree in O(logn) time in the worst case, where n is
+the number of the nodes in the tree.
+4. Assume that a node z has two children. We can remove z while still maintaining the sorted order
+by locating its successor y, connecting y&#x27;s parent directly to the only child of y (if there is one,
+otherwise make it null), which effectively removes the node y from the tree, and replacing the key
+of z with that of y.
+5. Assume that a node z has two children. We can remove z while still maintaining the sorted order
+by locating its predecessor y, connecting y&#x27;s parent directly to the only child of y (if there is one,
+otherwise make it null), which effectively removes the node y from the tree, and replacing the key
+of z with that of y.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>互異key BST。(1)最小key可worst O(h)找；(2)n-node height O(logn)；(3)最大key可worst O(logn)找；(4)兩children節點可用successor，splice其至多一child後換key；(5)亦可用predecessor相同作法。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：1、4、5。</strong>1沿left指標到最左節點，最多height h步，O(h)。2/3錯：普通BST沒有balance保證，遞增順序插入可退化成長鏈，高度n−1；找最大沿right可需Θ(n)，不能保證O(log n)。</p>
+<p>4正確：z有兩children時，successor y是right subtree最小者，沒有left child，最多一個right child。把y的parent繞接到該child，再以y的key替換z，保持BST order。若y正是z的right child，須正確更新z-&gt;right；並非任意一側都可斷開。</p>
+<p>5同理用left subtree最大者predecessor y，它沒有right child，最多一個left child，splice後替換z的key也合法。Distinct keys避免duplicate-placement約定；實作若node另含value，通常整組key/value一起搬。</p>
+<h2 id="q10">Q10 Red-Black Tree插入性質</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="台大109軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+Please select atl the correct answer(s) to question 1 to 10. Note that there could be 0 to 5
+correct answers. 0 e ofthe answer is correct, answer none ” . lfyou do not wish to answer
+a question, leave it blank. AII 10 answers must be written 0 the first page of your answer
+bOOk, and the answer tO question 1 must be in the first line, the answer to question 2 112t
+be in the second line, and on. If you fail to follow these rules then your answers will be
+
+〔PDF 第 4 頁〕
+10. (3 points) A red-black tree is a binary tree where every node has a color (red or black), and has the
+following properties.
+1. The root is black.
+2. All paths from the root to a leaf have the same number of black nodes.
+3. Every red node must have two black children.
+Por ease of discussion we assume that all null pointers (a special pointer to &quot;nothing&quot;) point to a special
+black node. As a result all counting of the second property ends at this special node.
+1. If we do not guarantee the first property, but still guarantee the second and the third properties,
+we will not be able to guarantee that the height of the tree is O(logn).
+2. It is possible that there are no red nodes in a red-black tree of 100000 nodes.
+3. We insert a key k into a non-empty red-black tree just like into an ordinary binary search tree as
+a leaf, attach to it two null pointers to the special black node, and then immediately stop without
+any adjustment. If we color k red, we may violate the second property above.
+4. Consider the scenario above. If we color k red, we may violate the third property above.
+5. Consider the scenario above. If we color k black, we will violate the second property above.
+Please Turn Over (there are more questions on the next pages).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>RB properties：root black；root-to-black-NIL black數相同；red有black children。(1)省root-black會失O(logn)height保證；(2)100000-node RB可無任何red；插新key如BST、不fix：(3)染red可能破等black-height；(4)染red可能破red-child規則；(5)染black會破等black-height。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：4、5。</strong>1錯：即使不要求root black，仍有等black-height及無連續red，height還是O(log n)；也可單把red root改black，各path等加1即可回到標準條件。</p>
+<p>2錯：沒有任何red時，每個internal node皆black。所有root-to-NIL paths black數相等，迫使所有NIL在同一深度，internal tree必perfect，n=2ʰ−1；100000+1不是2的冪，所以不可能全black。原題是「no red nodes」，不是「red多於black」。</p>
+<p>3錯：在非空RB tree的NIL位置插入red node，原黑NIL改成red＋黑NIL，black-height不變。4真：若parent red會形成red-red違反第三性質。5真：若直接插black，經該位置的paths比原來多一black，其他paths沒有增加，違反等black-height。這是insert fix-up通常先染red的原因。</p>
+<h2 id="q11">Q11 同時求Min與Max的最少比較</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大109軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 5 points) Given r ofn integers = ( , a2 , … , ) &gt; 0 ) , you are asked tofind the maximum
+and minimum elements with comparrsons. A simple solution is t0 iteratively compare each
+element with current max and min. takes 2n compansons in tOtal.
+(a) ( 3 points) Devise 罒 algorithm that requires 138 than 1.6 而 comparisons.
+(b) ( 2 points) How many comparisons do your algorithm take? Showyourderivation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n&gt;0整數array同時求min/max。(a)設計少於1.67n comparisons演算法。(b)算比較次數並推導。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)先成對比較，再分別更新Min/Max；(b)ceil(3n/2)−2次，皆小於1.67n。</strong>n奇數時先設第一元素為min=max，剩下兩兩成對；n偶數時先比較前兩個建立min/max，剩下成對。</p>
+<p>每對(x,y)先1次比較決定較小s／較大l，再用s比current min、l比current max，各1次，共3。奇n次數3(n−1)/2；偶n為1+3(n−2)/2=3n/2−2；合併為ceil(3n/2)−2。n1需0，n2需1。</p>
+<p>標準comparison adversary下，要排除n−1個max候選及n−1個min候選。只有把兩個尚未分類的元素首次互比時能同時排除兩類候選，至多floor(n/2)次；其餘比較adversary可迫使只消除一項候選資格，故下界2n−2−floor(n/2)=ceil(3n/2)−2，本法達到。已枚舉n1..8全部permutations核min/max與計數；重複keys也可由相同流程正確處理。</p>
+<h2 id="q12">Q12 車站Cafe的距離限制DP</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大109軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. ( 5 points) There arenstations alongacoastairailway &gt; 0 ). You&#x27;re planning toselectsomeofthem
+tO open cafes• Three arrays S, and have been given, including
+… , ) : the list ofthestations Otn 81 ( 62t ) sn t ).
+· = (h,12, … ,ln): the locations ofthe stations, where li the distance 0f om the first station
+, h =O and is the 】 h ofthe railway.h &lt; &lt; … &lt;
+· (T1,r2, … ,rn): the revenuesofthecafes, where ri ( &gt; 0 ) therevenue foropenmg acafe in.Si.
+Theonly oneconstraint in yo plan isthat thedistance ofany pairofyourselectedstationsshould be
+longer than a given threshold If and (i s ㄖ 8t3 , the total revenue would be li 十
+Different selection leads to di total revenue• Given S, , and 7 &#x27; , your goal to pick up a
+subset Ofthe stations tO mædmize the tOtal revenue under the constraint. Suppose that f(n) returus
+themaximumtotalrevenueforthecafesyouselect fromthe firstnstations. Pleaseanswerthefollowing
+questions. NO code is required (code will not be graded)
+( ( 9 points) Give 0 2 ) solution by defining a recurrence formula for f(n)• Clearly explain the
+meaning Ofyour formulaand why it canbe computed in 0 ( n2 ) time
+(b) ( 6 points) Consider the special case that the distance difference between tWO consecutive stations
+is 1 , i.e., li+l 一 = 1 ( 1 i &quot; 一 1 ) , Give 罒 O(n) solution by defining a recurrence formula for
+. Clearly explam the meaning ofyour formula and why it can be computed 0 ( tnne</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>車站順序s₁..sₙ，位置l₁=0&lt;…&lt;lₙ、正revenue rᵢ，任兩chosen距離須&gt;T，求最大收入f(n)。(a)定義O(n²)recurrence並說明。(b)相鄰位置差1時定義O(n)recurrence。原中句將兩站revenue印為lᵢ+lⱼ，與R定義不符，保留誤植。題目不收code。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原題定義Revenue為rᵢ，後面一處卻印lᵢ+lⱼ；以下依R的主定義使用rᵢ+rⱼ，原誤植保留。</strong>Distance要求<strong>嚴格大於T</strong>，不可默改≥。</p>
+<p><strong>(a)O(n²)遞迴。</strong>定f(0)=0，p(i)=max{j&lt;i:lᵢ−lⱼ&gt;T}，若無則0。f(i)=max{f(i−1),rᵢ+f(p(i))}。不選i時就是前i−1最佳；選i時，其餘chosen stations因排序只能來自前p(i)，與該前綴的optimal解相加即可。較近的i前方stations都不能選，後方亦未進入本prefix。</p>
+<p>對每i由前方線性搜尋p(i)費O(i)，總O(n²)，DP每格O(1)、儲存O(n)。也可binary search降到O(nlog n)或two pointers到O(n)，但題目要求的O(n²)解已具體給出，不以較快演算法代替解釋。</p>
+<p><strong>(b)Spacing恆1。</strong>令T≥0且d=floor(T)+1，整數station間距要&gt;T就至少d；因此p(i)=max(0,i−d)，遞迴<strong>f(i)=max(f(i−1),rᵢ+f(max(0,i−d)))</strong>，每格O(1)，總O(n)。T恰整數也要再隔1，例如T2時index差3才合法；若T2.5仍差3。已對450組位置／獎酬／整數與小數threshold和全部subsets最佳值核對。</p>
+<p>若嚴格採原誤印lᵢ當reward，只需把遞迴中的rᵢ替成lᵢ，解題結構相同，但目標函數已是另一問題；本答案不隱藏該差異。</p>
+<h2 id="q13">Q13 DSU判斷Tree與Union Heuristics</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大109軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (15 points) A disjoint-set data structure supports two operations. One is UNION($, y), which merges
+the two roots of the trees containing a: and y. The other is FIND(c), which returns the root of the tree
+containing z. Union-by-height is a union heuristic, which keeps track of the heights of the trees to attach
+the shorter tree to the root of the taller tree.
+(a) (9 points) Given an undirected graph G = (V, E), where V = {VI, (m &gt; 0) and E =
+...,en} (n &gt; O), devise an algorithm to check if the graph G is a tree or not by using
+UMON@i, vj) with union-by-height and FIND(vk) with no path compression, where Vi,vj und
+Vk V. Clearly describe your solution and analyze the time complexity of your algorithm in the
+worst case. No code is required (code will not be graded).
+(b) (6 points) The union-by-height heuristic prevents the height of a tree from growing linearly. Consider
+another heuristic, called union-by-descendant, which always attaches the tree with fewer descen-
+dants to the root of the tree with more descendants. Suppose that path compression is not applied.
+Which of the two heuristics is asymptotically better? Why?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>DSU UNION/FIND，union-by-height且無path compression。(a)G有m&gt;0vertices、n&gt;0edges，用DSU判是否tree並分析worst-case time，不收code。(b)改為union-by-descendant，把descendants較少tree掛到較多者，仍不compression；哪種漸近較好，為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)每邊先FIND，偵測cycle，最後檢查只剩一component；(b)兩heuristics皆Worst-Case O(log m)，無漸近優劣。</strong>本題m=vertices、n=edges，與常見相反，以下保留原符號。</p>
+<p>(a)建m個singleton，components=m。依序掃edge(u,v)，令rᵤ=FIND(u)、rᵥ=FIND(v)。相等表示已存在u–v path，新邊形成cycle，回非tree；不相等則按height合併較矮root到較高root，等高時新root height加1，components減1。全部邊處理完僅當components1回tree；無cycle但多component只是forest。Self-loop亦由相同roots立即判cycle。</p>
+<p>Union-by-height使height h的tree至少2ʰ nodes：height增加只發生在兩棵等高tree合併。故每FIND O(log m)，初始化O(m)，掃n邊O(nlog m)，總<strong>O(m+nlog m)</strong>，無path compression不能寫成inverse-Ackermann。若先用必要條件n=m−1排除，可更快拒絕部分inputs；餘者仍掃邊驗connected／acyclic。</p>
+<p>(b)Descendants數=該root所含size−1，按descendants合併等價union-by-size。每次某節點depth加1，它所在tree的size至少倍增，所以depth≤floor(log₂m)，FIND也是O(log m)；root維護size可O(1)相加，不必每次遍歷計數。等大tree反覆合併可使兩法都達log-height，因此一般漸近界相同，實際常數與得到的shape可以不同。</p>
+<h2 id="q14">Q14 Positive-Weighted Tree的Centers與Diameters</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="台大109軟體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p06.webp" alt="台大109軟體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+14. (20 points) A tree T is assumed to be simple, undirected, and with positive edge-weights. Let dT(u, v)
+denote the distance between u and on T. For a vertex v, the eccentricity of is the maximum of the
+distance to any vertex in the tree, i.e., The diameter of a tree is the maximum
+of the eccentricity of any vertex in the tree. (The term &quot;diameter&quot; is overloaded. It is defined as the
+maximum eccentricity and also as the path of length equal to the maximum eccentricity.) The radius of
+a tree is the minimum eccentricity among all vertices in the tree, and a center of a tree is a vertex with
+eccentricity equal to the radius.
+(a) (5 points) Prove or disprove that there exists a tree with three different diameters and two centers.
+(b) (5 points) Prove or disprove that there exists a tree with three centers.
+
+〔PDF 第 6 頁〕
+1
+節次 :
+共
+題 : 407
+頁之第頁
+(c) ( points) Prove or dispmve that any center ofagiven treeT must lie in the diameter ofT.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Simple undirected tree、positive edge weights；eccentricity是到任何vertex最遠距離、diameter是最大ecc亦指相應path、radius最小ecc、center為達radius的vertex。(a)是否存在三條不同diameters及two centers？(b)是否可能three centers？(c)證或否定每center必在diameter path，c跨下一頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)存在；(b)不存在三個Centers；(c)每個Center在每一條Diameter Path上。</strong>這裡center限定vertex，邊權為正，不能只引用unweighted刪葉法而忽略權重。</p>
+<p><strong>(a)構造。</strong>取u–v一條weight1邊，u接一個weight1 leaf a，v接三個weight1 leaves b,c,d。Diameter length3，恰有a–b、a–c、a–d三條不同diameter paths；u/v eccentricity皆2，其餘leaves皆3，所以恰two centers u/v。已all-pairs核對。</p>
+<p><strong>(c)先證Center必在任意選定Diameter a–b。</strong>令length D，把該path座標設為0..D。任一off-path vertex x投影到path上的p，支線長t；由a–b是diameter，t+p≤D且t+D−p≤D，所以t≤min(p,D−p)。對path上的q，由此可驗d(q,x)=|q−p|+t≤max(q,D−q)。因此q的eccentricity恰max(d(q,a),d(q,b))。</p>
+<p>若c在path外、投影q、距離s&gt;0，則ecc(c)≥max(d(c,a),d(c,b))=s+max(q,D−q)=s+ecc(q)&gt;ecc(q)，所以c不可能是全樹ecc最小的vertex。由diameter任選，center在每條diameter上。</p>
+<p><strong>(b)利用上述結果。</strong>在a–b path上ecc(q)=D/2+|q−D/2|，因此centers是離該path midpoint最近的vertices。正權使座標嚴格遞增；midpoint若恰vertex則唯一，否則只有包含midpoint那條edge的兩端可能最近，距離相同可two centers、不同則one。故不可能three centers。已另枚舉1441棵小型positive-weight Prüfer trees驗「≤2及centers在全部diameters」，一般證明不依賴枚舉。</p>
+<h2 id="q15">Q15 Set Cover的Greedy與NP-Complete版本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p06.webp" alt="台大109軟體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. ( 15 points) A Single Nucleotide Polymorphism (SNP, pronounced snip) asingle nucleotide variation
+in the genome that recurs in a significant proportion of the population of a species. The patterns of
+, e D , b &quot; m (LD) observed in the human population reveal a block-like structure. LD refers
+tO theassociationthat particular | esat nearby sites aremore likely tooccur togetherthan would be
+predicted by 8. The entire chromosome can be partitioned to high LD regions interspersed by
+low LD regions. The high LD regions are usually called &quot;haplotype ocks , ” and the 10w LD on are
+referred to &quot;recombination hotspots.&quot; Since there little or 0 recombination within a haplotype
+block, these SNPs are highly correlated. Consequently, a sm subset of SNPs, called tag SNPs or
+haplotype taggung SNPs, is sumcient to categorize the haplotype patterns of the block. been
+shown that we can recast the tag SNP selection problem Problem W, which is,&quot;Given a universal
+setu = 1 , , … , and afamily 丆 = {F1,F2, … ,Fm} ofsubsets ofu, find a minimum-size subset c
+of 丆 , such that everyelement0fU belongs to atleast 0 e subset in C.&quot;
+(a) (5points) ProveordisprovethatagreedyapproachalwaysdeliversanoptimalsolutionforProblem
+(b) ( 10 points) Proveor disprove that Problem W is NP-complete.
+試題隨卷回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>SNP為族群中常見的單核苷酸變異；人類linkage disequilibrium使染色體有高LD haplotype blocks與低LD recombination hotspots，block內SNP高度相關，可選少量tag SNP代表patterns。題目將tag selection轉為W：給universe U與subset family F，找最小子family C覆蓋所有U。(a)greedy是否總最佳？證或反例。(b)W是否NP-complete？須證明或否定。原W寫optimization而無門檻K。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)Greedy不保證Optimal；(b)原W為Optimization，精確說是NP-Hard，其Decision版本NP-Complete。</strong>不能把「求最小值」直接稱為NP語言而省掉門檻K。</p>
+<p><strong>(a)反例。</strong>U={1,2,3,4,5,6}，A={1,2,3,4}、B={1,2,5}、C={3,4,6}。標準greedy每次選覆蓋最多未覆蓋元素的set，第一步唯一選A（4&gt;3）；剩5/6必分別再選B/C，總3sets。B∪C已覆蓋U只需2sets，且無一set覆蓋全部，故optimum2。First choice沒有tie，不能用換tie-breaking避開此反例。</p>
+<p><strong>(b)Decision W_K：是否有≤K個sets覆蓋U？屬NP。</strong>Certificate列出sets的indices，檢查數量≤K，將其elements標記後驗全部U，時間對輸入大小polynomial。</p>
+<p>由已知NP-complete <strong>Vertex Cover</strong>作多項式歸約：給graph G=(V,E)、threshold K，令U=E，每vertex v對應Fᵥ={與v incident的edges}，門檻仍K。若有≤K vertices覆蓋每條edge，選對應≤K sets便cover U；反向若這些sets cover U，對應vertices便touch每一edge，是≤K vertex cover。建構總incidences2|E|，多項式，且yes iff yes；因此Vertex Cover≤pW_K，W_K為NP-hard，再由membership得NP-complete。</p>
+<p>原optimization W若可polynomial求最小cover大小，就能與K比較解W_K，因此NP-hard。這不能無條件斷言「不存在多項式exact algorithm」，除非加P≠NP假設；NP-completeness也不等於無法驗證候選cover。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

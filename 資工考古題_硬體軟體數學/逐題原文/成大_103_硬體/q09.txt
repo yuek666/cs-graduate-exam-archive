@@ -1,0 +1,70 @@
+9. [15%] The following implementation in Java is created for a specific system utility.
+(a) [7%] Could you figure out what is the system utility that can be provided from ‘Manager’ class? Please also simply discuss its corresponding methodology.
+(b) [8%] Consider ‘Manager’ is used in the multi-threading mode. Is the implementation logically risky? If it is risky, please clearly point out those incorrect methods or lines, and also revise the code (written in Java). If it is not risky, please clarify your answer.
+
+public interface ObjA
+{
+    /*check if the object is expired*/
+    public boolean isExpired();
+    /*return the key in the string type*/
+    public String getIdentifier();
+}
+
+[Original line numbers shown before each line.]
+ 1 public class Manager {
+ 2     private static java.util.HashMap map = new java.util.HashMap();
+ 3     private static Object lock = new Object(); /* This object ‘lock’ can act as a semaphore */
+ 4
+ 5     static { /* The following code will create a background thread invoked periodically */
+ 6         try {
+ 7             Thread th_1 = new Thread(new Runnable() {
+ 8                 int sleepTime = 5000;
+ 9                 public void run() {
+10                     try {
+11                         while (true) { /* Sets up an infinite loop */
+12                             /* An iterator is used to look through all objects */
+13                             java.util.Iterator keys = map.keySet().iterator();
+14                             while (keys.hasNext()) {
+15                                 /* Retrieve each individual key */
+16                                 String key = (String) keys.next();
+17                                 ObjA value = (ObjA) map.get(key);
+18                                 if (value.isExpired()) {
+19                                     map.remove(key);
+20                                 }
+21                             }
+22                             Thread.sleep(sleepTime); /* thread will sleep 5000 ms*/
+23                         }
+24                     } catch (Exception e) {
+25                         e.printStackTrace();
+26                     }
+27                 } /* End of the run method */
+28             }); /* End of the thread code */
+29
+30             th_1.start(); /* Starts the thread */
+31         } catch (Exception e) {
+32             e.printStackTrace();
+33         }
+34     } /* End static block */
+35
+36     /* put object into the map */
+37     public static void putObjA(ObjA object) {
+38         map.put(object.getIdentifier(), object);
+39     }
+40     /* return the object if the key is found in the map */
+41     public static ObjA getObjA(String identifier) {
+42         ObjA obj = null;
+43         /* ‘synchronized(lock)’ can ensure that no more than one thread can lock the object
+44            ‘lock’ simultaneously */
+45         synchronized (lock) {
+46             obj = (ObjA) map.get(identifier);
+47         }
+48         if (obj == null)
+49             return null;
+50         if (obj.isExpired()) {
+51             map.remove(identifier);
+52             return null;
+53         } else {
+54             return obj;
+55         }
+56     }
+57 }

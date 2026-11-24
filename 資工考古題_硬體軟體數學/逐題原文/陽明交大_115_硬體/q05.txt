@@ -1,0 +1,19 @@
+﻿5. Regarding virtual memory management techniques• specifically Thrashing' Working-
+Set ModeI, page Replacement Algorithms' and COPY-on-Write (COW)' which 0f the
+following statements are TRUE?
+(a)A classic symptom Of thrashing is 10w CPU utilization• This occurs because
+processes spend the majority oftheir time waiting for the paging device ( Ⅰ / 0 ) , which
+often misleads the standard OS scheduler intO increasing the degree Of
+multiprogramming, thereby worsening the thrashing•
+(b)Belady's anomaly refers tO the phenomenon where increasing the number ofavailable
+page frames results in an increase in the number Of page faults• This anomaly can
+occur in the FIFO algorithm but is mathematically proven tO be impossible in LRU
+(Least RecentIy Used), which belongs t0 the class 0f stack algorithms•
+(c) When fork() is executed with Copy-on-Write enabled' the parent and child processes
+share the same physical pages. TO detect when a COPY is needed' these shared pages
+are initially marked as read-write in the page table SO that the hardware allows the
+write tO proceed immediately without OS intervention•
+(d)The Working-Set MOdeI prevents thrashing by estimating the current locality 0f each
+process. If the sum Ofthe working-set sizes Of all active processes exceeds the tOtal
+number Of available frames' the operating system selects a process tO suspend (swap
+out) tO release frames•

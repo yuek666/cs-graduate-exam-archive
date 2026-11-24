@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山110｜數學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山110｜數學逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中7題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>8原主題號全三段，1內容頁先核圖補記；M6原兩a0矛盾保留，條件a1解另列。Dice inclusion/exclusion與11die DP、sum/平方和/模反元素核算。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>161028/60922260</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>最小大於1因數必prime</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>oddparts168；general n+1 from2n</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>19530，proper不含xy</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>21018470/6^11≈.05793451</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>原兩a0矛盾；假設a1時2940+60·3^n+180n</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>25，25·23−7·82=1</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>C41,4=101270</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 印出次數的等差與平方和</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中山大學 110 學年度碩士暨碩士專班招生考試試題
+科目名稱 : 離散數學 【 資工系碩士班甲組 】
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+題號 : 434004
+共 1 頁第 1 頁
+丆戺 are 8problems Note thatyou shouldwrite M&#x27; detailedstepsfor / / / i( / 0 / 7
+e ; otherwise, , 70 creditsfor thatproblem will be given.
+Consider the following program segment ( 、 vritten i11 pseudocode):
+for i.— 1 to 567 do
+forj:= 1 tOido
+print /
+(a) 卩 0 % 亅 How many times is the print statement Of the third line executed?
+(b) 卩 0 % RepIace i inthe second line by i2 and answer the question inpart (a).
+10 % 〕 If &quot; e Z+ and is composite, then there is a prime p such that pln.
+ㄥ
+3.
+4 ·
+5 ·
+6.
+8.
+(a) 〔 10 % 〕 Prove that if 169 integers are selected from {1, 2 , 3 ,
+the selection must include tWO integers 必 where xly or
+, 336L
+then
+(b) L10 % 〕 Write a statement that generalizes the results of part (a).
+L10 % 〕 Let = {v,w,x,y,z) and = U 1 t. How many strings in have xy as a
+proper pre f i x?
+10 % 〕 If a fair die is rolled 11 times, what is the probability that the sum of
+the rolls is 35 ?
+10 % 〕 SO I ve the recurrence re I at i on
++ 2 一 4 + 1 +3an = 一 360 , ~ 0 , 0 = 3000 , ao = 3300.
+7. L10 % 〕 Find 231 1
+in Z82 by Euclidean algorithlll.
+〔 10 % 〕 How many integer solutions are there of the equation CI 十 C2 十 C3 十 C4 十 C5 =
+37 if 0 Ci for all 1 Ci 5 ?
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原pseudocode外圈i=1..567，內圈j=1..i，每次print i*j。(a)第三行執行幾次？(b)把內圈上限i改成i²，再回答同問題。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)161,028次；(b)60,922,260次。</strong>第i輪的內迴圈原為j=1..i，故印出Σᵢ₌₁⁵⁶⁷i=567·568/2=161,028次。</p>
+<p>(b)只把內迴圈上限改i²，每輪印i²次，合計Σi²=567·568·1135/6=60,922,260。print所算i*j的數值不影響執行次數，不能把印出的乘積再加進次數；也不是把(a)的總和平方。已直接求和交叉核算兩值。</p>
+<h2 id="q02">Q2 合成數必有質因數</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. [10%] If n e Z+ and n is composite, then there is a prime p such that pln.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n為正整數且為合成數，證存在prime p使p|n。原題要求寫詳細步驟。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：取大於1的最小正因數即可。</strong>n為合成正整數，所以n&gt;1，且其大於1的正因數集合非空。令p為其中最小者。</p>
+<p>若p不是prime，p=ab且1&lt;a&lt;p、1&lt;b&lt;p。因a|p且p|n，所以a|n，與p是最小大於1的因數矛盾。因此p必為prime，且按選取p|n，證畢。不能只說「合成數有因數」便省略因數中為何一定有prime。</p>
+<h2 id="q03">Q3 奇數部分的鴿籠與一般化</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (a) [10%] Prove that if 169 integers are selected from {1, 2, 3, 336), then
+the selection must include two integers x, y, where xly or ylx.
+(b) [10%] Write a statement that generalizes the results of part (a).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a)從{1,2,…,336}選169個不同整數，證必含兩數x,y使x|y或y|x。(b)寫出一般化命題。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)必有兩數互相整除；(b)任意從{1,…,2n}選n+1個不同整數皆有此性質。</strong></p>
+<p>每個正整數唯一寫成2ᵏu，u為odd。1..336內只有168種可能odd parts，即1,3,…,335。把選出的169數按u分組，由鴿籠至少兩數x=2ᵃu、y=2ᵇu同組。不妨a≤b，則y=2^(b−a)x，故x|y。</p>
+<p>一般化把336換2n、169換n+1，odd parts恰n種，同證。門檻也緊：{n+1,…,2n}共n個數，兩個不同者的倍數至少2(n+1)&gt;2n，不會互相整除。因此不能將n+1任意降為n。</p>
+<h2 id="q04">Q4 Proper Prefix的長度限制</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. [10%) Let = {v, and A = How many strings in A have xy as a
+proper prefix?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Σ={v,w,x,y,z}、A=Σ¹∪Σ²∪…∪Σ⁸，A中有多少字串以xy為proper prefix（必須比xy本身更長）？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：19,530。</strong>字母表五個符號，字串長度限1..8；xy是proper prefix，字串必比xy長，故長度只能3..8。</p>
+<p>固定前兩字元x/y，剩餘k=1..6字元各有5種，計Σₖ₌₁⁶5ᵏ=(5⁷−5)/4=<strong>19,530</strong>。若把xy本身也算進去會多1成19,531，但那只是prefix、不是proper prefix；長1的字串也不可能含完整xy前綴。</p>
+<h2 id="q05">Q5 十一次骰子總和35</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. [10%] If a fair die is rolled II times, what is the probability that the sum of
+the rolls is 35?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>公平六面骰擲11次，總和恰35的機率？擲出的先後序列視為不同等可能結果。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：21,018,470/6¹¹=10,509,235/181,398,528≈0.05793451。</strong>十一個獨立公平骰子的有序結果共6¹¹=362,797,056種。</p>
+<p>令yᵢ=xᵢ−1，則0≤yᵢ≤5、Σyᵢ=35−11=24。不限上界的非負解C(34,10)；用inclusion–exclusion扣掉某些yᵢ≥6：</p>
+<p>N=Σⱼ₌₀⁴(−1)ʲ C(11,j)C(34−6j,10)</p>
+<p>=C(34,10)−11C(28,10)+55C(22,10)−165C(16,10)+330C(10,10)</p>
+<p>=<strong>21,018,470</strong>。</p>
+<p>j≥5時剩餘和24−6j&lt;0，所以停止。已另逐顆骰子作sum-count DP核對N；不能只用stars-and-bars而忘記每顆最多6。</p>
+<h2 id="q06">Q6 重複a0的矛盾初值</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+8.
+(a) 〔 10 % 〕 Prove that if 169 integers are selected from {1, 2 , 3 ,
+the selection must include tWO integers 必 where xly or
+, 336L
+then
+(b) L10 % 〕 Write a statement that generalizes the results of part (a).
+L10 % 〕 Let = {v,w,x,y,z) and = U 1 t. How many strings in have xy as a
+proper pre f i x?
+10 % 〕 If a fair die is rolled 11 times, what is the probability that the sum of
+the rolls is 35 ?
+10 % 〕 SO I ve the recurrence re I at i on
++ 2 一 4 + 1 +3an = 一 360 , ~ 0 , 0 = 3000 , ao = 3300.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解aₙ₊₂−4aₙ₊₁+3aₙ=−360，n≥0。原文初值確印a₀=3000、a₀=3300，兩個下標相同；解析保留矛盾，另明示假設後一為a₁時的條件解。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原文同時a₀=3000、a₀=3300，無序列可同時滿足；若第二個a₀原意是a₁，則aₙ=2940+60·3ⁿ+180n。</strong>兩個下標已核原圖，不默改題目。</p>
+<p>齊次特徵式r²−4r+3=(r−1)(r−3)，解C+D3ⁿ。常數右端−360與根1重合，取particular pn，代入得−2p=−360，所以p=180。一般解為<strong>aₙ=C+D3ⁿ+180n</strong>。</p>
+<p>在明示的修正版a₀=3000、a₁=3300下，C+D=3000、C+3D+180=3300，得D=60、C=2940。已代回前15項核遞迴；這驗的是修正版，不是把原本互斥的兩個a₀宣稱已解。</p>
+<h2 id="q07">Q7 Z82中23的乘法反元素</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. [10%] Find [23] —1 in Zu by Euclidean algori thm.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以Euclidean algorithm求Z₈₂中[23]的乘法反元素。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：[25]。</strong>Euclid：82=3·23+13，23=13+10，13=10+3，10=3·3+1。回代</p>
+<p>1=10−3·3=4·10−3·13=4·23−7·13=<strong>25·23−7·82</strong>。</p>
+<p>因此23·25≡1 mod82，所求[23]⁻¹=[25]。餘數最後1也證gcd(23,82)=1，故反元素存在且mod82唯一。</p>
+<h2 id="q08">Q8 五個非負整數的和</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. [10%] How many integer solutions are there of the equation + c2 + + + =
+37 if for all S 5?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求c₁+c₂+c₃+c₄+c₅=37的整數解數，各cᵢ≥0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C(41,4)=101,270。</strong>37個相同單位以4個隔板切成5組，每組可空，正對應c₁..c₅≥0的解。因此在37+4=41個位置選4個隔板，得C(41,4)。若誤用正整數公式C(36,4)，會排除允許的0值。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

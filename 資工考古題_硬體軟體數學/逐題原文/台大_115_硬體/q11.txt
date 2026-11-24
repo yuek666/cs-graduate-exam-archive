@@ -1,0 +1,27 @@
+﻿11 10 ts You are analyzing a RISC-V 6-stage pipeline consisting of IF (Fetch), ID (Decode), EX (Execute), MEMI&MEM2
+Memory), and WB (Write-Back) stages. The pipeline utilizes a split-phase register file, where writes occur in the first half of the
+ock cycle and reads in the second. A 2-bit branch predictor is used, and a branch instruction is resolved in the EX stage. The
+rocessor implements a branch target buffer. Therefore, when a branch is predicted "taken", the target address is also predicted.
+ssume this loop executes IO iterations. Consider the following assembly code seynent:
+2-bit Branch
+Loop:
+Taken
+x3, 0(x11)
+Not taken
+x4, 0(x12)
+add x5, x3, x4 Taken
+x5, 0(x11) Not taken Taken
+addi Not taken
+addi x12, x12, 4
+Taken 10
+bne xl 1, x 13, loop
+Not taken
+ssume the predictor state is initialized to "Predict Non-Taken, I I ", and the loop is executed multiple times. The execution cycles of
+iteration are measured as the distance between the start of its Instruction Fetch (IF) stage and the start of the next iteration's IF
+tage (or the beginning of the first instruction that exits the loop). For example, if the i-th iteration begins its IF stage at cycle 12 and
+e (i+l )-th iteration begins at cycle 25, the total execution time for the i-th iteration is 13 cycles. Select correct description(s).
+A) With full hardware forwarding, the second iteration of the first loop executes in a total of I I cycles
+B) With full hardware forwarding, the second iteration of the first loop executes in a total of 9 cycles.
+C) Without hardware forwarding, the last iteration of the first loop executes in a total of 18 cycles.
+D) Without hardware forwarding, the last iteration of the first loop executes in a total of 21 cycles.
+E) The prediction accuracy of the bne instruction is 90% except for the first loop.

@@ -1,0 +1,549 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中央111｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央111｜軟體逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中13題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>選擇原1–12以MC1–MC12、問答原1–3以W1–W3對照，共15個主題號。6頁原圖先補記；MC5跨頁，MC6嚴格C與扁平位址模型、MC8未定hash/deletion策略分情況。所有問答含算法、正確性與複雜度。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>QMC1</td><td>AC；stack最多4</td><td>已詳解</td><td><a href="#qmc1">閱讀解析</a></td></tr><tr><td>QMC2</td><td>ABC；recursion屬conquer</td><td>已詳解</td><td><a href="#qmc2">閱讀解析</a></td></tr><tr><td>QMC3</td><td>錯項BCD；插入旋轉Θ1</td><td>已詳解</td><td><a href="#qmc3">閱讀解析</a></td></tr><tr><td>QMC4</td><td>錯項AB；right spine</td><td>已詳解</td><td><a href="#qmc4">閱讀解析</a></td></tr><tr><td>QMC5</td><td>錯項ABC；gcd3/F3(5)3</td><td>已詳解</td><td><a href="#qmc5">閱讀解析</a></td></tr><tr><td>QMC6</td><td>BC可攜；ABC僅扁平位址模型</td><td>疑義待確認</td><td><a href="#qmc6">閱讀解析</a></td></tr><tr><td>QMC7</td><td>錯項AD；附操作序列</td><td>已詳解</td><td><a href="#qmc7">閱讀解析</a></td></tr><tr><td>QMC8</td><td>backshift ADE；tombstone不搬</td><td>疑義待確認</td><td><a href="#qmc8">閱讀解析</a></td></tr><tr><td>QMC9</td><td>D；空格C!=NULL/P/*Href=P</td><td>已詳解</td><td><a href="#qmc9">閱讀解析</a></td></tr><tr><td>QMC10</td><td>BD；工期19/latest4=7</td><td>已詳解</td><td><a href="#qmc10">閱讀解析</a></td></tr><tr><td>QMC11</td><td>ABDE；O不等於Θ</td><td>已詳解</td><td><a href="#qmc11">閱讀解析</a></td></tr><tr><td>QMC12</td><td>CDE；歸約方向H≤pX</td><td>已詳解</td><td><a href="#qmc12">閱讀解析</a></td></tr><tr><td>QW1</td><td>排序邊＋DSU；O(ElogE)</td><td>已詳解</td><td><a href="#qw1">閱讀解析</a></td></tr><tr><td>QW2</td><td>O(n²)DP＋prev回溯</td><td>已詳解</td><td><a href="#qw2">閱讀解析</a></td></tr><tr><td>QW3</td><td>先union等式再查不等；O(n+mαn)</td><td>已詳解</td><td><a href="#qw3">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="qmc1">QMC1 Infix轉Postfix的運算子堆疊</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QMC1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. Which of the following statements are true?
+(A) Consider the convert the infix expression a*(b+c/d)*(e-f)+g to its postfix form. There are at most 4
+tokens in this stack at any moment during the conversion.
+(B) The postfix form of infix expression (a+b-c)*(d-e) is abc+de-*
+(C) The infix expression of postfix expression 3k-2m4+*+pab-*/ is ((3-k)+2(m+4))/(p*(a-b))
+(D) Consider the convert the infix expression a*(b+c/d)*(e-f) to its postfix form. There are at most 3
+tokens in this stack at any moment during the conversion.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選出正確敘述。(A)將a*(b+c/d)*(e−f)+g由infix轉postfix，operator stack最多需4個元素。(B)(a+b−c)*(d−e)的postfix為abc+−de−*。(C)3k−2m4+*+pab−*/的infix為((3−k)+2(m+4))/(p(a−b))。(D)將a*(b+c/d)*(e−f)轉換時stack最多3個元素。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、C。</strong>以標準shunting-yard algorithm計算，stack內包括左括號。處理a*(b+c/d)*(e−f)+g的d前，stack由底至頂為<code>* ( + /</code>，最多4個，A正確；去掉最後+g不會改變這個prefix，所以D宣稱最多3個錯。</p>
+<p>B的(a+b−c)*(d−e)應先把a+b完成，再減c，postfix為<strong>ab+c−de−</strong>*；原列abc+−de−*表示a−(b+c)，不同。C將postfix由左至右用operand stack還原，分子為(3−k)+2(m+4)，分母p(a−b)，所以<strong>((3−k)+2(m+4))/(p(a−b))</strong>正確。兩個infix的最大stack與postfix已以程式逐字核算。</p>
+<h2 id="qmc2">QMC2 DP、Greedy與Divide-and-conquer</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QMC2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Which of the following statements are true?
+(A) Dynamic programming is a technique that avoids the recursive explosion.
+(B) Overlapping recursive calls tend tp yield exponential algorithm.
+(C) Greedy algorithm makes locally optimal decision at each step.
+(D) Divide and conquer is a type of recursive algorithm. The recursion is the divide part.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些演算法敘述正確？(A)DP以儲存子問題解避免recursive explosion。(B)重疊子問題的遞迴呼叫傾向產生exponential running time。(C)Greedy每步取當下局部最佳選擇。(D)Divide-and-conquer是一種recursive algorithm，其中recursion屬於divide部分。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、C。</strong>A：DP將已求過的subproblems儲存，避免重複展開；B用的是「tends to」，指有大量重疊時naive recursion常形成指數級呼叫，符合典型如Fibonacci例子，但不是說所有含重疊的recursion都必然指數。</p>
+<p>C：Greedy每步取當下局部最佳選擇；全域最佳仍須greedy-choice property等證明。D前半「divide-and-conquer常用recursive algorithm」成立，但後半把recursion稱為divide部分不精確：divide負責產生較小子問題，<strong>recursive solving是conquer</strong>，之後另有combine。把整個D當合取命題，不能只看前半便選。</p>
+<h2 id="qmc3">QMC3 AVL的最壞旋轉次數與高度界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QMC3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. of the following statements about n-element AVL trees are false?
+(A) The time complexity of rebalancing rotation after deleting an element is O(log n).
+(B) The time complexity of rebalancing rotation after insertion is O(log n).
+(C) Ifthe AVL tree has height = h, then n &lt;— Fh+2 -1 , where Fh+2 is the Fibonacci number, i.e., Fh+2=Fh+1+Fh.
+(D)hL - hR should be smaller than I, where hL and hR denote the height of the left subtree and the right
+subtree, respectively.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>AVL題，選出錯誤敘述。(A)一次deletion最壞旋轉次數Θ(log n)。(B)一次insertion最壞旋轉次數Θ(log n)。(C)高度h的AVL有n≤Fₕ₊₂−1個節點。(D)每點的hL−hR&lt;1。原B是Θ而非O，D沒有絕對值。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、D為錯誤敘述，本題要求選錯。</strong>A：刪除可能讓高度減少向上傳播，沿Θ(log n)個ancestors都需重平衡，最壞旋轉數Θ(log n)，成立。</p>
+<p>B錯：單次插入只需在第一個失衡ancestor作一次single或double rotation，primitive rotations至多2，是Θ(1)最壞界；尋找位置及更新height仍可花Θ(log n)，兩者不能混為一談。原印是Θ，不是僅僅鬆的O(log n)。</p>
+<p>C錯：Fibonacci給的是同高度AVL的<strong>最少節點數下界</strong>，原把n≤Fₕ₊₂−1方向反了（高度的起算慣例可平移index，但不改下界方向）。D錯：合法balance factor為−1、0、1，要|hL−hR|≤1；原hL−hR&lt;1把合法的+1排除，還容許任意負數。</p>
+<h2 id="qmc4">QMC4 Leftist tree保證的是右路徑</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QMC4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央111軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. Consider a height-biased leftist tree (HBLT). Let w(x) be the number of internal nodes in the subtree with
+root x. Which of the following statements are false?
+(A) The length of the lefttmost path from internal node x to an external node must be no greater than
+(B) The height of the subtree with root x must be no greater than
+(C) Removing minimum of an n-element min HBLT is done in time O(log n).
+(D) Melding two n-element min HBLTs is done in time O(log n).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Height-biased leftist tree題，選出錯誤敘述。(A)有w個internal nodes的tree，leftmost path到external node長度≤log₂(w+1)。(B)整棵height≤log₂(w+1)。(C)delete-min的最壞時間Θ(log n)。(D)meld的最壞時間Θ(log n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B為錯誤敘述。</strong>Height-biased leftist tree要求每點left的null-path length至少right；因此<strong>rightmost path</strong>至external node為O(log(w+1))，不是A印的leftmost path。</p>
+<p>可令所有節點沿left child串成長鏈、每個right child為external。它仍符合leftist property，但leftmost path與整棵height為Θ(n)，直接反駁A、B。</p>
+<p>C/D成立：meld沿短的right spines遞迴，並交換孩子維護leftist property，最壞Θ(log n)；delete-min就是移除root再meld兩子樹，最壞同階。這裡是worst-case，不是聲稱每一個具體操作都恰好走log n步。</p>
+<h2 id="qmc5">QMC5 三段遞迴程式的反例與實算</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QMC5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央111軟體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號QMC5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+5.
+1Ch ofthe followmgstatements are true?
+(A) Consider the convert the infix expression a*(b+c/d)*(e-f)+g to its postfix nn. There are at most 4
+tokens in this stackat any moment dunngthe conversion.
+(B) 1e postfix fonn ofinfix expression (a+b-c)*(d-e) is abc+-de-*
+(C) The infix expression ofpostfix expression 3k-2m4+*+pab-*/ is ((3-k)+2(m+4))/(p*(a-b))
+(D) Consider the conven the infix expression a*(b+c/d)*(e-f) to its postfix rr There are at most 3
+tOkens in this stack at anymoment dunngthe conversion.
+Which ofthe followingstatements are true?
+(A) Dynarmc programming is atechmque that avoids therecursive explosion.
+(B) overlappingrecursive calls tend tO Y1eld exponential algorithm
+(C) Greedy algo makes locally optimal decision at each step.
+(D) DIV1de and conquer is atype ofrecursive algorithm. Therecursion is the dividepart
+Which ofthe followlng statements aboutn-element AVLtrees are false?
+(A)The time complexity ofrebalancing rotation after deleting element is 0 ( 10g n).
+(B) The time complexity of rebalancing rotation after insertion is 0 ( 1 og n).
+(C)IftheAVL treehasheight=h,thenn&lt;=Fh+2-1,whereFh+2istheFibonacc1number, i.e.,Fh+2=Fh+1+Fh.
+(D)hL - hR should be smaller than 1 , where hL and hR denote the height ofthe subtree and the right
+subtree, respecttvely.
+Consider aheight-biased leftisttree (HBLT). Let w(x) be the number ofintemal nodes in the subtree with
+root x.Which Ofthe followmgstatements are false?
+(A)The length Of the lefttmost path om intemal node x to an external node must be no greater than
+(B)The height ofthe subtree withroot x must be no greater thanlog(w(x)+l).
+(C)Removing mimmum ofann-element min HBLT is done in time 0 ( logn ) ·
+(D)MeIding two n-element min HBLTs is done in åme 0 ( 10g n).
+Which ofthe following statements are false?
+(A)The åmction FI below is executable (i.e., temnnable) for a11 positlve integer x.
+lnt F1(int x)
+lfx is even then
+returnx/2;
+retum FI ( FI ( 3x + 2 ) ) ;
+
+〔PDF 第 2 頁〕
+所別 :
+科目
+國立中央大學 111 學年度碩士班考試入學試題
+資工類
+資料結構與演算法
+共頁
+第頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>跨第1、2頁，選出錯誤敘述。(A)F1(x)在x偶數時return x/2，奇數時return F1(F1(3x+2))；宣稱所有正整數輸入皆終止。(B)Euclid形式F2(x,y)：y=0回x，否則F2(y,x%y)，宣稱F2(21,12)=4。(C)F3(x≤2)=x，否則F3(x−2)+F3(x−3)，宣稱F3(5)=5。(D)以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、C為錯誤敘述。</strong>A：正奇數x使3x+2仍是正奇數且更大；求F1(F1(3x+2))前，內層F1便持續走更大的奇數分支，永遠碰不到even base case。x=1就產生1→5→17→53→…，不能宣稱所有正整數皆終止。</p>
+<p>B為Euclid gcd，F2(21,12)→F2(12,9)→F2(9,3)→F2(3,0)=3，不是4。C：F3(x≤2)=x，F3(3)=F3(1)+F3(0)=1，F3(5)=F3(3)+F3(2)=1+2=3，不是5。</p>
+<p>D「None of the above」為選項式的兜底答案，既然ABC已有錯項，就不選D；不把這種meta-option再當一般命題反覆取反。</p>
+<h2 id="qmc6">QMC6 二維C陣列的位址與物件界線</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">所別 :
+科目
+國立中央大學 111 學年度碩士班考試入學試題
+資工類
+資料結構與演算法
+共頁
+第頁
+6.
+7 ·
+8.
+(B)Wheninput data are 21 and 12 , the output offunctionF2 below is 4.
+lnt F2(intx, inty)
+Ify=O then
+retumx;
+return@y, xmod y);
+(C)Considerthe ftnction F3 below. F3 ( 5 ) is 5 ·
+lnt F3(int x)
+lnt p, q;
+lfx &lt; = 2 then
+return x,
+else
+p=F3 (x-2);
+q=F3(x-3);
+returnp+q•
+(D)None ofabove.
+We have a2-dimension integer array a 吖 〔 5 Ⅱ 5 亅 ,
+Which ofthe followmgs are equal to a 2 Ⅱ 3 ?
+Given two devices, A and B, connected t ou a black box. When device A transmits 5 messages, 1 ,
+m2, m3, m4, andm5, t0 device B sequentially, which ofthe following statements are false?
+(A) The blackbox mustbe a queue when device B receives ml, m2, m3, m4, andm5 sequentially.
+(B) The blackbox couldbe a stackwhen device B receives m3, m2, ml, m4, and m5 sequentially.
+(C) The blackbox couldbe amax heap whendevice B receives m3, m2, m5, m4, and ml sequentially.
+(D) The black box neither a stack nor queue when device B receives m3, m2, ml, m4, and m5
+sequentially
+Given an emptyhash Table T Ofsize 17 and a set ( 23 , 12 , 34 , 46 , 28 , 11, 6 , 7 , 0 , 33 , 13 , 451 to hashinto
+the table. Suppose that the hash function h(k , i) = (h(k) + i) mod 17 , where i = 0 to 16. After deleting 46
+丘 om the hash table, which keys should modify their positions?
+(A) 11 (B) 0 (C) 33 (D) 45 (E) 13
+注意 : 背面有試題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>C二維陣列arr[5][5]，哪些expression可取得arr[2][3]？(A)*(*arr+13)；(B)(*(arr+2))[3]；(C)*((*(arr+2))+3)；(D)(*arr+2)[3]。陣列實體位址與標準C的內層array界線在詳解分別說明。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：嚴格C語意可攜答案為B、C；若考題僅用扁平row-major位址算式，預期可能是A、B、C。原卷未說採哪一層模型。</strong></p>
+<p>arr的型別是5個row組成的array，每row又是5個元素。B <code>(*(arr+2))[3]</code>先取第2列、再取第3元素；C <code>*((*(arr+2))+3)</code>是相同合法操作，皆為arr[2][3]。</p>
+<p>A <code>*(*arr+13)</code>把<code>*arr</code> decay成第一row的元素pointer。13超出該row的5元素與one-past範圍，雖然純位址算術13=2·5+3會落到目標的實體位置，<strong>嚴格C不允許以跨越subarray界線的pointer arithmetic保證此式有定義</strong>。D <code>(*arr+2)[3]</code>相當於第一row的index5解參考，不是目標，亦越界。</p>
+<p>記憶體連續不會自動把每個內層array合併為單一array object。標準委員會對此議題的說明可見<a href="https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2447.htm">WG14 N2447</a>。驗算程式只測合法的B/C，沒有執行UB來冒充證明。</p>
+<h2 id="qmc7">QMC7 輸出順序不能唯一判斷容器</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">所別 :
+科目
+國立中央大學 111 學年度碩士班考試入學試題
+資工類
+資料結構與演算法
+共頁
+第頁
+6.
+7 ·
+8.
+(B)Wheninput data are 21 and 12 , the output offunctionF2 below is 4.
+lnt F2(intx, inty)
+Ify=O then
+retumx;
+return@y, xmod y);
+(C)Considerthe ftnction F3 below. F3 ( 5 ) is 5 ·
+lnt F3(int x)
+lnt p, q;
+lfx &lt; = 2 then
+return x,
+else
+p=F3 (x-2);
+q=F3(x-3);
+returnp+q•
+(D)None ofabove.
+We have a2-dimension integer array a 吖 〔 5 Ⅱ 5 亅 ,
+Which ofthe followmgs are equal to a 2 Ⅱ 3 ?
+Given two devices, A and B, connected t ou a black box. When device A transmits 5 messages, 1 ,
+m2, m3, m4, andm5, t0 device B sequentially, which ofthe following statements are false?
+(A) The blackbox mustbe a queue when device B receives ml, m2, m3, m4, andm5 sequentially.
+(B) The blackbox couldbe a stackwhen device B receives m3, m2, ml, m4, and m5 sequentially.
+(C) The blackbox couldbe amax heap whendevice B receives m3, m2, m5, m4, and ml sequentially.
+(D) The black box neither a stack nor queue when device B receives m3, m2, ml, m4, and m5
+sequentially
+Given an emptyhash Table T Ofsize 17 and a set ( 23 , 12 , 34 , 46 , 28 , 11, 6 , 7 , 0 , 33 , 13 , 451 to hashinto
+the table. Suppose that the hash function h(k , i) = (h(k) + i) mod 17 , where i = 0 to 16. After deleting 46
+丘 om the hash table, which keys should modify their positions?
+(A) 11 (B) 0 (C) 33 (D) 45 (E) 13
+注意 : 背面有試題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>訊息m1至m5依序抵達，可交錯放入與取出。選出錯誤敘述：(A)若輸出12345，使用的資料結構必為queue。(B)輸出32145可能用stack。(C)輸出32541可能用max heap。(D)輸出32145既不可能用stack也不可能用queue。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、D為錯誤敘述。</strong>A的12345不必一定是queue：stack每次push mi後立即pop，也輸出12345，故「must」錯。</p>
+<p>B成立：依序push1,2,3，pop得3,2,1，再push/pop4，最後push/pop5，便得32145。C成立：max heap用訊息index作priority，先insert1,2,3，extract3,2，保留1；再insert4,5，extract5,4,1，得32541。這些操作均遵守訊息抵達次序。</p>
+<p>D否認32145能由stack產生，已被B的具體序列反駁。題目允許接收與輸出交錯；不能自行加成「全部收完才開始pop」。</p>
+<h2 id="qmc8">QMC8 Linear probing刪除策略的差別</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8.
+(B)Wheninput data are 21 and 12 , the output offunctionF2 below is 4.
+lnt F2(intx, inty)
+Ify=O then
+retumx;
+return@y, xmod y);
+(C)Considerthe ftnction F3 below. F3 ( 5 ) is 5 ·
+lnt F3(int x)
+lnt p, q;
+lfx &lt; = 2 then
+return x,
+else
+p=F3 (x-2);
+q=F3(x-3);
+returnp+q•
+(D)None ofabove.
+We have a2-dimension integer array a 吖 〔 5 Ⅱ 5 亅 ,
+Which ofthe followmgs are equal to a 2 Ⅱ 3 ?
+Given two devices, A and B, connected t ou a black box. When device A transmits 5 messages, 1 ,
+m2, m3, m4, andm5, t0 device B sequentially, which ofthe following statements are false?
+(A) The blackbox mustbe a queue when device B receives ml, m2, m3, m4, andm5 sequentially.
+(B) The blackbox couldbe a stackwhen device B receives m3, m2, ml, m4, and m5 sequentially.
+(C) The blackbox couldbe amax heap whendevice B receives m3, m2, m5, m4, and ml sequentially.
+(D) The black box neither a stack nor queue when device B receives m3, m2, ml, m4, and m5
+sequentially
+Given an emptyhash Table T Ofsize 17 and a set ( 23 , 12 , 34 , 46 , 28 , 11, 6 , 7 , 0 , 33 , 13 , 451 to hashinto
+the table. Suppose that the hash function h(k , i) = (h(k) + i) mod 17 , where i = 0 to 16. After deleting 46
+丘 om the hash table, which keys should modify their positions?
+(A) 11 (B) 0 (C) 33 (D) 45 (E) 13
+注意 : 背面有試題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>大小17的hash table，以linear probing h(k,i)=(h(k)+i) mod17放入23,12,34,46,28,11,6,7,0,33,13,45。刪除46時哪些key需改變位置？(A)11；(B)0；(C)33；(D)45；(E)13。原題未明列base h(k)與tombstone/backshift策略。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若h(k)=k mod17、按所列順序插入且採backward-shift deletion，答案A、D、E；若採tombstone，沒有任何其他key需要移位。原題未列base hash與刪除策略。</strong></p>
+<p>在上述通常假設下，初表如下，其他未列位置皆empty：</p>
+<div class="tablewrap"><table><thead><tr><th>index</th><th>0</th><th>1</th><th>2</th><th>6</th><th>7</th><th>8</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th></tr></thead><tbody><tr><td>key</td><td>34</td><td>0</td><td>45</td><td>23</td><td>6</td><td>7</td><td>28</td><td>12</td><td>46</td><td>11</td><td>13</td><td>33</td></tr></tbody></table></div>
+<p>刪46留下hole13。沿cluster向後掃，只有key從home走向目前位置的probe path經過hole時才搬：<strong>11從14→13，13從15→14，45從2→15</strong>。33在home16、0在home0，路徑不跨當時hole，保留原位。因此需移動11、45、13，即A/D/E。移到15的45仍可從home11依序找到。</p>
+<p>若用deleted marker，13位置改tombstone，後續搜尋不能在此停止，其他key保持原位。兩法都能正確實作linear probing，不能把未指定策略的移動集合當成唯一答案。已逐一核對搬移後全部剩餘keys的lookup。</p>
+<h2 id="qmc9">QMC9 反轉單向Linked list的三個游標</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc9.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. Thepseudo code below aims to reverse a linked list.
+structNode
+mt data
+struct Node* next;
+typedef struct NOde* NPtr,
+int maln()
+NPtr head = NULL; / * Start with an empty linked list * /
+push(&amp;head, … ) ; / * insert items into the linked list * /
+reverse(&amp;head); / * reverse the linked list * /
+void reverse(NPtr* Href)
+NPtrP = NULL;
+NPtr C = *Href;
+NPtr N = NULL;
+while (
+( 1 )
+N = C-&gt;next;
+( 2 )
+C-&gt;next—
+C = N;
+( 3 )
+Which ofthe following statements are true?
+(A) BIank ( 1 ) shouldbe C* !=NULL.
+(B) BIank ( 2 ) should be N.
+(C) Blank ( 3 ) should be *Href = C;
+(D) Statement P = C; moves the pointer tO the next.
+共頁
+第頁
+注意 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>反轉singly linked list程式令P=NULL、C=*Href、N=NULL；while(空1)依序N=C-&gt;next、C-&gt;next=空2、P=C、C=N；結束後空3。哪些敘述正確？(A)空1是原印C* != NULL。(B)空2為N。(C)空3為*Href=C。(D)P=C把pointer移到下一個位置。保留原印C*，不自行刪星號。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，將其理解為P推進到目前處理節點；精確的current cursor前進動作則是C=N。</strong>正確三個空格為<code>C != NULL</code>、<code>P</code>、<code>*Href=P</code>。A原印<code>C* != NULL</code>不是合法C條件；B讓C-&gt;next=N會保留原方向；C把head設為結束時的C會得到NULL，皆錯。</p>
+<p>可執行的正確版本：</p>
+<pre><code data-language="c">void reverse(struct Node **Href) {
+    struct Node *P = NULL, *C = *Href, *N = NULL;
+    while (C != NULL) {
+        N = C-&gt;next;
+        C-&gt;next = P;
+        P = C;
+        C = N;
+    }
+    *Href = P;
+}</code></pre>
+<p>Loop invariant：P是已反轉prefix的head，C是未處理suffix的head。先存N才能在改C-&gt;next後找回suffix；P=C令P指向剛反轉好的節點，C=N開始下一輪。D的「next」只能作這種進度敘述，不能讀成P=C會解參考原來的next field。空串列、單節點、五節點均已實際編譯執行，反轉兩次回復原順序。</p>
+<h2 id="qmc10">QMC10 AOE network的Critical path</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央111軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. The adjacency list below is for an AOE network. The end field points to a list ofadjacent vertices, dur
+field is the duration ofthe acuvity, link fieldpoints to anotheradjacentvertex, vertex fieldisthe id ofthe
+adjacent venex, count 。 is the numberofimmedlate predecessors. Which ofthe following statements
+are true?
+(A) The total duration ofthe cnticalpath is 17 ·
+(B) Path 0 , 1 , 4 , 6 , 8 is not acritical path.
+(C) Count fields om vertex 0 to vertex 8 should be 0 , 1 , 1 , 1 2 , 2 , 1 , 2 , 2.
+(D) The latest time that event 4 (i.e., vertex 4 ) can occuris 7.
+count end
+2
+3
+7 7 0
+0- -0
+二 、 多選題 ( 10 分 ) , 每題 5 分 , 每個選項答對得 1 分 , 答錯倒扣 1 分 • 倒扣至多選題 0 分為止</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依原AOE network選正確敘述。邊與duration為0→1:5、0→2:4、0→3:5、1→4:1、2→4:3、3→5:2、4→6:9、4→7:7、5→7:5、6→8:2、7→8:5。(A)critical path長17。(B)0→1→4→6→8不是critical path。(C)event0..8的indegree是[0,1,1,1,2,2,1,2,2]。(D)event4的latest time為7。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、D。</strong>以topological order做forward pass E(v)=max(E(u)+duration)，終點最早完成為19；backward pass L(u)=min(L(v)−duration)，初值L(8)=19。</p>
+<div class="tablewrap"><table><thead><tr><th>event</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr></thead><tbody><tr><td>indegree</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>1</td><td>2</td><td>2</td></tr><tr><td>earliest</td><td>0</td><td>5</td><td>4</td><td>5</td><td>7</td><td>7</td><td>16</td><td>14</td><td>19</td></tr><tr><td>latest</td><td>0</td><td>6</td><td>4</td><td>7</td><td>7</td><td>9</td><td>17</td><td>14</td><td>19</td></tr></tbody></table></div>
+<p>Critical path為<strong>0→2→4→7→8</strong>，長4+3+7+5=19，A所列17錯。B的0→1→4→6→8長5+1+9+2=17，確實不是critical path。C把event5的indegree寫2，實際只有3→5一條，錯。D的event4 latest=7，成立。</p>
+<h2 id="qmc11">QMC11 Sorting的O界與緊界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央111軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">ll. Choosethe conect statement(s):
+(A)Theinseflions01talgorithmhas theworst-casetime complexityO(n2),theaverage-casetimecompIexityO(n2),
+andthebest-casetime compIexityO(n).
+(B) The merge so algorithm has the worst-case time complexrty 0 ( &quot; 10g &quot; ) , the average-case time complexity
+0 10g &quot; ) , the best-case time compIexityO(n logn), andthe spacecomplexity 0 ( ).
+(C) The qu1Ck so algorithm has the worst-case time complexity 0 10g ) , the average-case time complexlty
+0 ( 10g &quot; ) , and the best-case time compIexityO(n 10g &quot; ).
+(D) The heap so algorithm has the worst-case time complexity 0 ( , og , the average-case tlme complexity
+0 ( &quot; log &quot; ) , thebest-casetime complex1tyO(n 10g &quot; ) , andthe spacecomplexityO(n).
+(E) The bubble so algorithm has the worst-case tlme complexity O(n2), the average-case time complexity 0 ( &quot; 2 ) ,
+and the space complexlty O(I).
+注意 : 背面有試題
+4</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些sorting複雜度正確？(A)insertion最壞/平均O(n²)、最佳O(n)。(B)merge各情況O(n log n)，space O(n)。(C)quick最壞O(n log n)。(D)heap各情況O(n log n)，space O(n)。(E)bubble最壞/平均O(n²)，space O(1)。原選項使用O上界而非Θ緊界。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、D、E。</strong>A：insertion sort最佳O(n)，平均與最壞O(n²)。B：通常array merge sort各情況O(n log n)、auxiliary space O(n)。E：bubble sort平均/最壞O(n²)，額外space O(1)。</p>
+<p>C錯：常見quicksort遇到連續極不平衡partition，T(n)=T(n−1)+Θ(n)=Θ(n²)，不能保證最壞O(n log n)。Randomization給expected bound，也不消除所有最壞random outcomes。</p>
+<p>D原文用<strong>O(n)</strong> space，不是Θ(n)。In-place heapsort額外space O(1)，也自然屬O(n)這個較鬆上界，故不能因為課本常寫O(1)就判D錯。其各情況O(n log n)時間上界也成立。</p>
+<h2 id="qmc12">QMC12 NP-hard與NP-complete的歸約方向</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央111軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qmc12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 · Choosethe correct statement(s):
+2.
+(A) lt has beenproved that there exists no deterministic algonthm that can solve any glven NPC problem with a
+polynomial time complexlty in the worst case.
+(B) lfwe canprovethat theworst-caseproblemlowerbound ofanNPCprobIemis 0fap0b110m1 order, thenwe
+canprovethatNP*P.
+(C) lfwe canprovethat anex1stmgNP-hardpr0blemispoIynomiallyreducibIeto aproblemX, thenX isNP-hard.
+(D) lfaproblemis provedto be anNP-hardandNP problem, thenit is anNPC problem.
+(E)IfaproblemXcanbesoIvedbyanon-deterministic algorithmtakmgapolynonual timecomplexityintheworst
+case, thenX is anNP problem.
+、 問答題 ( 40 分 ) 請用深色筆書寫 , 勿用鉛筆
+Given a weighted connected undirected graph G=(), with node set Vand edge set a subgraph M of G is
+calleda spanmngtreeofG ifM= (), T), 丆 g 五 , and = | 一 1. Mis called ammimal spanmngtree(MST) ofGif
+Mis a spanningtreeofGwiththe minimaltotalweight. BeIow isthe Prim&#x27;s MSTaIgorithm to outputthe MSTof
+a gwengraph G.
+Algorithm: Prim&#x27; s MST algorithm
+lnput: Aweightedconnectedundirectedgraph G=(V,E), where lVl=n
+Output: The MSTM=(), with themmimaltotal weight, where = &quot; 一 1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些複雜度理論敘述正確？(A)已證明NP-complete不存在polynomial-time algorithm。(B)若證出NPC的polynomial lower bound就證NP≠P。(C)若某已知NP-hard問題可polynomial-time reduce到X，則X為NP-hard。(D)NP-hard且屬NP的問題為NP-complete。(E)可由nondeterministic polynomial-time演算法決定的問題屬NP。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C、D、E。</strong>C：若已知NP-hard問題H能在polynomial time reduce到X，任意Y∈NP都有Y≤pH≤pX，由傳遞性得X為NP-hard。D：NP-hard加X∈NP就是NP-complete定義。E：nondeterministic polynomial-time可決定的decision problems就是NP。</p>
+<p>A錯：尚未證明所有NPC都沒有polynomial-time algorithm；這正涉及P是否等於NP。B錯：polynomial lower bound如Ω(n²)仍可能與polynomial-time解法共存；要排除P必須足夠的superpolynomial lower bound。P vs NP仍列為<a href="https://www.claymath.org/millennium-problems/">Clay未解問題</a>。</p>
+<h2 id="qw1">QW1 按指定格式寫Kruskal</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QW1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央111軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qw1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 : 丆 ¢
+2:Xé{w}, where w is anarbitrarynode in V
+3 : while ITI &lt; n—l dO
+4 : select anedge(), v)eEwiththe minimal weight suchthat u€Xandve(V—X)
+6 : xexu{v}
+7 : returnM—(),
+PIease followthe form ofthe Prim&#x27;sMST algorithmto
+( 1 ) wntethe well - kno 、 Ⅵ KmskaI&#x27;s MST algorithm ( 9 % ) and
+( 2 ) analyze the worst-casetlmecomplexltyofthe Kruskal&#x27;s MST algorit ( 6 % ).
+Notethatyoushould strictly followtheform ofthe Prim&#x27;s MSTaIgorithmto writethe KruskaI&#x27;s MST algonthm
+otherwise, you will lose some pomts</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>參照原題給的Prim偽碼格式，以Algorithm、Input、Output與編號敘述寫出Kruskal minimum spanning tree演算法，再分析worst-case time complexity。輸入為連通undirected weighted graph。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：排序邊、用disjoint sets避免cycle，直到取得n−1條邊。</strong>與題給Prim相同格式如下：</p>
+<pre><code data-language="pseudo">Algorithm Kruskal(G)
+Input: connected undirected weighted graph G=(V,E), |V|=n
+Output: minimum spanning tree M=(V,T)
+1. T ← ∅
+2. for each v in V: MakeSet(v)
+3. sort all edges E by nondecreasing weight
+4. for each edge (u,v) in that order:
+5.     if Find(u) ≠ Find(v):
+6.         T ← T ∪ {(u,v)}
+7.         Union(u,v)
+8.         if |T| = n−1: break
+9. return M=(V,T)</code></pre>
+<p>Invariant：T是forest且可延伸成某棵MST。當u、v在不同component，當下最輕的跨component邊符合cut property，加入是safe；相同component則加入會成cycle，跳過。連通性保證最後n−1邊連成spanning tree。相同權重可任意tie-break，不影響最小性。</p>
+<p>排序O(E log E)，union-by-rank/path compression的全部DSU操作O((V+E)α(V))，初始化O(V)。故總O(E log E+V+Eα(V))，連通且一般比較排序模型下通常寫<strong>O(E log E)</strong>，也可寫O(E log V)於simple graph。</p>
+<h2 id="qw2">QW2 Hotel stops的動態規劃與回溯</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QW2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央111軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qw2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2:Xé{w}, where w is anarbitrarynode in V
+3 : while ITI &lt; n—l dO
+4 : select anedge(), v)eEwiththe minimal weight suchthat u€Xandve(V—X)
+6 : xexu{v}
+7 : returnM—(),
+PIease followthe form ofthe Prim&#x27;sMST algorithmto
+( 1 ) wntethe well - kno 、 Ⅵ KmskaI&#x27;s MST algorithm ( 9 % ) and
+( 2 ) analyze the worst-casetlmecomplexltyofthe Kruskal&#x27;s MST algorit ( 6 % ).
+Notethatyoushould strictly followtheform ofthe Prim&#x27;s MSTaIgorithmto writethe KruskaI&#x27;s MST algonthm
+otherwise, you will lose some pomts
+( 13 % ) You are going on a long hllang trip. You start onthe road at kllometerpost 0 , Along the way there are &quot;
+hotels, atkilometerposts &lt;a2 &lt; … &lt; , where eachaiis measured fromthestartingpoint. Theonlyplacesyou
+are allowed to stop are at these hotels, but you can choose which ofthe hotels you stop at. You must stop at the
+final hotel(atdlstancean), whlchisyourdestination. You&#x27;dideaIIyIike totrave120kiIometers aday, but thismay
+notbepossible. lfyoutravelxkilometers duringaday, thepenaltyforthatdayis ( 20 一 x ) 2 , Youwantto planyour
+trip soasto minimizethe totalpenalty. Giveanalgorithmthat determines theoptimal sequence ofhotels atwhich
+tO stop. (Note: Th1S problem can be solved by a dynamic programnung algorithm. If you use a dynamic
+programming algonthmto solvethls problem, please write downtherecursive formulaofthe algonthm, describe
+the meamng Of the notations YO used ln the formula, give the initlal value settings, and analyze the time
+complexityofthealgorithm)
+注意 . 背面有試題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿公路的旅館位置0&lt;a₁&lt;…&lt;aₙ，起點0、終點必為最後一家aₙ，只能在旅館結束每天行程。一天移動x時penalty=(20−x)²。設計DP最小化總penalty，寫明狀態、recurrence、base case、runtime，並求最佳停靠旅館序列。20是理想每日距離，原題未設每日上限20。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D[j]=min₀≤ᵢ&lt;ⱼ{D[i]+(20−(aⱼ−aᵢ))²}，時間O(n²)、空間O(n)。</strong>加a₀=0、D[0]=0。D[j]表示從起點走到第j旅館且在此結束一天的最小累積penalty；題目要求最後到aₙ，因此答案D[n]。</p>
+<pre><code data-language="pseudo">D[0] ← 0
+for j ← 1 to n:
+    D[j] ← ∞
+    for i ← 0 to j−1:
+        cost ← D[i] + (20−(a[j]−a[i]))²
+        if cost &lt; D[j]:
+            D[j] ← cost
+            prev[j] ← i
+stops ← empty list
+j ← n
+while j &gt; 0:
+    prepend j to stops
+    j ← prev[j]
+return D[n], stops</code></pre>
+<p>最優解到j的前一天必停在某i&lt;j。固定i後，若到i的prefix不是最佳，就能替換降低總成本，違反optimality；枚舉全部i正好涵蓋所有最後一天，故歸納得遞迴式。共有Σj=Θ(n²)個候選轉移，回溯至多n步。</p>
+<p>20是理想距離，<strong>不是一天最多20的硬限制</strong>。例如旅館19、22、42，greedy先挑最接近20的19，最佳後續直接42，penalty1+9=10；最佳反而22再42，penalty4+0=4。已對360組小輸入枚舉所有停靠子集合，與DP結果相符。</p>
+<h2 id="qw3">QW3 等式與不等式的相容性</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/111/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QW3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94_p06.webp" alt="中央111軟體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_111_%E8%BB%9F%E9%AB%94/qw3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 ·
+國立中央大學 111 學年度碩士班考試入學試題
+資工類
+資料結構與演算法
+共頁
+第頁
+( 12 % ) Fora set ofvariablesx1,x2,.
+, , you are some equality constraints, Ofthe form “ = ” and some
+disequalityconstraints, ofthe form &quot;xt &#x27;. ls it possible t0 satisfy all ofthem? For instance, the constraints •
+X | = X2 , ; X2 = X3 ; X3 = X4 ; X4 ;
+cannot be satisfied. Give an efficient algorithm that takes as input constraints over &quot; variables and decides
+whetherthe constraints canbe satisfied. Describethe data structure used byyouralgorithm, andanalysis the time
+complexityofyour algorithm.
+注意 : 背面有試題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>有n個變數與m個constraints，各為xᵢ=xⱼ或xᵢ≠xⱼ。設計有效率的資料結構與演算法，判定所有constraints能否同時成立並分析complexity。例如x₁=x₂、x₂=x₃、x₃=x₄加x₁≠x₄就矛盾。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：先union全部等式，再檢查每條不等式的兩端是否同component。</strong>使用disjoint-set union（union by rank/size加path compression）。</p>
+<pre><code data-language="pseudo">for i ← 1 to n: MakeSet(i)
+for each constraint xi = xj: Union(i,j)
+for each constraint xi ≠ xj:
+    if Find(i) = Find(j): return inconsistent
+return consistent</code></pre>
+<p>不能在等式尚未讀完時就把不等式判為永久可行；可儲存全部不等式，或對輸入跑兩遍。必要性：同component代表經等式遞移被迫相等，若又要求不等便矛盾。充分性：給每個component一個不同值，全部等式與跨component的不等式同時成立，因普通變數域允許足夠多不同值。</p>
+<p>例如x₁=x₂、x₂=x₃、x₃=x₄使四者同component，x₁≠x₄立即矛盾。n變數、m constraints的時間<strong>O(n+mα(n))</strong>；DSU本身O(n) space，若儲存不等式則總O(n+m)。已對100組四變數constraint sets枚舉全部4⁴標籤指派核對。若另外限制每變數只能Boolean，充分性需換成component間二著色；原題沒有此限制。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

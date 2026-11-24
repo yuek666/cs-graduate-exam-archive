@@ -1,0 +1,11 @@
+15. (5%) The constrained 1-center problem: Given n planar points and a straight line L, find a smallest circle, whose center is restricted to lying on L, to cover these n points. The following lists an algorithm for solving this problem. Evaluate the time complexity, T(n), of this algorithm using the recurrence relation of T(n).
+
+Input: n points and a straight line L: y = y′.
+Output: The constrained 1-center on L.
+Step 1. If n is no more than 2, solve this problem by a brute-force method.
+Step 2. Form disjoint pairs of points (p₁,p₂), (p₃,p₄), …, (pₙ₋₁,pₙ). If n is odd, let the final pair be (pₙ,p₁).
+Step 3. For each pair of points, (pᵢ,pᵢ₊₁), find the point xᵢ,ᵢ₊₁ on L such that d(pᵢ,xᵢ,ᵢ₊₁) = d(pᵢ₊₁,xᵢ,ᵢ₊₁).
+Step 4. Find the median of the ⌈n/2⌉ numbers of xᵢ,ᵢ₊₁’s. Denote it as xₘ.
+Step 5. Calculate the distance between pᵢ and xₘ for all i. Let pⱼ be the point which is the farthest from xₘ. Let xⱼ denote the projection of pⱼ onto L. If xⱼ is to the left (right) of xₘ, then the optimal solution, x*, must be to the left (right) of xₘ.
+Step 6. If x* < xₘ, for each xᵢ,ᵢ₊₁ > xₘ, prune the point pᵢ if pᵢ is closer to xₘ than pᵢ₊₁; otherwise prune the point pᵢ₊₁. If x* > xₘ, for each xᵢ,ᵢ₊₁ < xₘ, prune the point pᵢ if pᵢ is closer to xₘ than pᵢ₊₁; otherwise prune the point pᵢ₊₁.
+Step 7. Go to Step 1.

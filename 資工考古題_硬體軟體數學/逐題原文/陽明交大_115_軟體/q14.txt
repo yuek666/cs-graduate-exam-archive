@@ -1,0 +1,72 @@
+﻿14 · 卩 0 % 】 Min Heap
+There are TWO BUGS in the following min heap program• Note that the data stored in
+a min heap should not contain identical values• For each bug' please provide:
+—The line number where the bug occurs, and
+—The corrected solution in C.
+#include <stdio.h>
+1
+#include <stdlib.h>
+2
+#define MAX_SIZE 1e0 / / Maximum size Of the heap
+3
+/ / Structure tO represent a Min Heap
+4
+struct MinHeap (
+5
+/ / Array tO store heap elements
+int arr[MAX_SIZE];
+6
+/ / Current number Of elements in the heap
+int size;
+7
+/ / Function to initialize the heap
+9
+void initHeap(struct MinHeap* heap) (
+10
+heap->size = ;
+11
+12
+/ / Function to get the index Of the parent node
+13
+int parent(int i) (
+14
+return (i · 1 ) / 2 ;
+15
+16
+/ / Function tO get the index Of the left child
+17
+int 1eftChi1d(int i) (
+18
+return 2 i 十 1 ;
+/ / Function tO get the index of the right child
+21
+int rightChi1d(int i) (
+22
+return 2 十 2 ;
+23
+24
+/ / Function tO swap tWO elements
+25
+VOid swap(int* a, int* b) (
+26
+27
+int temp *a ;
+28
+*b temp;
+/ / Function to insert a new element into the heap
+31
+32
+void insert(struct MinHeap* heap, int key) (
+if (heap->size · MAX_SIZE) (
+33
+printf("Heap overflowl cannot insert,\n");
+34
+return;
+35
+36
+/ / lnsert the new key at the end
+37
+hea ->Size•
+int i
+38
+掃描全能王創建

@@ -1,0 +1,468 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正112｜軟體設計逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正112｜軟體設計逐題詳解</h1>
+<p>本卷共12題，已逐題分析全部題號。 其中10題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>%#o；scanset與容量假設</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>02334</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>29</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>整數0與sentinel無法區分</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>CDE，C++定義語境</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>C；E；B；F，細節見解答</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>BC；B</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>T,F,T,F,F</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>d,b,c,a,a</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>case與tree定義不足；c/d為F</td><td>疑義待確認</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>負權保證不適用但本圖算對；勢能見解析</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>max flow7；cut{s,v}</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 八進位前綴與Scanset</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正112軟體設計原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 10 % ) 請為下列各項撰寫單行 C 語言敘述式 。
+本科目共 5 頁
+第 1 頁
+(a) ( 5 % ) 以八進位制格式 , 並且以前面加 0 的方式 , 顯示十進位數值 100 。
+(b) ( 5 % ) 連續讀入字元到陣列 n 中 , 直到遇到一個非數字字元為止 。</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原題中文：為各項撰寫單行C敘述。</p>
+<p>(a)以八進位、前面加0顯示十進位100。</p>
+<p>(b)連續讀字元到陣列n，直到遇到非數字字元。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)printf(&quot;%#o&quot;,100u)；(b)在n為至少100格char array的前提，可寫scanf(&quot;%99[0-9]&quot;,n)。</strong>前者輸出<strong>0144</strong>，#要求非零八進位數加0前綴，o的對應argument用unsigned int。不是用%03d顯示十進位100。</p>
+<p>後者scanset只讀0–9，遇非數字停止且將終止字元留在input stream；成功時自動補&#x27;\0&#x27;。99必須換成實際容量−1，題目未給array大小，因此先聲明容量。遇第一個字元就非數字時scanf回傳0、沒有成功寫入，使用者程式應檢查return value；也不跳過前面的空白。固定大小array不可能無限讀數字且永不溢位，field width是安全限制，滿99字元時也會停止。</p>
+<h2 id="q02">Q2 Pointer與字元各自的post-increment</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正112軟體設計原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , ( 10 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果 。
+#include &lt;stdio · h&gt;
+int main()
+char s 冂 = &quot; 01234 &quot; -
+char *p=s;
+printf(&quot;%c&quot;
+printf ( &#x27; ㄣ
+return 0 ;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原題中文，問以下C程式在螢幕上顯示的結果。</p>
+<pre><code data-language="c">#include &lt;stdio.h&gt;
+int main() {
+    char s[]=&quot;01234&quot;;
+    char *p=s;
+    printf(&quot;%c&quot;,*p++);
+    printf(&quot;%c&quot;,*++p);
+    printf(&quot;%c&quot;,*(++p));
+    printf(&quot;%c&quot;,*(p++));
+    printf(&quot;%c&quot;,(*p)++);
+    return 0;
+}</code></pre>
+<h3>4. 詳解</h3>
+<p><strong>答案：02334，沒有分隔空白或換行。</strong>各printf是分開的full expressions，前次副作用在下一次前完成，不存在同一expression未排序修改同一p的問題。</p>
+<div class="tablewrap"><table><thead><tr><th>原expression</th><th>印字</th><th>之後p與字串</th></tr></thead><tbody><tr><td>*p++</td><td>0</td><td>p指s[1]；是*(p++)。</td></tr><tr><td>*++p</td><td>2</td><td>先把p移至s[2]再解參考。</td></tr><tr><td>*(++p)</td><td>3</td><td>p移至s[3]。</td></tr><tr><td>*(p++)</td><td>3</td><td>先讀s[3]，再p移s[4]。</td></tr><tr><td>(*p)++</td><td>4</td><td>p仍s[4]，將該字元4加成5；s成01235。</td></tr></tbody></table></div>
+<p>字串是可寫的char array，不是對string literal解參考修改。C實際編譯輸出亦02334。</p>
+<h2 id="q03">Q3 雙迴圈中各對角線的次數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正112軟體設計原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 112 學年度碩士班招生考試試題
+科目名稱 : 軟體設計
+系所組別 : 資訊工程學系一甲組
+1. ( 10 % ) 請為下列各項撰寫單行 C 語言敘述式 。
+本科目共 5 頁
+第 1 頁
+(a) ( 5 % ) 以八進位制格式 , 並且以前面加 0 的方式 , 顯示十進位數值 100 。
+(b) ( 5 % ) 連續讀入字元到陣列 n 中 , 直到遇到一個非數字字元為止 。
+2 , ( 10 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果 。
+#include &lt;stdio · h&gt;
+int main()
+char s 冂 = &quot; 01234 &quot; -
+char *p=s;
+printf(&quot;%c&quot;
+printf ( &#x27; ㄣ
+return 0 ;
+3. ( 5 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果 。
+#1nc1ude &lt;StdiO.h&gt;
+int main ( )
+士 t x = 3 , n
+for (int i=l; i&lt;=n; i 主十 1 ) {
+for (int j=l ;
+x 十 3 ;
+X
+X 十 4 ;
+X
+X = X 十 5 ,
+printf
+return
+生 ( 4 % 卩 ohn is annoyed that he always needs to keep track ofthe sizes of integer arrays thathe passes
+around as pointers, He decides thattO make things easier, he will NULL-terminate his integer arrays, just
+like strings are NULL-terminated. Specifically, he will use 4 NLJLL bytes,since on his machine integers are
+4 bytes
+Besides taking extra space, what is one issue with 亅 Ohn &#x27; 5 proposal?
+5 , ( 3 % ) (Check all that apply. NO partial credit is given.)
+Which ofthe foliowing are declarations but not definitions?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原題中文，問C程式輸出：x=3,n=6；兩個for令i,j各從1至6。若i+j==2，x+=3；若i+j==3，x+=4；若i+j==4，x+=5。迴圈後printf(&quot;%d\n&quot;,x)。三個if獨立，完整原碼附影像。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：29。</strong>初值3。i,j皆1至6時，i+j=2只有(1,1)一組，加3；等於3有兩組，加4×2；等於4有三組，加5×3。故3+3+8+15=<strong>29</strong>。</p>
+<p>三個if獨立，但同一(i,j)不會同時有兩個不同的和，因此無重複命中疑義。其餘30組不改x；最後printf印29及換行，已用C執行驗證。</p>
+<h2 id="q04">Q4 Integer array的零終止歧義</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正112軟體設計原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 112 學年度碩士班招生考試試題
+科目名稱 : 軟體設計
+系所組別 : 資訊工程學系一甲組
+1. ( 10 % ) 請為下列各項撰寫單行 C 語言敘述式 。
+本科目共 5 頁
+第 1 頁
+(a) ( 5 % ) 以八進位制格式 , 並且以前面加 0 的方式 , 顯示十進位數值 100 。
+(b) ( 5 % ) 連續讀入字元到陣列 n 中 , 直到遇到一個非數字字元為止 。
+2 , ( 10 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果 。
+#include &lt;stdio · h&gt;
+int main()
+char s 冂 = &quot; 01234 &quot; -
+char *p=s;
+printf(&quot;%c&quot;
+printf ( &#x27; ㄣ
+return 0 ;
+3. ( 5 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果 。
+#1nc1ude &lt;StdiO.h&gt;
+int main ( )
+士 t x = 3 , n
+for (int i=l; i&lt;=n; i 主十 1 ) {
+for (int j=l ;
+x 十 3 ;
+X
+X 十 4 ;
+X
+X = X 十 5 ,
+printf
+return
+生 ( 4 % 卩 ohn is annoyed that he always needs to keep track ofthe sizes of integer arrays thathe passes
+around as pointers, He decides thattO make things easier, he will NULL-terminate his integer arrays, just
+like strings are NULL-terminated. Specifically, he will use 4 NLJLL bytes,since on his machine integers are
+4 bytes
+Besides taking extra space, what is one issue with 亅 Ohn &#x27; 5 proposal?
+5 , ( 3 % ) (Check all that apply. NO partial credit is given.)
+Which ofthe foliowing are declarations but not definitions?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>John不想外帶integer array長度，想仿照字串用NULL結尾；他的machine int為4bytes，於是放4個NULL bytes作終止。除多占空間外，此提案還有什麼問題？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：資料中本來就可能有整數0，無法與四個零bytes的終止標記區分。</strong>例如[7,0,9]會在中間提早結束，且沒有外帶長度無法知道0後是否還有有效資料。</p>
+<p>若禁止資料出現0，或增加escaping、tag或外帶長度才可解決，但這已改變原本「可存任意int」的規格。這不是由pointer本身能推回array長度；對pointer做sizeof也只得到pointer大小。</p>
+<h2 id="q05">Q5 Declaration但非Definition</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正112軟體設計原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正112軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+5 , ( 3 % ) (Check all that apply. NO partial credit is given.)
+Which ofthe foliowing are declarations but not definitions?
+
+〔PDF 第 3 頁〕
+系所組別 : 資訊工程學系一甲組
+(A) int i;
+(B) int i=l; (C) int foo(int); (D) int foo(int i);
+(E) typedefstring my_string; (F) None ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選，何者為declarations但不是definitions？(A)int i; (B)int i=1; (C)int foo(int); (D)int foo(int i); (E)typedef string my_string; (F)以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：以本題string等C++語境為準，C、D、E。</strong>C/D兩個function prototypes只宣告signature，parameter有無名字不影響有沒有function body。E是typedef declaration，引入既有型別的別名；按C++標準的definition分類，列於declaration例外。</p>
+<p>A的int i;是object definition（即使沒明寫initializer），B同樣definition。標準依據見<a href="https://eel.is/c++draft/basic.def">C++工作草案basic.def</a>。若特別改成C的file-scope int i;，須另說tentative definition的規則；不能因此把原題含string與後續classes的上下文直接抹去。</p>
+<h2 id="q06">Q6 this、const與Reference是否複製</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正112軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 12 % ) (Check all that apply. NO partial credit is given.)
+甲 . ( 3 % ) Which ofthe following is TRUE about the special variable “ ” ?
+本科目共 5 頁
+第 2 頁
+(A) lt is areference value. (B) You are allowed to change what itpoints to within a method.
+(C) lt is point to the calling instance of a method. (D) AII ofthe above (E) None ofthe above
+乙 . ( 3 % ) 卜 or a class named g, what is the type ofthe implicit this?
+(A) Thing (B) 丆 hing const (C) on g * const (D) 丁 h *
+(F) Noneofthe above
+(E) Depends on ifthe memberfunction is const.
+丙 , ( 3 % ) Which ofthe following are TRUE about a const variable?
+(A) You can still assign a valueto a const variable by using a reference variable associated with the
+const variable.
+(B)lt must be initialized at the time ofdeclaration.
+(C) You cannot add const tO a reference variable associated with non-const variable.
+(D) AII ofthe above (E) None ofthe above
+」 1 ( 3 % ) Which ofthe following cause a string to be copied (presumingy is a string)?
+(A) const string * x Ⅵ (8) const string &amp;x =y; (C) const string * const &gt;( = y;
+(D)string&amp;x=y; (E) string*x=y; (F) Noneoftheabove</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>四組複選。</p>
+<p>甲：this何者正確？(A)reference value；(B)可在method內改它指向的對象；(C)指向呼叫該method的instance；(D)以上皆是；(E)以上皆非。</p>
+<p>乙：class Thing的implicit this為何型別？(A)Thing；(B)Thing* const；(C)const Thing* const；(D)Thing*；(E)取決member function是否const；(F)皆非。</p>
+<p>丙：const variable何者正確？(A)仍可透過關聯reference改值；(B)宣告時必須初始化；(C)不能讓指向non-const variable的reference加const；(D)全是；(E)皆非。</p>
+<p>丁：y為string時，何者導致string copy？(A)const string*x=y；(B)const string&amp;x=y；(C)const string*const x=y；(D)string&amp;x=y；(E)string*x=y；(F)皆非。原pointer選項的右側確為y而非&amp;y。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：甲C；乙E；丙B（一般需明確初始化的const scalar定義）；丁F。</strong></p>
+<p>甲：this是指向呼叫該implicit-object member function之object的pointer，不是C++reference。不能寫this=other重新綁定；所以A/B不正確。</p>
+<p>乙：普通member function內是Thing*，const member function內是const Thing*，volatile等cv也會反映在pointee，所以一般答案E，若限定non-const才選D。this expression是pointer prvalue，不能assign不表示其type必為Thing* const；見<a href="https://eel.is/c++draft/expr.prim.this">C++工作草案this定義</a>。</p>
+<p>丙：對const int等object definition，須初始化；透過reference也不能合法修改原本const object。可把non-const int綁到const int&amp;，所以C錯。B是本題通常預期；若把「所有宣告」也算進來，extern const int x;可只宣告、稍後定義，const class objects也可能以default constructor隱含初始化，應區分declaration、definition與initialization而非背成所有const宣告都要寫=。</p>
+<p>丁：y是string object時，B const string&amp;x=y與D string&amp;x=y都只是reference binding，不複製。A/C/E將string object直接交給string pointer，型別不合、無法編譯；即使修成&amp;y也只是pointer，不複製string。因此沒有選項造成string copy，選F；例如const string x=y才是copy construction。</p>
+<h2 id="q07">Q7 Constructor兩組選擇</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正112軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (6%)(Select all correct answers. NO partial credit is given.)
+甲 .(3 % ) Constructors:
+(A) Are called when the instance goes out ofscope or is de-allocated.
+( 3 ) Can be used tO set data membersto a known initial value /state.
+(C) Can be overloaded (i.e., multiple constructors with different argument lists)
+(D) Are called automatically only when the instance is allocated dynamically with &#x27;new&#x27; and not
+when the instance is declared statically as a local variable.
+(E) None ofthe above
+乙 · ( 3 % ) wmat is the returntype of a class constructor?
+(A) An instance ofthe class (B) NO return on a constructor
+(C) An int(the size ofthe class in bytes) (D) A g (the name Ofthe class)
+(E) Noneoftheabove</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>甲：Constructors何者正確？(A)instance離開scope或deallocate時呼叫；(B)可把data members設為已知初值／狀態；(C)可overload成不同arguments；(D)只有new的dynamic instance自動呼叫，local instance不會；(E)皆非。乙：Constructor的return type？(A)class instance；(B)沒有return type；(C)int、class的bytes大小；(D)string、class名字；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：甲B、C；乙B。</strong>Constructor可初始化data members，也可用不同parameter lists overload。Object離開scope／delete時是destructor，不是constructor；automatic local object建立時也會呼叫constructor，並不限new。</p>
+<p>Constructor沒有return type，連void也不能標；建構expression產生object與「constructor宣告回傳class instance」是兩件不同的事。</p>
+<h2 id="q08">Q8 五個是非題</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正112軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (10%) Please examine the five sentences and give your answer, true (T) or false (F), for each sentence.
+Two points are given for each correct answer.
+(1) (2%) The maximum number of nodes in a binary tree with nine levels is 511.
+(2) (2%) If fl(n) and f2(n) = O(g(n)), then fl(n) = f2(n).
+(3) (2%) The lower bound of worst-case time complexity of comparison-based sorting algorithm is
+log n),
+(4) (2%) A bi-connected graph is a connected graph that has two articulation points.
+(5) (2%) Every binary tree can be uniquely defined by its pre-order and post-order sequences.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判T/F：(1)9levels的binary tree最多511nodes；(2)若f₁(n)=O(g(n))且f₂(n)=O(g(n))，則f₁(n)=f₂(n)；(3)comparison sorting的worst-case lower bound為Ω(n log n)；(4)biconnected graph是有兩個articulation points的connected graph；(5)每個binary tree皆可由preorder與postorder唯一決定。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：T,F,T,F,F。</strong>(1)九層、root為第一層的binary tree最多Σ(i=0..8)2ⁱ=511。(2)同為O(g)不代表兩個函數相等；取f₁=n、f₂=2n、g=n即反例，甚至Θ相同也不是pointwise相等。</p>
+<p>(3)comparison sorting有n!個輸入相對次序，binary decision tree高度至少log₂(n!)=Ω(n log n)。(4)biconnected graph沒有articulation point，不是有兩個。(5)root a、唯一child b，b可在左或右；preorder均ab、postorder均ba，不能唯一還原一般binary tree。Full binary tree等額外條件則是另一個命題。</p>
+<h2 id="q09">Q9 DFS、Heap、AVL、Catalan與RB</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正112軟體設計原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正112軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+9 , ( 15 % ) Please examine each question&#x27;s four answer options and selectthe best one. Three points are
+given for eaCh correct answer.
+( 1 ) ( 3 % ) Which sequencewill we get ifwe traverse the following graph with Depth-First Search from
+node 1 ? Note that the node with a smaIIerID will be considered and visited first.
+a ,
+1 , 12 , 10 , 6 , 11 , 2 , 9 , 5 , 4 , 3 , 7 , 8
+1 , 5 , 8 , 11 , 12 9 , 7 , 2 , 6 , 10 , 3 , 4
+1 , 12 , 11 , 8 , 5 , 10 , 7 , 6 , 2 , 4 , 3
+1 , 5 , 9 , 2 , 6 , 7 , 8 , 12 , 10 , 11 , 3 , 4
+12
+8
+10
+6
+11
+5
+( 2 ) ( 3 % ) What will we get after we heapifythe integer array 19 , 5 , 27 , 3 , 16 , 11 , 69 , 18 tO a Max
+Heap in O(n) time? NOte that we use the bottom-up method.
+69 , 27 , 19 , 18 , 16 , 11 , 5 , 3}
+c. {6 18 , 27 , 16 , 5 , 11 , 19 , 3
+b. 169 , 18 , 2 乙 5 , 16 , 11 , 19 , 3
+d. {3, 5 , 11 , 16 , 18 , 19 , 27 , 69
+( 3 ) ( 3 % ) Please select the result afterwe add the integers 89 , 70 , 52 , 4 , 25 , 9 59 , 20, 79 , 62 , 44 ,
+38}sequentiaIIyto an AVLtree,
+62
+38
+52
+44 59
+70
+79
+89
+20
+4 25
+62
+44
+52
+59
+69
+99
+20
+25
+38
+b.
+
+〔PDF 第 5 頁〕
+科目名稱 · 軟體設計
+系所組別 · 資訊工程學系一甲組
+59
+25
+本科目共 5 頁
+第 4 頁
+59
+70
+38
+4
+44
+20 38 52
+62
+89
+79 99
+20
+4 25
+d.
+44
+52
+62
+70
+89
+99
+( 4 ) ( 3 % ) Please selectthe correct number of distinct binary trees with 8 nodes.
+1430
+b. 132
+c. 429
+4862
+( 5 ) ( 3 % ) Please selectthe result afterwe add the integers ( 50 , 10 , 80 , 90 , 70 , 60 , 65 , 62J
+sequentialiyto a red-black tree. NOte that the following white and black circles representthe
+red and black nodes in red-blacl&lt; trees, respectively.
+50
+90
+10
+b.
+60
+62
+70
+65
+80
+90</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五組單選。</p>
+<p>(1)原圖從1開始DFS，小ID優先，哪個順序？a:1,12,10,6,11,2,9,5,4,3,7,8；b:1,5,8,11,12,9,7,2,6,10,3,4；c:1,12,11,8,5,10,7,6,2,9,4,3；d:1,5,9,2,6,7,8,12,10,11,3,4。無向edges為12-10,12-6,12-7,12-1,10-6,7-6,7-8,8-1,1-11,1-5,6-11,6-2,11-2,2-9,9-3,9-4,9-5。</p>
+<p>(2)19,5,27,3,16,11,69,18以O(n) bottom-up建max heap結果？a:{69,27,19,18,16,11,5,3}；b:{69,18,27,5,16,11,19,3}；c:{69,18,27,16,5,11,19,3}；d:{3,5,11,16,18,19,27,69}。</p>
+<p>(3)依序插89,70,52,4,25,99,59,20,79,62,44,38至AVL，選原圖a–d結果；四張候選樹見原文跨頁影像。</p>
+<p>(4)8nodes有幾個distinct binary trees？a1430、b132、c429、d4862。</p>
+<p>(5)依序插50,10,80,90,70,60,65,62至red-black tree，選原圖a–d；原圖空心white=red，實心black=black。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(1)d；(2)b；(3)c；(4)a，1430；(5)a。</strong></p>
+<p>(1) 小ID優先DFS：<strong>1,5,9,2,6,7,8,12,10,11,3,4</strong>。到6後先7再10/11/12；到7先8，8的1已訪問，才回7繼續12，故不能直接選按位置往右走的序列。</p>
+<p>(2) Bottom-up heapify從最後internal node往root sift down：</p>
+<div class="tablewrap"><table><thead><tr><th>處理0-based index</th><th>Array</th></tr></thead><tbody><tr><td>3</td><td>19,5,27,18,16,11,69,3</td></tr><tr><td>2</td><td>19,5,69,18,16,11,27,3</td></tr><tr><td>1</td><td>19,18,69,5,16,11,27,3</td></tr><tr><td>0</td><td>69,18,27,5,16,11,19,3</td></tr></tbody></table></div>
+<p>(3) AVL依序插89,70,52,4,25,99,59,20,79,62,44,38，最終為選項c：</p>
+<pre><code data-language="text">          59
+        /    \
+      25      70
+     /  \    /  \
+    4   44  62  89
+     \ /  \     / \
+     20 38 52  79 99</code></pre>
+<p>表達有空間時可用parent→(left,right)避免圖中文字擠在一起：59→(25,70)，25→(4,44)，4→(∅,20)，44→(38,52)，70→(62,89)，89→(79,99)。實際再平衡依序在插52時89處LL、插25時52處LR、插62時52處RR、插44時70處LR、插38時52處LL。</p>
+<p>(4) 8個unlabeled nodes、左右有別的一般binary tree形狀數C₈=C(16,8)/9=<strong>1430</strong>。</p>
+<p>(5) 標準bottom-up RB insertion最終root65黑；左50紅、其left10黑、right60黑且60.right=62紅；右80紅、其left70黑、right90黑。即選項a，nil leaves黑。可逐路徑核對相同black height，且無red-red parent/child；white在本卷圖例代表red，不能把空心當black。</p>
+<h2 id="q10">Q10 Quicksort optimal與Decision tree模型</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正112軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 8 % ) True or False
+(a) ( 2 % ) Quicksort is asymptotically optimaL
+(b) ( 2 % ) When sorting N numbers, ifa series Of pivot selections make the partitioning Of Quicksort
+maximaily unbaianced at every recursive level, the corresponding decision tree is a full binary tree•
+(c) (2%)lnsertion 50 is in-place but not stable.
+(d) ( 2 % ) countingsort has bOth stable and in-place properties.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判T/F：</p>
+<p>(a)Quicksort漸近最優；</p>
+<p>(b)排序N個數，若每層pivot都使partition極度不平衡，對應decision tree是full binary tree；</p>
+<p>(c)insertion sort是in-place但不stable；</p>
+<p>(d)counting sort兼具stable與in-place。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)需指定平均或最壞情況，(b)需分comparison decision tree與recursion tree；(c)(d)確定F。</strong></p>
+<p>(a) Randomized Quicksort的expected Θ(n log n)達comparison sorting的平均階下界，可稱asymptotically optimal；一般Quicksort worst case Θ(n²)，不是worst-case optimal。不指定case就不能無條件只填T。</p>
+<p>(b) 真正comparison decision tree以比較為internal nodes，每個比較&lt;或&gt;為兩個結果，對distinct keys可有完整兩分支；最壞pivot序列只是在此大樹中走一條很長路徑。若題目實際指單次執行的recursion tree，每次只剩n−1非空子問題、空子問題省略，就成單支鏈，<strong>不是full</strong>；若連空base cases也畫葉，則每個partition節點又有兩個children，可叫full但高度仍Θ(n)。Full指每internal node恰兩child，並不等於balanced/perfect。需先指定畫的是哪種樹。</p>
+<p>(c) 標準insertion sort對相等keys不交換，是in-place且stable，所以「not stable」錯。(d) 標準stable counting sort需output與count arrays，額外Θ(n+k)空間，並非in-place；某些in-place counting variants又不維持穩定性，不能混合兩個版本的保證。</p>
+<h2 id="q11">Q11 負權圖的Dijkstra與Johnson reweighting</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正112軟體設計原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正112軟體設計原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+11 , ( 11 % ) Yes/NO questions about the graph at the right side. write down your reasoning. A simple yes/no
+answer not get any point.
+
+〔PDF 第 6 頁〕
+系所組別 : 資訊工程學系一甲組
+本科目共 5 頁第 5 頁
+(a)(2%) TO find a shortest path from node a tO node d, is Dijkstra algorithm
+applicable?
+(b) ( 2 % ) If all the edges have weight l,is breadth-first search applicableto find a
+shortest path from node a tO node d?
+(c) (2%)IfaII the edges have weight 1 , is topological sort applicable tO the graph?
+(d) ( 5 % ) Reweight the graph to make all the edges nonnegative.
+4
+2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原有向圖edges：a→c weight−1，a→b 4，c→b 1，b→d −3，d→c 2。各Yes/No要解釋，不能只寫答案。</p>
+<p>(a)找a至d shortest path是否可用Dijkstra？</p>
+<p>(b)若全部weights改1，可否BFS找a至d shortest path？</p>
+<p>(c)若全部weights改1，可否對此graph做topological sort？</p>
+<p>(d)Reweight使所有edges非負。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)標準非負邊權保證不適用，但本張特定圖Dijkstra仍會算對，必須區分；(b)Yes，(c)No，(d)勢能重標權如下。</strong></p>
+<p>圖為a→c −1、a→b 4、c→b 1、b→d −3、d→c 2。a至d最短路a→c→b→d，長<strong>−3</strong>；cycle c→b→d→c總和0，沒有negative cycle。</p>
+<p>(a) 若「applicable」問標準Dijkstra的適用前提，答案No，因有negative edges，不能對此類圖保證正確。但若問這個instance能否正確執行，答案Yes：先settle a(0)，再c(−1)，更新b=0；settle b(0)更新d=−3；settle d(−3)對已settled c的候選仍−1不會改善，最終distance全正確。不能用「有負邊」宣稱本圖實際一定算錯。</p>
+<p>(b) 全改weight1後，BFS按edge count找shortest paths，Yes。(c) c→b→d→c仍有directed cycle，改weight不會刪cycle，不能做topological sort，No。</p>
+<p>(d) 加一個zero-weight supersource到各vertex求Bellman–Ford potentials，得h(a)=0,h(b)=0,h(c)=−1,h(d)=−3。用w&#x27;(u,v)=w(u,v)+h(u)−h(v)：a→c=0、a→b=4、c→b=0、b→d=0、d→c=0，全部非負。任一路徑總權只加h(start)−h(end)，故保留相同起終點的shortest paths；不是每條邊一律加3，後者會因edge數不同而改變最短路。</p>
+<h2 id="q12">Q12 Max flow與Min-cut證書</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正112軟體設計原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 6 % ) What isthe output when applying Ford-Fulkerson algorithm to the fonowing graph? Write down
+your derivation.
+2
+4
+2
+3
+3</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對原網路用Ford–Fulkerson，輸出為何？寫推導。將原圖未命名右上點記u、左下記v，capacities：s→u2、s→v4、s→t2、u→v1、u→t3、v→t3。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：最大流7。</strong>把原圖右上空白點記u，左下記v。依序augment s→t 2、s→u→t 2、s→v→t 3，總2+2+3=7。各edge不超capacity，u/v流入流出守恆，故為合法flow。</p>
+<p>取cut S={s,v}、T={u,t}，由S到T的capacity為s→u 2+s→t 2+v→t 3=7；u→v反向穿cut不計。任何flow≤7，而已構造flow7，所以最優。其餘cuts {s}、{s,u}、{s,u,v}容量為8、10、8，枚舉也確認min-cut7。Ford–Fulkerson因augmenting paths選法可不同而中間steps不同，但最後max-flow value相同。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,212 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>硬體實際教學：從效能計算到作業系統與加速器</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>硬體實際教學：從效能計算到作業系統與加速器</h1>
+<p>本冊依 H01–H13 講解，每章都有帶做例題與附解析的練習。例題與練習為本教材自編，用來學會解題方法；原考古題另由每章末的「銜接原題」開啟。先遮住解析自行計算，再比較推理過程。</p>
+<p><a href="../08_實際教學.html">課程總入口</a> · <a href="00_範圍與重點.html">範圍與原題</a> · <a href="../04_讀書與教學順序.html">12階段安排</a></p>
+<h2 id="h01">H01 效能、CPI、加速比與功耗</h2>
+<p><a href="03_考古題詳解.html#h01">閱讀對應原題詳解</a></p>
+<h3>先理解：CPU究竟花時間在哪裡</h3>
+<p>程式執行時間可以拆成「要執行幾條指令」「每條平均幾個週期」「每個週期幾秒」。CPI 是 cycles per instruction；2 GHz 代表每秒2×10⁹個週期，而不是每秒一定完成2×10⁹條指令。</p>
+<pre><code data-language="text">CPU time = instruction count × average CPI / clock frequency
+average CPI = Σ(該類指令數比例 × 該類CPI)
+speedup = 舊執行時間 / 新執行時間</code></pre>
+<p>比較處理器時三個量都可能改變。相同程式碼換了編譯器，指令數也可能不同；只比較時脈不能判定誰較快。</p>
+<h3>帶做：加速30%的指令，為何不是只影響30%的時間</h3>
+<p>有10⁸條指令，50%類型A的CPI為1，30%類型B為3，20%類型C為2，時脈2 GHz。</p>
+<ol>
+<li>平均CPI＝0.5×1＋0.3×3＋0.2×2＝1.8。</li>
+<li>時間＝10⁸×1.8÷(2×10⁹)＝0.09秒。</li>
+<li>若B的CPI從3降為1.5，新平均CPI＝0.5＋0.45＋0.4＝1.35，時間0.0675秒。</li>
+<li>加速比＝0.09÷0.0675＝4/3。B原本佔的時間是0.9÷1.8＝50%，不是30%。</li>
+</ol>
+<p>Amdahl定律將同一件事寫成：若原時間中比例p可加速s倍，整體加速比為1/[(1−p)＋p/s]。本例p＝0.5、s＝2，仍得到4/3。</p>
+<p>功率是每秒耗能，能量則是功率乘時間。動態功率模型 P＝αCV²f 中，α是切換活動因子；若題目把它吸收到C，可寫CV²f。漏電功率須另算，不能自行忽略。</p>
+<h3>常見錯誤</h3>
+<p>把指令比例當時間比例；把 GHz 當週期時間；把低功率直接等同低能量。先標單位，最後才約分。</p>
+<h3>自己做</h3>
+<p>某程式原來20%的時間不能加速，其餘部分加速4倍，整體加速比多少？若V變為原本0.8倍、f為0.5倍，C與α不變，動態功率變成多少倍？</p>
+<details class="answer"><summary>展開練習解析</summary><p>整體時間比例＝0.2＋0.8/4＝0.4，因此加速2.5倍。動態功率比例＝0.8²×0.5＝0.32。若執行時間加倍，動態能量比例則是0.64；包含漏電時不能直接套此能量比例。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h01">H01代表題</a>。</p>
+<h2 id="h02">H02 資料表示與指令集</h2>
+<p><a href="03_考古題詳解.html#h02">閱讀對應原題詳解</a></p>
+<h3>先理解：位元本身沒有正負號的意義</h3>
+<p>同一串位元可解讀成 unsigned、two&#x27;s complement、浮點或指令。8-bit無號數範圍0–255；二補數有號範圍−128–127。負數−x可由x的位元反相再加1取得。這是固定寬度運算，不能漏掉前導0或符號位。</p>
+<p>浮點數則把數值分成符號、指數與有效數。對有隱藏1的正規化格式：值＝(−1)^sign × (1.fraction)₂ × 2^(exponent−bias)。非正規化數與特殊值要依該格式另處理；題目自訂格式不一定遵循IEEE全部規則。</p>
+<h3>帶做：兩種不同的編碼</h3>
+<p>先把−13寫成8-bit二補數：13＝00001101，反相11110010，再加1得11110011，也就是0xF3。若改以無號數看它，值為243，因為243−256＝−13。</p>
+<p>再考慮自訂8-bit正規化浮點：1個符號位、3個指數位、4個fraction位，bias＝3，保留隱藏1。−6.5＝−110.1₂＝−1.101₂×2²，因此sign＝1、exponent＝2＋3＝5＝101₂、fraction＝1010。合起來是1 101 1010，即0xDA，這裡恰好精確表示。</p>
+<p>組合語言中的位址也必須分清「值」和「存放值的地方」。例如 <code>lw x5, 8(x10)</code> 在x10＝1000時，到位址1008讀一個word，並非將1008直接放入x5。<code>addi</code>通常是對數值加立即數，<code>lw/sw</code>才訪問記憶體。呼叫遞迴函式時，callee若還會呼叫別人，就要依呼叫慣例保存會被覆蓋的返回位址和必要資料。</p>
+<h3>常見錯誤</h3>
+<p>把位址加8誤當跨8個word；所有浮點格式一律套bias＝127；做二補數時忘記固定寬度。</p>
+<h3>自己做</h3>
+<p>將−5寫為8-bit二補數；再用上述自訂浮點格式編碼＋1.5。</p>
+<details class="answer"><summary>展開練習解析</summary><p>5＝00000101，反相加1得11111011＝0xFB。1.5＝1.1₂×2⁰，因此sign＝0、exponent＝011、fraction＝1000，結果00111000＝0x38。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h02">H02代表題</a>。</p>
+<h2 id="h03">H03 資料路徑、邏輯電路與延遲</h2>
+<p><a href="03_考古題詳解.html#h03">閱讀對應原題詳解</a></p>
+<h3>先理解：資料如何在兩次時脈邊緣間走完</h3>
+<p>組合電路的輸出由當下輸入決定，例如AND、加法器、multiplexer；循序電路帶有狀態，例如register與flip-flop。CPU用控制訊號決定mux選哪條路、是否寫暫存器，以及ALU做什麼。</p>
+<p>單週期設計讓每條指令在一個週期完成，週期長度須容納最慢指令的路徑。多週期或管線將工作分段，但要考慮分段暫存器成本。組合電路「同時運作」不代表沿途延遲消失；串聯相加，平行路徑取最慢者。</p>
+<h3>帶做：找臨界路徑</h3>
+<p>暫存器輸出要80 ps，經過mux 120 ps、ALU 250 ps，終點暫存器setup time為50 ps。忽略clock skew與jitter，這條路至少需80＋120＋250＋50＝500 ps，對應最高時脈2 GHz。另一條只需350 ps的路不會決定整體週期。</p>
+<p>假如把ALU加速到150 ps，原路變400 ps。此時仍須重看所有路徑，不能只宣稱整顆CPU加速250/150倍。時脈改善要比較整體臨界路徑，而程式效能還受指令數、CPI和記憶體影響。</p>
+<p>用布林式看mux：二選一輸出為(¬s∧a)∨(s∧b)。s＝0選a，s＝1選b。這能把電路圖轉成可驗算的邏輯，而不只靠外觀猜功能。</p>
+<h3>自己做</h3>
+<p>若三條register-to-register路徑總延遲分別420、600、530 ps，最高時脈多少？只把420 ps的路縮到300 ps會改善最高時脈嗎？</p>
+<details class="answer"><summary>展開練習解析</summary><p>最小週期由600 ps決定，最高時脈為1/(600×10⁻¹²)≈1.667 GHz。縮短非臨界的420 ps路徑仍留下600 ps瓶頸，所以此時最高時脈不變。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h03">H03代表題</a>。</p>
+<h2 id="h04">H04 管線、hazard與分支預測</h2>
+<p><a href="03_考古題詳解.html#h04">閱讀對應原題詳解</a></p>
+<h3>先理解：重疊工作改善吞吐量</h3>
+<p>五階管線可把指令分成IF、ID、EX、MEM、WB。理想n條指令需要n＋4個週期；這是整批完成時間，並不是每條指令只需一個週期的延遲。</p>
+<p>data hazard源於資料相依；structural hazard是同時爭用硬體資源；control hazard來自還不知道下一個PC。forwarding將新結果直接送給後續指令，但資料必須已產生，不能把尚未從記憶體讀出的值轉送出去。</p>
+<h3>帶做：load-use為何仍可能停一拍</h3>
+<p>假設五階管線、單週期MEM、完整轉送，暫存器同週期先寫後讀。資料在load的MEM結束時才可用：</p>
+<pre><code data-language="text">cycle       1   2   3   4   5   6   7
+lw x1,0(x2) IF  ID  EX  MEM WB
+add x3,x1,x4    IF  ID  ID  EX  MEM WB</code></pre>
+<p>add若在第4週期進EX，load資料還在MEM中，因此保留一個bubble，使add在第5週期才進EX。兩條指令共7週期，對照理想的2＋4＝6，多一個stall。</p>
+<p>反之一般ALU結果可在EX結束後轉送，緊接的相依ALU指令在上述模型可不stall。分支錯誤預測還要flush多少指令，取決於分支在哪一階決定與取指策略，不是所有題都固定罰2拍。2-bit predictor通常用兩個強／弱方向狀態提供慣性；預測目標位址的BTB和預測taken與否是不同問題。</p>
+<h3>自己做</h3>
+<p>10條指令的五階管線，整段額外遇到3個stall週期及2個flush空週期，總週期與平均CPI各是多少？假設這些額外成本互不重疊。</p>
+<details class="answer"><summary>展開練習解析</summary><p>總週期＝10＋4＋3＋2＝19，整段平均CPI＝19/10＝1.9。若分析非常長的穩態程式，填滿／排空的4週期占比才會趨近0；不能在這個10條的小題直接省略。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h04">H04代表題</a>。</p>
+<h2 id="h05">H05 快取、TLB與記憶體階層</h2>
+<p><a href="03_考古題詳解.html#h05">閱讀對應原題詳解</a></p>
+<h3>先理解：把位址分成三個問題</h3>
+<p>cache以block搬資料。offset回答「block內第幾個byte」；index回答「到哪個set找」；tag回答「這個set內的資料是不是我要的block」。對byte-addressed、容量與block大小均為2的冪的快取：offset位元＝log₂(block bytes)，set數＝資料容量/(block大小×相連度)。容量若只指data，不要自行把tag開銷算進去。</p>
+<h3>帶做：4 KiB direct-mapped cache</h3>
+<p>假設位址32-bit、data容量4096 bytes、block 16 bytes。共有256個set，因此offset 4-bit、index 8-bit、tag 20-bit。</p>
+<p>用位址0x1234示範：block number＝0x1234÷16向下取整＝0x123；index＝0x123 mod 256＝0x23；tag＝0x123÷256向下取整＝1；offset＝4。0x1234與0x2234映到相同index但tag不同，所以可能互相逐出。改成2-way可讓兩者共存於一個set，但不是保證所有程式都零miss。</p>
+<p>AMAT的一層模型是hit time＋miss rate×miss penalty。若hit為1 ns、miss率5%、額外miss penalty為50 ns，AMAT＝3.5 ns。若題目給的miss時間已包含hit查找，要先統一成本定義。</p>
+<p>TLB存的是地址轉譯結果，cache存資料／指令。TLB miss後可能查page table成功；只有所需page不在主記憶體等條件下才發生對應缺頁，兩者不能畫等號。</p>
+<h3>自己做</h3>
+<p>32-bit位址，8 KiB data、32-byte block、2-way cache。tag/index/offset各幾位？hit time＝2 ns、miss rate＝10%、額外miss penalty＝40 ns時，AMAT是多少？</p>
+<details class="answer"><summary>展開練習解析</summary><p>set數＝8192/(32×2)＝128，故index 7位、offset 5位、tag＝32−7−5＝20位。AMAT＝2＋0.1×40＝6 ns。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h05">H05代表題</a>。</p>
+<h2 id="h06">H06 核心、程序與執行緒</h2>
+<p><a href="03_考古題詳解.html#h06">閱讀對應原題詳解</a></p>
+<h3>先理解：資源容器與執行狀態</h3>
+<p>process可視為地址空間與資源的容器；thread代表執行中的控制流程。同一process的threads通常共享程式、全域資料與heap，但各有自己的register狀態、program counter與stack。共享地址空間表示可透過合法指標存取別人的stack內容，並不表示所有thread使用同一份stack。</p>
+<p>system call是受控進入核心的介面。一般流程是把服務編號與參數放到約定位置，執行適當的trap/syscall指令，硬體切換權限及入口，核心驗證參數並派送服務，最後返回使用者模式。普通CALL本身不能授權使用者取得核心權限。</p>
+<h3>帶做：fork不是「讓同一份程式繼續共用所有東西」</h3>
+<p>假設單執行緒POSIX程式，fork成功，沒有其他程序建立，且最後的printf只執行一次：</p>
+<pre><code data-language="c">int x = 3;
+pid_t pid = fork();
+if (pid == 0) x += 2;
+else x += 7;
+printf(&quot;%d\n&quot;, x);</code></pre>
+<p>child中的pid為0，印5；parent中的pid為child PID，印10。兩個值的輸出先後不保證。fork之後是兩個地址空間；即使以copy-on-write暫時共用實體頁，語意上也不讓child改x直接改到parent的x。</p>
+<p>exec成功後替換目前process的程式映像，並非再額外產生一個process；成功時不返回舊程式的下一行。多執行緒process呼叫fork的細節更複雜，child通常只保留呼叫它的thread，其他thread持有的鎖可能成為問題。</p>
+<h3>自己做</h3>
+<p>單執行緒process連續執行兩次無條件fork，全部成功，且沒有提前結束，共有幾個process會走到後方？exec成功本身會再加一個嗎？</p>
+<details class="answer"><summary>展開練習解析</summary><p>第一次後2個，兩者各再fork一次後共4個。exec成功替換呼叫者的映像，不因此增加process數。答案假設每個process都確實執行兩個fork呼叫。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h06">H06代表題</a>。</p>
+<h2 id="h07">H07 CPU排程與即時系統</h2>
+<p><a href="03_考古題詳解.html#h07">閱讀對應原題詳解</a></p>
+<h3>先理解：先把時間指標定義清楚</h3>
+<p>在只有一段CPU burst、無I/O的小模型中，turnaround＝完成時間−到達時間；waiting＝turnaround−CPU burst；response＝首次開始執行−到達時間。對有I/O阻塞的模型，waiting還須排除阻塞時間，不能直接沿用單burst式。</p>
+<p>FCFS按先來順序；SJF挑最短下一段burst；SRTF可搶占，挑最短剩餘時間；RR輪流分配quantum。實際題目必須給定或約定同時到達、相同優先權的tie-breaking。</p>
+<h3>帶做：非搶占SJF也可能先執行長工作</h3>
+<p>P1在0到達、burst＝5；P2在1到達、burst＝2；P3在2到達、burst＝1。採非搶占SJF、忽略切換成本。</p>
+<p>時間0只有P1，不能預知未來而空等P3；P1執行0–5。時間5，在等待者中先選P3，執行5–6，再P2執行6–8。等待時間P1＝0、P2＝6−1＝5、P3＝5−2＝3，平均8/3。</p>
+<p>若換SRTF且等長不搶占：P1在1被P2搶占；時間2的P2剩1與P3的1相同，先保留P2。後續順序P2完成於3、P3於4、P1於8。比較演算法時必須保持tie規則一致。</p>
+<p>即時系統關心deadline，不只是平均waiting。EDF挑最早絕對deadline；它在特定單處理器、可搶占等模型有最優性，不能直接搬去非搶占、多核心或含額外限制的題目。</p>
+<h3>自己做</h3>
+<p>P1、P2都在0到達，burst分別5、3；RR quantum＝2，初始順序P1、P2，忽略成本。求完成時間及等待時間。</p>
+<details class="answer"><summary>展開練習解析</summary><p>甘特圖：P1 0–2、P2 2–4、P1 4–6、P2 6–7、P1 7–8。完成時間P1＝8、P2＝7；等待P1＝8−5＝3、P2＝7−3＝4，平均3.5。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h07">H07代表題</a>。</p>
+<h2 id="h08">H08 同步、互斥與死結</h2>
+<p><a href="03_考古題詳解.html#h08">閱讀對應原題詳解</a></p>
+<h3>先理解：錯誤通常發生在「中間」</h3>
+<p><code>count++</code>可能包含load、加1、store。兩個threads若都先讀到0，再各寫1，最後變1，並非預期2。這是未同步的read-modify-write競爭；使用語言層級的共享非原子變數還可能構成data race，不能依賴單一實作的交錯輸出。</p>
+<p>互斥只保證不會同時進critical section；progress避免無人在內卻無法決定誰進；bounded waiting要求一個thread申請後，別人能插隊的次數有界。三者不同，測一個交錯成功不代表證明全部交錯都正確。</p>
+<h3>帶做：用semaphore表達「先做A，再做B」</h3>
+<p>假設wait與signal是正確實作的原子semaphore操作：</p>
+<pre><code data-language="text">semaphore done = 0
+Thread 1:  執行A; signal(done)
+Thread 2:  wait(done); 執行B</code></pre>
+<p>若Thread 2先跑，wait會阻塞直到A完成。若Thread 1先跑，signal留下可用permit，Thread 2之後不用等待。若done初始化為1，B可能先執行，所以這裡不能把它誤當mutex初值。</p>
+<p>mutex用途的binary semaphore常初始化1：wait(lock)、critical section、signal(lock)。若所有人都用同一鎖，可保護共享狀態，但持鎖等待另一把鎖仍可能死結。</p>
+<p>死結的四個必要條件是mutual exclusion、hold-and-wait、no preemption、circular wait。統一全域鎖順序可破壞circular wait：所有threads都先拿L1再拿L2，就不能一方拿L1等L2、另一方拿L2等L1。</p>
+<h3>自己做</h3>
+<p>T1拿住L1後等L2；T2拿住L2後等L1。若只把兩把mutex都換成spinlock，能解決嗎？如何用鎖順序修正？</p>
+<details class="answer"><summary>展開練習解析</summary><p>不能。busy waiting只是等待方式改變，循環相依仍存在。讓T1、T2都先取得L1再取得L2，完成後反序釋放，可排除這組循環等待。這不自動保證公平性，仍須另外分析。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h08">H08代表題</a>。</p>
+<h2 id="h09">H09 虛擬記憶體與替換</h2>
+<p><a href="03_考古題詳解.html#h09">閱讀對應原題詳解</a></p>
+<h3>先理解：頁號改變，頁內位移不變</h3>
+<p>virtual address拆成VPN和offset；page table將VPN映成physical frame number，再與offset組合。page size是2的冪時，可直接用高低位元切割。多層page table減少稀疏地址空間所需的頁表配置，但一次TLB miss可能需要多次讀記憶體走訪。</p>
+<h3>帶做：先翻譯，再談缺頁</h3>
+<p>16-bit虛擬位址，page size＝256 bytes＝2⁸，因此VPN與offset各8-bit。虛擬位址0x1234的VPN＝0x12、offset＝0x34。若page table指出VPN 0x12在frame 0xA，physical address＝0xA×256＋0x34＝0xA34。</p>
+<p>若TLB沒有0x12但page table指出它已在frame 0xA，這次只是TLB miss。若該頁目前不在實體記憶體，核心才要處理缺頁，可能讀磁碟、選victim、更新映射並重啟指令。</p>
+<p>replacement再看一個小例子：兩個frames、起初空，reference string為1,2,1,3,1。LRU在讀到3時淘汰2，總共3次fault；FIFO在讀到3時淘汰最早進來的1，最後的1又fault，共4次。hit通常不改FIFO入場順序，卻會更新LRU最近使用順序。</p>
+<p>copy-on-write先讓parent與child共享受保護實體頁。某一方寫入時觸發保護fault，核心確認是合法COW，再配置／複製並更新映射。不是所有保護fault都是COW；真正非法寫入不能靠複製頁來「修好」。</p>
+<h3>自己做</h3>
+<p>page size＝1024 bytes，虛擬位址十進位2500，該VPN映到frame 7。求VPN、offset、physical address。</p>
+<details class="answer"><summary>展開練習解析</summary><p>2500＝2×1024＋452，因此VPN＝2、offset＝452。physical address＝7×1024＋452＝7620。翻譯時保持offset 452不變。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h09">H09代表題</a>。</p>
+<h2 id="h10">H10 檔案、I/O與儲存</h2>
+<p><a href="03_考古題詳解.html#h10">閱讀對應原題詳解</a></p>
+<h3>先理解：資料block和「指向資料的block」不是同一種成本</h3>
+<p>連續配置易於順序與隨機存取，但成長和外部碎片可能成為問題；鏈結配置要沿指標找後續block；索引配置把資料block地址放在索引中。inode可同時含direct與不同層數的indirect pointers。題目問「最大檔案資料量」或「總配置空間」時，是否包含索引block要分開回答。</p>
+<h3>帶做：單層與雙層indirect的容量</h3>
+<p>block大小4096 bytes、pointer 8 bytes，一個索引block能放512個pointer。假設inode有10個direct、1個single-indirect、1個double-indirect，而且不考慮檔案大小欄位等其他限制。</p>
+<p>可指到的data blocks＝10＋512＋512²＝262666。因此最大資料量為262666×4096＝1,075,879,936 bytes。double-indirect的第一層指向512個第二層索引block，每個第二層再指512個data blocks，不能只加兩個512。</p>
+<p>若檔案只需600個data blocks：先用10個direct、512個single，還有78個經double。額外索引block為single的1個，加double的根1個與第二層1個，共3個。data共600 blocks，但配置共603 blocks；不另計inode本身。</p>
+<p>I/O還要注意單位：4096-byte block包含8個512-byte sectors。DMA可降低CPU逐字節搬運的負擔，但設定、完成通知與記憶體一致性仍有成本。</p>
+<h3>自己做</h3>
+<p>同樣4096-byte block、8-byte pointer，inode有4個direct與1個single-indirect，沒有其他指標。最大data blocks是多少？讀入single-indirect已知不在cache時，要定位並讀取該區一個data block，至少需幾次block讀取？假設inode已在記憶體。</p>
+<details class="answer"><summary>展開練習解析</summary><p>最大為4＋512＝516個data blocks。先讀1個single-indirect index block取得地址，再讀1個data block，至少2次；若索引本來在cache則只需資料讀取。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h10">H10代表題</a>。</p>
+<h2 id="h11">H11 多核、平行與一致性</h2>
+<p><a href="03_考古題詳解.html#h11">閱讀對應原題詳解</a></p>
+<h3>先理解：更多核心不會自動消除串行部分</h3>
+<p>平行化有工作切分、負載平衡、通訊與同步等成本。Amdahl模型先提供一個理想上界：若串行比例25%，兩核只能把另75%除以2，總時間剩0.625，speedup＝1.6；無限多核也最多加速4倍。</p>
+<p>cache coherence處理同一記憶體位置在不同cache副本的協調。memory consistency描述不同位置的讀寫對其他threads可呈現什麼順序；兩者不是同義詞。即使硬體維持coherence，程式仍須依語言與平台模型使用適當同步。</p>
+<h3>帶做：MESI中的讀取與寫入</h3>
+<p>用常見write-invalidate、write-back的MESI簡化模型，初始兩核都沒有block X：</p>
+<ol>
+<li>C0讀X，若其他核無副本，可進E（exclusive clean）。</li>
+<li>C1也讀X，兩核有相同的乾淨副本，通常都成S（shared）。</li>
+<li>C0要寫X，先取得獨占寫入權，讓C1副本失效，C0成M（modified），C1成I。</li>
+</ol>
+<p>M表示資料已改、主記憶體可能仍舊；I表示此cache line不能作有效資料來源。真實轉移與資料供應細節依協定實作，但寫前需取得權限的概念不變。</p>
+<p>false sharing則是兩核修改不同變數，但變數恰在同一cache line。邏輯上沒有共用同一變數，硬體仍以整個line維持coherence，因此line來回失效。padding可能改善此問題，但是否有效取決於配置與line大小。</p>
+<h3>自己做</h3>
+<p>程式10%時間無法平行，90%可理想分到4核。speedup是多少？若兩核分別頻繁修改同一64-byte line內不同的4-byte計數器，是否一定沒有coherence流量？</p>
+<details class="answer"><summary>展開練習解析</summary><p>時間比例＝0.1＋0.9/4＝0.325，加速比＝1/0.325＝40/13≈3.077。不同計數器仍可能false sharing，並非一定沒有coherence流量。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h11">H11代表題</a>。</p>
+<h2 id="h12">H12 GPU／加速器與AI工作負載</h2>
+<p><a href="03_考古題詳解.html#h12">閱讀對應原題詳解</a></p>
+<h3>先理解：算得快，資料也必須送得來</h3>
+<p>算術強度arithmetic intensity＝計算量FLOPs／從指定層級搬運的bytes。roofline的簡化效能上界為min(peak compute, sustained bandwidth×intensity)。必須說清是哪一層記憶體與哪一種計算精度；peak不是每個工作負載都能達到的實測值。</p>
+<h3>帶做：先找瓶頸，再判斷量化的收益</h3>
+<p>加速器peak＝100 TFLOP/s、持續頻寬＝2 TB/s，工作負載intensity＝10 FLOP/byte。頻寬屋頂＝20 TFLOP/s，小於100，因此在此模型受頻寬限制。理想上把intensity提高到50，才碰到compute屋頂。</p>
+<p>再看7 billion個參數：FP16每個2 bytes，權重約14 GB；INT4每個0.5 byte，約3.5 GB，均採十進位GB且暫不含scale、metadata與activation。若每token都要從50 GB/s的介面完整傳一次權重，光傳輸下限分別是0.28秒與0.07秒。這不能直接宣稱端到端必定加速4倍，因為反量化、其他計算與資料搬移仍可能存在。</p>
+<p>若傳輸10 ms、計算2 ms，完全不重疊時一層12 ms；理想double buffering的長串穩態每層可接近max(10,2)＝10 ms，首尾仍有填入排空成本。</p>
+<p>GPU的SIMT把多個threads放入warp共同發出指令。分支divergence可能讓不同路徑分段執行，coalescing則關心threads的地址能否合併成較少記憶體transaction；這兩種divergence／存取問題不要混為一談。</p>
+<h3>自己做</h3>
+<p>peak為60 TFLOP/s，頻寬3 TB/s，intensity＝8 FLOP/byte。在roofline簡化模型的上界是多少？提高peak到120、其他不變能否改變此上界？</p>
+<details class="answer"><summary>展開練習解析</summary><p>頻寬屋頂＝3×8＝24 TFLOP/s，故上界min(60,24)＝24。只提高peak到120，仍為min(120,24)＝24；需要改善頻寬或資料重用，才可能突破此上界。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h12">H12代表題</a>。</p>
+<h2 id="h13">H13 保護、安全與系統情境</h2>
+<p><a href="03_考古題詳解.html#h13">閱讀對應原題詳解</a></p>
+<h3>先理解：用機制解釋安全性</h3>
+<p>user/kernel mode限制可執行的特權操作；page permissions與地址空間隔離限制可讀寫的區域；least privilege讓工作只持有所需權限。加密儲存保護特定威脅下的離線資料，但不能自動阻止已取得合法解密權限的process讀資料。</p>
+<p>權限檢查要考慮「檢查時」與「使用時」是否仍是同一個對象。TOCTOU（time-of-check to time-of-use）問題，是中間狀態被其他人改變，使先前的檢查失去意義。</p>
+<h3>帶做：為何先檢查路徑再開檔仍可能不安全</h3>
+<p>一個有較高權限的服務先檢查路徑A可否存取，稍後再open(A)。若另一方可在這段空隙替換A指向的對象，服務真正打開的可能不是剛才檢查的檔案。</p>
+<p>分析時先問：攻擊者能改什麼？服務實際使用哪個對象？檢查與使用是否綁定同一個handle／物件？較穩健的設計會使用能避免這類競爭的操作與物件引用，並縮小服務權限；不是只把檢查函式再呼叫一次就保證安全。</p>
+<p>系統情境也會改變目標。手機可能重視能量與待機，AI服務重視吞吐及記憶體頻寬，安全關鍵即時任務重視最壞時間與deadline。平均延遲很好，仍可能有少數任務錯過期限。</p>
+<h3>自己做</h3>
+<p>某控制系統每個任務deadline為10 ms。A排程平均4 ms、最壞15 ms；B平均6 ms、最壞9 ms，且這些最壞界已包含全部必要成本。只就「是否保證符合deadline」選哪個？能否由平均值判定？</p>
+<details class="answer"><summary>展開練習解析</summary><p>B的已知最壞界9 ms小於10 ms，符合此項保證。A的15 ms超過deadline，平均較低不能排除失敗。實際系統還須確認最壞界的假設、負載及成本覆蓋，但不能用平均時間取代最壞分析。</p></details>
+<p>銜接原題：<a href="00_範圍與重點.html#h13">H13代表題</a>。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

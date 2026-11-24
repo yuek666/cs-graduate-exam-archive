@@ -1,0 +1,16 @@
+Below is the Bellman-Ford Shortest Path Algorithm (BFSPA). The input of the BFSPA is a weighted directed graph G=(V,E) and a specific source node s, where V is the node set and E is the edge set and every edge in E has a negative or positive weight. For every node x in V−{s}, the BFSPA can derive the shortest path from s to x and output the sum of weights of all edges on the path. Modify the algorithm to determine if the given graph has a negative-weighted cycle. The output of your modified algorithm is “YES” if the graph has a negative-weighted cycle; “NO”, otherwise. You should write down the whole modified algorithm including the input, the output and all steps. Note that the BFSPA uses indentation to represent the block structure. So please use the indentation properly when writing the modified BFSPA algorithm. (12 points)
+
+    Algorithm BFSPA
+    Input: A weighted digraph G=(V,E), a source node s and a two
+           dimension array w, where V is the node set, E is the edge set, and
+           w[x][y] is the weight of the edge (x,y)
+    Output: An array d, where d[x] represents the sum of weights of all
+            edges on the shortest path from s to x, a node in V−{s}
+    1. d[s]←0;
+    2. for every node x in V−{s}
+    3.     d[x]←∞
+    4. for i←1 to |V|−1 do
+    5.     for every edge (x,y) in E do
+    6.         If d[y] > d[x]+w[x][y] then
+    7.             d[y]←d[x]+w[x][y]
+    8. return d

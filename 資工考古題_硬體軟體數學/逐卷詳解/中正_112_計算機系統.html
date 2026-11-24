@@ -1,0 +1,605 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正112｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正112｜計算機系統逐題詳解</h1>
+<p>本卷共18題，已逐題分析全部題號。 其中10題提供答案與詳解，8題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>三部分重複編號，SG1–SG5對應I單選，MG1–MG5對應II複選，F1–F8對應III填空。填空(a)–(j)保留在F1–F8原主題內，共18題號；原卷單選多解與缺少時序／安全性前提另列疑義。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>QSG1</td><td>a依FCFS tie；其他tie可b</td><td>疑義待確認</td><td><a href="#qsg1">閱讀解析</a></td></tr><tr><td>QSG2</td><td>a：page cache</td><td>已詳解</td><td><a href="#qsg2">閱讀解析</a></td></tr><tr><td>QSG3</td><td>d預期；relative benchmark定義另述</td><td>疑義待確認</td><td><a href="#qsg3">閱讀解析</a></td></tr><tr><td>QSG4</td><td>c/e皆成立，單選疑義</td><td>疑義待確認</td><td><a href="#qsg4">閱讀解析</a></td></tr><tr><td>QSG5</td><td>c/e均非普遍正確</td><td>疑義待確認</td><td><a href="#qsg5">閱讀解析</a></td></tr><tr><td>QMG1</td><td>bce錯</td><td>已詳解</td><td><a href="#qmg1">閱讀解析</a></td></tr><tr><td>QMG2</td><td>a：CAS</td><td>已詳解</td><td><a href="#qmg2">閱讀解析</a></td></tr><tr><td>QMG3</td><td>acd</td><td>已詳解</td><td><a href="#qmg3">閱讀解析</a></td></tr><tr><td>QMG4</td><td>bcd；a取決memory ports</td><td>疑義待確認</td><td><a href="#qmg4">閱讀解析</a></td></tr><tr><td>QMG5</td><td>abd分別處理RAW/name dependencies</td><td>已詳解</td><td><a href="#qmg5">閱讀解析</a></td></tr><tr><td>QF1</td><td>2³³B；C-SCAN缺起點方向</td><td>疑義待確認</td><td><a href="#qf1">閱讀解析</a></td></tr><tr><td>QF2</td><td>circular wait</td><td>已詳解</td><td><a href="#qf2">閱讀解析</a></td></tr><tr><td>QF3</td><td>物理上限(2,0,1,4)；原狀態unsafe</td><td>疑義待確認</td><td><a href="#qf3">閱讀解析</a></td></tr><tr><td>QF4</td><td>RAID</td><td>已詳解</td><td><a href="#qf4">閱讀解析</a></td></tr><tr><td>QF5</td><td>−0.875</td><td>已詳解</td><td><a href="#qf5">閱讀解析</a></td></tr><tr><td>QF6</td><td>3.375倍</td><td>已詳解</td><td><a href="#qf6">閱讀解析</a></td></tr><tr><td>QF7</td><td>h+2ns／h+0.6ns；hit time未給</td><td>疑義待確認</td><td><a href="#qf7">閱讀解析</a></td></tr><tr><td>QF8</td><td>1000001/1001≈999.002</td><td>已詳解</td><td><a href="#qf8">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="qsg1">QSG1 CPU與I/O交錯下的等待時間排程</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QSG1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正112計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsg1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 ,
+Considerthe following situation, each CPU 0 / 0 burst in a process happens sequentiallyfrom left to
+right. Which process will be run at timing 23 by using the optimal scheduling algorithm for achieving
+the smallest average waiting time?
+(a) PI
+(b) P2
+(c) P3
+(d ) P4
+(e) P5
+I/O Burst
+/ 0 b urst
+CPU Burst
+CPU burst
+CPU burst
+Arrival time
+3
+3
+5
+5
+5
+0
+5
+2
+5
+5
+2
+5
+0
+3
+8
+2
+1
+4
+7</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單選。各process的CPU/IO bursts依左至右發生，若用讓平均waiting time最小的optimal scheduling algorithm，t=23執行哪個process？aP1、bP2、cP3、dP4、eP5。資料（CPU1,IO1,CPU2,IO2,CPU3；arrival）：P1=(3,6,3；5)、P2=(5,0,5,0,5；2)、P3=(5,2,5,2,5；0)、P4=(3,4,8；2)、P5=(1,2,4；7)。原題未指定同長burst的tie-break。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：以SJF／SRTF並同長採先進ready queue者優先，t=23為P1、選a；題目未給tie-break，不能說結果唯一。</strong>時間區間採左含右不含，IO可與CPU重疊。</p>
+<div class="tablewrap"><table><thead><tr><th>時間</th><th>CPU</th></tr></thead><tbody><tr><td>0–5</td><td>P3</td></tr><tr><td>5–8</td><td>P4</td></tr><tr><td>8–9</td><td>P5</td></tr><tr><td>9–12</td><td>P1</td></tr><tr><td>12–16</td><td>P5</td></tr><tr><td>16–21</td><td>P2</td></tr><tr><td>21–24</td><td>P1</td></tr></tbody></table></div>
+<p>t=5時P4早在2到達，其3cycle burst與剛到P1的3相同，所以採FCFS tie時先P4；P1在12進IO到18，21開始第二burst，t23確為P1。離散cycle模擬SJF與保留目前工作優先的SRTF均核得此表。</p>
+<p>若t=5同為3cycle時改選P1，也合法：0–5 P3，5–8 P1，8–9 P5，9–12 P4，12–16 P5，16–19 P1，19–24 P2，此時t23為P2。故tie-break確實影響選項，不只是形式上的疑慮。另外「SJF最小平均等待」的常見教材定理有其單CPU burst／到達模型，不能無條件宣稱對所有已知未來I/O交錯皆為全域最優；本文清楚採最短下一個CPU burst的通常出題模型。</p>
+<h2 id="qsg2">QSG2 Unified virtual memory的快取</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QSG2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正112計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsg2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ,
+Unified virtual memory uses
+to cache both process page and file data.
+(a) page cache
+(b) double cache
+(c) buffer cache
+(d) disk block cache
+(e) CPLJ cache</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Unified virtual memory用什麼同時快取process page與file data？</p>
+<p>(a)page cache；</p>
+<p>(b)double cache；</p>
+<p>(c)buffer cache；</p>
+<p>(d)disk block cache；</p>
+<p>(e)CPU cache。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，page cache。</strong>Unified caching讓process pages與file-backed data由統一的page機制管理，減少傳統buffer cache與virtual-memory cache各留同一份內容的double caching。CPU cache是更低層的硬體機制，不能代替此處OS的page cache。</p>
+<h2 id="qsg3">QSG3 MIPS與Relative MIPS的比較限制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QSG3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正112計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsg3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 ,
+Which ofthe foilowing is true? Here &quot;MIPS&quot; means million instructions per second.
+( 司 FortWO programs, their MiPSs are the same while they are executed on the same computer.
+(b) MiPS is a good metric to measure performance.
+) Two programs running the same machine have the same MIPS.
+(d) Relative MlPScannot reflect the execution time ofa program.
+(e) MIPS can represent the execution time ofa program on a given machine,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>MIPS為million instructions per second，單選何者正確？</p>
+<p>(a)兩個program在同一computer執行，MIPS相同；</p>
+<p>(b)MIPS是好的效能指標；</p>
+<p>(c)兩個program在同machine有相同MIPS；</p>
+<p>(d)Relative MIPS不能反映program execution time；</p>
+<p>(e)MIPS可代表program在給定machine的execution time。a/c原文為重複相近敘述，照錄。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：預期d是在表達MIPS本身不足決定execution time，但「Relative MIPS」若指定reference，確可與時間成反比。</strong></p>
+<p>Absolute MIPS=instruction count/(time×10⁶)=clock/(CPI×10⁶)。不同program在同machine可有不同instruction mix及CPI，故a/c均錯；單看MIPS、未看instruction count，不能一般地比較執行時間，b/e也不能無條件成立。例：10⁹instructions at100MIPS需10s，10⁸instructions at50MIPS僅2s，MIPS較高反而較慢。</p>
+<p>若本題把d的relative MIPS只當一個無reference資訊的速率數字，d是其通常想選的「不能單憑MIPS決定time」。但relative MIPS的常見定義為M_ref×T_ref/T_test；同一program、固定reference已知時，T_test=M_ref×T_ref/M_relative，明明能反推time。因此不能把d的「cannot」寫成對所有relative benchmark定義皆成立；本題用語不足以保證一個無條件正確單選。</p>
+<h2 id="qsg4">QSG4 算術硬體與Signed overflow的單選疑義</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QSG4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正112計算機系統原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsg4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 ,
+Which ofthe following is true?
+(a) Floating-point addition is associative.
+(b) Right shift instruction is the same as integer division by a power of 2.
+) The hardware of multiplication and division can be the sam
+(d) Booth&#x27;s algorithm is used to addiüon.
+(e) Overflow occurs while adding tWO positive numbers and the sum is negative.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單選何者正確？</p>
+<p>(a)floating-point addition符合結合律；</p>
+<p>(b)right shift等同除以2的冪的integer division；</p>
+<p>(c)multiplication與division硬體可以相同；</p>
+<p>(d)Booth algorithm用於addition；</p>
+<p>(e)兩個正數相加得到負數表示overflow。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：c與e均可成立，單一選擇的題型不一致。</strong>c說multiply/divide hardware「can be the same」：可用共同adder/subtractor、shift registers及控制datapath支援兩者，不要求兩個instruction的微步驟完全相同。e在固定寬度two&#x27;s-complement signed arithmetic下，兩個正數相加卻成負數，確是signed overflow判據。</p>
+<p>a錯：有限精度floating addition不保結合律。b不能一般成立：負整數arithmetic right shift常向−∞取整，C等語言的signed integer division向0，例如−3&gt;&gt;1常為−2而−3/2=−1；logical shift更不同。d錯：Booth是有號乘法的編碼／累加策略，不是一般加法演算法。</p>
+<p>這裡談硬體overflow，不主張C的signed overflow會保證wrap成負數；C層面超範圍是undefined behavior。若出題只預期e，需要把c另加禁止共用datapath的條件才能排除它。</p>
+<h2 id="qsg5">QSG5 RISC與CISC的always敘述</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QSG5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正112計算機系統原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號QSG5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正112計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsg5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+5.
+Which ofthe foilowing is false, where RISC and CISC stand for &quot;reduced instruction set computer&quot; and
+compiex instruction set computer&quot;?
+( 司 RISC has fewer instructions than 050
+(b) RISC has fewer addressing modes than 050
+
+〔PDF 第 3 頁〕
+系所組別 : 資訊工程學系一甲組
+( ) CISC always has better performance than RISC.
+(d) RISC is suitable for mobile devices.
+(e) CISC always consumes rnuch power than RISC.
+II. 多重選擇題 : 所有答案必須符合才算分 , 每題 5 分 。
+本科目共 4 頁
+第 2 頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單選何者錯？RISC為reduced、CISC為complex instruction set computer。</p>
+<p>(a)RISC比CISC instructions較少；</p>
+<p>(b)RISC addressing modes較少；</p>
+<p>(c)CISC總比RISC效能好；</p>
+<p>(d)RISC適用mobile devices；</p>
+<p>(e)CISC總比RISC耗更多power。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：c與e都不是普遍事實，原題單選無唯一錯項。</strong>CISC不保證always有較好performance；也不保證always消耗更多power，因功耗／能效取決於微架構、製程、頻率、工作負載與實作。兩個always都不能由ISA分類推出。</p>
+<p>a/b是傳統教學中的相對簡化：RISC強調較簡單規則的instructions/addressing modes，不能對現代每一對ISA逐字保證instruction數較少；d則說RISC適用mobile devices，並非說只有RISC才適用，可成立。若題目預期c，是採傳統簡化功耗比較，但e的always仍需修成一般趨勢或具體機型比較。</p>
+<h2 id="qmg1">QMG1 檔案、Cache、DMA與Disk geometry</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMG1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正112計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmg1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. Which of the following statements are incorrect?
+(a) Filenames are usually stored in directory files.
+(b) Mounting points are usually regular files.
+(c) The technique used to improve 1/0 efficiency by temporarily storing repeatedly-used data is called
+buffering.
+(d) DMA controller are efficient for large 1/0 requirements.
+(e) Modern operating system usually knows the geometry of disks.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選錯項：</p>
+<p>(a)filenames通常放directory files；</p>
+<p>(b)mounting points通常regular files；</p>
+<p>(c)暫存反覆使用資料以提高IO效率稱buffering；</p>
+<p>(d)DMA對大量IO有效率；</p>
+<p>(e)現代OS通常知道disk geometry。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、c、e為錯項。</strong>a對：directory entries一般保存filename及指向file metadata的資訊。b錯：mount point通常為directory，不是regular file。c描述「暫存反覆用的資料」是caching；buffering主要處理速率、傳輸單位或生產／消費時序差。</p>
+<p>d對：DMA對大量IO省去CPU逐字搬運的成本。e錯：現代磁碟通常向OS提供logical blocks，實體geometry與內部remapping等由controller隱藏，OS不通常掌握真實每軌sector及磁頭幾何；介面回報的legacy logical CHS不等於真geometry。</p>
+<h2 id="qmg2">QMG2 硬體同步工具</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMG2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正112計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmg2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Which of the following terms is a hardware-based synchronization tool?
+(a) CAS instruction
+(b) Peterson&#x27;s Solution
+(c) DMA
+(d) Banker&#x27;s algorithms
+(e) MMU</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選何者hardware-based synchronization tool？</p>
+<p>(a)CAS instruction；</p>
+<p>(b)Peterson solution；</p>
+<p>(c)DMA；</p>
+<p>(d)Banker algorithms；</p>
+<p>(e)MMU。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，CAS instruction。</strong>Compare-and-swap將比較記憶體值與條件更新做為atomic primitive，可建mutex、lock-free結構等。Peterson是software protocol；DMA搬資料、Banker避免不安全配置、MMU作位址轉換與保護，都不是本題所問的硬體atomic synchronization primitive。</p>
+<h2 id="qmg3">QMG3 必須Context switch的情況</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMG3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正112計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmg3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Which of the following situation must induce the context switch?
+(a) When a process is complete.
+(b) When an interrupt occurs.
+(c) When the state of a process moves from waiting to running.
+(d) When the state of a process moves from running to waiting.
+(e) When a system call is being called.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選何者必造成context switch？</p>
+<p>(a)process完成；</p>
+<p>(b)interrupt發生；</p>
+<p>(c)process由waiting成running；</p>
+<p>(d)由running成waiting；</p>
+<p>(e)呼叫system call。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、c、d。</strong>Process完成後須交還scheduler並轉向另一process或idle；waiting的process要成running，必須被dispatch並恢復它的context（一般狀態圖先waiting→ready再ready→running）；running→waiting則目前process阻塞，須切走。</p>
+<p>Interrupt與system call只保證進入對應handler／kernel服務，不保證換成不同process；例如讀取時鐘的syscall可直接返回原process。不要把user/kernel mode switch一律算成process context switch。</p>
+<h2 id="qmg4">QMG4 RAW、WAW與Structural hazard條件</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMG4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正112計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 112 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+( ) CISC always has better performance than RISC.
+(d) RISC is suitable for mobile devices.
+(e) CISC always consumes rnuch power than RISC.
+II. 多重選擇題 : 所有答案必須符合才算分 , 每題 5 分 。
+本科目共 4 頁
+第 2 頁
+1.
+2 、
+引
+4.
+Which ofthe following statements are incorrect?
+(a) Filenames are usually stored in directory files.
+(b) Mounting points are usual&#x27;y regular files.
+(c) The technique used to improve | / 0 efficiency by temporarily storing repeatedly-used data is called
+buffering.
+(d) DMA controller are efficient for large 丨 / 0 requirements.
+(e) Modern operating system usually knows the geometry of disks.
+Which ofthe following terms is a hardware-based synchronization tool?
+(a) CAS instruction
+(b) Peterson&#x27;s Solution
+DMA
+(d) Banker&#x27;s algorithms
+(e) MMU
+Which Ofthe following situation must induce the context switch?
+(a) When a process is complete.
+(b) When an interrupt occurs.
+(c)When the state Ofa process moves from waiting tO running.
+(d) When the state Ofa process moves from running to waiting.
+(e) When a system call is being called.
+A pipelining consists offive stages: IF (lnstruction Fectching), ID (lnstruction Decoding), Exe (Execution),
+Mem (Memory), and WB (Write Back). For the following code shown in F gure 1 , what types of
+dependencies or hazards are there in this COde?
+lw $ 1 ,
+lw $ 2 ,
+add $ 3 ,
+lw $ 1 ,
+lw $ 1 ,
+10 ( $ 0 )
+20 ( $ 0 )
+$ 2 , $ 4 ,
+30 ( )
+40 ( $ 0 )
+Figure 1
+( 司 StructuraI hazard
+(b) Data hazard
+伈 ) Data dependency
+(d) Output dependency
+(e) ControI hazard</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Pipeline有IF/ID/EX/MEM/WB五stages。Figure1依序lw $1,10($0); lw $2,20($0); add $3,$2,$4; lw $1,30($0); lw $1,40($0)。有哪些dependencies/hazards？</p>
+<p>(a)structural hazard；</p>
+<p>(b)data hazard；</p>
+<p>(c)data dependency；</p>
+<p>(d)output dependency；</p>
+<p>(e)control hazard。原add最後多餘逗號保留在原文影像。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：b/c/d成立；a取決於instruction與data memory是否共用單port，題幹僅列五stage未明說。</strong>lw $2,20($0)的結果被緊接add $3,$2,$4讀，是RAW data dependency，標準五stage產生load-use hazard，故b/c。多條lw寫$1，有WAW output dependency，故d；標準in-order、固定WB順序下不代表會發生WAW hazard，應分dependency與hazard。</p>
+<p>若IF與MEM使用不同I/D memories或可並行ports，沒有這項structural conflict，通常預期<strong>bcd</strong>。若它們共用single-port memory，lw的MEM與後面instruction的IF會搶port，a也有。程式沒有branch/jump，故e control hazard不成立。</p>
+<p>原add末尾多餘逗號視為排版誤植，分析題示意的三operand add，不把它當成可直接組譯的原始檔。</p>
+<h2 id="qmg5">QMG5 Forwarding、排程與Renaming</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMG5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正112計算機系統原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號QMG5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正112計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 112 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+( ) CISC always has better performance than RISC.
+(d) RISC is suitable for mobile devices.
+(e) CISC always consumes rnuch power than RISC.
+II. 多重選擇題 : 所有答案必須符合才算分 , 每題 5 分 。
+本科目共 4 頁
+第 2 頁
+1.
+2 、
+引
+4.
+Which ofthe following statements are incorrect?
+(a) Filenames are usually stored in directory files.
+(b) Mounting points are usual&#x27;y regular files.
+(c) The technique used to improve | / 0 efficiency by temporarily storing repeatedly-used data is called
+buffering.
+(d) DMA controller are efficient for large 丨 / 0 requirements.
+(e) Modern operating system usually knows the geometry of disks.
+Which ofthe following terms is a hardware-based synchronization tool?
+(a) CAS instruction
+(b) Peterson&#x27;s Solution
+DMA
+(d) Banker&#x27;s algorithms
+(e) MMU
+Which Ofthe following situation must induce the context switch?
+(a) When a process is complete.
+(b) When an interrupt occurs.
+(c)When the state Ofa process moves from waiting tO running.
+(d) When the state Ofa process moves from running to waiting.
+(e) When a system call is being called.
+A pipelining consists offive stages: IF (lnstruction Fectching), ID (lnstruction Decoding), Exe (Execution),
+Mem (Memory), and WB (Write Back). For the following code shown in F gure 1 , what types of
+dependencies or hazards are there in this COde?
+lw $ 1 ,
+lw $ 2 ,
+add $ 3 ,
+lw $ 1 ,
+lw $ 1 ,
+10 ( $ 0 )
+20 ( $ 0 )
+$ 2 , $ 4 ,
+30 ( )
+40 ( $ 0 )
+Figure 1
+( 司 StructuraI hazard
+(b) Data hazard
+伈 ) Data dependency
+(d) Output dependency
+(e) ControI hazard</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 112 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+5. What techniques can be applied to solve the hazards in Figure 1 ?
+(a) Forwarding
+(b) COde interchanging
+(c) DeIayed branch
+(d) Register renaming
+(e) LOOP unrolling
+本科目共 4 頁
+第 3 頁
+Ⅱ l. 填空題 : 不需要做答過程 , 每個答案務必標明題號和空格編號 , 每個空格 5 分 。
+ln the past, disks in IBM PC are addressed by 24-bit CHS address, where 10 bits for cylinders(C), 8 bits
+for disk heads(H), and 6 bits for sectors(S). Assuming the capacity of a sector is 512 bytes. The largest
+capacity Of the disk is
+(a) Byte. Consider the following disk | / 0 request sequence (assume the
+requests are represented by CHS address by hexadecimal, and the disk has the maximum capacity with
+the above addressing manner)1AC320, A2F5BC, 7A182D , EF6714 , FOD76 , COFIDI, FF2236. The seek
+distance is _@_l_ (cylinder) when using the C-SCAN scheduling algorithm (please answer a decimal
+number).
+The following code section is retrieved from Linux kernel code (/mm/filemap c), and it describes the
+rules Of locking order, The main purpose of predefining the lock order isto break which deadlock
+* LOCk ordering:
+一 &gt; 〕 llunap
+—&gt;private 10Ck
+—&gt;swap lock
+(truncate_pagecache)
+(_free_pt-e—&gt;block dirty fO Ⅰ 主 0 )
+(acquired by fs in truncate path)
+—&gt;invalidate lock
+-&gt;mmap lock
+一 &gt; mmap_rwsem
+—&gt;page table 10Ck or pte lock (various, tnainly in memory.c)
+—&gt;mmap lock
+(filemap fault)
+-&gt;invalidate 10ck
+condition for preventingdeadlock? )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些技巧可處理Figure1的hazards？</p>
+<p>(a)forwarding；</p>
+<p>(b)code interchanging；</p>
+<p>(c)delayed branch；</p>
+<p>(d)register renaming；</p>
+<p>(e)loop unrolling。Figure1及五stage條件同前題。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：針對前題RAW與output name dependencies，可採a、b、d；對標準五stage真正的load-use停頓，a須配合b或stall。</strong>Forwarding把尚未WB的值直接送consumer，但緊鄰load→add時值到MEM末才到，仍來不及同cycle EX，因此「forwarding消除所有stall」不成立。</p>
+<p>Code interchanging可把一條獨立lw $1,30($0)放到lw $2與add之間，填load-use空隙；須維持原本寫$1的最終語意及memory例外／排序前提。Register renaming可移除不同lw對$1的WAW name dependence，不能消除$2真正的RAW；in-order五stage本來就不會倒序WB，故不是必要修補。</p>
+<p>Delayed branch針對branch，圖中沒有；loop unrolling需loop，此直線code沒有loop。若前題另採共用memory port的structural hazard，以上技巧也不會憑空增加memory port。</p>
+<h2 id="qf1">QF1 CHS容量與缺少初始條件的C-SCAN</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QF1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正112計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. In the past, disks in IBM PC are addressed by 24-bit CHS address, where IO bits for cylinders(C), 8 bits
+for disk heads(H), and 6 bits for sectors(S). Assuming the capacity of a sector is 512 bytes. The largest
+capacity of the disk is (a) Byte. Consider the following disk 1/0 request sequence (assume the
+requests are represented by CHS address by hexadecimal, and the disk has the maximum capacity with
+the above addressing manner)1AC320, A2F5BC, 7A182D, EF6714, FOD76, COFID1, FF2236. The seek
+distance is (cylinder) when using the C-SCAN scheduling algorithm (please answer a decimal
+number),</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(a)</p>
+<p>(b)：舊IBM PC採24-bit CHS，其中cylinder10bits、head8bits、sector6bits，每sector512bytes。最大disk capacity</p>
+<p>(a)bytes。Disk IO requests的hex CHS依序1AC320,A2F5BC,7A182D,EF6714,F0D76,C0F1D1,FF2236，disk取前述最大容量。採C-SCAN時seek distance</p>
+<p>(b)cylinders，以十進位答。原文未給初始磁頭、方向或wrap計數慣例。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)抽象24-bit可用編碼模型為8,589,934,592B；(b)缺初始磁頭與方向，無唯一seek distance。真實CHS的sector 0慣例也須區分。</strong></p>
+<p>若10bit cylinder、8bit head、6bit sector各所有編碼皆可用，容量2¹⁰×2⁸×2⁶×512=<strong>2³³B=8GiB</strong>。若採歷史CHS的sector編號1..63、0保留，則為2¹⁰×2⁸×63×512=<strong>8,455,716,864B</strong>；題目須說明是抽象bits容量還是實際CHS可用sector數。也沒有把GB與GiB混用。</p>
+<p>以C|H|S連續排列、最高10bits是C的抽象解碼，七地址cylinders為<strong>107,651,488,957,60,771,1020</strong>，5位hex F0D76先補0。實際legacy CHS封裝可有不同byte layout，需與本假設一致。</p>
+<p>例如若另假設磁頭起在第一筆107、向較大cylinder掃描、範圍0..1023，服務順序107→488→651→771→957→1020→1023→0→60。將wrap的實體回程也算seek，距離(1023−107)+1023+60=<strong>1999cylinders</strong>。若課堂忽略wrap回程，則976；若初始位置或方向變更，結果也會變。本卷未給這些值，不能把1999無條件填作唯一原題答案。</p>
+<h2 id="qf2">QF2 固定Lock order破壞哪個條件</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QF2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正112計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. The following code section is retrieved from Linux kernel code (/mm/filemap.c), and it describes the
+rules of locking order, The main purpose of predefining the lock order is to break which deadlock
+* Lock ordering:
+—h nunap rwsem ( Che)
+—&gt;private lock dirty _ folio)
+—&gt;swap lock
+rwseltl
+(acquired by fs in truncate path)
+—&gt;invalidate lock
+- &gt;mraap lock
+—&gt;i ramap rwsem
+•page table lock or pte lock (various, tnaLn1y in memory. c)
+(filemap fault)
+-&gt;invalidate lock
+condition for preventing deadlock? (c)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(c)：原卷摘Linux mm/filemap.c的locking order註解，如i_mmap_rwsem→private_lock→swap_lock、i_rwsem→invalidate_lock、mmap_lock→i_mmap_rwsem→page_table_lock等。預先規定lock order，主要破壞哪個deadlock necessary condition以防止deadlock？完整註解見原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：circular wait，循環等待。</strong>把locks依全序申請，只允許由較小順位指向較大順位，wait-for dependencies便不可能形成回到較小順位的cycle。可仍有mutual exclusion、hold-and-wait與no-preemption，但四個必要條件少一個，deadlock便被prevent。</p>
+<h2 id="qf3">QF3 Banker表格原狀態已Unsafe</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QF3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正112計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Consider the above snapshot of a system: Suppose there are 5 tasks (TO through T4) and 4 different
+resource types (A, B, C, D). Assume Resources (A, B, C, D) have (6, 7, 6, 10) instances, respectively. (i.e.,
+A has 6 instances, B has 7 instances, C has 6 instances, and D has 10 instances). What is the maximum
+number of Resources (A, B, C, D) that the OS can grant TO to request</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(d)：5tasks T0..T4，4resources A/B/C/D總數(6,7,6,10)。Allocation rows為(1,2,0,2),(0,1,1,2),(1,2,4,0),(1,2,0,1),(1,0,0,1)；Max Required rows為(4,3,3,7),(2,4,2,4),(3,6,5,1),(2,3,2,3),(3,1,1,2)。OS可以立即核准T0要求的最大A/B/C/D數量為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若只問物理上可立即配置，componentwise上限(2,0,1,4)；若問Banker安全核准，原snapshot已不安全，不能稱此向量為安全request。</strong></p>
+<p>Allocation各column加總(4,7,5,6)，總resources(6,7,6,10)，所以Available=<strong>(2,0,1,4)</strong>。Need=Max−Allocation：</p>
+<div class="tablewrap"><table><thead><tr><th>Task</th><th>Need A,B,C,D</th></tr></thead><tbody><tr><td>T0</td><td>3,1,3,5</td></tr><tr><td>T1</td><td>2,3,1,2</td></tr><tr><td>T2</td><td>2,4,1,1</td></tr><tr><td>T3</td><td>1,1,2,2</td></tr><tr><td>T4</td><td>2,1,1,1</td></tr></tbody></table></div>
+<p>每個task仍Need至少1個B，而Available B=0，所以沒有任何task可作安全序列第一個，原狀態便unsafe。將資源再給T0也不會產生一個可完成釋資源的task；T0仍缺B，其他tasks沒有改善。</p>
+<p>若「OS can grant immediately」只是Request≤Need0且Request≤Available的機械式檢查，最大向量取兩者min就是(2,0,1,4)。這能配置不表示安全；若要求Banker safety，所有候選request均無法得到安全狀態（連zero request都不會把原unsafe狀態變safe）。Unsafe也不等於已實際deadlock，後者還需看真實requests與執行行為。</p>
+<h2 id="qf4">QF4 多磁碟的儲存技術</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QF4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正112計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.
+using multiple disks,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(e)：哪個技術用多顆disks來處理storage system的performance與reliability問題？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：RAID（Redundant Array of Independent Disks）。</strong>透過striping、mirroring、parity等不同level組合來改善效能或可靠性。不是所有RAID levels同時提供冗餘：RAID0是striping、沒有容錯；題目問技術總稱而非特定level。</p>
+<h2 id="qf5">QF5 IEEE754單精度值</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QF5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正112計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 112 學年度碩士班招生考試試題
+本科目共 4 頁第 4 頁
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+Max Required
+AllocatiO n
+4 2 3 2 3
+considerthe above snapshot of a system: Suppose there are 5 tasks ()O through (4) and 4 different
+戺 50u e types (), B, C, D). Assume Resources (), B, C, D) have ( 6 , 7 , 6 , 10 ) instances, respectively. (i•e•&#x27;
+A has 6 instances, B has 7 instances, C has 6 instances, and D has 10 instances). What is the maximum
+number of Resources (), B, C, D) that the OS can grant TO tO request immediately?_(dl_
+is a technology used tO address the performance and reliability issues Ofthe storage system by
+4.
+using multiple disks,
+5 , The decimal value forthe IEEE 754 single-precision representation ofthe number 1 , 01111110 ,
+11000000000000000 is (f)
+Assume an instruction cache miSS rate for a program iS 3 % and a data cache miSS rate iS 5 %. Assume a
+processor has a CPI 0f2 without any stalls, the miss penalty is 100 cycles fO 「 all misses, and the percent
+ofaccessing data cache is 35 % , The sppedup is 一 」 一一 while a p 「 0ce550r with a perfect cache that
+never missed run compared With the previous one.
+Given a 5GHz machine with a CPI of 0 , we assume the miss rate Ofthe cache is 2 % , the access time Of
+(h) .Jfwe add a L2 cache with 5ns access time and
+DRAM is ! 00n5 , The average memory time is
+decrease ofoverall main memory miSS rate tO 0 , 5 % , the average memory time iS _L)_
+8 , suppose you want tO perform tWO sums: one iS a sum OftWO 5 〔 ar variables and one iS a matrix sum Of
+ifyou use 1000 processors
+a pair oftwo-dimensional arrays, size 1000 by 1000 · The speedup is
+tO dO them.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(f)：IEEE754 single precision表示1,01111110,11000000000000000的十進位值為何？三部分依序sign、exponent、fraction，原題尾端fraction列若干0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：−0.875=−7/8。</strong>sign=1，exponent01111110₂=126，扣bias127為−1；fraction開頭11、其後全0，significand1+1/2+1/4=7/4。結果−(7/4)×2⁻¹=−7/8。</p>
+<p>題印fraction只列若干尾零，補至single precision的23fraction bits不改值；不是denormal，因exponent非0。</p>
+<h2 id="qf6">QF6 Perfect cache的Speedup</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QF6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正112計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. Assume an instruction cache miss rate for a program is 3% and a data cache miss rate is 5%. Assume a
+processor has a CPI of 2 without any stalls, the miss penalty is 100 cycles for all misses, and the percent
+of accessing data cache is 35%. The sppedup is __(gL_ while a processor with a perfect cache that
+never missed run compared with the previous one.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(g)：instruction-cache miss rate3%，data-cache miss rate5%，base CPI2、各miss penalty100cycles，35%instructions存取data cache。若改成never miss的perfect cache processor，相對原processor的speedup為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：27/8=3.375倍。</strong>每instruction先有一次instruction-cache reference，miss stall=0.03×100=3cycles；35%instructions另有data reference，其stall=0.35×0.05×100=1.75cycles。舊CPI=2+3+1.75=6.75，perfect cache仍有base CPI2，所以speedup=6.75/2=3.375。</p>
+<p>採各miss penalty相加且無重疊的標準題設；不能再把data-miss5%當所有instructions都訪問data，也不能用miss rate降到0當成執行時間降到0。</p>
+<h2 id="qf7">QF7 兩層Cache的AMAT與Hit time缺值</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QF7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正112計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Given a 5GHz machine with a CPI of 1.0, we assume the miss rate of the cache is 2%, the access time of
+DRAM is IOOns. The average memory time is (h) , Jf we add a L2 cache with 5ns access time and
+decrease of overall main memory miss rate to 0.5%, the average memory time is</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(h)</p>
+<p>(i)：5GHz、CPI1的machine，cache miss rate2%，DRAM access100ns，求average memory time</p>
+<p>(h)。加入access time5ns的L2 cache，overall main-memory miss rate降至0.5%，求average memory time</p>
+<p>(i)。原題未另給L1 hit time。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：題目給5GHz、CPI1，卻未明定L1 hit time；一般公式h+2ns及h+0.6ns，若L1為1cycle則2.2ns與0.8ns。</strong></p>
+<p>令L1查找時間h，採serial lookup與額外DRAM access100ns模型。原AMAT=h+0.02×100=<strong>h+2ns</strong>。新增L2後，每次L1 miss才查L2，5ns乘0.02；最後DRAM的0.5%已是overall/global miss rate，不再乘一次0.02，因此</p>
+<p>AMAT=h+0.02×5+0.005×100=<strong>h+0.6ns</strong>。</p>
+<p>5GHz的cycle time=0.2ns。若額外假設L1 hit花一cycle，兩答案為<strong>2.2ns與0.8ns</strong>；若題目只算memory-stall contribution、忽略L1 lookup，則2ns與0.6ns。CPI1是平均每instruction的cycles，不能單獨證明每次cache hit一定需1cycle，所以保留所需假設。</p>
+<h2 id="qf8">QF8 Scalar與Matrix加法的理想平行加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/112/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QF8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正112計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_112_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qf8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , suppose you want tO perform tWO sums: one iS a sum OftWO 5 〔 ar variables and one iS a matrix sum Of
+ifyou use 1000 processors
+a pair oftwo-dimensional arrays, size 1000 by 1000 · The speedup is
+tO dO them.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>填空</p>
+<p>(j)：要做兩種加法：兩個scalar variables相加，以及兩個1000×1000 arrays逐element相加。用1000processors執行，speedup為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：在先完成scalar addition、再做array addition且忽略通訊／同步的通常Amdahl模型，1000001/1001≈999.002倍。</strong>Sequential共1+1000²=1,000,001個等成本additions。1000processors平均分1,000,000個element additions，每個做1000個；scalar那一次仍serial，parallel time=1+1000=1001。</p>
+<p>Speedup=1,000,001/1001=999+2/1001，而不是把一百萬加法當reduction sum多算一棵tree：原文是兩個arrays的逐element相加。真實速度還受memory bandwidth等限制；若另准許獨立scalar與matrix工作完全重疊，則是不同task-scheduling模型，須另寫其critical path，不混入上述Amdahl分段計算。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

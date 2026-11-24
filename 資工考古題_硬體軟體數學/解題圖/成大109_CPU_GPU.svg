@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="552" viewBox="0 0 560 552" role="img" aria-labelledby="title description">
+  <title id="title">CPU 指令管線與 GPU warp 排程</title>
+  <desc id="description">CPU 以推測取指、解碼、重新命名、亂序執行、循序提交處理指令。GPU 將區塊分配至各 SM，排程可執行的 warp 到多個運算通道。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#405673"/></marker>
+  </defs>
+  <rect width="560" height="552" fill="#fff" rx="14"/>
+  <g font-family="system-ui, 'Microsoft JhengHei', sans-serif" fill="#122747" font-size="20">
+    <rect x="12" y="12" width="536" height="240" rx="14" fill="#eef5ff" stroke="#9bb9df"/>
+    <text x="29" y="48" font-weight="700" font-size="25">CPU · 單一指令串的延遲</text>
+    <g fill="#fff" stroke="#9bb9df">
+      <rect x="28" y="72" width="146" height="52" rx="8"/><rect x="206" y="72" width="150" height="52" rx="8"/><rect x="388" y="72" width="144" height="52" rx="8"/>
+      <rect x="28" y="158" width="146" height="52" rx="8"/><rect x="206" y="158" width="150" height="52" rx="8"/><rect x="388" y="158" width="144" height="52" rx="8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="101" y="106">預測、取指</text><text x="281" y="106">解碼、改名</text><text x="460" y="106">亂序發射</text>
+      <text x="101" y="192">循序提交</text><text x="281" y="192">寫回</text><text x="460" y="192">執行、存取</text>
+    </g>
+    <text x="29" y="236" font-size="18">每核心 L1/L2 → 共享末級快取 → 主記憶體</text>
+    <rect x="12" y="270" width="536" height="270" rx="14" fill="#eef9f4" stroke="#8ebca8"/>
+    <text x="29" y="307" font-weight="700" font-size="25">GPU · 多執行緒的總吞吐量</text>
+    <g fill="#fff" stroke="#8ebca8">
+      <rect x="28" y="332" width="148" height="54" rx="8"/><rect x="207" y="332" width="148" height="54" rx="8"/><rect x="386" y="332" width="146" height="54" rx="8"/>
+      <rect x="28" y="419" width="148" height="63" rx="8"/><rect x="207" y="419" width="148" height="63" rx="8"/><rect x="386" y="419" width="146" height="63" rx="8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="102" y="366">Kernel 區塊</text><text x="281" y="366">分派至 SM</text><text x="459" y="366">warp 排程</text>
+      <text x="102" y="445">暫存器</text><text x="102" y="469">共享記憶體</text>
+      <text x="281" y="445">運算、存取</text><text x="281" y="469">多條通道</text>
+      <text x="459" y="445">選可執行的</text><text x="459" y="469">warp 發射</text>
+    </g>
+    <text x="29" y="514" font-size="18">等待中的 warp 讓位給其他可執行的 warp</text>
+    <g fill="none" stroke="#405673" stroke-width="2.4" marker-end="url(#arrow)">
+      <path d="M176 98H203"/><path d="M358 98H385"/><path d="M460 126V154"/><path d="M386 184H360"/><path d="M204 184H178"/>
+      <path d="M178 359H204"/><path d="M357 359H383"/><path d="M459 388V415"/><path d="M384 450H359"/><path d="M205 450H180"/>
+    </g>
+  </g>
+</svg>

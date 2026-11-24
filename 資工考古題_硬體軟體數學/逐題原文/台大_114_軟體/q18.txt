@@ -1,0 +1,19 @@
+﻿18. (5 points) Consider the task of incrementing a k-bit binary counter from all zeroes to all ones. Let A
+be an array of length k that simulates the counter, where A[OI represents the least significant bit and
+A[k — 1) represents the most significant bit. We implement the INCREMENT() operation as follows:
+function INCREMENT()
+while Ali] I do
+Ali] = o
+Unfortunately, this counter is implemented on a deficient random access machine (RAM). On this
+machine, each read-access to a single array entry takes 1 unit of time. However, a write to an entry
+may take different amount of time. In particular, for any index i (O i < k), if i is a multiple of 3
+but not a multiple of 5, the memory stick will fizz and it will take exactly 3/3 units of time to write
+the data into Ali]. If i is a multiple of 5 but not a multiple of 3, the memory stick will buzz and it will
+take exactly 5i/5 units of time to write the data into A[zl. Writing into all other entries not mentioned
+above takes I unit of time as usual.
+Please design a potential function such that the amortized time (using q A)) per INCREMENT()
+operation is still 0(1) when incrementing from zero. Make sure your potential function is rigurously
+defined, can be evaluated into an actual number by human beings, and as clean and clear without
+ambiguity. For example, if you left any undetermined variable (such as "for some constant c") in your
+expression, you must state an actual number for that variable (e.g., "c I"). You do not need to
+verify your answer in the answer sheet. This problem has no partial score.

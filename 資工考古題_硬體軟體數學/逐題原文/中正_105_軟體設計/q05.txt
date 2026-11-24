@@ -1,0 +1,16 @@
+(5%) Write down the output of the following C program
+
+    int func(int a, int b)
+    {
+        if (a < b)
+            return func(b, a);
+        if (b == 0)
+            return a;
+        else
+            return func(b, a%b);
+    }
+    int main(void){
+        int a, b;
+        printf("%d", func(30, 75));
+        return 0;
+    }

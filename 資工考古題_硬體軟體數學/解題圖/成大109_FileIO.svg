@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="456" viewBox="0 0 560 456" role="img" aria-labelledby="title description">
+  <title id="title">三種讀取檔案的資料路徑</title>
+  <desc id="description">普通 read 從核心頁面快取複製到使用者緩衝。mmap 讓行程的頁表指向同一組檔案實體頁。支援直接 I/O 時資料可直接進入應用緩衝。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#405673"/></marker>
+  </defs>
+  <rect width="560" height="456" fill="#fff" rx="14"/>
+  <g font-family="system-ui, 'Microsoft JhengHei', sans-serif" fill="#122747" font-size="20">
+    <rect x="12" y="12" width="536" height="132" rx="14" fill="#eef5ff" stroke="#9bb9df"/>
+    <rect x="12" y="162" width="536" height="132" rx="14" fill="#eef9f4" stroke="#8ebca8"/>
+    <rect x="12" y="312" width="536" height="132" rx="14" fill="#fff7e9" stroke="#cfb180"/>
+    <g font-weight="700" font-size="24">
+      <text x="29" y="47">read() · 複製資料到 heap</text>
+      <text x="29" y="197">mmap() · 映射同一份檔案頁</text>
+      <text x="29" y="347">O_DIRECT · 繞過一般頁面快取</text>
+    </g>
+    <g fill="#fff" stroke="#9bb9df">
+      <rect x="28" y="69" width="92" height="55" rx="8"/><rect x="169" y="69" width="170" height="55" rx="8"/><rect x="392" y="69" width="140" height="55" rx="8"/>
+    </g>
+    <g fill="#fff" stroke="#8ebca8">
+      <rect x="28" y="219" width="92" height="55" rx="8"/><rect x="169" y="219" width="170" height="55" rx="8"/><rect x="392" y="219" width="140" height="55" rx="8"/>
+    </g>
+    <g fill="#fff" stroke="#cfb180">
+      <rect x="28" y="369" width="92" height="55" rx="8"/><rect x="392" y="369" width="140" height="55" rx="8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="74" y="104">磁碟</text><text x="254" y="104">核心頁面快取</text><text x="462" y="104">應用 heap</text>
+      <text x="74" y="254">磁碟</text><text x="254" y="254">檔案實體頁</text><text x="462" y="254">行程虛擬頁</text>
+      <text x="74" y="404">磁碟</text><text x="462" y="404">應用緩衝</text>
+      <text x="365" y="87" font-size="15">複製</text><text x="365" y="237" font-size="15">映射</text>
+      <text x="257" y="390" font-size="17">直接資料路徑</text>
+    </g>
+    <g fill="none" stroke="#405673" stroke-width="2.4" marker-end="url(#arrow)">
+      <path d="M122 97H165"/><path d="M341 97H388"/>
+      <path d="M122 247H165"/><path d="M390 247H343"/>
+      <path d="M122 402H388"/>
+    </g>
+  </g>
+</svg>

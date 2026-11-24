@@ -1,0 +1,15 @@
+A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
+
+Process P₁                         Process P₂
+High priority, arrives at time 1  Low priority, arrives at time 0
+main() {                           main() {
+    busy(2);                           wait(S);
+    wait(S);                           busy(2);
+    busy(2);                           signal(S);
+    signal(S);                         busy(1);
+    busy(1);                       }
+}
+
+Ignore the time overhead of semaphore operations and context switches. Let the average turnaround time of the two processes be X₁*5²+X₂*5¹+X₃*5⁰ (0≤X₁,X₂,X₃<5), please answer the following:
+
+16. X₃=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0

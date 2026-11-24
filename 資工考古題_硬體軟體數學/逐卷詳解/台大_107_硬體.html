@@ -1,0 +1,405 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大107｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大107｜硬體逐題詳解</h1>
+<p>本卷共14題，已逐題分析全部題號。 其中9題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 14 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>頁表權限隔離行程，亂序與推測提高吞吐量，依序退休維持精確例外，快取延遲可洩漏暫態執行的結果</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>（f）連續 4×10⁶/(ND) 秒，逐塊平均尋道約 5.004×10⁹/(ND) 秒。（g）7812.5/N 秒。（h）樹狀合併 100⌈log₂N⌉ μs。（i）理想管線取兩階段較慢者再加最終合併</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>（c）Itanium（依 2018 年原始 Variant 3 的考題語境）</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>（d）2017 年 Bitcoin 挖礦是最符合題意的選項</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>（b）把第一代 TPU 的矩陣乘加描述為 FP32</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>（b）用較小的快取降低單次命中延遲</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>依一般流水線模型為真</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>真</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>否。索引和區塊內位移共 12 位元，完全落在頁面偏移內</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>（b）F12C、2A9D、缺頁。（d）使用者模式頁表移除大部分核心映射。（e）POSIX 未規定是否切模式，實際進入 Linux syscall 則會切換</td><td>疑義待確認</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>歷史 CFS 依虛擬執行時間排序，優先取最左端的可執行實體</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>裝置報告 → 驅動程式 → 輸入事件 → 視窗系統 → 應用程式事件處理 → 畫面更新</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>FCFS 保留到達順序，SSTF 每次選當前最短尋道。兩者都可能產生較少總移動</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>以 guard 保護計數，以 gate 交接可用許可。gate 必須允許跨執行緒 V</td><td>疑義待確認</td><td><a href="#q14">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Meltdown 涉及的處理器機制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大107硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 13 points) RecentIy, security experts revealedtwo critical hardware vulnerabilities ( 漏洞 ) in modern
+processors, MeItdown and Spectre. These hardware vulnerabilities allow programs tO steal data which
+is cur 「 ently processed on the computer. These tWO vulnerabilities have raised se 「 ious security
+concerns because they may affect many modern processors.
+Let us discuss Meltdown. Thefollowing is the abstractfrom the paper published bythe experts whO
+revealed Meltdown :
+Thesecurityofcomputersystemsfundamentallyrelies on memory:solatlon, e.g., kerneladdress
+ranges aremarkedasnon-accessible andareprotectedfrom useraccess• t 5 wepresent
+Meltdown. Meltdown exploitsside effects ofout-of-orderexecution on modern processors tO read
+ra rne / 一 memo Ⅳ / 0c0 0 includingpersona/data andpasswords. Out-of-orderexecution is
+an spensab / epe brma ce e andpresentin widerange 0 0 érn processors• ea 比 ack
+is independent Ofthe operatingsystem, anditdoesnotrelyon 0 50 are vulnerabilities. MeItdown
+breaks allsecurityassumptions given byaddressspace j50 / n we / / aspa 「 ua ed
+environments and, u everysecuritymechanism building upon thisfoundation. On affected
+systems, e dO n enables an adversary tO readmemoryofotherprocesses orvirtualmachines
+the cloudwithoutanypermissions orprivileges, gm 0 ofcustomers and vi ua every
+userofapersonalcomputer.
+TO understand this paper, the reader needsto be familiarwith modern computer architecture. Please
+answerthefollowing questions:
+(a) 丨 2 points] On a modern system, programs can run concurrently, but programs aretypically not
+perm•tted tO read the memory data from Other p 「 ograms. Please explain what architecture
+SU-P.2QÜ is needed forthis.
+(b) [2 points] AS mentioned in the abstract, Meltdown exploitsside effects ofout-of-order execution
+on modern processors. Please explain why out-of-orderexecution is an indispensable
+performance feature on modern processors.
+(c) [3 points]ln practice, CPUssupporting out-of-orderexecution support running operations
+speculativelvto the extent that the processor&#x27;s out-of-order logic processes instructions before
+the CPU is certain whetherthe instruction. Forexample, when the CPU encounters a branch
+nstruction, it may execute instructions speculatively before the outcome ofthe branch
+nstruction is decided. Please explain the benefits and disadvantages ofspeculative execution.
+(d) [3 points]lfan executed instruction causes an exception, divertingthe control flow to an
+exception handler, the subsequent instruction must not be executed anymore. Due tO out-of-
+orderexecution, the subsequent instructions may alreadv have been partially executed. Please
+explain what cause an exception and hOW a modern processor handles the exception correctlyfor
+out-of-orderexecution.
+(e) 卩 points] AIthough the instructions executed out oforder do not have any visible arch•tectural
+effecton registers or memory, they have microarchitectural side effects. During the out-of-order
+execution, the referenced memory is fetched intO a registerand is also stored in the cache. An
+attacker can leverage a microarchitectural side-channel attack such as Flush+Reload, which
+detectswhether a specific memory location is cached, tO make this microarchitectural state
+visible. Please explain the importance Of caches in modern processors and whycached data may
+differences,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依序說明（a）位址空間隔離、（b）亂序執行、（c）分支預測與推測執行、（d）精確例外、（e）快取。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 頁表權限隔離行程，亂序與推測提高吞吐量，依序退休維持精確例外，快取延遲可洩漏暫態執行的結果。</p>
+<p>（a）每個行程使用自己的虛擬位址空間。MMU 用頁表把虛擬頁號換成實體頁框，並檢查使用者／核心與讀寫等權限。行程切換時須切換頁表並處理 TLB 項目，例如利用位址空間標籤識別不同上下文。</p>
+<p>（b）某指令等快取未命中時，排程器可先發射運算元已就緒且獨立的後續指令。暫存器重新命名可消去 WAR 和 WAW 名稱相依，真正的 RAW 仍須等資料。重排序緩衝區保留原程式順序供退休使用。</p>
+<p>（c）預測分支方向與目標可讓前端提前取指、後端提前運算。預測錯時清除錯路徑上的指令並從正確目標重取。錯路徑耗費週期和能量，也可能留下微架構痕跡。</p>
+<p>（d）例如 page fault。執行階段發現例外後在 ROB 記錄，等故障指令到隊首時讓較舊指令全部完成提交，取消故障指令與較新的結果，保存適當 PC 和狀態，再進入處理常式。較新的 store 不能先對外提交，才能讓處理常式看見精確的架構狀態。</p>
+<p>（e）快取利用時間與空間局部性。Meltdown 在有漏洞的核心上，可能讓後續暫態指令使用本應受限的載入值，依該值碰觸探測陣列中的一條快取線。故障取消架構結果後，攻擊者仍可由命中時間判斷哪條線曾被碰觸。</p>
+<p><a href="https://meltdownattack.com/meltdown.pdf">Meltdown 原始論文</a> · <a href="https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/rogue-data-cache-load.html">Intel Rogue Data Cache Load</a></p>
+<h2 id="q02">Q2 PB 級磁碟與 GPU 的資料管線</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大107硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2.
+Nowyou knowthat knowledge about computer architecture is important tO understand hOW
+Meltdown works. You can trytO read the paper afterthis examination ifyou are interested•
+( 12 points) Suppose thatyou are developing a big data application which needsto process 1
+Petabytes ( 1015 ) ofdata. Assume the application consists ofmostly independent data parallel
+computing tasks, and your program only has tO add the results Ofthe taskstogether in the end• TO
+speed up the application as much as possible&#x27; you are thinking about renting a high-performance
+computing clusterwith Ncomputers.
+(f) [3 points] First, let us estimate thetime required tO load the data from storage tO the memory•
+Each ind ependent operatio n accesses 1 Kilobytes Of data · Each data block on the storage is 1
+KiIobyte. Suppose each computer hasD d&#x27;sks. Each disk can transferdata at 250MBYte/sec with
+an average seektime Of 5 ms. estimate the minimum and maximum time required tO read
+all the 1 Petabyte of data from the disks intO the computers•
+(g) 阝 points] We would like tO accelerate the computation with GPU&#x27;S• SUPPOSe each computer has 8
+GPU cards connected via the PCle links. Each link can transfer data atabout 16GB/sec• Assume
+that the computation time is smallerthan the data transfertime, sothe data transfertime
+dominates, andthe computation can be overlapped with the data transfer• Please estimate the
+time required tO have the data processed by the GPU&#x27;S•
+(h) [3 points]lttakes time forthe program tO add the results together by performinga reduction
+operation. Assume that the time needed totransferthe results from one GPU tO another GPU or
+tothe CPU within the same computer is negligible. However, ittakes 100 microseconds tO transfer
+the results from one computerto another computer. Please calculatethe time required forthe
+reduction operation.
+(i) points] Estimate the minimum tOtal execution time• NOte that some Ofthe moving data from
+storage and sending data tO the GPU could be done in parallel. Which part is mostly likelYtO be
+the performance bottleneck? What hardware changes can you make tO improve the
+performance?
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>N 部機器各有 D 顆磁碟和八條 GPU 連線。資料共 10¹⁵ bytes，以 1 KB 分塊。求（f）磁碟連續或分散時的讀取時間、（g）GPU 處理時間、（h）跨機合併時間、（i）整體最短時間與改善方式。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 平均尋道時間只能估算分散讀取，跨機歸約也須指定網路拓撲與並行假設。</p>
+<p><strong>答案：</strong> （f）連續 4×10⁶/(ND) 秒，逐塊平均尋道約 5.004×10⁹/(ND) 秒。（g）7812.5/N 秒。（h）樹狀合併 100⌈log₂N⌉ μs。（i）理想管線取兩階段較慢者再加最終合併。</p>
+<p>（f）以十進位 KB、MB、GB 計。平均分散且磁碟可獨立並行時，連續吞吐量為 ND×250×10⁶ B/s，忽略每顆磁碟首次定位便得到 4×10⁶/(ND) s。共有 10¹² 塊，若每塊各做一次平均 0.005 s 尋道，另加 5×10⁹/(ND) s。這是逐塊尋道的平均估計，硬體最壞尋道時間未給。</p>
+<p>（g）假設 GPU 運算能被資料傳輸遮蔽、每份資料只傳入一次、八條鏈路可同時跑滿。每部機器總速率 128 GB/s，所以 10¹⁵/(N×128×10⁹)=7812.5/N s。</p>
+<p>（h）若合併可結合且每輪可同時做互斥配對，N 個部分結果經 ⌈log₂N⌉ 輪成為一個，每輪 100 μs。若由單一接收端逐個接收且不能重疊，則是 (N−1)×100 μs。</p>
+<p>（i）連續讀取且理想雙緩衝下，時間約 max(4×10⁶/(ND),7812.5/N)+100×10⁻⁶⌈log₂N⌉ s，另有啟停開銷。不重疊時要把階段時間相加。每部機器磁碟合計 0.25D GB/s，因此 D&lt;512 時連續讀取也比 GPU 連線慢。分散配置可透過重排讀取、條帶化或 SSD 降低尋道成本。若磁碟與 GPU 共用受限匯流排，還需納入其頻寬。</p>
+<h2 id="q03">Q3 原始 Meltdown 的受影響處理器</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大107硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 5 points) Meltdown is a hardware vul nerability affecting a wide range of processoß• lt uses a cache
+timingattackto read kernel space data bY observingthe results of speculative operations conditioned
+on data fetched with invalid privileges [Wikipedial• Which processor below is NOTaffected by
+Meltdown?
+(a) lntel CO 戺 i 7700 released justlast year
+(b) ARM CO e × 一 A75 with an out-of-ordersuperscalar pipeline
+(c) lntelltanium, a Very-Long-lnstruction-Word processor
+(d)lntel xeon E5 620 server-class CPU</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Core i7-7700、Cortex-A75、Itanium、Xeon E5-2620 四者中，何者依題意不受 Meltdown 影響？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按 2018 年原始 Meltdown（Variant 3）作答。Itanium 為依題目選項推定。</p>
+<p><strong>答案：</strong> （c）Itanium（依 2018 年原始 Variant 3 的考題語境）。</p>
+<p>這裡的 Meltdown 指 Rogue Data Cache Load。Arm 的處理器緩解資料將 Cortex-A75 列為受 Variant 3 影響，因此（b）不能選。另兩個 Intel 選項是這道題所對比的 Core 與 Xeon 亂序處理器。Itanium 採 IA-64／EPIC，故依選項判為（c）。實際判斷漏洞仍要查具體型號與變體，指令集或 VLIW 類設計本身無法證明所有暫態執行路徑都安全。</p>
+<p><a href="https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Kernel_Mitigations_Detail_v1.5.pdf?hash=6FB3C9B0C7CD76DD395DA4AA73DEFA5AEB9182BD&amp;la=en&amp;revision=a8859ae4-5256-47c2-8e35-a2f1160071bb">Arm Kernel Mitigations</a> · <a href="https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00088.html">Intel 安全公告</a></p>
+<h2 id="q04">Q4 GPU 股價與加密貨幣挖礦</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大107硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( 5 points)
+NVidia StOCk price vs. BTC HashraB 5yr chart
+Ⅵ d StOCk P
+6
+50
+~ 0
+BTCHashRate
+0
+12 / 17
+/ 16
+15
+/ 7 / 13
+/ 12
+—NVidia.S:ock 0
+BTC Hash
+Using his figure, Mr. Kamadolli POinted outthe correlation between NVidia&#x27;s GPU business and Bitcoin
+(BTC) hashrate. Notethat hashrate is a measure Ofthe computational complexity ofmining new coins•
+Which Ofthe following contribute the LEASTtO NVidia&#x27;s boomingGPU business?
+(a) Machine learning
+(b) Mining newcoins on Ethereum&#x27; which is a blockchain that has smaller Market Cap than Bitcoin
+(BTC)
+(c) ArtificiaI intelligence
+(d) Mining BitCOin (BTC) in 2017</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 NVIDIA 股價及 Bitcoin 算力圖，在機器學習、Ethereum 挖礦、AI 和 2017 年 Bitcoin 挖礦中，哪個對 NVIDIA 股價的貢獻最小？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 圖表沒有提供股價的因果歸因，選項按 2017 年硬體用途推定。</p>
+<p><strong>答案：</strong> （d）2017 年 Bitcoin 挖礦是最符合題意的選項。</p>
+<p>Bitcoin 採 SHA-256 系列雜湊，2017 年主流礦機已大量使用專用 ASIC。Ethereum 當時的工作量證明挖礦則曾有明顯 GPU 需求，ML 和 AI 也有大量矩陣運算可用 GPU 加速。圖上的 hashrate 衡量每秒雜湊次數。股價與 hashrate 同期上升無法量出四個因素的實際股價貢獻，故（d）是結合當時硬體用途的推定。</p>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1001601/000149315219005484/form10-k.htm">SEC 申報的礦業公司 10-K</a> · <a href="https://ceepr.mit.edu/wp-content/uploads/2021/09/2018-018.pdf">MIT CEEPR 挖礦硬體研究</a></p>
+<h2 id="q05">Q5 第一代 TPU</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大107硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 4 points) Which statement below is FALSE Wlth respect to Google&#x27;s TPU processing Unit)
+that is announced in 2016 ?
+(a) GoogIe&#x27;sTPU is good at matrix multiplication•
+(b) Google&#x27;s TPU uses 32 it floati ng point processi ng unit to accelerate dee p learni ng computation•
+(c) GoogIe&#x27;s TPU does not sup PO native division operations ·
+(d) The large memory bandwidth is importantfor Deep Learning on</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 2016 年公布的 TPU 有關運算陣列與數值格式的敘述，找出錯項。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> （b）把第一代 TPU 的矩陣乘加描述為 FP32。</p>
+<p>第一代 TPU 的矩陣乘加單元是 256×256 的 8 位元乘加陣列，共 65,536 個 MAC，累加器為 32 位元。運算元與累加器的位寬應分開看，32 位元累加不代表 FP32 乘加。矩陣單元以規律的資料流重用資料，效能同時受權重／資料供應限制。原設計的主要指令對應矩陣乘加、資料移動、啟用函數等。</p>
+<p><a href="https://arxiv.org/abs/1704.04760">Jouppi 等人的第一代 TPU 論文</a></p>
+<h2 id="q06">Q6 平行處理與快取延遲</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大107硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 4 points) Which ofthefollowing performance improvementtechniques does not exploit parallelism?
+(a) lncreasingthe clockfrequency by increasingthe pipeline depth
+(b) Reducingthe cache access latency by makingthe cache smaller
+(c) lncreasing instruction throughputby adding more functional units
+(d) lmproving system pefformance bY adding an additional p 「 0ce550r core</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>下列哪項效能改善不靠平行處理？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> （b）用較小的快取降低單次命中延遲。</p>
+<p>流水線重疊不同指令的階段，多功能單元可同時執行獨立運算，多核心可同時執行不同執行緒。縮小快取的目標是縮短一次命中所需的時間。容量縮小也可能提高 miss rate，整體效能仍由命中時間、未命中率和 miss penalty 共同決定。</p>
+<h2 id="q07">Q7 流水線深度與分支代價</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大107硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 , ( 2 points) AnswerTRUE or FALSE• Branch prediction is more importantfor processors with longer
+pipeli nes.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷較深的流水線是否會提高錯誤分支預測的代價。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 依一般流水線模型為真。</p>
+<p>若較深的流水線增加從取指到分支結果確認的級數，預測錯誤時會累積更多錯路徑工作，也要較多週期回到正確指令流。真正的 penalty 要看分支在哪一級解析、如何復原與重啟取指。</p>
+<h2 id="q08">Q8 資料相依與資料冒險</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大107硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 · ( 2 points) AnswerTRUE or FALSE: TWO instructions with data dependencies may not cause data
+hazard pipelining execution•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷兩指令有資料相依時是否仍可能沒有資料冒險。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 真。</p>
+<p>例如 ADD 先寫 r1，數條獨立指令之後 SUB 才讀 r1。SUB 在 ADD 寫回後才讀暫存器，仍有 RAW 相依，但結果已可用，無須為它停住流水線。若相依指令較靠近，硬體也可能藉旁路在所需階段提供結果。</p>
+<h2 id="q09">Q9 VIPT 快取與頁面偏移</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大107硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 3 points) AnswerTRUE or FALSE: considerthe LI cache in lntel i7 一 6700 (Skylake) with 32 KB&#x27; 64
+B/line and 8-WAY LI cache&#x27; 4 KB pages mode•lfVirtuaI Address lndexed&#x27; Physical Address Tagged
+cache (VIPT) is used, one RAM data may be repeated placed in different cache stots atthe same time•
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>32 KiB、64 B 區塊、8 路組相連的 VIPT L1，在 4 KiB 頁面下是否會因同義虛擬位址而讓同一實體區塊落入不同組？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 否。索引和區塊內位移共 12 位元，完全落在頁面偏移內。</p>
+<p>組數為 32768/(64×8)=64，故索引 6 位元，區塊內位移 6 位元。4 KiB 的頁面偏移是 12 位元，翻譯前後均相同。同一實體區塊的虛擬別名因此會讀同一組，並以實體 tag 在該組匹配同一快取線。</p>
+<h2 id="q10">Q10 TLB、位址轉譯與頁表隔離</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大107硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立臺灣大學 107 學年度碩士班招生考試試題
+題號 :
+417
+題號 :
+417
+科目 : 計算機結構與作業系統 ( B )
+共
+頁之第
+節次 :
+2
+Part Operating System
+NOTE that in the question, it is intended to provide redundant or miss certain assumption to
+disguise you. Please make your own assumption if necessary tO answer the questions.
+. ( 25 points) On Jan. 2 , 2018 , it was announced that / t w Ⅷ / r oflntel processors may
+allow normal user programs 一 from database applications tO JavaScript in web browsers —to discern to
+some extent the Jayout 0 「 contents Of protected kernel memory areas. P lease answer the following
+questions.
+(a) ( 5 points) The meltdown Ⅶ lnerabi lity is caused by shared translation lookaside buffer (TLB) in order
+tO reduce the latency for user/kernel mode switch. Please describe how TLB works wh translating
+virtual address to physical address.
+(b) ( 6 points) The page table shown on the right is for a
+Pa e # Pa Frame # Reference Bit
+system with 16-bit virtual and physical addresses and with
+4
+4,096-byte pages. Please translate the following 16-bit
+5
+virtual addresses intO the 「 corresponding physical address
+in hexadecimal.
+2
+1 .
+OxA12C
+2 .
+Ox3A9D
+9
+3 .
+0xB2DO
+| 2
+1 5
+3
+(c) ( 4 points) On a64-bit address computer paging physical memory into 4KB page frame, a simple page
+table can take t00 much space to map memory pages. How does the operating system do to avoid using
+huge page table? Please provide least ℃ di fferent approaches. ()t can be d ifferent on lntel and
+ARM processors.)
+(d) ( 5 points) Please describe the possible method to preventthe security vulnerability on TLB without
+rep lacing the processor and discuss the performance impacts to the operating systems.
+(e) ( 5 points) The execution of one user process may switch between user mode and kernel model. p lease
+describe the procedure ofmode switch and answer ifrequesting for the PID ofa process, i.e.,
+getpid() in POSIX, requires a mode switch.
+Ⅱ . ( 5 points) ln Linux scheduler, describe whatperformance is improved using red-blacktree, and how?
+12 , ( 5 points) Describe how the related software components work to know you press some button of
+mouse and pop out corresponding menu bars?
+13 · ( 5 points) What app lication scenario performs better using FCFS(first come first serve) than SSTF
+(shortest seek time first) in disk schedu | ing? What appl ication scenario perform s worse?
+14 , ( 10 points) Please write codes as compete as possi ble to implement a counting semaphore using binary
+semaphores (mutexes).
+試題隨繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>（a）說明 TLB。（b）用表格翻譯 A12C、3A9D、B2D0。（c）如何降低頁表空間？（d）如何用頁表隔離因應 Meltdown？（e）呼叫 POSIX getpid 是否發生模式切換？</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 區分 POSIX 規範、實際 Linux 系統呼叫與歷史 glibc 快取。</p>
+<p><strong>答案：</strong> （b）F12C、2A9D、缺頁。（d）使用者模式頁表移除大部分核心映射。（e）POSIX 未規定是否切模式，實際進入 Linux syscall 則會切換。</p>
+<p>（a）TLB 快取虛擬頁號到實體頁框的映射及權限。命中仍須檢查存取權限，未命中則查頁表並在合法時補入。TLB miss 也可能找到有效映射，只有查表發現缺頁或不合法等情況才會產生相應例外。Meltdown 涉及越權資料可能被傳給暫態指令，單純共享 TLB 不足以解釋此現象。</p>
+<p>（b）4 KiB=2¹²，每個四位十六進位地址的第一位是 VPN，後三位是偏移。表中 A→F，故 A12C→F12C。3→2，故 3A9D→2A9D。B 未映射，B2D0 觸發缺頁，由核心按映射狀態處理。</p>
+<p>（c）多層頁表可略過未使用的整段虛擬位址。反向頁表或雜湊頁表可依實體頁框或已建立的映射配置項目，查詢需用位址空間識別碼區別各行程。若區段大且連續，大頁面也能用更少項目涵蓋。</p>
+<p>（d）PTI 維護使用者和核心使用的兩套頁表視圖。使用者視圖僅保留進出核心所需的極少核心頁，入口程式切到完整核心頁表，返回時切回。這縮小使用者模式下可暫態觸及的核心映射，代價包括頁表切換與 TLB 效率影響。</p>
+<p>（e）真實的 Linux getpid 系統呼叫經 syscall 指令進入核心，入口建立上下文、以核心權限執行，回到使用者模式。POSIX 規定的是回傳行程 ID 的介面語義。歷史 glibc 2.3.4 至 2.24 的 wrapper 可能回傳快取值，2.25 起移除此快取。</p>
+<p><a href="https://docs.kernel.org/next/x86/pti.html">Linux PTI 文件</a> · <a href="https://man7.org/linux/man-pages/man2/getpid.2.html">Linux getpid 手冊</a></p>
+<h2 id="q11">Q11 Linux CFS 與紅黑樹</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大107硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Ⅱ . ( 5 points) ln Linux scheduler, describe whatperformance is improved using red-blacktree, and how?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明 Linux scheduler 為何使用紅黑樹及如何選擇下一個行程。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 歷史 CFS 依虛擬執行時間排序，優先取最左端的可執行實體。</p>
+<p>把可執行實體以 vruntime 排成紅黑樹。執行後按實際用時及權重更新 vruntime，權重較高者的 vruntime 增長較慢，因此能取得較多 CPU 時間。插入與移除是 O(log n)，若快取最左節點，取最小值是 O(1)。此解對應考試時的 CFS 模型。</p>
+<p><a href="https://www.kernel.org/doc/html/latest/scheduler/sched-design-CFS.html">Linux CFS 設計文件</a></p>
+<h2 id="q12">Q12 從滑鼠按鍵到顯示選單</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大107硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 , ( 5 points) Describe how the related software components work to know you press some button of
+mouse and pop out corresponding menu bars?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>從作業系統的角度說明滑鼠按鍵事件如何導致螢幕出現選單。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 裝置報告 → 驅動程式 → 輸入事件 → 視窗系統 → 應用程式事件處理 → 畫面更新。</p>
+<p>以 USB HID 滑鼠為例，主機控制器輪詢端點並取得按鍵報告，再把傳輸完成通知驅動。核心輸入子系統將報告解碼成按鍵事件。視窗系統依指標位置、焦點與抓取狀態路由事件，應用程式事件迴圈或系統介面處理對應按鍵，更新選單的繪圖緩衝區，合成器最後送出新畫面。</p>
+<h2 id="q13">Q13 FCFS 與 SSTF 磁碟排程</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大107硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13 · ( 5 points) What app lication scenario performs better using FCFS(first come first serve) than SSTF
+(shortest seek time first) in disk schedu | ing? What appl ication scenario perform s worse?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>分別說明什麼情況下 FCFS 可以比 SSTF 好，以及什麼情況下較差。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> FCFS 保留到達順序，SSTF 每次選當前最短尋道。兩者都可能產生較少總移動。</p>
+<p>令磁頭起始於 4，待辦到達順序為 0,5,10。FCFS 距離 4+5+5=14。SSTF 先到 5，接著 0 和 10 都距離 5，兩種破同分順序的總距離皆為 1+5+10=16。反例取起始 0、待辦順序 100,1,2，FCFS 距離 100+99+1=200，SSTF 距離 1+1+98=100。若請求持續到達，SSTF 也可能使遠處請求長期等待。</p>
+<h2 id="q14">Q14 以二元號誌實作計數號誌</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大107硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14 , ( 10 points) Please write codes as compete as possi ble to implement a counting semaphore using binary
+semaphores (mutexes).
+試題隨繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以二元同步原語實作可等待的計數號誌。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 可由任一執行緒釋放的二元號誌與有擁有權的 mutex 語義不同。</p>
+<p><strong>答案：</strong> 以 guard 保護計數，以 gate 交接可用許可。gate 必須允許跨執行緒 V。</p>
+<p>初始化 <code>count=n</code>、<code>guard=1</code>、<code>gate=(n&gt;0)</code>，P 會在值 0 時等待，取得值 1 時原子地將其清為 0。V 提供一個二元許可。</p>
+<pre><code data-language="text">wait():
+    P(gate)
+    P(guard)
+    count = count - 1
+    if count &gt; 0: V(gate)
+    V(guard)
+
+signal():
+    P(guard)
+    count = count + 1
+    if count == 1: V(gate)
+    V(guard)</code></pre>
+<p>當 count 為正時，gate 的許可要麼可供取用，要麼已被單一 waiter 保留並等待扣帳。waiter 扣完後若還有餘額才打開 gate。signal 僅在 0 變 1 時開 gate，因此不會覆蓋一個已發出或已保留的許可。等待 gate 時未持有 guard，signal 可繼續執行。若原語是嚴格要求持有者解鎖的 mutex，gate 不可直接用 mutex 替換。只有 mutex 時，可用鎖保護 count 並在失敗後釋鎖重試，會引入輪詢。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

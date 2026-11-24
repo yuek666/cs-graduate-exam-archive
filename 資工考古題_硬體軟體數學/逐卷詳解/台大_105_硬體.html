@@ -1,0 +1,815 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大105｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大105｜硬體逐題詳解</h1>
+<p>本卷共9題，已逐題分析全部題號。 其中3題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 9 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>(b) 車用嵌入式；(c) 0.032 TFLOP/s/W；(i) 每層交界 N 個浮點數，四個交界共 4N（去除同機內重複傳送）</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>(a) 典型整塊讀較久；(b) 同線不同變數會；(c) 否；(d) 是；(e) 是</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>採 MSI 的三態變形，E 為本機獨佔的髒線</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>(a) 是；(b) 僅就題給不規則、具相依的建圖程式而言，CPU 有優勢，整體工作無法一概判定</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>多端以同一舊版為基準，在彼此更新可見之前各自修改</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>以較大的順序區塊為主，可用非同步 I/O 並行磁碟與網路，複製數視緩衝層而異</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>固定或有上限的 worker pool，加有界工作佇列及背壓</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>(a) mutex=1、gate=0、count=0；第 n 個到達者開閘。(b) 檔案級動態優先及等待上限</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>以伺服器端 ACL 為準，結合角色／繼承、權限快取與輕量裝置介面</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 車用 GPU、神經網路與跨機加速</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大105硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大105硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大105硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大105硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<pre><code data-language="text">題號 •
+節次 :
+國立臺灣大學 105 學年度碩士班招生考試試題
+419
+科目 : 計算機結構與作業系統 ( B )
+2
+共
+※ 注意 : 請於試卷內之 「 非選擇題作答區 」 依序作答 , 並應註明作答之大題及小題題號 ·
+PART I: COMPUTER ARCHITECTURE
+1. ( 25 pts)Theadvanceofcomputerarchitectureisenablingbigdataanalytics,
+machinelearningandnewsmartapplications.pleasereadthefollowingarticle
+before answering the questions:
+Nvidia Announces New Drive PX 2 &#x27;Supercomputer in A Lunchbox&#x27; For
+Self-Driving Cars
+(Source: techcrunch.com/ 2016 / 01 / 04 )
+Following last year&#x27;s Drive CX, Nvidia just announced an updated version of its
+computing platform for self-driving cars, the Drive PX 2. Compared to last year&#x27;s
+model, this is a much more powerful beast, able to process data from 12 video
+cameras and Other 5en50 「 5 in real time tO make educated driving decisions. The
+company calls it a supercomputer, and it&#x27;s the size Of a lunchbox.
+Behind the scene, the Drive PX 2 features 12 different co 戺 5 representing 8
+teraflops Of calculation power, 24 deep learning tera operations per second. The
+companyis usinga 16nm architecture, and it&#x27;sahungrybeastasit 「 equires 250w
+Of power. Finally, Nvidia is using a liquid-cooling system. Because the PX 2 will be
+used in cars,that&#x27;s not t00 much Of a problem and Nvidia argues that car
+manufacturers will just plug the device intO their existing cooling solutions.
+Nvidia co-founder and CEO Jen-Hsun Huang said that the PX 2 was as powerful as
+150 MacBook P 「 05 , The company is certainly comparing GPU power with the
+13-inch MacBook Pro, which currently 5p0 代 s an lntel lris Graphics 6100 chip. The
+PX 2 features two next-gen Tegra p 「 0ce550 「 5 , as well as a Pascal-based GPU.ln
+total, the system can push up to 8 teraflops and recognize up to 2 800 images per
+second using the AlexNet neural network-based deep learning algorithm.
+見背面
+題號 : 419
+頁之第 / 頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">科目 : 計算機結構與作業系統 ( B )
+2
+題號 ·
+節次 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+共
+題號 : 419
+頁之第 2 頁
+The company also announced Nvidia Drivenet, its own deep neural network.lt
+has the equivalent Of 37 million neurons and was trained 120 million objects so
+far. Like other deep neural networks, it gets better over time.
+Companies will be able tO leverage this network, but Nvidia also insisted in saying
+thatcarmakerswould wanttocontroltheirownneuralnetwork.
+The company is promoting a platform approach, meaning that it wants to work
+with as many car makers as possible tO kickstart their self-driving e 0 Volvo is
+going tO be the first partner shipping Drive PX 2 in about 100 upcoming test cars.
+Nvidia has a | 50 partnered with Audi, Daimler, BMW and Ford to develop and test
+the PX
+As Huang showed during tOdaVs keynote, all Of this poweris needed tO enable
+self-driving cars to know enough about their environment 一 and interpret it 一 to
+safely drive in traffic.ln one demo, Nvidia showed a new dashboard that can use
+this data tO show drivers whether there are Other cars around them at any given
+time.ThankstothiS, &quot;wesoonwon&#x27;tneedrear-viewmirrorsanymore,&quot; Huang
+jOked.
+As Nvidia clearly noted, though, identifying objects and planning basic paths is
+only the beginning. Looking ahead, making self-driving cars work in the real world
+50 means that cars can recognize circumstances as well. Not every truck is the
+same, after all 一 some are ambulances, for example, and you better make space
+fo 「 those.
+Pleaseanswerthefollowingquestions:
+(a) [2pts]NvidiaisfamousformakingGraphicsProcessingUnits(GPU&#x27;s). Can
+GPU&#x27;sbeusedforgeneralpurposecomputing?How?
+(b) [2pts] WhichcategorydoesthisPX2plafformbelongs: desktop,server,
+embedded,orsupercomputer?
+(c) [2pts]WhatisthepowereffciencY0fthePX2platform intermsof
+teraflops/watt?
+(d) [2pts]NvidiasaidthatthePX2wasaspowerfulas 150MacBookPros. Why
+don&#x27;tweuse ittomakedesktopcomputers?(lnadditiontoansweringyes/no 、
+pleasegiveanexplanation).
+接次頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 (B)
+題號 : 419
+節次 :
+2
+共頁之第 3 頁
+ThePX2isdesignedto accelerate&quot;deepleaming ” or&#x27;Cdeepneuralnetwork ”
+algorithmswithGPU&#x27;s.Thefollowingfigureisanexampleofdeepneural
+network,wheredataarereceivedbytheinputlayerfromtheleft,processed
+through3hiddenlayers,andfinallydehveredtotheoutputlayertoproducethe
+results. Eachcirclerepresentsafunctionalnodewhichreceivesmultipleinputdata
+fromthepreviouslayer,computesaresultwithaftnction,anddelivertheresultto
+thenodesinthenextlayer.
+hidden | ℃ 1 hiddcn lnycr2 hidden laycr 3
+input layer
+(e) [2pts]PleaseexplainwhyGPUmaybeusefulforacceleratingsuchan
+algorithm?
+( 0 【 2p 司 Canthedeepneuralnetworksh0 、 vnabovebeimplementedbya
+pipelineddatapath?Drawapicturetoshowhowthepipelineddatapath
+works.
+(g) [2pts]Howwouldpipeliningaffecttheperformance, intermsofthroughput
+andlatency?
+(h) [2pts]AsopposedtoNvidia&#x27;sGPUapproach,doyouthinkitisagoodideato
+designachipentirelyfordeepleaming?Whatwouldbetheadvantagesand
+disadvantages?
+(i) [2pts]Foraverylargedeepneuralnetwork,wemaywanttoaccelerateitwith
+multiplemachinesbypartitiomngtheinputdata. Supposewehavetwo
+machinesconnectedwithEthemet,andeachmachinereceiveshalfoftheinput
+data.Forsimplicity,assumeeverylayerhasNnodesandeachnodesendsits
+0 utda ( 1 floatingpointnumber)toeverynodeinthenextlayer.How
+manyfloatingpointnumbersneedtobeexchangedbetweenthetwomachines
+foronesetofinputdata?
+0 ) [2pts]Followingthepreviousquestion, supposeeachnodetakesA
+見背面</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 419
+節次 :
+2
+2.
+3 ·
+共
+頁之第
+nanosecondstocompleteitsfunction, eachmachinehasQprocessorcores,
+andtheEthemethas 10Gbpsduplexbandwidth(i.e.eachdirectioncantransfer
+at10Gbits/sec).Pleaseestimatethespeedupoftheexecutiontimewithtwo
+machines (lgnorethenetworkdelayandtheotheroverheadinthiscase).
+) [2pts]Followingthepreviousquestion,ifwehavePmachinesinsteadof2
+machines,pleaseestimatethelimitofspeedupoftheexecutiontime, asP
+approachesinfinity
+(l) 卩 pts] msedontheabove,pleasediscusshowyouwoulddesignsystem
+architecturesforsmall,medium, andlargedeepneuralnetworkforbest
+cost performance?YoumayuseCPUs,GPU,custom-designedchips, FPGA,
+clusters,etc.
+(10pts) Pleaseanswerthefollowingquestions.Notethatifyoudon&#x27;texplainwhy,
+you get 0 point.
+(a) [2pts]Dobusreadstakelongerthanbus 、 yritesinWrite-Invalidate
+Bus-SnoopingProtocolfor 、 &amp;Tite-throughcache?AnswerYES orNO. Explain
+(b) [2pts]Youareusingacachewithablocksizeofeightwords,withasingle
+wordaltemativelywrittenandreadbytwoprocessors.Assumeboth
+processorsareaccessmgdifferentvariables. Willthiscausefalsesharing?
+AnswerYESorNO.Explainwhy.
+(c) [2pts]Understandinginterfaceisessentialinstudying ComputerOrganization.
+ComputerOrganizationisabouthardware/softwareinterface.lncompanson,
+on 12-30-2015,Googleannouncedthatnext-generationAndroidwilluse
+OpenJDKforJavaAPIs(ApplicationProgrammingInterface).IsApplication
+Binarylnterface(ABI)higherlevelthanAPI?AnswerYESorNO.Explain
+whyyouanswerthisway.
+(d) [2pts] WhenGoogledecidedtouseJavaVirtualMachineforAndroid,did
+Googlemakeabstractionlevel (orinterfacelevel)higherthanC?AnswerYES
+orNO, andexplainwhy.
+(e) [2pts]NotethatAndroiddevicesmostlyuseARMprocessors.DoesJava
+VirtualMachinehelpAndroidporttodifferentarchitectures?AnswerYESor
+NO, andexplainwhy.
+( 11 pts)DrawafinitestatetransitiondiagramforSnoopingProtocolsfor
+multiprocessors (fromCPU g ). Pleaseuse 3 states(lnvalid, Shared, Exclusive)
+and4CPUrequesttypes(CPUlocal-readrequest,CPUremote-readrequest,CPU
+local-writerequest, andCPUremote-writerequest).Whenyouobservea
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依 Drive PX 2 案例回答 GPU 通用運算、平台分類、功率效率、桌面適用性、神經網路平行及流水線、專用晶片、兩機傳輸量和加速、P 機極限及大中小網路的配置。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 通訊量視是否重複傳給同機多個消費者，P 機速度另依網路拓撲、排程及有限節點數而異。</p>
+<p><strong>答案：</strong> (b) 車用嵌入式；(c) 0.032 TFLOP/s/W；(i) 每層交界 N 個浮點數，四個交界共 4N（去除同機內重複傳送）。</p>
+<p><strong>(a)–(d)</strong> GPU 可以做通用平行計算。CPU 將可大量並行的矩陣、向量等運算派為 GPU kernel，在多個執行緒上執行，再取回結果。這套平台整合於車輛，按用途分類是 embedded。題給峰值效率 8/250=0.032 TFLOP/s/W，即 32 GFLOP/s/W。以特定深度學習吞吐衡量的「150 台」無法推廣到桌面程式的單執行緒速度、延遲、作業系統／周邊、成本或散熱，故不可只據此把它當桌面電腦替代品。</p>
+<p><strong>(e)–(h)</strong> 同一層的輸出神經元彼此獨立，點積能切成多路乘加，再做歸約及活化，適合 GPU。流水線示意為「輸入 → 隱藏1 → 緩衝 → 隱藏2 → 緩衝 → 隱藏3 → 緩衝 → 輸出層」。在樣本甲走隱藏2時，樣本乙可走隱藏1。填滿後吞吐由最慢級節拍決定；單筆仍要逐級經過，可能多付寄存器及等待成本。專用晶片可用低精度乘加、片上重用及固定資料流減少能耗與延遲，代價是開發驗證成本及對新模型／算子的適應性。</p>
+<p><strong>(i)</strong> 假設 N 偶數且每層均分兩機。每個交界把本機 N/2 個輸出各送一次給對方，對方在本機供 N/2 個消費者重用，因此每方向 N/2 個、雙向合計 N 個。從輸入經三個隱藏層到輸出共四個交界，合計 4N。若刻意對每條跨機邊各送一份，單個交界為 2·(N/2)²=N²/2，四個為 2N²。輸出留在兩機，未計外部結果聚合。</p>
+<p><strong>(j)</strong> 令每次節點運算耗 A ns、每機 Q 核、浮點數 32 bits，輸入是既有資料且四個後續層要計算。每方向 10 bits/ns，兩向同時，交界的序列化成本為 32(N/2)/10=1.6N ns。若忽略網路傳播／啟動延遲而保留頻寬成本，且每層先換資料再算，T₁=4A⌈N/Q⌉，T₂=4(A⌈N/(2Q)⌉+1.6N)，加速 T₁/T₂。若題說忽略 network delay 是要連傳輸時間也忽略，則只保留兩式的計算項，滿載時接近 2 倍。</p>
+<p><strong>(k)</strong> 在理想全互連、平均分布、各機頻寬固定且 all-gather 無競爭的連續近似中，每機需交換約 N(1−1/P) 個浮點數，每層時間約 AN/(PQ)+3.2N(1−1/P) ns，因此形式極限為 A/(3.2Q)。但固定 N 時 P&gt;N 不會繼續縮短單神經元的 A ns；用整批模型至少是一拍節點計算，理想滿散布到 N 機時每層約 A+3.2(N−1) ns，且拓撲、交換競爭、延遲可能再降速。若完全不計通訊，固定 N 的加速上限是 ⌈N/Q⌉，連續公式的無限加速只適用忽略粒度的理想模型。</p>
+<p><strong>(l)</strong> 小模型或低使用量可用單 CPU，省搬運與硬體固定成本。中等且可放入單機顯存的密集模型可用 GPU。穩定大量推論可攤銷專用晶片或 FPGA 成本。超過單機容量才分散到多加速器／機器，盡量讓頻繁互動同機，並用批次、資料平行、快速互連及實測頻寬控制成本。</p>
+<h2 id="q02">Q2 一致性匯流排與軟硬體介面</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大105硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 419
+節次 :
+2
+2.
+3 ·
+共
+頁之第
+nanosecondstocompleteitsfunction, eachmachinehasQprocessorcores,
+andtheEthemethas 10Gbpsduplexbandwidth(i.e.eachdirectioncantransfer
+at10Gbits/sec).Pleaseestimatethespeedupoftheexecutiontimewithtwo
+machines (lgnorethenetworkdelayandtheotheroverheadinthiscase).
+) [2pts]Followingthepreviousquestion,ifwehavePmachinesinsteadof2
+machines,pleaseestimatethelimitofspeedupoftheexecutiontime, asP
+approachesinfinity
+(l) 卩 pts] msedontheabove,pleasediscusshowyouwoulddesignsystem
+architecturesforsmall,medium, andlargedeepneuralnetworkforbest
+cost performance?YoumayuseCPUs,GPU,custom-designedchips, FPGA,
+clusters,etc.
+(10pts) Pleaseanswerthefollowingquestions.Notethatifyoudon&#x27;texplainwhy,
+you get 0 point.
+(a) [2pts]Dobusreadstakelongerthanbus 、 yritesinWrite-Invalidate
+Bus-SnoopingProtocolfor 、 &amp;Tite-throughcache?AnswerYES orNO. Explain
+(b) [2pts]Youareusingacachewithablocksizeofeightwords,withasingle
+wordaltemativelywrittenandreadbytwoprocessors.Assumeboth
+processorsareaccessmgdifferentvariables. Willthiscausefalsesharing?
+AnswerYESorNO.Explainwhy.
+(c) [2pts]Understandinginterfaceisessentialinstudying ComputerOrganization.
+ComputerOrganizationisabouthardware/softwareinterface.lncompanson,
+on 12-30-2015,Googleannouncedthatnext-generationAndroidwilluse
+OpenJDKforJavaAPIs(ApplicationProgrammingInterface).IsApplication
+Binarylnterface(ABI)higherlevelthanAPI?AnswerYESorNO.Explain
+whyyouanswerthisway.
+(d) [2pts] WhenGoogledecidedtouseJavaVirtualMachineforAndroid,did
+Googlemakeabstractionlevel (orinterfacelevel)higherthanC?AnswerYES
+orNO, andexplainwhy.
+(e) [2pts]NotethatAndroiddevicesmostlyuseARMprocessors.DoesJava
+VirtualMachinehelpAndroidporttodifferentarchitectures?AnswerYESor
+NO, andexplainwhy.
+( 11 pts)DrawafinitestatetransitiondiagramforSnoopingProtocolsfor
+multiprocessors (fromCPU g ). Pleaseuse 3 states(lnvalid, Shared, Exclusive)
+and4CPUrequesttypes(CPUlocal-readrequest,CPUremote-readrequest,CPU
+local-writerequest, andCPUremote-writerequest).Whenyouobservea
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>逐答 write-through snooping 的匯流排讀寫、false sharing、ABI/API 層級、Android 受管環境相對 C 的抽象及跨架構能力。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 匯流排讀寫比較採讀填整塊、寫單字的題意。Android 的虛擬機一詞按題目的受管執行環境解讀。</p>
+<p><strong>答案：</strong> (a) 典型整塊讀較久；(b) 同線不同變數會；(c) 否；(d) 是；(e) 是。</p>
+<p>(a) 讀 miss 需取整塊，寫穿透常送單一被改的字及無效化控制。若匯流排或寫回策略不同，不能一概斷定。(b) 若兩變數同一 cache line，一方寫會使另一方的整線失效，即使未讀寫同一變數也須重取。若題說的 single word 是精確同一地址、同一資料，就屬實際共享；在不同線則無此問題。(c) ABI 約定二進位呼叫慣例、暫存器、型別布局或連結格式；API 由原始程式使用的函式、型別和語意構成，通常更高階。(d) 受管 VM 提供位元碼、執行期服務與記憶體管理，把程式與具體 ISA 隔開。(e) 對不同 ISA 實作 VM/runtime 即可讓同一受管程式重用，原生庫及驅動仍要為目標架構編譯或移植。</p>
+<h2 id="q03">Q3 三態 snooping 狀態轉移</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大105硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大105硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 419
+節次 :
+2
+2.
+3 ·
+共
+頁之第
+nanosecondstocompleteitsfunction, eachmachinehasQprocessorcores,
+andtheEthemethas 10Gbpsduplexbandwidth(i.e.eachdirectioncantransfer
+at10Gbits/sec).Pleaseestimatethespeedupoftheexecutiontimewithtwo
+machines (lgnorethenetworkdelayandtheotheroverheadinthiscase).
+) [2pts]Followingthepreviousquestion,ifwehavePmachinesinsteadof2
+machines,pleaseestimatethelimitofspeedupoftheexecutiontime, asP
+approachesinfinity
+(l) 卩 pts] msedontheabove,pleasediscusshowyouwoulddesignsystem
+architecturesforsmall,medium, andlargedeepneuralnetworkforbest
+cost performance?YoumayuseCPUs,GPU,custom-designedchips, FPGA,
+clusters,etc.
+(10pts) Pleaseanswerthefollowingquestions.Notethatifyoudon&#x27;texplainwhy,
+you get 0 point.
+(a) [2pts]Dobusreadstakelongerthanbus 、 yritesinWrite-Invalidate
+Bus-SnoopingProtocolfor 、 &amp;Tite-throughcache?AnswerYES orNO. Explain
+(b) [2pts]Youareusingacachewithablocksizeofeightwords,withasingle
+wordaltemativelywrittenandreadbytwoprocessors.Assumeboth
+processorsareaccessmgdifferentvariables. Willthiscausefalsesharing?
+AnswerYESorNO.Explainwhy.
+(c) [2pts]Understandinginterfaceisessentialinstudying ComputerOrganization.
+ComputerOrganizationisabouthardware/softwareinterface.lncompanson,
+on 12-30-2015,Googleannouncedthatnext-generationAndroidwilluse
+OpenJDKforJavaAPIs(ApplicationProgrammingInterface).IsApplication
+Binarylnterface(ABI)higherlevelthanAPI?AnswerYESorNO.Explain
+whyyouanswerthisway.
+(d) [2pts] WhenGoogledecidedtouseJavaVirtualMachineforAndroid,did
+Googlemakeabstractionlevel (orinterfacelevel)higherthanC?AnswerYES
+orNO, andexplainwhy.
+(e) [2pts]NotethatAndroiddevicesmostlyuseARMprocessors.DoesJava
+VirtualMachinehelpAndroidporttodifferentarchitectures?AnswerYESor
+NO, andexplainwhy.
+( 11 pts)DrawafinitestatetransitiondiagramforSnoopingProtocolsfor
+multiprocessors (fromCPU g ). Pleaseuse 3 states(lnvalid, Shared, Exclusive)
+and4CPUrequesttypes(CPUlocal-readrequest,CPUremote-readrequest,CPU
+local-writerequest, andCPUremote-writerequest).Whenyouobservea
+接次頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+419
+科目 : 計算機結構與作業系統 ( B )
+2
+生
+國立臺灣大學 105 學年度碩士班招生考試試題
+共
+performanceproblemduetofalsesharing,howtoavoidfalsesharing?
+( 4pts ) 0n201 01 一 28 , theeditorialofCommercialTimes( 工商時報 )expresses
+theurgency forTaiwantoapplytheBlockchaintechnology.Twopopular
+blockchains are(1)Bitcoinblockchainand(2)Ethereum,whicharebriefly
+explainedbelow.
+(1) Bitcoin blockchain needs repeated invocation of 0 following hashing
+computation, inpseudocode.Notethatyoudon&#x27;tneedtounderstandthedetailsof
+eachlinebelow.
+Process the message in successive 512 一 b 讠 t :
+break message intO 512-bit chunks
+fO 「 each chunk
+create a 64-entry message schedule array 【 9 … 63 〕 of 32-bit words
+copy chunk intO first 16 WO 「 ds w[e … 15 〕 of the message schedule array
+for i 仆 om 16 tO 63
+sø ( w 〔 i 一 15 〕 rightrotate 7 ) xo 「 ( w 一 15 〕 rightrotate 18 )
+xor ( w 〔 i -15 〕 rightshift 3 )
+s1 ( w 「 i -2 〕 rightrotate 17 ) ㄨ or ( 「 i -2 〕 rightrotate 19 )
+xo 「 ( w 〔 i 一 2 〕 rightshift 10)
+w 〔 i 一 16 〕 + sø + 「 i - 7 〕 + s1
+rnitiaLize working variabLes tO current hash vaLue :
+題號 : 419
+頁之第頁
+b
+e
+= hø
+hl
+h2
+h3
+: h4
+CO press 讠 on function 0 n Loop:
+for i from 9 tO 63
+(e rightrotate 6 ) XO (e rightrotate 11 )
+SI
+乂 0 (e rightrotate 25 )
+ch
+= (e and f) xor ((not e) and g)
+templ
+(a rightrotate 2 ) XO (a rightrotate 13 )
+Se
+背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>畫 I/S/E 三態及本地讀、本地寫、遠端讀、遠端寫的轉移，說明如何避免 false sharing。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 題目未指定三態的寫入策略。本文採 write-invalidate、write-back 的 MSI，其中 E 表示獨佔且髒。</p>
+<p><strong>答案：</strong> 採 MSI 的三態變形，E 為本機獨佔的髒線。</p>
+<p>以每條線從本機觀察，表中「遠寫」包括遠端取得獨佔（BusRdX）或升級（BusUpgr）。</p>
+<div class="tablewrap"><table><thead><tr><th>本機狀態</th><th>本地讀</th><th>本地寫</th><th>遠端讀</th><th>遠端寫</th></tr></thead><tbody><tr><td>I</td><td>BusRd，取資料→S</td><td>BusRdX，取資料後寫→E</td><td>I</td><td>I</td></tr><tr><td>S</td><td>命中→S</td><td>BusUpgr，無效化其他 S→E</td><td>S</td><td>→I</td></tr><tr><td>E</td><td>命中→E</td><td>命中，仍髒→E</td><td>供最新資料並寫回→S</td><td>供或寫回最新資料後→I</td></tr></tbody></table></div>
+<p>此版本對讀 miss 保守地進 S。若設計改用 write-through 的乾淨獨佔態，E 的 store 須更新記憶體，遠讀也無須髒回寫。為避免 false sharing，把不同核心常寫的欄位分散到不同 cache line，並用對齊加填充防止跨線交錯，或做 per-thread 累加，最後再合併。</p>
+<h2 id="q04">Q4 規則雜湊與 memory-hard 計算</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大105硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大105硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+節次 :
+419
+科目 : 計算機結構與作業系統 ( B )
+2
+生
+國立臺灣大學 105 學年度碩士班招生考試試題
+共
+performanceproblemduetofalsesharing,howtoavoidfalsesharing?
+( 4pts ) 0n201 01 一 28 , theeditorialofCommercialTimes( 工商時報 )expresses
+theurgency forTaiwantoapplytheBlockchaintechnology.Twopopular
+blockchains are(1)Bitcoinblockchainand(2)Ethereum,whicharebriefly
+explainedbelow.
+(1) Bitcoin blockchain needs repeated invocation of 0 following hashing
+computation, inpseudocode.Notethatyoudon&#x27;tneedtounderstandthedetailsof
+eachlinebelow.
+Process the message in successive 512 一 b 讠 t :
+break message intO 512-bit chunks
+fO 「 each chunk
+create a 64-entry message schedule array 【 9 … 63 〕 of 32-bit words
+copy chunk intO first 16 WO 「 ds w[e … 15 〕 of the message schedule array
+for i 仆 om 16 tO 63
+sø ( w 〔 i 一 15 〕 rightrotate 7 ) xo 「 ( w 一 15 〕 rightrotate 18 )
+xor ( w 〔 i -15 〕 rightshift 3 )
+s1 ( w 「 i -2 〕 rightrotate 17 ) ㄨ or ( 「 i -2 〕 rightrotate 19 )
+xo 「 ( w 〔 i 一 2 〕 rightshift 10)
+w 〔 i 一 16 〕 + sø + 「 i - 7 〕 + s1
+rnitiaLize working variabLes tO current hash vaLue :
+題號 : 419
+頁之第頁
+b
+e
+= hø
+hl
+h2
+h3
+: h4
+CO press 讠 on function 0 n Loop:
+for i from 9 tO 63
+(e rightrotate 6 ) XO (e rightrotate 11 )
+SI
+乂 0 (e rightrotate 25 )
+ch
+= (e and f) xor ((not e) and g)
+templ
+(a rightrotate 2 ) XO (a rightrotate 13 )
+Se
+背面</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">419
+科目 : 計算機結構與作業系統 ( B )
+2
+題號 :
+節次 :
+國立臺灣大學 105 學年度碩士班招生考試試題
+共
+xor (a rightrotate 22 )
+maj (a and b) xor (a and c) xor (b and c)
+temp2 • = SO + maj
+題號 : 419
+頁之第頁
+e
+: d 十 templ
+= templ 十 temp2
+(2)Ethereumneedsrepeatedinvocationofthehashingcomputationthatis
+memoryhard, makingitbasicalIyASIC(Application-SpecificIntegratedCircuit)
+resistant.ftecodeisirregularandinvolvesgraphbuilding:
+def produce_dag(params&#x27; seed&#x27; length):
+P params[&quot;P&quot;]
+picker init = pow(sha3 (seed), params[ &quot; &quot; ], P)
+0 [init]
+fo 「 i in range(), length):
+乂 picker (picker
+* init) P
+fO in range(pat 、 ams[&quot;k&quot;]):
+0. append (pow(x, params 「 &quot; 〕
+return 0
+(Details are on github:
+h / ith . co 戺 &quot; k b / r. / D gger - 0r0
+s : / &quot; CO &quot; ereu 0 ere &quot; &quot; / &quot; ster. , / ågg )
+Pleaseanswerthefollowingquestions:
+(a) 2p ComparedwithEthereum,isBitc0inblockchain&#x27;shashingmore
+suitableforGPU(orASIC)?
+[2pts]IsEthereummoresuitableforCPUthanGPU?
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以題給 Bitcoin 的規則雜湊與 Ethereum 的 memory-hard DAG 例子，(a) 比較 GPU/ASIC 適配性；(b) 判斷 CPU 是否優於 GPU。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以 2016 原卷所列兩種雜湊演算法比較。CPU 和 GPU 的實測勝負仍取決於工作階段與記憶體系統。</p>
+<p><strong>答案：</strong> (a) 是；(b) 僅就題給不規則、具相依的建圖程式而言，CPU 有優勢，整體工作無法一概判定。</p>
+<p>(a) SHA-256 核心主要是固定寬度旋轉、布林運算、加法；不同 nonce 的嘗試互不相依，容易大量並行，ASIC 可把規則資料流專用化。(b) 題給建圖的內層讀地址取決於上一個 x，外層又讀已建節點，難合併存取也限制指令間並行。低平行度與低延遲隨機存取下 CPU 的快取和控制較有利。若是許多彼此獨立的查詢或雜湊，且 GPU 有足夠顯存與頻寬，仍可用大量並行隱藏等待。memory-hard 降低只加算術單元的收益，無法據此推出所有工作都由 CPU 勝出。</p>
+<h2 id="q05">Q5 同步衝突的來源</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大105硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">題號 •
+國立臺灣大學 105 學年度碩士班招生考試試題
+419
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+PART Ⅱ 一 OPERATING SYSTEMS
+NOTEthatinthequestion,itisintendedtoprovideredundantormisscertain
+assumptlonto disguiseyou. Pleasemakeyourownassumptionifnecessarytoanswer
+the quesåons.
+Bobisdesigninghiscloud-basedstorageservices,calledB0bBoxandsimilarto
+Dropbox,t0 storethefilesonhisdesktopcomputer,laptopcomputer,andsmart
+phonestoasinglecloudstorage.Later,he 、 villalsoopenthisserviceforhisfriends.
+Hence,thestorageserviceswillsupportmultipleusersandmultipledevices.The
+seWLceconsists0ftwoapplications:BoxBoxClient(BBC)ontheclientdevicesand
+BobBoxServer (BBS) on the server. Please answer the following questions•
+題號 •
+共頁之第
+419
+5.
+6 ,
+(3pts)OneshortcomingofexistingDropboxseNiceisconflictresolving:many
+conflictedfilesarestoredwhenfilefolderisshared 、 vithmultipleusersand
+multipledevices.Pleasedescribethepossiblecausesoftheconflicts among file
+synchronization. Hint:youmayconsidertheconnectivitybetweenBBSandBBC,
+and time instances tO synchronize the es on BBS and BBC.
+(16pts)BBChasseveraloptionstotransmitthefilesonclientdevicest0BBS. On
+BBC,the filesarereadfromlocalstoragedevicesandsendtonetworkhandler.
+(a) [8pts]Therearetwotypesoflnput/Output(IO) librariesprovidedby
+operatingsystems. BufferedlOandUnbufferedIO.Pleasedescribethesetwo
+types0ftheIO libranes(4points)andcomparethenumberofmemorycopy
+operationsfromstoragesubsystemtoapplicationmemory(4points).
+(b) 8p BBCshouldupload/do 、 vnloadseveralfilesto/fromtheserver:
+i. [2pts] Shouldtheaccesstolocal storagesystembesequentialaccessor
+random access? Please explain your answer.
+ii.[6 pts] BBC may use blocking synchronous Ⅰ 0 or non-blocking
+asynchronousIOmodelstoaccessstoragesystems.Pleasedescnbethe
+abovetw010modelsandchooseonetoincreaseapplicationthroughput,
+i.e.,avoidmgunnecessarywaltingandoperations.
+(6pts)BBSneedstoserveconcurrentsynchronizationrequestsfrommultiple
+devicesandmultipleaccounts. SupposemultiplethreadsareusedinBBS toserve
+concurrentrequests. pleasedescribethreadpoolmodelandexplainhowitmay
+limittheresourcesusedbyBBS 、 vhileservingconcurrentrequests.
+(20pts) supposeathreadservesonlyarequest. ToavOidconflictedfiles,some
+filelockingmechanismmightbeappliedtoblockthreadsnotholdingffelock.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>多個人或裝置共用 BobBox，說明何時會出現檔案同步衝突。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 多端以同一舊版為基準，在彼此更新可見之前各自修改。</p>
+<p>例如 A、B 都由伺服器版 v1 離線編輯，之後各上傳不同結果；即使在線，傳輸延遲、同時儲存和同步週期也可造成同一分歧。更新和刪除、重新命名與編輯也會競爭。伺服器比較 base revision 與目前 revision 即可偵測非快轉更新，改以保留兩版、請使用者處理或對可合併內容合併。只靠裝置時鐘和最後寫入容易誤丟資料。</p>
+<h2 id="q06">Q6 檔案 I/O 模型與複製路徑</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大105硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">題號 •
+國立臺灣大學 105 學年度碩士班招生考試試題
+419
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+PART Ⅱ 一 OPERATING SYSTEMS
+NOTEthatinthequestion,itisintendedtoprovideredundantormisscertain
+assumptlonto disguiseyou. Pleasemakeyourownassumptionifnecessarytoanswer
+the quesåons.
+Bobisdesigninghiscloud-basedstorageservices,calledB0bBoxandsimilarto
+Dropbox,t0 storethefilesonhisdesktopcomputer,laptopcomputer,andsmart
+phonestoasinglecloudstorage.Later,he 、 villalsoopenthisserviceforhisfriends.
+Hence,thestorageserviceswillsupportmultipleusersandmultipledevices.The
+seWLceconsists0ftwoapplications:BoxBoxClient(BBC)ontheclientdevicesand
+BobBoxServer (BBS) on the server. Please answer the following questions•
+題號 •
+共頁之第
+419
+5.
+6 ,
+(3pts)OneshortcomingofexistingDropboxseNiceisconflictresolving:many
+conflictedfilesarestoredwhenfilefolderisshared 、 vithmultipleusersand
+multipledevices.Pleasedescribethepossiblecausesoftheconflicts among file
+synchronization. Hint:youmayconsidertheconnectivitybetweenBBSandBBC,
+and time instances tO synchronize the es on BBS and BBC.
+(16pts)BBChasseveraloptionstotransmitthefilesonclientdevicest0BBS. On
+BBC,the filesarereadfromlocalstoragedevicesandsendtonetworkhandler.
+(a) [8pts]Therearetwotypesoflnput/Output(IO) librariesprovidedby
+operatingsystems. BufferedlOandUnbufferedIO.Pleasedescribethesetwo
+types0ftheIO libranes(4points)andcomparethenumberofmemorycopy
+operationsfromstoragesubsystemtoapplicationmemory(4points).
+(b) 8p BBCshouldupload/do 、 vnloadseveralfilesto/fromtheserver:
+i. [2pts] Shouldtheaccesstolocal storagesystembesequentialaccessor
+random access? Please explain your answer.
+ii.[6 pts] BBC may use blocking synchronous Ⅰ 0 or non-blocking
+asynchronousIOmodelstoaccessstoragesystems.Pleasedescnbethe
+abovetw010modelsandchooseonetoincreaseapplicationthroughput,
+i.e.,avoidmgunnecessarywaltingandoperations.
+(6pts)BBSneedstoserveconcurrentsynchronizationrequestsfrommultiple
+devicesandmultipleaccounts. SupposemultiplethreadsareusedinBBS toserve
+concurrentrequests. pleasedescribethreadpoolmodelandexplainhowitmay
+limittheresourcesusedbyBBS 、 vhileservingconcurrentrequests.
+(20pts) supposeathreadservesonlyarequest. ToavOidconflictedfiles,some
+filelockingmechanismmightbeappliedtoblockthreadsnotholdingffelock.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較 buffered/unbuffered I/O 與複製數，選上下載多檔時的存取順序，並比較 blocking synchronous I/O 與 non-blocking asynchronous I/O。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 分別說明 libc 無緩衝與繞過 OS 頁面快取的 direct I/O，避免把兩者視為相同。</p>
+<p><strong>答案：</strong> 以較大的順序區塊為主，可用非同步 I/O 並行磁碟與網路，複製數視緩衝層而異。</p>
+<p>(a) libc buffered 如 fread 可先經核心 page cache，再從核心複製到 libc 緩衝，通常再複製到呼叫者的 buffer；庫也可能在大讀取時直接填呼叫者 buffer。read 無 stdio 緩衝時仍常走 page cache，只需一份核心到使用者的複製。若 unbuffered 意指 direct I/O，則在對齊及 DMA 可行時可把裝置資料直接填使用者頁，避開 page cache 及該 CPU 複製，但仍有 DMA 傳輸，也可能因硬體用 bounce buffer 而增加複製。(b-i) 大檔優先順序讀取並合併小 I/O，利於預讀及 HDD seek，SSD 亦可降低每次請求開銷。少量修改時才用索引取需要區段。(b-ii) 阻塞同步是發起者等結果才繼續；真正非同步提交後先返回，完成時以事件／完成佇列交付結果。設適度 in-flight 數量，使磁碟讀下一塊時網路傳上一塊並限制記憶體，避免忙輪詢。單純 nonblocking read 返回「未就緒」不等於已提交非同步讀。</p>
+<h2 id="q07">Q7 有界執行緒池服務同步請求</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大105硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">題號 •
+國立臺灣大學 105 學年度碩士班招生考試試題
+419
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+PART Ⅱ 一 OPERATING SYSTEMS
+NOTEthatinthequestion,itisintendedtoprovideredundantormisscertain
+assumptlonto disguiseyou. Pleasemakeyourownassumptionifnecessarytoanswer
+the quesåons.
+Bobisdesigninghiscloud-basedstorageservices,calledB0bBoxandsimilarto
+Dropbox,t0 storethefilesonhisdesktopcomputer,laptopcomputer,andsmart
+phonestoasinglecloudstorage.Later,he 、 villalsoopenthisserviceforhisfriends.
+Hence,thestorageserviceswillsupportmultipleusersandmultipledevices.The
+seWLceconsists0ftwoapplications:BoxBoxClient(BBC)ontheclientdevicesand
+BobBoxServer (BBS) on the server. Please answer the following questions•
+題號 •
+共頁之第
+419
+5.
+6 ,
+(3pts)OneshortcomingofexistingDropboxseNiceisconflictresolving:many
+conflictedfilesarestoredwhenfilefolderisshared 、 vithmultipleusersand
+multipledevices.Pleasedescribethepossiblecausesoftheconflicts among file
+synchronization. Hint:youmayconsidertheconnectivitybetweenBBSandBBC,
+and time instances tO synchronize the es on BBS and BBC.
+(16pts)BBChasseveraloptionstotransmitthefilesonclientdevicest0BBS. On
+BBC,the filesarereadfromlocalstoragedevicesandsendtonetworkhandler.
+(a) [8pts]Therearetwotypesoflnput/Output(IO) librariesprovidedby
+operatingsystems. BufferedlOandUnbufferedIO.Pleasedescribethesetwo
+types0ftheIO libranes(4points)andcomparethenumberofmemorycopy
+operationsfromstoragesubsystemtoapplicationmemory(4points).
+(b) 8p BBCshouldupload/do 、 vnloadseveralfilesto/fromtheserver:
+i. [2pts] Shouldtheaccesstolocal storagesystembesequentialaccessor
+random access? Please explain your answer.
+ii.[6 pts] BBC may use blocking synchronous Ⅰ 0 or non-blocking
+asynchronousIOmodelstoaccessstoragesystems.Pleasedescnbethe
+abovetw010modelsandchooseonetoincreaseapplicationthroughput,
+i.e.,avoidmgunnecessarywaltingandoperations.
+(6pts)BBSneedstoserveconcurrentsynchronizationrequestsfrommultiple
+devicesandmultipleaccounts. SupposemultiplethreadsareusedinBBS toserve
+concurrentrequests. pleasedescribethreadpoolmodelandexplainhowitmay
+limittheresourcesusedbyBBS 、 vhileservingconcurrentrequests.
+(20pts) supposeathreadservesonlyarequest. ToavOidconflictedfiles,some
+filelockingmechanismmightbeappliedtoblockthreadsnotholdingffelock.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>描述 BBS 的 thread pool，並解釋如何限制高併發時使用的資源。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 固定或有上限的 worker pool，加有界工作佇列及背壓。</p>
+<p>接收端驗證並把請求送入佇列，由空閒 worker 取出處理；完成後回到池，避免每個請求新建與銷毀執行緒。上限限制 stack、排程切換及同時持有的資源。佇列也要限制長度，超量時節流、限單使用者、拒絕或要求重試，否則記憶體仍會被等待工作占滿。I/O 可用非同步讓 worker 不因慢磁碟或客戶而全堵。</p>
+<h2 id="q08">Q8 一次性 barrier 與有期限的檔案優先權</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大105硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p08.webp" alt="台大105硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">題號 •
+國立臺灣大學 105 學年度碩士班招生考試試題
+419
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+PART Ⅱ 一 OPERATING SYSTEMS
+NOTEthatinthequestion,itisintendedtoprovideredundantormisscertain
+assumptlonto disguiseyou. Pleasemakeyourownassumptionifnecessarytoanswer
+the quesåons.
+Bobisdesigninghiscloud-basedstorageservices,calledB0bBoxandsimilarto
+Dropbox,t0 storethefilesonhisdesktopcomputer,laptopcomputer,andsmart
+phonestoasinglecloudstorage.Later,he 、 villalsoopenthisserviceforhisfriends.
+Hence,thestorageserviceswillsupportmultipleusersandmultipledevices.The
+seWLceconsists0ftwoapplications:BoxBoxClient(BBC)ontheclientdevicesand
+BobBoxServer (BBS) on the server. Please answer the following questions•
+題號 •
+共頁之第
+419
+5.
+6 ,
+(3pts)OneshortcomingofexistingDropboxseNiceisconflictresolving:many
+conflictedfilesarestoredwhenfilefolderisshared 、 vithmultipleusersand
+multipledevices.Pleasedescribethepossiblecausesoftheconflicts among file
+synchronization. Hint:youmayconsidertheconnectivitybetweenBBSandBBC,
+and time instances tO synchronize the es on BBS and BBC.
+(16pts)BBChasseveraloptionstotransmitthefilesonclientdevicest0BBS. On
+BBC,the filesarereadfromlocalstoragedevicesandsendtonetworkhandler.
+(a) [8pts]Therearetwotypesoflnput/Output(IO) librariesprovidedby
+operatingsystems. BufferedlOandUnbufferedIO.Pleasedescribethesetwo
+types0ftheIO libranes(4points)andcomparethenumberofmemorycopy
+operationsfromstoragesubsystemtoapplicationmemory(4points).
+(b) 8p BBCshouldupload/do 、 vnloadseveralfilesto/fromtheserver:
+i. [2pts] Shouldtheaccesstolocal storagesystembesequentialaccessor
+random access? Please explain your answer.
+ii.[6 pts] BBC may use blocking synchronous Ⅰ 0 or non-blocking
+asynchronousIOmodelstoaccessstoragesystems.Pleasedescnbethe
+abovetw010modelsandchooseonetoincreaseapplicationthroughput,
+i.e.,avoidmgunnecessarywaltingandoperations.
+(6pts)BBSneedstoserveconcurrentsynchronizationrequestsfrommultiple
+devicesandmultipleaccounts. SupposemultiplethreadsareusedinBBS toserve
+concurrentrequests. pleasedescribethreadpoolmodelandexplainhowitmay
+limittheresourcesusedbyBBS 、 vhileservingconcurrentrequests.
+(20pts) supposeathreadservesonlyarequest. ToavOidconflictedfiles,some
+filelockingmechanismmightbeappliedtoblockthreadsnotholdingffelock.
+見背面</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 (B)
+節次 :
+2
+9.
+共
+題號 : 419
+頁之第頁
+Afterthefileisunlocked,allblockedthreadsstarttocompeteforthelockagain
+(a) [lOpts]Asmartengineerdesignsabarrierdatatypeof2 semaphoresanda
+counterandabarrier waitfunctiontohelpdesignthecompetingmechanism
+sothatallthreadscallingbarrier waitwillbeblockedandallblockedthreads
+willbeunblockedwhenthenumberofblockedthreadsreachesn.Please
+completethefollowingcodesforbarrierandbarrier waitinC-likelanguage
+wheremutex(l)standsforthesemaphoremutexisimtially 1•
+typedefstruct{
+semaphore mutex(l ) ,
+barrier_wait (barrier *b, int n) (
+(b) [10pts] portheunblockedthreadstocompeteforthelockwiththemostuser
+satisfaction,especiallyforgoodfriends,firstcomefirstservemightnotbethe
+bestpolicy,however,noonewouldliketowaitforalongtime.Thepriorityof
+friendsmightchangedynamicallydependingonwhichfilesarerequested.
+Howdoyoudesignyourschedulingpolicy?(5points)Howdoyouimplement
+yourpolicy?(5 points)Hint:describe 、 vhichparts inthesystem,applicaüon,
+orelseneedtobemodified.Nocodeisneeded.
+(5pts)Sincethefilesmightbesharedbyfriends,howdoyoudesigntheaccess
+controlmechanismtobeuser-friendlyandveryeffcient,especiallythefilesmight
+beaccessedindifferentdeviceswithdifferentsizesofmemory,storage,and
+screen. Hint:differentfriendsmighthavedifferentaccessrightsondifferentfiles.
+試題隨繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a) 用兩 semaphore 與一 counter 實作 barrier_wait。(b) 設計每檔可動態調整、同時避免久候的鎖競爭政策及實作。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 兩個信號量的程式是單次 barrier。須確保每批有 n 個參與者，且全部返回後才銷毀或重設。</p>
+<p><strong>答案：</strong> (a) mutex=1、gate=0、count=0；第 n 個到達者開閘。(b) 檔案級動態優先及等待上限。</p>
+<p>(a) 以下是單次 barrier。信號量允許計數到 n。</p>
+<pre><code data-language="c">typedef struct {
+    semaphore mutex;  /* initial value 1 */
+    semaphore gate;   /* initial value 0 */
+    int count;        /* initial value 0 */
+} barrier;
+
+void barrier_wait(barrier *b, int n) {
+    P(&amp;b-&gt;mutex);
+    ++b-&gt;count;
+    if (b-&gt;count == n)
+        for (int i = 0; i &lt; n; ++i)
+            V(&amp;b-&gt;gate);
+    V(&amp;b-&gt;mutex);
+    P(&amp;b-&gt;gate);
+}</code></pre>
+<p>在第 n 個到達前沒有 gate 許可，因此無人能提前離開；發放 n 個許可後每人取一個，即使最後到達者先取得也有足夠餘額。等待 gate 時不能持 mutex。若群組不足 n，應由外部取消機制處理，或使用新 barrier；不能在仍有上一批參與者時將 count 歸零。</p>
+<p>(b) 伺服器對每檔維護等待佇列，基礎分數由檔案與請求人關係、操作類型及權限決定，按等待時間 aging。若有人超過等待上限，下一個可釋放時先給最早超時者；其餘才以分數和到達序選擇。鎖釋放後在同一 mutex 下直接授予指定 waiter，再單獨喚醒，避免所有執行緒同時搶鎖。BBS 應用與鎖管理層可實作，不需改 OS 的全域 CPU 排程。每次持鎖要有限，才可談等待保證；權限仍需重驗。</p>
+<h2 id="q09">Q9 雲端檔案的 ACL 與跨裝置體驗</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94_p08.webp" alt="台大105硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/105/%E5%8F%B0%E5%A4%A7_105_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+419
+國立臺灣大學 105 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 (B)
+節次 :
+2
+9.
+共
+題號 : 419
+頁之第頁
+Afterthefileisunlocked,allblockedthreadsstarttocompeteforthelockagain
+(a) [lOpts]Asmartengineerdesignsabarrierdatatypeof2 semaphoresanda
+counterandabarrier waitfunctiontohelpdesignthecompetingmechanism
+sothatallthreadscallingbarrier waitwillbeblockedandallblockedthreads
+willbeunblockedwhenthenumberofblockedthreadsreachesn.Please
+completethefollowingcodesforbarrierandbarrier waitinC-likelanguage
+wheremutex(l)standsforthesemaphoremutexisimtially 1•
+typedefstruct{
+semaphore mutex(l ) ,
+barrier_wait (barrier *b, int n) (
+(b) [10pts] portheunblockedthreadstocompeteforthelockwiththemostuser
+satisfaction,especiallyforgoodfriends,firstcomefirstservemightnotbethe
+bestpolicy,however,noonewouldliketowaitforalongtime.Thepriorityof
+friendsmightchangedynamicallydependingonwhichfilesarerequested.
+Howdoyoudesignyourschedulingpolicy?(5points)Howdoyouimplement
+yourpolicy?(5 points)Hint:describe 、 vhichparts inthesystem,applicaüon,
+orelseneedtobemodified.Nocodeisneeded.
+(5pts)Sincethefilesmightbesharedbyfriends,howdoyoudesigntheaccess
+controlmechanismtobeuser-friendlyandveryeffcient,especiallythefilesmight
+beaccessedindifferentdeviceswithdifferentsizesofmemory,storage,and
+screen. Hint:differentfriendsmighthavedifferentaccessrightsondifferentfiles.
+試題隨繳回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>為不同朋友、每檔不同權限與多種裝置設計友善、有效率的存取控制。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 以伺服器端 ACL 為準，結合角色／繼承、權限快取與輕量裝置介面。</p>
+<p>每檔用穩定 ID，維護 user/group 到 owner/editor/viewer 等權限位元的 ACL。資料夾可繼承並允許檔案覆蓋；在列檔、讀取、寫入及分享前由 BBS 驗證身分及目前權限。ACL 查詢可用索引及版本化短期快取，變更或撤銷使舊授權失效。BBC 提供簡化分享介面，按需同步 metadata、縮圖或分塊內容，避免小裝置下載完整資料集。分享連結可具有限期限及 scope，快取檔案與離線編輯在重新連線時仍要確認是否可讀／寫。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

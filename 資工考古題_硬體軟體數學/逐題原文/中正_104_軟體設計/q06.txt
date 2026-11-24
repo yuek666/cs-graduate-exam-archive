@@ -1,0 +1,32 @@
+6. (7%) Is the following program correct? If not, clearly indicate all the lines in the code that are not correct and also what is wrong with them. If the compiling errors are fixed, what is the output of line 29?
+
+class Parent {                                             // 1
+private:                                                   // 2
+    int a, b;                                              // 3
+protected:                                                 // 4
+    int c, d;                                              // 5
+public:                                                    // 6
+    int e, f;                                              // 7
+                                                           // 8
+    Parent () {a = b = c = d = e = f = 0; }                // 9
+    void showValues() {                                    // 10
+        cout << a << " " << b << " " << c << " "            // 11
+             << d << " " << e << " " << f << endl; }        // 12
+    friend void foo(Parent);                               // 13
+};                                                         // 14
+                                                           // 15
+class Child : public Parent {                              // 16
+    Child () { a = b = c = d = e = f = 0; }                // 17
+    void fn1 () { a = 2; b = 3; }                           // 18
+    void fn2 () { c = 4; d = 5; }                           // 19
+    void fn3 () { e = 6; f = 7; }                           // 20
+};                                                         // 21
+                                                           // 22
+void foo (Parent p) {                                      // 23
+    p.a = p.b = p.c = p.d = p.e = p.f = 10; }                // 24
+                                                           // 25
+int main() {                                               // 26
+    Parent *p = new Child();                               // 27
+    foo(*p);                                               // 28
+    p->showValues();                                       // 29
+}                                                          // 30

@@ -1,0 +1,18 @@
+(7 pt) Both the following assembly codes implement the C statement “if((R1==R2)&&(R3==R4)) R5++;”.
+ 
+(a)
+```asm
+BNE R1, R2, Exit
+BNE R3, R4, Exit
+ADD R5, R5, #1
+EXIT:
+```
+ 
+(b)
+```asm
+CMP R1, R2
+CMPEQ R3, R4
+ADDEQ R5, R5, #1
+```
+ 
+Calculate the execution times of each assembly code on a classical 5-stage pipelined processor (i.e. IF / ID / EX / MEM / WB), where branch instructions are resolved at EX.

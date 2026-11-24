@@ -1,0 +1,49 @@
+﻿〔PDF 第 3 頁〕
+4.
+( 30 points) Consider a 32-bit, byte-addressable system with a s ingle cache that has the fol lowing
+specifications : tOtaI cache size = 4 KB ( 4096 bytes) and cache block size = 】 6 bytes. You will compare
+three cache organizations that all share the same total capacity and block size but differ in placement:
+( 1 ) direct-mapped, ( 2 ) 4-way set-associative, and ( 3 ) fully-associative. Assume the cache is initially
+empty (all | ines invalid). For the associative caches (4-way and fully-associative), assume LRU
+replacement. For writes, assume a write-back, write-allocate policy (i.e., on a write miss, the block is
+brought into the cache, and modified blocks are written back upon eviction).
+NOW process the following 10 memory accesses in order, where each access is either a read (R) or write
+(W) to the given byte address: (l) R 0x12345678 , ( 2 ) R 0x1234567C , ( 3 ) W ()x | 2345670 , ( 4 ) R
+0x12346678 , ( 5 ) R 0x12347678 , ( 6 ) W 0x12348678 , ( 7 ) R ()x | 2345674 , ( 8 ) R 0x12349678 , ( 9 ) R
+0x 234667C , ( 10 ) W 0x 12348670 For each cache organization (d irect-mapped, 4-way set-associative,
+fully-associative), determine whether each of the 1 0 accesses is a cache hit or cache miss, and then
+report the total number Of hits and misses for that organization.
+( 5 points) ln Problem 1 , ifthe main memory size is increased significantly (e.g., from 4 GB to 16 GB),
+iS it mandatory tO increase the tOtal cache size (currently 4 (B) for the system t0 function correctly?
+(lncrease, Decrease, or No Change Required)
+( 5 points) Our favorite program runs on Computer A in 10 seconds. Computer A uses a 5-stage pipel ine,
+has an average CPI of I.O, and operates at a clock rate of 2 GHz. A computer designer is considering a
+new machine, Computer B , with the goal of reducing the execution time of this program to 6 seconds.
+The Computer B uses a deeper 10-stage pipeline. The increased pipeline depth al ows for a higher clock
+rate ; however, it alSO introduces additional pipel ine overhead such as larger branch misprediction
+penalties. As a result, the average CPI of Computer B increases to 1.2. The clock rate of Computer B is
+not yet determ ined.
+Assume that the instruction count of the program is identical on Computer A and Computer B.
+l)etemline the clock rate that Computer B must ach ieve in order to meet the 6-second execuåon time
+target.
+( 10 points) Modern ARM processors often use a big.LITTLE arch itecture to reduce energy consumption
+by executing only performance-critical COde on high-power cores while running the remaining code on
+energy-efficient cores. Consider an ARM-based SoC with one big core and one LITTLE core, where
+only one core is active at any time. The LITTLE core consumes 2 W when acti 、 ℃, while the big core
+consumes 8 「 When active. When a core is inactive, its power consumption can be ignored
+
+〔PDF 第 4 頁〕
+訁本
+科目名稱 : 計算機系統
+科
+頁
+系所組別 : 資訊工程學系
+A given program takes | 0 seconds to complete when executed entirely on the LITTLE core. profil ing
+shOWS that 3 0 % Of the execution time is performance-critical code that can benefit from the big core.
+The big core executes this portion 4 × faster than the LIVFLE core. There is no 0 、 ,erhead for switching
+bet 、 cores.
+The program is executed using the following strategy.
+a. The performance-critical portion runs on the big core.
+The remaining portion runs on the LITTLE core.
+What is the average power consumption ()n watts) of the program when executed using the ARM
+big.LITFLE strategy described above?

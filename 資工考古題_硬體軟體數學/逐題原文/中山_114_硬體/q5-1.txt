@@ -1,0 +1,24 @@
+﻿〔共用題幹〕
+5. (18%) Consider a single-issue in-order multithreading processor. Each cycle, the processor can fetch
+and issue one instruction that performs any of the following operations:
+load/store, 13-cycle latency (fully pipelined)
+integer add, I-cycle latency
+floating-point add, 6-cycle latency (fully pipelined)
+branch, no delay slots, I-cycle latency
+The processor does not have a 'cache. Each memory operation directly accesses main memory. If an
+instruction cannot be issued due to a data dependency, the processor stalls. We also assume that the
+processor has a perfect branch predictor with no penalty for both taken and not-taken branches. Please
+analyze the processor utilizations for the following two thread-switching implementations:
+Fixed Switching: the processor switches to a different thread every cycle using fixed round robin
+scheduling. Each of the N threads executes an instruction every N cycles.
+Data-dependent Switching: the processor only switches to a different thread when an instruction cannot
+execute due to a data dependency.
+Each thread executes the following RISC-V code:
+loop: LD n, 0 (xl) # load data into f2
+ADDI xl, xl, 4 # bump pointer
+FADD f3, B,
+BNE n, loop # continue iff2 f4
+
+〔PDF 第 3 頁〕
+5. I (8%) What is the minimum number of threads that we need to fully utilize the processor for each thread-
+switching implementation? Explain your reasoning.

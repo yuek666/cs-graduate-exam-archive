@@ -1,0 +1,851 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台大110｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大110｜硬體逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中5題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>保留8個原主題號，全部(a)–(e)/b1等小問合併詳解；6頁先核圖補記。Q3排程定義、Q4時間模型、Q5 mask採樣位置另列條件分析。Q6區分cold/coherence/ownership，Q7圖中forwarding控制延遲列入critical path。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>C/B/C/B（依圖抽象）</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>D/A/B/C</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>指定模型20/18/18/22/24；SJF phase則17</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>常見模型B/C/B/B/B；缺頻率/line長度</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>43/B/A/46；e返回INTonly無選項</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>5120tagbits；否；0/0；6/6（cold另計）</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>EX；ID2/EXbubble；10/00；1/0/0/0</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>3、4</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 四層OS架構的子系統位置</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大110硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1
+( 10 pts) Operatlng systems can be ciasslfied into several types according to the architecture of sub-systems. The
+foilomng ftgure shows the architectu 「 e Of operating systems. Four dashed rectangies ( marked by A, B, C, D) are
+located at applications layer, system services iayer, kerneliayer, and hardware layer.
+[ 三彐三 〕
+OP 1 gSys , 心
+「 0 e
+Systern
+ComDO
+Piease answer the location of the selected sub-systems difference types of ope 「 ating systems.
+(a) ( 2 pts) ln MS-DOS (monolithlc operating systems), where wilt the memory management services be iocated?
+(b) ( 3 pts) ln Linux (layered operating system), where wiil the standard | / 0 伈「a 「 ies are iocated?
+(C) ( 2 pts) ln Container (virtualized operating systems ) , where will the scheduling services are located?
+(d) ( 3 pts) | n Mach/QNX (micro-kernel operating systems), where will the device driver be located?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>OS架構圖A applications、B system services/libraries、C kernel、D hardware。分別填所在層：(a)MS-DOS monolithic的memory management；(b)Linux的standard I/O libraries；(c)Container的scheduling；(d)Mach/QNX microkernel的device drivers。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)C、(b)B、(c)C、(d)B，依題圖的抽象層次。</strong>A是applications，B是system services/libraries，C是kernel components，D是hardware。</p>
+<p>(a)MS-DOS題設monolithic OS，memory management由OS核心部分提供，填C。(b)Linux standard I/O library如stdio是user-space library/service，填B；read/write system calls進kernel不代表printf本身整個就在kernel。</p>
+<p>(c)Container共享host kernel，實際CPU scheduling服務仍在kernel，填C，不是在container內另有一個hardware scheduler。(d)題設Mach/QNX microkernel將device-driver服務移到user-space servers/system services層，填B。這是題圖的architecture分類；實際特定OS可有部分kernel-resident drivers，不據此把所有microkernel產品的每一個driver都強稱同一實作。</p>
+<h2 id="q02">Q2 Process記憶體圖的四區</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 396
+節次 :
+2
+共 6 頁之第 2 頁
+( 10 pts)A running process requiresfourdifferenttypesofmemotycontext. Please
+F 厈 F
+specify the locations of each conte ㄨ t showing in the figure on the right.
+(a) ( 2 pts) Stack segment
+(b) ( 3 pts) Text segment
+(c) ( 2 pts) Uninitialized data segment
+(d) ( 3 pts) Free space
+lr&amp;±•d 0 a
+( 10 pts) The following table shows the time attributes of five processes in a uni-processor computer, including PID,
+priority, arrival time, CPU burst, and | 0 burst. Assumingthat the | 0 burst occurs on different devices and always
+starts afie 「 first time unit, The less the priority value, the higher its priority. Please answer the following
+sub-questions.
+Priority
+Arrival Time CPU Burst 丨 0 Burst
+2
+0
+1 (Highest)
+3
+3 (Lowest)
+0
+3
+3
+2
+(a) ( 2 pts) When round-robin scheduling algorithm is used and the quantum size is 3 , what&#x27;s the completion time of
+PI D 5 process?
+(b) ( 2 pts) When non-p 「 eemptive priority scheduling algorithm is used, what&#x27;s the completion time of PID 5 process?
+(c) ( 2 pts) When preemptive SJF scheduling algorithm is used, what&#x27;s the completion time of PID 5 process?
+(d) ( 2 pts) When preemptive LISC sched uling algorithm is used and PID 5 process arrives at time 16 , what&#x27;s the
+completion time OfPlD 5 process?
+(e) ( 2 pts) When preemptive LIF scheduling algorithm is used and the CPU burst of PID 5 process becomes 8 , what&#x27;s
+the completion timeofPlD 5 process?
+( 10 pts) Suppose that a process needsto read and write a large file fromthe storage sub-system. Pleaseanswerthe
+ve sub-questions using one of three values: (A) 一 less than, (B) 一 greater than, and (C) 一 similar to.
+Assume blocking | / 0 is adopted asthe | / 0 model, the file to be stored hasverylarge size, and the delayofsystem
+load can be ignored here. The file system has 4K-byte data blocks.
+The followtng table shows the setting of the process and the sub-questions to be answered. The first column defines
+he buffering model, the second column defines the parameters of the buffering model, and the third column shows the
+次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依右圖process memory layout，低址A，上方initialized data、B、heap、C、D，最高為arguments/environment。填(a)stack segment、(b)text、(c)uninitialized data、(d)free space所在字母。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)D、(b)A、(c)B、(d)C。</strong>題圖低址0x00000000往上依序A、initialized data、B、heap、C、D、arguments/environment。</p>
+<p>A是text/code segment。Initialized data上方、heap下方的B是uninitialized data（BSS）。D是高址向下成長的stack；heap往上成長，兩者中間C為未配置free space。圖示為典型教學layout，字母需依此圖填，不能套另一張圖的順序。</p>
+<h2 id="q03">Q3 含I/O的五種Scheduling與模型前提</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大110硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 396
+節次 :
+2
+共 6 頁之第 2 頁
+( 10 pts)A running process requiresfourdifferenttypesofmemotycontext. Please
+F 厈 F
+specify the locations of each conte ㄨ t showing in the figure on the right.
+(a) ( 2 pts) Stack segment
+(b) ( 3 pts) Text segment
+(c) ( 2 pts) Uninitialized data segment
+(d) ( 3 pts) Free space
+lr&amp;±•d 0 a
+( 10 pts) The following table shows the time attributes of five processes in a uni-processor computer, including PID,
+priority, arrival time, CPU burst, and | 0 burst. Assumingthat the | 0 burst occurs on different devices and always
+starts afie 「 first time unit, The less the priority value, the higher its priority. Please answer the following
+sub-questions.
+Priority
+Arrival Time CPU Burst 丨 0 Burst
+2
+0
+1 (Highest)
+3
+3 (Lowest)
+0
+3
+3
+2
+(a) ( 2 pts) When round-robin scheduling algorithm is used and the quantum size is 3 , what&#x27;s the completion time of
+PI D 5 process?
+(b) ( 2 pts) When non-p 「 eemptive priority scheduling algorithm is used, what&#x27;s the completion time of PID 5 process?
+(c) ( 2 pts) When preemptive SJF scheduling algorithm is used, what&#x27;s the completion time of PID 5 process?
+(d) ( 2 pts) When preemptive LISC sched uling algorithm is used and PID 5 process arrives at time 16 , what&#x27;s the
+completion time OfPlD 5 process?
+(e) ( 2 pts) When preemptive LIF scheduling algorithm is used and the CPU burst of PID 5 process becomes 8 , what&#x27;s
+the completion timeofPlD 5 process?
+( 10 pts) Suppose that a process needsto read and write a large file fromthe storage sub-system. Pleaseanswerthe
+ve sub-questions using one of three values: (A) 一 less than, (B) 一 greater than, and (C) 一 similar to.
+Assume blocking | / 0 is adopted asthe | / 0 model, the file to be stored hasverylarge size, and the delayofsystem
+load can be ignored here. The file system has 4K-byte data blocks.
+The followtng table shows the setting of the process and the sub-questions to be answered. The first column defines
+he buffering model, the second column defines the parameters of the buffering model, and the third column shows the
+次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Process表如下，priority數值愈小愈高；I/O在不同devices且首次執行1unit後開始。</p>
+<div class="tablewrap"><table><thead><tr><th>PID</th><th>Priority</th><th>Arrival</th><th>CPU burst</th><th>I/O burst</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>0</td><td>4</td><td>0</td></tr><tr><td>2</td><td>1</td><td>2</td><td>5</td><td>3</td></tr><tr><td>3</td><td>3</td><td>3</td><td>3</td><td>0</td></tr><tr><td>4</td><td>3</td><td>4</td><td>5</td><td>3</td></tr><tr><td>5</td><td>1</td><td>10</td><td>4</td><td>2</td></tr></tbody></table></div>
+<p>問P5 completion：(a)RR quantum3；(b)nonpreemptive priority；(c)preemptive SJF；(d)原印preemptive LISC，P5 arrival改16；(e)原印preemptive LIF，P5 CPU burst改8。原未給LISC/LIF定義與tie rules，詳解列條件模型。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：採下列明列模型，P5完成時間(a)20、(b)18、(c)18、(d)22、(e)24；原卷未定義LISC/LIF與SJF跨I/O的比較量，故不冒稱唯一官方數列。</strong></p>
+<p>模型：CPU burst是整個job所需CPU總時間，首次累積執行1unit後做一次題給I/O，該段不占CPU；完成後還需CPU_total−1。I/O各device可並行，switch overhead0。Tie用進ready queue的先後，preemptive policies只在rank嚴格改善時搶占；同時間arrival/I/O return先入queue，再放回quantum剛用完的job。</p>
+<div class="tablewrap"><table><thead><tr><th>小題</th><th>採用的排序定義／變更</th><th>P5 completion</th></tr></thead><tbody><tr><td>(a)</td><td>Round-robin quantum3</td><td>20</td></tr><tr><td>(b)</td><td>Nonpreemptive priority，1最高；run到block或finish才換</td><td>18</td></tr><tr><td>(c)</td><td>SRTF，以剩餘CPU總量比較</td><td>18</td></tr><tr><td>(d)</td><td>LISC先比較較大原I/O burst，再較小剩餘CPU；P5 arrival改16</td><td>22</td></tr><tr><td>(e)</td><td>LIF先比較較大原I/O burst、相同用FIFO；P5 CPU改8</td><td>24</td></tr></tbody></table></div>
+<p>完整CPU Gantt如下，P0代表idle，I/O另行重疊：</p>
+<pre><code data-language="gantt">(a) 0–3 P1 | 3–4 P2 | 4–7 P3 | 7–8 P1 | 8–9 P4 | 9–12 P2
+    12–13 P5 | 13–16 P4 | 16–17 P2 | 17–20 P5 | 20–21 P4
+(b) 0–4 P1 | 4–5 P2 | 5–8 P3 | 8–12 P2 | 12–13 P5 | 13–14 P4
+    14–15 idle | 15–18 P5 | 18–22 P4
+(c) 0–4 P1 | 4–7 P3 | 7–8 P2 | 8–9 P4 | 9–10 idle | 10–11 P5
+    11–15 P2 | 15–18 P5 | 18–22 P4
+(d) 0–2 P1 | 2–3 P2 | 3–4 P1 | 4–5 P4 | 5–6 P1 | 6–10 P2
+    10–14 P4 | 14–16 P3 | 16–17 P5 | 17–18 P3 | 18–19 idle | 19–22 P5
+(e) 0–2 P1 | 2–3 P2 | 3–4 P1 | 4–5 P4 | 5–6 P3 | 6–10 P2
+    10–14 P4 | 14–15 P5 | 15–16 P1 | 16–17 P3 | 17–24 P5 | 24–25 P3</code></pre>
+<p>例如(a)P5在12–13先跑1unit，13–15做I/O，17才重新取得CPU，17–20跑剩3units，故20完成，不是把I/O兩units再加在最後。</p>
+<p>另一種合理SJF解讀是比較「下一段CPU phase」：尚未做首次I/O的job，其下一段只有1unit。此時(c)改得<strong>17</strong>：P5在10–11跑、11–13 I/O、14–17跑剩餘CPU。這顯示原表CPU burst與I/O切分的比較規則需要明訂。</p>
+<p>LIF/ LISC在一份<a href="https://github.com/AndreiOvidiuCiobanu/CPU-Scheduling-Simulator">作者公開的scheduling simulator</a>分別使用Longest I/O First、Longest I/O Shortest CPU的名稱；它不是本考科官方定義。本解析取原I/O burst作static rank，若課程採剩餘I/O或不同tie rules，須重排，不能把原印LISC/LIF擅改LCFS/LJF。以上六種模型已以逐unit事件模擬核對。</p>
+<h2 id="q04">Q4 Buffering、fsync與三種CPU時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大110硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大110硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 396
+節次 :
+2
+共 6 頁之第 2 頁
+( 10 pts)A running process requiresfourdifferenttypesofmemotycontext. Please
+F 厈 F
+specify the locations of each conte ㄨ t showing in the figure on the right.
+(a) ( 2 pts) Stack segment
+(b) ( 3 pts) Text segment
+(c) ( 2 pts) Uninitialized data segment
+(d) ( 3 pts) Free space
+lr&amp;±•d 0 a
+( 10 pts) The following table shows the time attributes of five processes in a uni-processor computer, including PID,
+priority, arrival time, CPU burst, and | 0 burst. Assumingthat the | 0 burst occurs on different devices and always
+starts afie 「 first time unit, The less the priority value, the higher its priority. Please answer the following
+sub-questions.
+Priority
+Arrival Time CPU Burst 丨 0 Burst
+2
+0
+1 (Highest)
+3
+3 (Lowest)
+0
+3
+3
+2
+(a) ( 2 pts) When round-robin scheduling algorithm is used and the quantum size is 3 , what&#x27;s the completion time of
+PI D 5 process?
+(b) ( 2 pts) When non-p 「 eemptive priority scheduling algorithm is used, what&#x27;s the completion time of PID 5 process?
+(c) ( 2 pts) When preemptive SJF scheduling algorithm is used, what&#x27;s the completion time of PID 5 process?
+(d) ( 2 pts) When preemptive LISC sched uling algorithm is used and PID 5 process arrives at time 16 , what&#x27;s the
+completion time OfPlD 5 process?
+(e) ( 2 pts) When preemptive LIF scheduling algorithm is used and the CPU burst of PID 5 process becomes 8 , what&#x27;s
+the completion timeofPlD 5 process?
+( 10 pts) Suppose that a process needsto read and write a large file fromthe storage sub-system. Pleaseanswerthe
+ve sub-questions using one of three values: (A) 一 less than, (B) 一 greater than, and (C) 一 similar to.
+Assume blocking | / 0 is adopted asthe | / 0 model, the file to be stored hasverylarge size, and the delayofsystem
+load can be ignored here. The file system has 4K-byte data blocks.
+The followtng table shows the setting of the process and the sub-questions to be answered. The first column defines
+he buffering model, the second column defines the parameters of the buffering model, and the third column shows the
+次頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+題號 : 396
+共 6 頁之第 3 頁
+nction calls used to store the data. The first line of below table stands for the baseline, which considers the combination
+funbuffered 丨 / 0 , 4K buffersize, and no disk synchronization, to be compared to.
+Setting
+Unbuffered
+Unbuffered
+Unbuffered
+Buffered | 0
+Buffered 丨 0
+Buffered | 0
+Buf Size
+4KB
+BufSize
+4KB
+Buf Size
+8KB
+line-at-a-time
+fully buffer
+fully buffer
+write()
+fsync() afterwrite ( )
+fsync() afterwrite 0
+puts()
+puts()
+puts()+fflush()+fsync ( )
+Sub-Questions
+(Baseline tO be compared to)
+(a) ( 2 pts) HOW is the CIock time compared with that of
+baseline?
+(b) ( 2 pts) HOW is the User CPU time compared with that
+Of baseline?
+(c) ( 2 pts) How is the System CPU time comparedwith
+that Of baseline?
+(d) ( 2 pts) HOW is the User CPU time compared with that
+ofbaseline?
+(e) ( 2 pts) HOW is the System CPU time comparedwith
+that Of baseline?
+( 10 pts) Please read the code segment and answer the five sub-questions.
+(a) ( 2 pts) Please answer the line number where the process will be suspended when it first starts?
+(b) ( 2 pts) When the process is suspended and a SlGUSR2 signal is sent to the process, how does the process react?
+(A): terminated, (B): resume, (C): no action, or (D) Add SlGUSR2 to the signal mask.
+(c) ( 2 pts) What&#x27;s the signal mask when SlGUSR2 is caught by the p 「 ocess: (A) SlGUSR2, 但 )
+SIGUSRI, (C) SIGlNTand SlGUSR2, and (D) Empty.
+(d) ( 2 pts) When SIGINT is sent and caught,• from which line will the process be resumed?
+(e) ( 2 pts) When sigaction() on line 17 , 19 , and 21 are replaced by signal(), what&#x27;s the signal mask after resumed by
+catching SIGINT? (A) SIGUSRI and SlGUSR2, (B) SIGUSRI, (C)SlGlNTand SlGUSR2, and (D) Empty.
+1 % % include al the hea les
+2
+3 static void sigHandling(int);
+5 int
+6 main(void)
+7 (
+8
+9
+11
+13
+14
+15
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+sigset_t newmask, oldmask, waitmask;
+struct sigaction handling, saveintr,
+pr_mask(&quot;program start: &quot; ) ;
+handling.sa_handler= sigHandIing;
+sigemptyset(&amp;handling.sa_mask);
+handling.sa_flags = 0 ;
+if(sigaction(SlGUSR1, &amp;handling, &amp;saveintr)&lt; 0 )
+return()l ) ;
+if (sigaction(SlGUSR2, &amp;handling, &amp;saveintr) &lt; 0 )
+return()l ) ;
+if (sigaction(SlGlNT, &amp;handling, &amp;saveintr) &lt; 0 )
+return(-l);
+sigemptyset(&amp;waitmask);
+sigaddset(&amp;waitmask, SIGUSRI);
+sigemptyset(&amp;newmask);
+sigaddset(&amp;newmask, SI G INT);
+* Block SlGlNTand savecurrent si nal mask.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>跨第2、3頁。大檔blocking I/O、filesystem block4KiB，忽略system load delay。Baseline：unbuffered、buffer4KiB、write、不fsync。用A less/B greater/C similar比較：(a)4KiB write後fsync的wall clock time；(b)8KiB write後fsync的user CPU；(c)line-buffered puts的system CPU；(d)fully-buffered puts的user CPU；(e)fully-buffered puts+fflush+fsync的system CPU。原未給每行長度及flush/sync頻率。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：在小行、line buffer每行flush、最後一列每次puts後都fflush/fsync、且忽略user loop微小差異的常見教學模型下，預期(a)B、(b)C、(c)B、(d)B、(e)B；原題缺line長度、call頻率與實測成本，不能保證所有系統都此大小關係。</strong></p>
+<p>Baseline為4KiB一筆的write，無fsync。Wall/clock time包含blocking等待；User CPU只計user-mode工作；System CPU計kernel中為此process執行的工作，blocked waiting不全算CPU time。</p>
+<div class="tablewrap"><table><thead><tr><th>題</th><th>所比時間</th><th>上述模型的預期</th><th>理由與限制</th></tr></thead><tbody><tr><td>(a)4KiB write後fsync</td><td>wall</td><td>B greater</td><td>強制等待持久化，通常遠高於只寫page cache</td></tr><tr><td>(b)8KiB write後fsync</td><td>user CPU</td><td>C similar</td><td>主要新增成本在kernel/等待；若細計loop/call overhead仍可有差</td></tr><tr><td>(c)line-buffered puts</td><td>system CPU</td><td>B greater</td><td>短行造成比4KiB chunks更多write/system-call overhead</td></tr><tr><td>(d)fully-buffered puts</td><td>user CPU</td><td>B greater</td><td>stdio處理字串、copy到user buffer等額外工作</td></tr><tr><td>(e)puts+fflush+fsync</td><td>system CPU</td><td>B greater</td><td>若每筆強制flush/sync，增加kernel處理與calls</td></tr></tbody></table></div>
+<p>fsync是持久化請求，fflush是把stdio user buffer交到OS，兩者不能視為同一操作。若(e)只在整個file結束時各呼叫一次，與每行都呼叫的system cost不同；若(c)line很長、buffer配置不同，也未必比baseline更多calls。只給filesystem block4KiB與file很大不足以推出嚴格CPU時間不等式，因此保留這些條件，不把經驗benchmark表當普遍定理。</p>
+<h2 id="q05">Q5 sigsuspend的Mask替換與返回位置</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大110硬體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大110硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+題號 : 396
+共 6 頁之第 3 頁
+nction calls used to store the data. The first line of below table stands for the baseline, which considers the combination
+funbuffered 丨 / 0 , 4K buffersize, and no disk synchronization, to be compared to.
+Setting
+Unbuffered
+Unbuffered
+Unbuffered
+Buffered | 0
+Buffered 丨 0
+Buffered | 0
+Buf Size
+4KB
+BufSize
+4KB
+Buf Size
+8KB
+line-at-a-time
+fully buffer
+fully buffer
+write()
+fsync() afterwrite ( )
+fsync() afterwrite 0
+puts()
+puts()
+puts()+fflush()+fsync ( )
+Sub-Questions
+(Baseline tO be compared to)
+(a) ( 2 pts) HOW is the CIock time compared with that of
+baseline?
+(b) ( 2 pts) HOW is the User CPU time compared with that
+Of baseline?
+(c) ( 2 pts) How is the System CPU time comparedwith
+that Of baseline?
+(d) ( 2 pts) HOW is the User CPU time compared with that
+ofbaseline?
+(e) ( 2 pts) HOW is the System CPU time comparedwith
+that Of baseline?
+( 10 pts) Please read the code segment and answer the five sub-questions.
+(a) ( 2 pts) Please answer the line number where the process will be suspended when it first starts?
+(b) ( 2 pts) When the process is suspended and a SlGUSR2 signal is sent to the process, how does the process react?
+(A): terminated, (B): resume, (C): no action, or (D) Add SlGUSR2 to the signal mask.
+(c) ( 2 pts) What&#x27;s the signal mask when SlGUSR2 is caught by the p 「 ocess: (A) SlGUSR2, 但 )
+SIGUSRI, (C) SIGlNTand SlGUSR2, and (D) Empty.
+(d) ( 2 pts) When SIGINT is sent and caught,• from which line will the process be resumed?
+(e) ( 2 pts) When sigaction() on line 17 , 19 , and 21 are replaced by signal(), what&#x27;s the signal mask after resumed by
+catching SIGINT? (A) SIGUSRI and SlGUSR2, (B) SIGUSRI, (C)SlGlNTand SlGUSR2, and (D) Empty.
+1 % % include al the hea les
+2
+3 static void sigHandling(int);
+5 int
+6 main(void)
+7 (
+8
+9
+11
+13
+14
+15
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+sigset_t newmask, oldmask, waitmask;
+struct sigaction handling, saveintr,
+pr_mask(&quot;program start: &quot; ) ;
+handling.sa_handler= sigHandIing;
+sigemptyset(&amp;handling.sa_mask);
+handling.sa_flags = 0 ;
+if(sigaction(SlGUSR1, &amp;handling, &amp;saveintr)&lt; 0 )
+return()l ) ;
+if (sigaction(SlGUSR2, &amp;handling, &amp;saveintr) &lt; 0 )
+return()l ) ;
+if (sigaction(SlGlNT, &amp;handling, &amp;saveintr) &lt; 0 )
+return(-l);
+sigemptyset(&amp;waitmask);
+sigaddset(&amp;waitmask, SIGUSRI);
+sigemptyset(&amp;newmask);
+sigaddset(&amp;newmask, SI G INT);
+* Block SlGlNTand savecurrent si nal mask.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+32
+if (sigprocmask(SlG BLOCK, &amp;newmask, &amp;oldmask) &lt; 0 )
+err_sys(&quot;SlG BLOCKerror&quot;);
+33
+34
+35
+36
+Critical region Of code.
+37
+38
+pr_mask(&quot;in critical region: &quot; ) ;
+Pause, allowng all signals except SIGUSRI.
+43
+if (sigsuspend(&amp;waitmask) ! =
+err_sys(&quot;sigsuspend error&quot;);
+45
+46
+pr_mask(&quot;after return from sigsuspend: &quot; ) ;
+47
+* Reset signal mask which unblocks SIGI NT.
+50
+51
+if (sigprocmask(SlG_SETMASK, &amp;oldmask, NULL) &lt; 0 )
+52
+err_sys(&quot;SlG_SETMASKerror&quot;);
+53
+55
+* And continue processing
+56
+57
+pr_mask(&quot;program exit: &quot;);
+58
+59
+exit(0);
+60 )
+62 staticvoid
+63 sigHandling(int signo)
+64 (
+65 pr_mask(&quot;\n in sigHand ling:&quot;);
+66 printf(&quot;Received signal %d\n&quot;, signo);
+67
+題號 : 396
+共 6 頁之第 4 頁
+( 20 pts) Consider a SMP processor (Symmetric Multiprocessor) adopting the write-lnwalidate 00 ng cache
+Coherence protocol. Each processor has a 4KiB direct-mapped, physically-addressed LI cache with 16 一 b e cache lines. Three
+integer arrays A, B and C are placed contiguously in the mernory in the 0 「 de 「 ofA, B and c. The starting address ofarray A is
+0x0000A000 (assuming 32-bit memory address). Processor po and PI execute the following code segment (the LI cache is
+empty initially):
+lnt A 00L B 丨 300L q300 亅
+for(i=4*Pn; i&lt;4*(Pn+1);i++) / * pn isthe processorid:(), 1 Ⅳ
+C[ 刂 = Afil+B[i];
+(a) ( 5 pts) What is the size (bits) Of the tag array?
+(b) ( 5 pts) Could increasing the cache associativity reduce cache misses running the above codes?
+(c) ( 5 pts) HOW many coherence misses could occur in the worst case(cl)? How many of them are false-sharing misses(c2)?
+(d) ( 5 pts) if the cache line size becomes 32 bytes (the cache 5 e is still 4KiB), how many coherence misses could occur in the
+worst case (d 1 ) ? HOW many Of them are false-sharing misses(d2)?
+( 25 pts) Consider a 5-stage F, | D, EX, M EM, (B) RISC-V pipelined processor (Figure 1 ) composed of logic blocks with the
+following latency (any unspecified block latency is treated as 0 ) :
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>跨第3、4頁。原code為USR1/USR2/INT裝sigaction handler、sa_mask empty、flags0；waitmask={USR1}，newmask={INT}。Line32 block INT保存oldmask；43 sigsuspend(waitmask)；46印返回mask；51恢復oldmask；57印結束mask。(a)首次在哪行suspend？(b)等待時送USR2，A終止/B恢復/C無反應/D加入mask？(c)USR2 handler時mask，A USR1+USR2/B USR1/C INT+USR2/D empty？(d)INT caught後main從哪行繼續？(e)三個sigaction改signal後，INT caught恢復時mask，同四個選項。完整handler與原行號見原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：假設初始mask為empty、handler正常返回，(a)43、(b)B、(c)A、(d)46；(e)若問sigsuspend剛返回時為{SIGINT}，原四個選項沒有，若問line51恢復後才是D empty。</strong>完整code跨第3、4頁。</p>
+<p>Line32先block SIGINT，保存oldmask=∅，此後current mask={SIGINT}。Line43呼叫sigsuspend(&amp;waitmask)，<strong>暫時以{SIGUSR1}取代</strong>current mask而睡眠，不是把waitmask加到既有mask。</p>
+<div class="tablewrap"><table><thead><tr><th>時點</th><th>current mask</th></tr></thead><tbody><tr><td>進line43前</td><td>{SIGINT}</td></tr><tr><td>sigsuspend等待中</td><td>{SIGUSR1}</td></tr><tr><td>SIGUSR2 handler執行中</td><td>{SIGUSR1,SIGUSR2}</td></tr><tr><td>SIGINT handler執行中（另一次情境）</td><td>{SIGUSR1,SIGINT}</td></tr><tr><td>handler回傳、sigsuspend返回後</td><td>{SIGINT}</td></tr><tr><td>line51恢復oldmask後</td><td>empty</td></tr></tbody></table></div>
+<p>(b)SIGUSR2不在waitmask內，且已裝handler，故會執行handler並解除此次等待，選B resume。(c)自動block正被處理的SIGUSR2，加原waitmask之USR1，選A；原A確實印兩者，不能照漏字OCR只讀USR2。</p>
+<p>(d)sigsuspend正常被signal中斷會回−1/EINTR，line43的<code>!=−1</code>為false，不走44 error，下一個實際statement是46。(e)改用signal時還需把呼叫改成它的兩參數prototype；不能只替換函式名保留sigaction三參數。不同UNIX的signal handler semantics可不同，但符合POSIX的sigsuspend返回仍恢復呼叫前mask；不能因此把line46的SIGINT消掉。</p>
+<p>規則可核對<a href="https://www.man7.org/linux/man-pages/man2/sigsuspend.2.html">sigsuspend手冊</a>與<a href="https://www.man7.org/linux/man-pages/man2/signal.2.html">signal介面/可攜性</a>。此答案採樣的時點明列，避免把after catch與after line51混成同一狀態。</p>
+<h2 id="q06">Q6 SMP Cache的Tag、Coherence與False sharing</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大110硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+32
+if (sigprocmask(SlG BLOCK, &amp;newmask, &amp;oldmask) &lt; 0 )
+err_sys(&quot;SlG BLOCKerror&quot;);
+33
+34
+35
+36
+Critical region Of code.
+37
+38
+pr_mask(&quot;in critical region: &quot; ) ;
+Pause, allowng all signals except SIGUSRI.
+43
+if (sigsuspend(&amp;waitmask) ! =
+err_sys(&quot;sigsuspend error&quot;);
+45
+46
+pr_mask(&quot;after return from sigsuspend: &quot; ) ;
+47
+* Reset signal mask which unblocks SIGI NT.
+50
+51
+if (sigprocmask(SlG_SETMASK, &amp;oldmask, NULL) &lt; 0 )
+52
+err_sys(&quot;SlG_SETMASKerror&quot;);
+53
+55
+* And continue processing
+56
+57
+pr_mask(&quot;program exit: &quot;);
+58
+59
+exit(0);
+60 )
+62 staticvoid
+63 sigHandling(int signo)
+64 (
+65 pr_mask(&quot;\n in sigHand ling:&quot;);
+66 printf(&quot;Received signal %d\n&quot;, signo);
+67
+題號 : 396
+共 6 頁之第 4 頁
+( 20 pts) Consider a SMP processor (Symmetric Multiprocessor) adopting the write-lnwalidate 00 ng cache
+Coherence protocol. Each processor has a 4KiB direct-mapped, physically-addressed LI cache with 16 一 b e cache lines. Three
+integer arrays A, B and C are placed contiguously in the mernory in the 0 「 de 「 ofA, B and c. The starting address ofarray A is
+0x0000A000 (assuming 32-bit memory address). Processor po and PI execute the following code segment (the LI cache is
+empty initially):
+lnt A 00L B 丨 300L q300 亅
+for(i=4*Pn; i&lt;4*(Pn+1);i++) / * pn isthe processorid:(), 1 Ⅳ
+C[ 刂 = Afil+B[i];
+(a) ( 5 pts) What is the size (bits) Of the tag array?
+(b) ( 5 pts) Could increasing the cache associativity reduce cache misses running the above codes?
+(c) ( 5 pts) HOW many coherence misses could occur in the worst case(cl)? How many of them are false-sharing misses(c2)?
+(d) ( 5 pts) if the cache line size becomes 32 bytes (the cache 5 e is still 4KiB), how many coherence misses could occur in the
+worst case (d 1 ) ? HOW many Of them are false-sharing misses(d2)?
+( 25 pts) Consider a 5-stage F, | D, EX, M EM, (B) RISC-V pipelined processor (Figure 1 ) composed of logic blocks with the
+following latency (any unspecified block latency is treated as 0 ) :
+接次頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>4KiB direct-mapped physically addressed L1、16B lines、32-bit address、write-invalidate snooping SMP。A/B/C int arrays各300，連續放置，A起0xA000。P0計算i0..3、P1計算i4..7，皆C[i]=A[i]+B[i]，cache初空。(a)tag array bits；(b)增加associativity能否減miss；(c)最壞coherence misses c1與false-sharing misses c2；(d)line改32B且capacity仍4KiB，再求d1/d2。詳解採int4bytes並區分cold與ownership transfers。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)純tag5120bits；(b)此trace不會因增加associativity而減miss；(c)c1=0、c2=0；(d)按排除首次compulsory的coherence-miss定義，d1=6、d2=6。</strong>假設int4bytes，A/B/C各300個elements，B起0xA4B0、C起0xA960。</p>
+<p>(a)4KiB/16B=256lines，offset4bits、index8bits，tag=32−4−8=20bits，tag array=256·20=<strong>5120bits</strong>。若另外計valid/coherence狀態，屬額外metadata；不把data bits加到純tag問題。</p>
+<p>(b)16B line可放4 ints。P0使用A/B/C的sets分別0/75/150，P1為1/76/151，這些互不衝突，因此沒有可由higher associativity消除的conflict misses。A/B只讀，也不會互相invalidate。</p>
+<p>(c)P0寫C[0..3]、P1寫C[4..7]，各在不同16B lines，因此coherence及false-sharing misses都0。</p>
+<p>(d)32B line含8ints，C起址仍32B-aligned，所以兩core寫的是同一line內不同words。最壞令stores交錯P0,P1,P0,P1,P0,P1,P0,P1；8次store都miss，但<strong>每core第一次碰到此line各為compulsory，共2次</strong>，後面各3次因被另一core invalidate而miss，共6，且沒有共用同一word，皆false sharing。</p>
+<p>Ownership從一core轉到另一core共7次，是另一個counter；不能把7次轉手直接寫成7個「先前已cache又被invalidate」的coherence misses。若採把首次remote ownership也算入某種coherence-transaction統計，應明寫那個定義。已枚舉C(8,4)=70種stores交錯，max coherence6、max ownership changes7；其餘A/B讀取不衝突，不會改此結論。</p>
+<h2 id="q07">Q7 RISC-V時序、Load-use與Forwarding</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大110硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大110硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+32
+if (sigprocmask(SlG BLOCK, &amp;newmask, &amp;oldmask) &lt; 0 )
+err_sys(&quot;SlG BLOCKerror&quot;);
+33
+34
+35
+36
+Critical region Of code.
+37
+38
+pr_mask(&quot;in critical region: &quot; ) ;
+Pause, allowng all signals except SIGUSRI.
+43
+if (sigsuspend(&amp;waitmask) ! =
+err_sys(&quot;sigsuspend error&quot;);
+45
+46
+pr_mask(&quot;after return from sigsuspend: &quot; ) ;
+47
+* Reset signal mask which unblocks SIGI NT.
+50
+51
+if (sigprocmask(SlG_SETMASK, &amp;oldmask, NULL) &lt; 0 )
+52
+err_sys(&quot;SlG_SETMASKerror&quot;);
+53
+55
+* And continue processing
+56
+57
+pr_mask(&quot;program exit: &quot;);
+58
+59
+exit(0);
+60 )
+62 staticvoid
+63 sigHandling(int signo)
+64 (
+65 pr_mask(&quot;\n in sigHand ling:&quot;);
+66 printf(&quot;Received signal %d\n&quot;, signo);
+67
+題號 : 396
+共 6 頁之第 4 頁
+( 20 pts) Consider a SMP processor (Symmetric Multiprocessor) adopting the write-lnwalidate 00 ng cache
+Coherence protocol. Each processor has a 4KiB direct-mapped, physically-addressed LI cache with 16 一 b e cache lines. Three
+integer arrays A, B and C are placed contiguously in the mernory in the 0 「 de 「 ofA, B and c. The starting address ofarray A is
+0x0000A000 (assuming 32-bit memory address). Processor po and PI execute the following code segment (the LI cache is
+empty initially):
+lnt A 00L B 丨 300L q300 亅
+for(i=4*Pn; i&lt;4*(Pn+1);i++) / * pn isthe processorid:(), 1 Ⅳ
+C[ 刂 = Afil+B[i];
+(a) ( 5 pts) What is the size (bits) Of the tag array?
+(b) ( 5 pts) Could increasing the cache associativity reduce cache misses running the above codes?
+(c) ( 5 pts) HOW many coherence misses could occur in the worst case(cl)? How many of them are false-sharing misses(c2)?
+(d) ( 5 pts) if the cache line size becomes 32 bytes (the cache 5 e is still 4KiB), how many coherence misses could occur in the
+worst case (d 1 ) ? HOW many Of them are false-sharing misses(d2)?
+( 25 pts) Consider a 5-stage F, | D, EX, M EM, (B) RISC-V pipelined processor (Figure 1 ) composed of logic blocks with the
+following latency (any unspecified block latency is treated as 0 ) :
+接次頁</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 396
+節次 :
+2
+共 6 頁之第 5 頁
+control/
+Pipeline
+Forwa 「 ding
+l-Mem /
+Register
+Adder /
+lmm
+Mux
+ALLJ
+PC R/W
+ALU
+Register R/W
+unit/Hazard Detection
+D-MemR/W
+ile
+hifter/Comparator
+gate
+Gen
+ontrol
+Unit
+280 ps
+180p5 5ps
+00 ps
+50 ps
+30 ps 5 ps
+Ops
+80 ps
+30 ps
+50p5
+funct7
+「 s2
+funct3
+OPCOde
+7 S
+5
+5 bits
+3
+R-type instruction format(add/sub rd, 阝 1 , 2 )
+figurel
+Given the following code segment:
+# 1 lw
+x10 , 100 ( x5
+# 2 add
+ㄨ 2 , × 10 , x2
+# 3 add
+x2, × 2 , × 4
+# 4 sub
+x6, x2, x6
+(a) ( 10 pts) Which pipeline stage determines the clock cycle time?
+(b) ( 5 pts) When the first instruction (lw) is in the M EM stage, which instructions are executing in the ID (b 1 ) and EX (b2) stage?
+( 請填寫 instruction number, 不要寫 instruction)
+(c) ( 5 pts) When the sub instruction ( # 4 ) is in the EX state, what value should be set for the control signalForwardA (cl) and
+ForwardB (c2), respectively?
+(d) ( 5 pts) What are the control signal values for RegWrite (dl), MemtoReg(d2), MemRead(d3), and Memwrite (d4) fo 「 the sub
+instruction ?
+( 5 pts)Which one(s)ofthefollowingstatementsarecorrect? ( : 全一糹合分 )
+( 1 ) A processor with higher MIPS (Million lnstruction per second) has higher performance than a processor with lower M
+( 2 ) The LRU (Least Receotly Used) cache replacement policy has been proved to be the optimal one.
+見背面</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>五級RISC-V圖與timings跨第4、5頁。ps latency：I/D mem280、RF180、MUX25、ALU200、adder/shifter/comparator50、PC R/W30、single gate5、ImmGen50、Control/ALUControl80、pipeline register R/W30、forward/hazard unit50，其餘0。Code依序#1 lw x10,100(x5)；#2 add x2,x10,x2；#3 add x2,x2,x4；#4 sub x6,x2,x6。(a)哪stage決定clock？(b)#1在MEM時ID/EX各是哪個instruction number？(c)#4在EX的ForwardA/B值？(d)#4 RegWrite/MemtoReg/MemRead/MemWrite值？完整MUX編碼與datapath仍見原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)EX stage；(b)b1=#2、b2=NOP/bubble（無有效原instruction）；(c)ForwardA=10、ForwardB=00；(d)RegWrite1、MemtoReg0、MemRead0、MemWrite0。</strong></p>
+<p>(a)必須對各block輸入arrival time取max，不能把同stage所有blocks無論並行或串行都相加。EX的Forwarding unit決定MUX選擇，B operand再經ALUSrc MUX後才到ALU：pipeline read30 + forwarding50 + MUX25 + MUX25 + ALU200 + pipeline write30 = <strong>360ps</strong>。</p>
+<p>同模型IF為PC read30+I-Mem280+IF/ID write30=340ps；MEM為EX/MEM read30+D-Mem280+MEM/WB write30=340ps。ID的branch comparison到PC路徑約30+RF180+comparator50+AND5+MUX25+PC write30=320ps；WB為30+25+180=235ps。因此EX最長。ALU Control與其他獨立路徑需平行比較，不能再整段累加80ps。</p>
+<p>(b)lw #1在cycle3 EX、cycle4 MEM；#2用lw結果，有一個load-use stall，#2停ID，cycle4 EX放bubble。簡化table：</p>
+<div class="tablewrap"><table><thead><tr><th>instruction</th><th>IF</th><th>ID</th><th>EX</th><th>MEM</th><th>WB</th></tr></thead><tbody><tr><td>#1 lw</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>#2 add</td><td>2</td><td>3–4</td><td>5</td><td>6</td><td>7</td></tr><tr><td>#3 add</td><td>3–4保持</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>#4 sub</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr></tbody></table></div>
+<p>(c)#4在EX讀x2時，#3的最新x2在EX/MEM，必優先於#2在MEM/WB的較舊x2，所以ForwardA=10。x6是尚未被前面三條改過的source，ForwardB=00；不能因為sub也寫x6就forward自己的未來結果。</p>
+<p>(d)sub將ALU結果寫register，故RegWrite1、MemtoReg0；不讀/寫data memory，MemRead0、MemWrite0。Bubble不是題給#1..#4中的一條，因此(b2)明寫NOP/none，不硬填instruction number3。</p>
+<h2 id="q08">Q8 四個Processor敘述的複選</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大110硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大110硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+題號 : 396
+節次 :
+2
+共 6 頁之第 5 頁
+control/
+Pipeline
+Forwa 「 ding
+l-Mem /
+Register
+Adder /
+lmm
+Mux
+ALLJ
+PC R/W
+ALU
+Register R/W
+unit/Hazard Detection
+D-MemR/W
+ile
+hifter/Comparator
+gate
+Gen
+ontrol
+Unit
+280 ps
+180p5 5ps
+00 ps
+50 ps
+30 ps 5 ps
+Ops
+80 ps
+30 ps
+50p5
+funct7
+「 s2
+funct3
+OPCOde
+7 S
+5
+5 bits
+3
+R-type instruction format(add/sub rd, 阝 1 , 2 )
+figurel
+Given the following code segment:
+# 1 lw
+x10 , 100 ( x5
+# 2 add
+ㄨ 2 , × 10 , x2
+# 3 add
+x2, × 2 , × 4
+# 4 sub
+x6, x2, x6
+(a) ( 10 pts) Which pipeline stage determines the clock cycle time?
+(b) ( 5 pts) When the first instruction (lw) is in the M EM stage, which instructions are executing in the ID (b 1 ) and EX (b2) stage?
+( 請填寫 instruction number, 不要寫 instruction)
+(c) ( 5 pts) When the sub instruction ( # 4 ) is in the EX state, what value should be set for the control signalForwardA (cl) and
+ForwardB (c2), respectively?
+(d) ( 5 pts) What are the control signal values for RegWrite (dl), MemtoReg(d2), MemRead(d3), and Memwrite (d4) fo 「 the sub
+instruction ?
+( 5 pts)Which one(s)ofthefollowingstatementsarecorrect? ( : 全一糹合分 )
+( 1 ) A processor with higher MIPS (Million lnstruction per second) has higher performance than a processor with lower M
+( 2 ) The LRU (Least Receotly Used) cache replacement policy has been proved to be the optimal one.
+見背面</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/110/%E5%8F%B0%E5%A4%A7_110_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">題號 :
+396
+國立臺灣大學 110 學年度碩士班招生考試試題
+科目 : 計算機結構與作業系統 ( B )
+節次 :
+2
+( 3 ) Vector instructions could be beneficial to applications with good data-level parallelism.
+題號 : 396
+共 6 頁之第 6 頁
+( 4 》 A SMT (Sim ultaneous Multithreading) processor can increase CPU utilization by allowing instructions from several
+independent threads to execute each cycle.
+試題隨卷回</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選，題句跨第5、6頁。(1)MIPS較高的processor一定performance較高。(2)LRU已證為optimal replacement。(3)Vector instructions可能有利於good data-level parallelism的applications。(4)SMT每cycle可從多個independent threads執行instructions，可能提高CPU utilization。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(3)、(4)。</strong>(1) MIPS受instruction set、compiler與dynamic instruction count影響，不同程式/處理器不能只憑MIPS高就斷定完成同一工作更快；應比較execution time。</p>
+<p>(2)LRU是實用locality heuristic，並非對所有reference strings最優；知道未來、淘汰下次使用最晚頁的OPT才是該offline模型的最少miss基準。</p>
+<p>(3)具有良好data-level parallelism的工作可利用vector operations同時處理多個elements，原用could不表示每個程式都獲益。(4)SMT允許同一cycle從多個independent threads取instructions使用不同空閒resources，可能提高CPU utilization，成立。前兩句在第5頁、後兩句在第6頁，原文區兩頁均保留。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

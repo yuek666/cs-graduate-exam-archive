@@ -1,0 +1,71 @@
+﻿〔PDF 第 5 頁〕
+4. [3%] Consider the following two functions in C language for the insertion into a hash table and
+the deletion from the table:
+void insert(inttable[], int size, int key) {
+int index;
+for (inti = O; i < size; i-H-) {
+index = (key % size + i * i) % size;
+if (table[index] -I II 2) {
+table[index] = key;
+void delete(int table[], int sizes int key) {
+int index;
+for (inti = 0; i < size; i++) {
+index = (key % size + i * i) % size;
+if (tabletindex] == key) {
+table[index] = -2;
+return;
+Given that the keys are all non-negative integers and the keys to be deleted are alWays in the hash table.
+Which •of the following implementations correctly searches for a specific key in the hash table,
+considering collision handling and the presence of deleted slots?
+
+〔PDF 第 6 頁〕
+編號 ; 148
+(A)
+Lnt search(inttable[], int size, intkey)
+int index;
+for(inti=O;i<size;i+)
+index= (key % size+ i) % size;
+if(table[index]
+return-l;
+if(table[index] =key){
+return index;
+return 一 1 ;
+(B)
+int search(inttable[], illt size, intkey) (
+intindex;
+for(inti=O;i<size;i*)
+index= (key % size+i * i) % size;
+if(table[index] —key){
+returnindex;
+if(table[index] 亠一 1 lltable 〔 滊d司
+return-l;
+return 一 1 ;
+(C)
+int search(inttable[],intsize, intkey)
+intindex;
+for(inti=O;i<size;i44)
+index= (key % size+i * i) % size;
+if(table[index] 一 -1
+return 一 1 ;
+if(table[index] =key)
+retumiildex;
+if(table[index] = -2 ) (
+第 5 頁 , 共 11 頁
+一 2 )
+
+〔PDF 第 7 頁〕
+148
+continue;
+return -1;
+(D)
+int search(int tablefl, int size, int key) {
+int index;
+for (int i = O; i < size; i*+) {
+index = (key % size + i * i) % size;
+if (table[i-ndex] 2) {
+return -1;
+if (table[index] key) {
+return index;
+retum -1;
+(E) None of the above is correct.
+(28 h h): o

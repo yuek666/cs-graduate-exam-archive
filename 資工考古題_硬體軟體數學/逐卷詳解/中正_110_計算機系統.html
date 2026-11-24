@@ -1,0 +1,517 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正110｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正110｜計算機系統逐題詳解</h1>
+<p>本卷共20題，已逐題分析全部題號。 其中14題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>原part1單選MC1–10及問答2–11共20號，所有(a)/(b)/(c)完整三段，4內容頁先核圖補記Markdown。8組驗算含兩hyperperiod RMS/EDF、24種Banker排列、4level paging、inode、Mealy真值/波形、FP16及625組MIPS delay-slot解譯器。MC7 Linux官方UP/SMP證據確認單選疑義，POSIX wait/signal分開；H6圖無Q-to-D路徑，maxclock條件另列不捏造唯一值。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>QMC1</td><td>預期D；當年core/storage比較範圍未定</td><td>疑義待確認</td><td><a href="#qmc1">閱讀解析</a></td></tr><tr><td>QMC2</td><td>A；參與locking protocol範圍</td><td>已詳解</td><td><a href="#qmc2">閱讀解析</a></td></tr><tr><td>QMC3</td><td>D：page caching</td><td>已詳解</td><td><a href="#qmc3">閱讀解析</a></td></tr><tr><td>QMC4</td><td>預期C；standard I/O應為memory指令</td><td>疑義待確認</td><td><a href="#qmc4">閱讀解析</a></td></tr><tr><td>QMC5</td><td>B：physical mapping資訊未揭露</td><td>已詳解</td><td><a href="#qmc5">閱讀解析</a></td></tr><tr><td>QMC6</td><td>A錯：logical FS由格式化建立</td><td>已詳解</td><td><a href="#qmc6">閱讀解析</a></td></tr><tr><td>QMC7</td><td>A/B皆有問題；SMP preempt不能替代鎖</td><td>疑義待確認</td><td><a href="#qmc7">閱讀解析</a></td></tr><tr><td>QMC8</td><td>典型A；signal無一律持鎖/解鎖義務</td><td>疑義待確認</td><td><a href="#qmc8">閱讀解析</a></td></tr><tr><td>QMC9</td><td>strong liveness下B；次數界定義不足</td><td>疑義待確認</td><td><a href="#qmc9">閱讀解析</a></td></tr><tr><td>QMC10</td><td>預期A：shared refs≠instance fields自動合併</td><td>已詳解</td><td><a href="#qmc10">閱讀解析</a></td></tr><tr><td>Q2</td><td>RMS/EDF皆可；U1、response20/50/300</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>4levels；serial TLB190ns</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>有，P3先後其餘任意，共6</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>550831702016B</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>Qnext¬X/YXQ；001001；fmax缺I/O約束</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>SRAM快貴低密度；DRAM高密度需refresh</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>A快4/3；CPI1/1.4</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>bne＋addu/subu＋安全delay slots</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>−5C500／+2.5 4100</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>pipeline與banking，提高吞吐量</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="qmc1">QMC1 Mobile Devices的比較背景</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. 選擇題 ( 單選 ) ( 2 pts each):
+(l). Which ofthe following statements is false?
+A. MObiIe devices must be concerned with power consumption.
+本科目共 4 頁
+第 1 頁
+B. Mobile devices can provide features that are unavailable on desktop or laptop computers.
+C. Thedifference in storage capacity between a mobile device and laptop is shrinking.
+D. Mobi le devices usually have fewer processing cores than a standard desktop computer.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選錯誤敘述：A mobile必須關注power；B mobile可提供desktop/laptop沒有的features；C mobile與laptop的storage capacity差距縮小；D mobile通常比標準desktop有更少processing cores。此為110學年度原敘述。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：預期選D；原題「通常較少Cores」及Storage趨勢缺當年比較樣本。</strong>這是110學年度的教材比較，不能用後來某一手機或桌機的規格倒推為官方答案。</p>
+<p>A合理：電池、熱與散熱限制使mobile必須注意功耗。B合理：mobile可提供定位、感測與行動通訊等整合features；這是「可以有」而非宣稱desktop永遠不能加裝。C是教材對容量差距縮小的趨勢敘述，需依年代與產品級距判讀，並非硬體定律。D把mobile的core數普遍說成比標準desktop少；手機可採多core／異質cluster，不能由裝置大小推core數，故為一般出題預期的錯項。</p>
+<p>Core數也不等於單thread效能或功耗。若要把C/D當成統計命題判定唯一真偽，須補當年「標準desktop」及mobile的範圍；這裡列出預期與限制，不捏造當年市場數據。</p>
+<h2 id="qmc2">QMC2 Exclusive File Lock</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 2 ). When the exclusive ock is applied to a file then
+A. only 0 process can use this file
+B. only one process can write tO this fi , but many processes can read it concurrently
+C. many processes can and wt•ite tO this file concurrently
+D. processes can write tO this only</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對file套exclusive lock時：A僅一process可使用；B僅一process可寫但多process可同時讀；C多process可同時讀寫；D processes只能write。單選。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A。</strong>在各process遵守同一locking protocol的模型中，exclusive lock由一個holder獨占；其他需要相同受保護範圍shared或exclusive access的process必須等候。</p>
+<p>B允許writer持exclusive lock時仍有concurrent readers，混淆了讀寫鎖的相容關係；C更直接違反exclusive；D把鎖當成只能write的access permission，也不對。實際advisory file locks不能阻止完全不理鎖的process直接I/O，所以A的「only one process can use」應在參與鎖協定的操作範圍內讀，不是檔案權限的替代。</p>
+<h2 id="qmc3">QMC3 Unified Page Cache</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(3).Unified virtual memory uses
+A. disk block caching
+B , double caching
+0 buffer caching
+page caching</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Unified virtual memory使用哪種cache同時cache process pages及file data？A disk block caching；B double caching；C buffer caching；D page caching。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，Page Caching。</strong>以同一page-oriented機制管理process pages與file-backed data，讓一般file I/O與memory mapping重用相同cached pages，可減少獨立buffer cache和page cache各存一份的double caching。</p>
+<p>A只說disk blocks，未表達統一process virtual-memory pages；B是要避免的重複快取；C若指獨立block buffer caching也不是此題unified VM的核心。Page cache可包含file pages，並非只存heap或stack的匿名pages。</p>
+<h2 id="qmc4">QMC4 Memory-Mapped I/O的指令</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 4 ) 」 n memory-mapped I/O
+tO cache both process page and file data
+main memory Of the computing device iS used for communicati ng with the I/O devices
+using the standard | / 0 instructions.
+main memory Of the computing device IS used for communicating with the Ⅰ / 0 devices
+using the spec •al 丨 / 0 instructions.
+address space of the computing device is used for com municating with the I/O devices
+using the standard | / 0 instructions
+address space of the computing device is used 「 Or commun icating with the I/O devices
+using the speciall/O instructions.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Memory-mapped I/O採何者？A main memory＋standard I/O instructions；B main memory＋special I/O instructions；C address space＋standard I/O instructions；D address space＋special I/O instructions。原文確印I/O instructions。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：預期C，但原選項把一般Memory指令印成Standard I/O Instructions，字面不精確。</strong></p>
+<p>MMIO把device registers映入CPU address space，以一般memory load/store指令存取；這些位址由bus／device decode，不表示真的用DRAM main memory當通訊buffer。因此C的「address space」最接近正確；A/B寫main memory不精確。D的special I/O instructions則是port-mapped／isolated I/O的典型區別。</p>
+<p>如果C所謂standard I/O instructions是指一般load/store，選C；若嚴格把所有選項的I/O instructions都解作專用IN/OUT，則沒有完全正確選項。詳解保留原印文字，明列應修正為standard memory-reference instructions，沒有默改原題。</p>
+<h2 id="qmc5">QMC5 磁碟排程為何常以Seek估計</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 5 ). Disk schedul ing algorithms in the OS consider only seek distances, because
+A. rotational latency iS insignificant compared t0 the average seek time.
+B. modern disks do not disclose the physicallocation of logical blocks.
+C. the operating systems may have other constraints such as writes may be more urgent than
+teads.
+D. it is difficultto optimize seek time in disk hardware.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>OS的disk scheduling只考慮seek distances的理由？A rotational latency相對seek可忽略；B modern disk不揭露logical blocks的physical位置；C OS另有write可能比read急等constraints；D seek time難以在disk hardware最佳化。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，現代磁碟通常不向OS提供足以精確掌握Physical Block位置與轉動相位的資訊。</strong>OS見logical block addresses，底層remapping與控制器處理使OS難以精準最佳化rotational latency；教材因此常用seek distance作可操作的近似。</p>
+<p>A不對：rotational latency可能與seek同樣重要，不能一概忽略。C說OS另有優先順序／期限限制，這可以是真的，卻不是「因為什麼只考慮seek」的理由。D把硬體不易最佳化seek當成OS缺乏rotation資訊的原因，亦不相符。「只seek」是傳統模型簡化，不是所有現代I/O schedulers都只用距離。</p>
+<h2 id="qmc6">QMC6 Physical與Logical Formatting</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 6 ) , Which of the following statement about device formatting is FALSE?
+A. Device manufacturers store the initial file-system data structures in the dev ice.
+B. Operating system can create multiple partitions with in a single device.
+C. Volume creation is implicit when a file system is placed directly within a partition.
+D. NOt every partition contains a copy of the operating systems.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Device formatting何者FALSE？A manufacturers存初始file-system data structures；B OS可於單device建多partitions；C filesystem直接放partition時volume creation隱含成立；D並非每partition含OS副本。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A為FALSE。</strong>Device manufacturer通常負責低階physical formatting等裝置布局；建立特定file system的superblock、free-space structures、root directory等初始metadata屬logical formatting／mkfs，不是每台裝置出廠一律由製造商替OS建好。</p>
+<p>B可以在同一device切多partitions；C在partition上直接建立file system時，可隱含把該partition作volume，無須另多一層volume manager；D不是每個partition都放OS，也可能是資料或swap。出廠預格式化商品的存在，不改變本題對一般製造／OS格式化階段的區分。</p>
+<h2 id="qmc7">QMC7 Linux Spinlocks的單選疑義</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正110計算機系統原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號QMC7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正110計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+( 7 ) , Which of the fo llowing statements is not true about spinlocks in Linux?
+A. Spinlocks cannot be used 0 &quot; single processor machines.
+B. A thread may disable kernel preemption on Symmetric MuIti-Processing mach ines
+
+〔PDF 第 4 頁〕
+系所組別 : 資訊工程學系一甲組
+instead 0f acquiring spinlocks.
+本科目共 4 頁第 2 頁
+C. A thread that acquires a spin lock cannot acquite the same lock second time without first
+releasing the lock.
+The Linux kernel is designed so that the spinlock is held only for only short durations.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Linux spinlocks何者不真？A不能用於single-processor machines；B在SMP thread可disable kernel preemption代替取得spinlock；C不先release就不能再取得同一lock；D kernel設計只短時間持spinlock。題目B下半與C/D跨頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原單選有A/B兩個不普遍正確的敘述，不能只列B而略掉A。</strong></p>
+<p>B明確錯：在SMP只disable本CPU的kernel preemption，其他CPU仍可同時碰shared data，不能以此代替跨CPU spinlock。A原寫spinlocks「cannot be used on single processor machines」也過強；Linux的同一spinlock API可在UP使用，依設定實作可能退化為preemption／interrupt控制，而不是禁止使用。<a href="https://www.kernel.org/doc/html/latest/locking/spinlocks.html">Linux官方Locking Lessons</a>明示UP與SMP皆可正確使用。</p>
+<p>C說未先釋放便再次取得同一非recursive spinlock會出問題，正確；自我持鎖會造成無法前進。D要求短時間持有，符合spin等待的用途。若授課把A限定成「UP不用真正忙等，改用local控制」，其預期錯項可能B，但那不是原句cannot used的字面意義；需保留這個單選缺陷。</p>
+<h2 id="qmc8">QMC8 POSIX Condition Variable與Mutex</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正110計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 8 ) , A thread using POSIX condition variables, a thread
+0
+must lock the associated mutex | 00k before calling pthread cond wait() and unlock it
+after calling pthtead cond_signal().
+must lock the associated mutex lock before calling pthread cond wait(), but doesn&#x27;t need
+t0 unlock it after calling pthread cond signal().
+doesn&#x27;t need tO lock the associated mutex lock before calling pthread cond wait(), but
+must un lock it after calling pthread cond_signal().
+doesn&#x27;t need tO lock the associated mutex lock before calling pthread cond wait() and
+doesn&#x27;t need tO unlock it after calling pthread cond signal()</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>POSIX condition variables：A wait前must lock associated mutex且signal後must unlock；B wait前must lock但signal後不需unlock；C wait前不需lock但signal後must unlock；D兩者皆不需。單選，原題未指定waiter/signaler是否同一thread與持鎖情境。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原題把Wait的Mutex要求與Signal後Unlock混在一起，預期教材流程A，但不是POSIX無條件規則。</strong></p>
+<p>呼叫<code>pthread_cond_wait(&amp;cv,&amp;m)</code>前，caller必須持有m。Wait會原子地釋放m並等待；返回前重新取得m。因此C/D的「wait前不需lock」錯。<a href="https://www.man7.org/linux/man-pages/man3/pthread_cond_wait.3p.html">POSIX wait規則</a></p>
+<p>但<code>pthread_cond_signal(&amp;cv)</code>不會自動unlock mutex，且POSIX允許caller有或沒有持有相關mutex時signal；若要可預測排程與保護predicate，通常在同一mutex內修改狀態並signal。若caller本來持有m，離開critical section時要unlock；不能由「呼叫過signal」本身推導總有lock須釋放。因此A只適用這個典型流程，B的「不用unlock」也不能當一般規則。<a href="https://www.man7.org/linux/man-pages/man3/pthread_cond_broadcast.3p.html">POSIX signal規則</a></p>
+<p>典型正確waiter是lock→<code>while(!predicate) cond_wait</code>→使用受保護資料→unlock；signaler是lock→改predicate→signal→unlock。Wait要用while重新檢查predicate，因可能spurious wakeup。原題缺caller操作情境，已列預期及精確API條件。</p>
+<h2 id="qmc9">QMC9 Progress與Bounded Waiting</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正110計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc9.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 9 ). Which of the following is true for the solu 〔 ion 0 critical-section problems?
+A. NO deadlock implies progress, and progress implies bounded waiting
+B. Bounded waiting implies progress, and progress impl ies no deadlock
+C. Progress implies no deadlock, and no dead lock impl ies bounded waiting
+D. Bounded waiting implies no dead lock, and no deadlock impl ies progtess.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Critical-section solution何者成立？A no deadlock⇒progress⇒bounded waiting；B bounded waiting⇒progress⇒no deadlock；C progress⇒no deadlock⇒bounded waiting；D bounded waiting⇒no deadlock⇒progress。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：常見強Liveness解讀預期B；原題未定義Bounded Waiting及No Deadlock。</strong></p>
+<p>若bounded waiting表示「每個已request者在有限等待後會被服務，且最多被超車有限次」，則它含starvation freedom，進而保證pending requests能前進；progress再保證不會所有requesters都永遠卡住，得到<strong>B：bounded waiting⇒progress⇒no deadlock</strong>。A/C把deadlock freedom或progress直接升級成每個process的bounded waiting，皆不成立：可讓某process反覆進入，另一個一直starve。</p>
+<p>要注意教材也常把bounded waiting只定義成「request後、進入前，其他process可進入的次數有界」，並把progress列為另外一項要求。若全體永久卡住，其他人進入0次，單純次數界會空泛成立，卻沒有progress；在這種只含safety的定義下，不能直接證B。D又把no deadlock推出progress，仍須釐清它是否排除livelock與非競爭者阻擋。此題應依課堂liveness定義作答；這裡明列預期B所需前提。</p>
+<h2 id="qmc10">QMC10 Java與Native Threads的Sharing</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正110計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 10 ). Which of the fo llowing statements regarding threads is false?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Thread敘述何者FALSE？A Java threads自動提供sharing；B Pthreads與Win32 threads都共享global data；C start()實際在JVM建立thread；D Java join()類似Win32 WaitForSingleObject。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：預期A為FALSE；「Automatically Provided」不能解成各物件的Instance Fields會自動變同一份。</strong>Java threads在同一JVM可共享heap objects，但必須拿到同一object reference或存取相同static state；兩個不同Runnable instance的普通fields仍各自獨立。共享也不自動提供visibility／atomicity／正確同步。</p>
+<p>B正確：同process的Pthreads／Win32 threads共用global address space，各有自己的stack／register context。C在一般Thread用法中正確：<code>start()</code>啟動新thread執行其run，不同於直接呼叫run。D正確於等待thread結束的用途：Java <code>join()</code>與Win32對thread handle呼叫<code>WaitForSingleObject</code>功能相近。若把A僅解作heap在thread間可見，則措辭太寬；題目要區分可共享的機制與程式是否真的共享同一份資料。</p>
+<h2 id="q02">Q2 RMS與EDF可排程性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正110計算機系統原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正110計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+2.
+A. Sharing is automatically provided in Java threads.
+B. Both Pthreads and Win32 threads share global data.
+0 The start() method actually creates a tluead in the Java v irtual machine.
+D. The Java method join() provides similar functionality as the WaitForSingleOb ect in
+Win32.
+( 10 pts) Suppose there are three real-time processes in the system, as shown in the table. Please
+answer the following questions:
+Process
+P2
+P3
+Processing Time
+20
+30
+90
+Period
+50
+100
+300
+( 5 pts) S uppose the Rate Monotonic Scheduling algorithm (RMS) is adopted to schedule the
+real-time process set, and all the processes are ready at time 0. Assume the deadline for each
+process equals tO its period. Can all the pocesses be scheduled without mi ssing their
+dead line requirements?
+( 5 pts) Suppose that the Earliest Deadline First Schedu | ing (EDF) is adopted to schedule the
+real-time process set, and allthe processes are ready attime 0. Assume the deadline for each
+
+〔PDF 第 5 頁〕
+本科目共 4 頁第 3 頁
+系所組別 : 資訊工程學系一甲組
+ptocess equals tO its period. Can all the processes be schedu led without mi ssing their
+deadline requirements?
+( 10 pts) Given a computer system with a 64-bit v irtual address, let the system be only</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>三個real-time periodic processes，P1 processing20/period50，P2 30/100，P3 90/300，全部time0 ready且deadline=period。(a)RMS可否全數不miss deadline？(b)EDF可否？b跨下一頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)RMS可以；(b)EDF也可以。</strong>假設單CPU、可preempt、無額外blocking與context-switch成本，三個periodic tasks同時在0 release，deadline等period。</p>
+<p>U=20/50+30/100+90/300=1。RMS的Liu–Layland充分界3(2^(1/3)−1)約0.7798被超過，<strong>只表示該充分檢查無法判斷，不表示不可排程</strong>。本題periods 50|100|300為harmonic，可實際排滿。</p>
+<p>RMS優先序P1&gt;P2&gt;P3。Response-time recurrence Rᵢ=Cᵢ+Σceil(Rᵢ/Tⱼ)Cⱼ給R₁=20；R₂從30→50→50；R₃從90→160→230→280→300→300，均≤各deadline。0..300的完整RMS排程為：</p>
+<div class="tablewrap"><table><thead><tr><th>區間</th><th>執行</th></tr></thead><tbody><tr><td>0–20</td><td>P1</td></tr><tr><td>20–50</td><td>P2</td></tr><tr><td>50–70</td><td>P1</td></tr><tr><td>70–100</td><td>P3</td></tr><tr><td>100–120</td><td>P1</td></tr><tr><td>120–150</td><td>P2</td></tr><tr><td>150–170</td><td>P1</td></tr><tr><td>170–200</td><td>P3</td></tr><tr><td>200–220</td><td>P1</td></tr><tr><td>220–250</td><td>P2</td></tr><tr><td>250–270</td><td>P1</td></tr><tr><td>270–300</td><td>P3</td></tr></tbody></table></div>
+<p>P3三段共90，恰在300完成；其餘各job亦準時。EDF在此implicit-deadline獨立periodic-task模型的可行條件U≤1，恰成立。以上排程也是一種合法EDF tie-breaking結果：deadline相同時取較小process號。已逐單位模擬兩個hyperperiod到600，無deadline miss；300起task state重複。</p>
+<h2 id="q03">Q3 Multi-Level Paging與TLB</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正110計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 ,
+byte-addressable. Assume that every page is of 32KB with 4 bytes per page entry in the page
+table. Suppose that the frame number needs 3 bytes to store. Please answer the fo llowing
+questions:
+a. ( 5 pts) Suppose that we have multi-level paging. How many levels do we have in multi-leve
+paging?
+b. ( 5 pts) Suppose that TLB is adopted for paging, where the above mu lti-level paging is used.
+Let the memory access time and TLB access time be | 00ns and | Ons, respectively. When the
+TLB hit ratio is 80 % , what is the effective memory access time?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>VA64bits、byte-addressable、page32KB、每PTE4B，frame number需3B。(a)multi-level paging有幾層？(b)採此paging＋TLB，memory100ns、TLB10ns、hit80%，求effective memory access time。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)4levels；(b)serial查詢模型EAT=190ns。</strong>Byte addressing、32KiB=2¹⁵B，使offset15bits，64-bit VA剩VPN49bits。每page table page有2¹⁵/4=2¹³ entries，故每完整層索引13bits，ceil(49/13)=4層，可切成<strong>10|13|13|13|15</strong>。</p>
+<p>Frame number需3B=24bits，配offset可形成39-bit PA；這限制physical addressing，不能拿它取代64-bit VA的VPN49。頂層只需2¹⁰有效entries，允許其餘page空間未用。</p>
+<p>TLB hit：10+100=110ns。TLB miss：查完TLB，再逐一讀4層PTE及最後data，共10+5·100=510ns。EAT=.8·110+.2·510=<strong>190ns</strong>。假設無page fault、無page-walk cache／cache hit加速，且TLB與memory依序查；不能只算一次PTE lookup得130ns，也不能只取hit的110ns當平均。</p>
+<h2 id="q04">Q4 Banker&#x27;s Safety Sequence</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正110計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.
+( 5 pts) Given the following snapshot Ofthe system: Please determine whether there exists a safe
+sequence.
+Max
+0
+0 01 0
+1 2 01 2
+&lt; 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷安全序列。Allocation依P0..P3為(2,0,1,1)、(1,2,0,1)、(1,0,0,2)、(2,1,0,1)；Max依序(3,1,1,1)、(2,2,1,2)、(2,0,1,2)、(2,2,1,2)；Available(A,B,C,D)=(0,1,1,1)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：有Safe Sequence，例如P3→P0→P1→P2；所有6種都須P3先。</strong>Need=Max−Allocation如下：</p>
+<div class="tablewrap"><table><thead><tr><th>Process</th><th>Need A,B,C,D</th></tr></thead><tbody><tr><td>P0</td><td>1,1,0,0</td></tr><tr><td>P1</td><td>1,0,1,1</td></tr><tr><td>P2</td><td>1,0,1,0</td></tr><tr><td>P3</td><td>0,1,1,1</td></tr></tbody></table></div>
+<p>初Work=(0,1,1,1)，只有P3的need≤work。讓P3完成，釋放它<strong>已配置</strong>的(2,1,0,1)，Work成(2,2,1,2)。此時P0/P1/P2均可完成，且每次只會增加Work，故其後任意排列皆安全。</p>
+<p>示例Work：P3後(2,2,1,2)→P0後(4,2,2,3)→P1後(5,4,2,4)→P2後(6,4,2,6)。不要把Max或Need當成完成時額外釋放量；全部24permutations已枚舉，恰6條safe。</p>
+<h2 id="q05">Q5 Inode最大檔案大小</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正110計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.
+( 5 pts) Consider a file system that uses inodes to represent es. Disk blocks are 4KB in size and
+a pointer tO a disk block requires 8 bytes. This file system has | 2 direct disk blocks, plus single,
+double, and triple indirect disk blocks. What is the maximum size ofa file that can be stored in
+this file system?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Inode含12direct pointers及single/double/triple indirect pointers各一；block4KB，pointer8B。求可存最大file size。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：550,831,702,016bytes，約513.001999GiB。</strong>每indirect block有4096/8=512個block pointers，因此可指向的data blocks共：</p>
+<p>12+512+512²+512³=134,480,396。</p>
+<p>乘4096B得<strong>550,831,702,016B</strong>。12direct之外，single／double／triple各一個根pointer，分別提供512／262144／134217728個data blocks。Indirect blocks本身存pointers，消耗裝置容量，但不算檔案內容bytes。這是inode addressing上限；假設file-size欄位、實體磁碟與OS沒有更低限制。</p>
+<h2 id="q06">Q6 Sequential Machine與Timing</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正110計算機系統原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正110計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+6 ,
+0 5 pts) The sequential machine shown • n the following figure consists 0 「 two inverters, one
+NAND gate, and a D-Flip/FIop.
+a. ( 6 pts) Describe the Boolean equation for this sequential machine, incl uding the next_state
+function and output function.
+b. ( 4 pts) If the input at each cycle is “ 0 &#x27; &#x27; , “ 0 &#x27;
+and initia lly, the
+present_state is at&quot;()&quot;, please find the output Ofthe sequential machine,
+c. ( 5 pts) Assume that the setup time, clock to-q delay, and hold time of the D-Flip/Flop are
+IOOps, 1 OOps, and 50ps, respectively. The inverter has a 50ps delay, and the NAN D gate has
+a 100 S dela What iS the maximum 0 eratin fre uenc ofthis circuit?
+
+〔PDF 第 6 頁〕
+系所組別 : 資訊工程學系一甲組
+input
+本科目共 4 頁
+present_state
+output
+next state
+D Q
+clk
+第 4 頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Sequential machine由2inverters、1NAND、1DFF組成，圖跨下一頁。(a)寫next-state與output Boolean equations。(b)input依序0,0,1,1,0,1，initial present-state0，求output。(c)DFF setup100ps、clock-to-Q100ps、hold50ps，NOT50ps、NAND100ps，求max operating frequency。圖中D接NOT(input)，Q只回饋NAND，NAND與input後經NOT為output。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)/(b)依原圖可確定；(c)原圖沒有Q到D回授Path，缺外部Timing約束，不能給無條件唯一最高時脈。</strong>令input X、present state Q、next state Q⁺、output Y。原圖D端直接接輸入反相；上方NAND與另一個NOT只通向output。</p>
+<p><strong>(a)Q⁺=¬X；Y=¬NAND(X,Q)=XQ。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>X</th><th>Q</th><th>Q⁺</th><th>Y</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td></tr></tbody></table></div>
+<p><strong>(b)採每cycle在clock edge前，以當前input與present state觀察Mealy output，得到0,0,1,0,0,1。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>cycle</th><th>X</th><th>edge前Q</th><th>Y</th><th>edge後Q⁺</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>2</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>3</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td>4</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>5</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>6</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></tbody></table></div>
+<p>如果另外規定每次edge後等待全部propagation、且保持同一X才取樣，Q變¬X後Y=X¬X=0，會看見全0。這是不同sample timing；已寫清楚本答案取每輪更新state前的輸出，不混用pre/post edge。</p>
+<p><strong>(c)時脈條件。</strong>標準register→combinational→register的setup式為T≥tCQ+tcomb+tsetup，但原圖<strong>Q→NAND→NOT沒有接回D，也沒有畫output register</strong>，不能逕把那一路的150ps再加本FF的setup當成自我回授period。可條件化計算：若外部另有同clock output FF採樣Y，該路T≥100+100+50+100=350ps，f≤約2.857GHz；這是新增外部register的模型。若只要求input於cycle開始即有效、D滿足setup且Y在cycle結束前穩定，則需max(50+100,100+100+50)=250ps，即4GHz，這又是另一套I/O觀察約束。若未給input arrival/output required times、外部register及FF本身min-clock限制，原電路無法唯一決定fmax。</p>
+<p>Hold50ps是min-delay約束，不能當成setup相加；假設input在edge後才改且inverter最小延遲也50ps，D最早50ps後變化才剛好守住hold，沒有margin。題給單一gate delay若只指最大延遲，仍不能據此證min-delay hold。Truth table及6cycle序列已獨立核算。</p>
+<h2 id="q07">Q7 SRAM與DRAM比較</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正110計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+input
+本科目共 4 頁
+present_state
+output
+next state
+D Q
+clk
+第 4 頁
+7 ,
+8 ,
+9.
+( 8 pts) SRAM and DRAM are used tO implement the memory system. Please compare the
+difference between SRAM and DRAM in terms 0f density, power, cost, and speed•
+( 8 pts) Suppose that there are tWO machines, A and Machine A uses a dual-pott memotY&#x27; and
+machine B uses a single port memory. The ideal C is | for both machines&#x27; and machine B has
+a 1 05 times faster clock rate than machine A. If loads at•e 40 % Of executed instructions, whi ch
+machine is faster?And why?
+( 7 pts) TransIate the following C code intO M IPS assembly language, and briefly explain the
+assembly COde execution.
+C code: f=(i==j)?g + h:g-h;
+10. ( 6 pts) Based on IEEE 754 · 2008 standard, half-precision floating-point format (sometimes called
+FP 16 or binary 6 ) occupies 16 bits with one sign bit, 5 exponent bits, and 川 mantissa bits.
+Please show the representation 0f · 5.0 and + 2 , 5.
+11. ( 6 ptS) Hit time, miSS rate, and miss penalty are three metrics fOt• cache Please
+pmvide tWO cache optimization schemes tO increase cache</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較SRAM/DRAM的density、power、cost、speed。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：同世代、相近製程的一般比較如下。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>面向</th><th>SRAM</th><th>DRAM</th></tr></thead><tbody><tr><td>Cell與density</td><td>通常多transistors的bistable cell，如6T；每bit面積較大、密度較低</td><td>通常1T1C；密度較高</td></tr><tr><td>Speed</td><td>通常latency較低，適合CPU caches</td><td>通常latency較高，適合main memory</td></tr><tr><td>Cost per bit</td><td>較高</td><td>較低</td></tr><tr><td>Power特性</td><td>供電維持state，無需定時refresh；多元件與leakage使大容量每bit成本常較高</td><td>電容會漏電，需refresh；還有activate/precharge等動態成本，但密度高</td></tr></tbody></table></div>
+<p>兩者都是volatile，斷電會遺失內容。不能只因SRAM不用refresh就說所有情境總power一定較低，也不能只因DRAM有refresh就說一定較高；需比較同容量、存取率、製程、voltage與standby模式。考試通常寫SRAM快／貴／低密度、DRAM慢／便宜／高密度，power另說明refresh與leakage的差異即可。</p>
+<h2 id="q08">Q8 Single-Port Memory Structural Hazard</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正110計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+input
+本科目共 4 頁
+present_state
+output
+next state
+D Q
+clk
+第 4 頁
+7 ,
+8 ,
+9.
+( 8 pts) SRAM and DRAM are used tO implement the memory system. Please compare the
+difference between SRAM and DRAM in terms 0f density, power, cost, and speed•
+( 8 pts) Suppose that there are tWO machines, A and Machine A uses a dual-pott memotY&#x27; and
+machine B uses a single port memory. The ideal C is | for both machines&#x27; and machine B has
+a 1 05 times faster clock rate than machine A. If loads at•e 40 % Of executed instructions, whi ch
+machine is faster?And why?
+( 7 pts) TransIate the following C code intO M IPS assembly language, and briefly explain the
+assembly COde execution.
+C code: f=(i==j)?g + h:g-h;
+10. ( 6 pts) Based on IEEE 754 · 2008 standard, half-precision floating-point format (sometimes called
+FP 16 or binary 6 ) occupies 16 bits with one sign bit, 5 exponent bits, and 川 mantissa bits.
+Please show the representation 0f · 5.0 and + 2 , 5.
+11. ( 6 ptS) Hit time, miSS rate, and miss penalty are three metrics fOt• cache Please
+pmvide tWO cache optimization schemes tO increase cache</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Machine A為dual-port memory、B為single-port；兩者ideal CPI1，B clock rate是A的1.05倍，loads占executed instructions40%。何者較快，為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：標準Unified Single-Port Pipeline模型中A較快，Speed_A/Speed_B=4/3。</strong>假設每個load與同cycle instruction fetch衝突造成1stall，其他條件相同、未另給stores；A的dual-port可同時instruction/data access。</p>
+<p>CPI_A=1，CPI_B=1+.4·1=1.4；令A clock rate f，B為1.05f，同IC=N：T_A=N/f，T_B=1.4N/(1.05f)=(4/3)T_A。A的performance為B的1.333…倍，或說A時間少25%；B的時間比A多33.33%，兩個百分比分母不同。</p>
+<p>Clock變快5%不足抵每instruction平均40%stall增加。若single port實際不共用IF/data或pipeline時序不同，須重算stall；本題的比較採教材預期的structural-hazard模型，未給的store比例不憑空加入。</p>
+<h2 id="q09">Q9 Conditional Expression轉MIPS</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正110計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9.
+( 8 pts) SRAM and DRAM are used tO implement the memory system. Please compare the
+difference between SRAM and DRAM in terms 0f density, power, cost, and speed•
+( 8 pts) Suppose that there are tWO machines, A and Machine A uses a dual-pott memotY&#x27; and
+machine B uses a single port memory. The ideal C is | for both machines&#x27; and machine B has
+a 1 05 times faster clock rate than machine A. If loads at•e 40 % Of executed instructions, whi ch
+machine is faster?And why?
+( 7 pts) TransIate the following C code intO M IPS assembly language, and briefly explain the
+assembly COde execution.
+C code: f=(i==j)?g + h:g-h;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>把C程式f=(i==j)?g+h:g-h;轉成MIPS assembly並簡述執行。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：先比較i/j，相等做g+h，否則g−h。</strong>分配f/i/j/g/h至$s0/$s1/$s2/$s3/$s4；以下連classic MIPS branch-delay slots也明確處理：</p>
+<pre><code data-language="asm">    bne  $s1, $s2, NotEqual
+    nop                         # branch delay slot
+    addu $s0, $s3, $s4           # i == j
+    j    Done
+    nop                         # jump delay slot
+NotEqual:
+    subu $s0, $s3, $s4           # i != j
+Done:
+    nop</code></pre>
+<p>不等時跳至NotEqual，delay slot只執行nop；相等時先加，再跳過減法。若忽略delay slot而把加法或減法亂放在分支後，可能兩條路都執行不該執行的運算。<code>addu/subu</code>不觸發signed-overflow exception；在C signed運算值可表示的前提下結果相同，也適用unsigned modulo運算。若要以signed trap模擬另一套語意可改add/sub，但C本身signed overflow沒有defined wrap保證。</p>
+<p>已用含delay-slot規則的小型指令解譯器核625組i/j/g/h與C條件式一致；這是解譯器核驗，未聲稱在實體MIPS CPU執行。</p>
+<h2 id="q10">Q10 Binary16表示</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正110計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 6 pts) Based on IEEE 754 · 2008 standard, half-precision floating-point format (sometimes called
+FP 16 or binary 6 ) occupies 16 bits with one sign bit, 5 exponent bits, and 川 mantissa bits.
+Please show the representation 0f · 5.0 and + 2 , 5.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依IEEE754-2008 binary16：sign1bit、exponent5bits、fraction10bits，寫−5.0及+2.5的表示。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：−5.0為1|10001|0100000000，即0xC500；+2.5為0|10000|0100000000，即0x4100。</strong>Binary16 normal value=(−1)^s·(1+fraction/2¹⁰)·2^(E−15)。</p>
+<p>−5.0=−1.01₂×2²，所以s1、E2+15=17=10001₂，hidden leading1不存，fraction為0100000000。+2.5=1.01₂×2¹，所以s0、E16=10000₂，fraction相同。完整16bits分別1100010100000000及0100000100000000。</p>
+<p>兩數皆可精確表示，不需rounding，亦非subnormal／infinity。原題第一數確有負號；不能誤作+5的0x4500。已以IEEE binary16 pack/unpack核bits與解碼值。</p>
+<h2 id="q11">Q11 提高Cache Bandwidth的兩方法</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正110計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 6 ptS) Hit time, miSS rate, and miss penalty are three metrics fOt• cache Please
+pmvide tWO cache optimization schemes tO increase cache</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Hit time、miss rate、miss penalty為cache metrics；提出兩種提高cache bandwidth的cache optimization。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：Pipelined Cache與Multi-Banked Cache。</strong></p>
+<ol>
+<li>把tag/data查詢、way selection等切成pipeline stages，使不同requests可overlap；理想穩態每cycle接受一個request，即使單筆hit latency變成多cycles，仍可提高requests/sec。受stage balance、hazards及port限制，不能聲稱每筆latency一定下降。</li>
+<li>將cache分成可獨立存取的banks，依address映射到不同bank；同時對不同banks的requests可並行，提高每cycle總傳輸量。若同bank衝突仍需排隊，可改善interleaving或增加banks。若題意允許，真正multi-port cache也是另一種方法，但面積／功耗較高。</li>
+</ol>
+<p>AMAT=hit time+miss rate·miss penalty是latency模型；本題問bandwidth，單純說加大cache降低miss rate未直接回答這兩種提高吞吐量的方法。Pipeline提高時間上的重疊，banking提供空間上的平行，兩者也可合用。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

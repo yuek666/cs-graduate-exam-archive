@@ -1,0 +1,982 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陽明交大115｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大115｜硬體逐題詳解</h1>
+<p>本卷共35題，已逐題分析全部題號。 其中34題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>ab</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>ac</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>cd</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>bc</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>abd</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>d；b的嚴格不等式另說明</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>ac，見偽碼條件</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>a，硬體原子語義</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>abcd</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>abcd，二進位單位</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>ab</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>acd</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>acd，按題圖</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>bcd</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>abd</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>d</td><td>已詳解</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>cd</td><td>已詳解</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>cd</td><td>已詳解</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>d</td><td>已詳解</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>bc</td><td>已詳解</td><td><a href="#q20">閱讀解析</a></td></tr><tr><td>Q21</td><td>c：5</td><td>已詳解</td><td><a href="#q21">閱讀解析</a></td></tr><tr><td>Q22</td><td>b：0x400</td><td>已詳解</td><td><a href="#q22">閱讀解析</a></td></tr><tr><td>Q23</td><td>b：0x6A4</td><td>已詳解</td><td><a href="#q23">閱讀解析</a></td></tr><tr><td>Q24</td><td>c：26</td><td>已詳解</td><td><a href="#q24">閱讀解析</a></td></tr><tr><td>Q25</td><td>a：0x864</td><td>已詳解</td><td><a href="#q25">閱讀解析</a></td></tr><tr><td>Q26</td><td>b：80</td><td>已詳解</td><td><a href="#q26">閱讀解析</a></td></tr><tr><td>Q27</td><td>c：IB1</td><td>已詳解</td><td><a href="#q27">閱讀解析</a></td></tr><tr><td>Q28</td><td>a：sector32</td><td>已詳解</td><td><a href="#q28">閱讀解析</a></td></tr><tr><td>Q29</td><td>b</td><td>已詳解</td><td><a href="#q29">閱讀解析</a></td></tr><tr><td>Q30</td><td>c</td><td>已詳解</td><td><a href="#q30">閱讀解析</a></td></tr><tr><td>Q31</td><td>b：40TFLOP/s</td><td>已詳解</td><td><a href="#q31">閱讀解析</a></td></tr><tr><td>Q32</td><td>c</td><td>已詳解</td><td><a href="#q32">閱讀解析</a></td></tr><tr><td>Q33</td><td>替換範圍／格式待確認</td><td>疑義待確認</td><td><a href="#q33">閱讀解析</a></td></tr><tr><td>Q34</td><td>a：30cycles</td><td>已詳解</td><td><a href="#q34">閱讀解析</a></td></tr><tr><td>Q35</td><td>c：0x11000002</td><td>已詳解</td><td><a href="#q35">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Dynamic loading</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大115硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. Regarding dynamic loading, which of the following statements are TRUE?
+(a)ln dynamic loading, a routine is not loaded intO the main memory until it is called;
+a11 routines are kept on disk in a relocatable load format until required•
+(b)Dynamic loading typically offers better memory-space utilization than static loading
+because routines that are never called (such as infrequently used error-
+handling routines) are never loaded intO memory•
+(c)Dynamic loading strictly requires special support from the complex kernel process
+scheduling tO function; it iS impossible for user programs to implement this method
+using standard libraries alone•
+(d)Compared tO dynamic loading, static loading generally results in faster program
+startup times for large applications because the entire program is loaded into memory
+at once, avoiding runtlme</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>關於動態載入選出正確敘述。(a)副程式直到被呼叫才載入主記憶體，未用者以可重定位格式留磁碟；(b)從未呼叫的副程式不載入，通常比靜態載入省記憶體；(c)嚴格依賴複雜核心排程支援，使用者程式不可能單靠標準函式庫實作；(d)大型程式靜態載入一次載入全程式，避免執行期成本，通常啟動較快。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b。</strong>Dynamic loading將例程保留在磁碟，到真正呼叫才載入並處理重定位，因此未執行的錯誤處理或罕用功能不占用同等的已載入空間，a、b符合目的。</p>
+<p>c錯：使用者層的程式／載入函式庫可安排這件事，不必有特製的核心排程支援。d錯：把整個大型程式預先載入會增加啟動時需做的工作；它可能減少之後首次呼叫的載入成本，不能由此推出啟動一般更快。也要區分dynamic loading（何時載入）與dynamic linking（何時決定符號實際地址）。</p>
+<h2 id="q02">Q2 Trap、fault與外部interrupt</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大115硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Which of the following statements best distinguishes software traps from hardware
+interrupts in terms oftheir origim executton context&#x27; and privilege transition?
+(a)HandIing Timing: Hardware interrupts are typically recognized and serviced only at
+instruction boundaries (i•e•&#x27; after the current software
+traps (specifically faults like page Faults) are recognized and serviced immediately
+during the execution Of the instruction•
+(b)Masking Capability: The operating system can use the lnterrupt Flag ( 0 • g ” lF in x86 )
+t0 mask (ignore) &quot;Divide-bY-Zero&quot; and &quot;Page Faultn software traps t0 ensure
+atomicity within critical ker 01 sections•
+(c) Synchronicity: Hardware interrupts are asynchronous events triggered by external
+devices (independent 0f the CPU clock)&#x27; whereas software traps are synchronous
+events tied directly tO the execution Of a specific instruction•
+(d)Event Nature: Software traps strictly indicate erroneous program behavior (e•g•
+illegal memory access)&#x27; whereas hardware interrupts indicate normal system events;
+therefore, legitimate operating system service requests (System Calls) are never
+implemented using the trap mechanism.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選出能正確區別軟體陷阱與硬體中斷的敘述。(a)硬體中斷通常在指令邊界處理，缺頁等fault在指令執行途中辨識及處理；(b)OS能用IF遮蔽除零與缺頁陷阱以維持核心臨界區原子性；(c)硬體中斷為外部非同步事件，軟體陷阱為特定指令引起的同步事件；(d)陷阱只代表程式錯誤，因此合法系統呼叫絕不用陷阱。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、c，採原題把trap作為同步例外總稱的用法。</strong>在經典精確例外模型，外部可遮罩interrupt於指令邊界交付；page fault等fault則源於正在執行的指令，必須在其正常完成前處理或使該指令可重試，故a符合此模型。</p>
+<p>c正確：外部裝置interrupt與特定指令的執行沒有固定對應，是非同步事件；同步exception則可歸因於特定指令。「非同步」不表示硬體訊號完全不經時脈取樣，而是指其事件來源不由該指令觸發。</p>
+<p>b錯：x86的IF遮罩一般外部可遮罩interrupt，不會讓除零、page fault等同步exception自動消失。d錯：合法的system call也可經由trap／特權轉移機制進入核心，trap不只代表錯誤。若嚴格區分x86術語，fault與在指令後交付的trap是不同子類，不能把所有同步例外都描述成同一交付時間。</p>
+<h2 id="q03">Q3 多層頁表的空間與時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大115硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 · Regarding the necessitY&#x27; performance, and structure ofmulti-level page tables compared
+tO single-level page tables&#x27; which Of the following statements are TRUE?
+(a)A primary necessity for multi-level design in modern architectures (e•g•&#x27; 64-bit) is
+that a linear single-level page table would require an impractically large&#x27; but not
+contiguous block Of kernel memory&#x27; which is Often impossible tO allocate•
+(b)ln terms of memory consumption, a multi-level page table always consumes less
+physical memory than a single-level page regardless Of whether the process&#x27;s
+virtual address space is sparse or fully populated (deise)
+(c)Regarding address-space sparsitY&#x27; multi-level page tables save memory bY allowing
+the operating system tO avoid allocating er · 10v01 page tables for invalid (unused)
+regions Of the virtual address space•
+(d)ln terms Of memory access time (assuming a TLB miss)&#x27; the multi-level page table
+structure introduces a performance overhead compared tO a single-level as the
+MMU must erform multi | 0 memor references tO traverse the hierarch 0 ,
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>比較多層與單層頁表，選正確敘述。(a)現代架構採多層主要因單層需不切實際的大量「但不連續」核心記憶體；(b)不論位址空間稀疏或密集，多層總比單層省實體記憶體；(c)未使用區域可不配置下層頁表以節省空間；(d)TLB未命中時，多層需多次記憶體存取走訪目錄、頁表、頁框，較單層有時間成本。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c、d。</strong>採傳統線性單層頁表與分層page walk模型，暫不計額外的page-walk cache捷徑。</p>
+<p>c正確：整大片虛擬位址區域未使用時，可不建立其對應的較低層頁表。d正確：TLB miss後分層查表需依序讀不同層的entry，增加額外查表存取。</p>
+<p>a錯在聲稱線性單層頁表不需連續儲存；以PTBR加VPN索引的傳統單層表示，除了表本身可能非常大，實體連續配置也會成為問題。若再為頁表引入其他間接配置，就已改變此比較的表示方法。b的always錯：對密集且全部已配置的位址空間，多層表示還要額外儲存中間層，不保證永遠較省。</p>
+<h2 id="q04">Q4 多執行緒fork與exec</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 · Regarding the behavior of fork() and exec() system calls in a multithreaded process
+(specifically under POSIX standards), which Of the following statements are TRUE?
+(a)When fork() is invoked by a thread in a multithreaded process&#x27; the resulting child
+process contains duplicates Of all threads that were running in the parent process at
+the time of the call.
+(b)lf a thread (other than the 0n0 calling fork()) hOlds a lock ( 0. g ” a mutex) at the
+moment fork() is called, that lock will exist the child process in a locked state&#x27;
+but the thread holding it will not exist in the child tO unlock leading tO potential
+deadlocks if the child tries tO acquire this lock•
+(c)lt is generally unsafe tO call complex library functions (like printf or malloc) in the
+child process between fork() and exec() because these functions may rely on internal
+lOCkS that were left in an inconsistent state during the fork•
+(d)The exec() system call allows the child process tO retain the memory space and thread
+context Ofthe parent process while simply resetting the Program Counter (PC) tO the
+beginning Of the main() function.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依POSIX，多執行緒行程呼叫fork/exec時哪些正確？(a)fork子行程複製父行程所有執行緒；(b)其他執行緒持有的鎖被複製為上鎖，但持鎖執行緒不在子行程中，可能死結；(c)fork至exec間呼叫printf/malloc等複雜函式可能因內部鎖狀態而不安全；(d)exec保留原記憶體及執行緒脈絡，只把PC重設到main開頭。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、c。</strong>多執行緒程序呼叫fork後，子程序只有呼叫fork的那個執行緒副本；位址空間內其他執行緒留下的mutex狀態可能仍被複製，因此a錯、b描述的死鎖風險成立。</p>
+<p>c正確：到exec之間應限於async-signal-safe操作；printf、malloc等可能依賴被其他執行緒持有的內部鎖，不能一般性地視為安全。此規則亦見<a href="https://qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.getting_started/topic/s1_procs_Multithreaded_fork.html">QNX官方多執行緒fork說明</a>。</p>
+<p>d錯：exec成功時以新程式映像取代目前程序映像，並不是保留父程序所有記憶體與執行緒、只把PC設回main。可用pthread_atfork在適當條件下維護鎖的不變量，但不能把它誤認為fork會複製所有可執行的執行緒。</p>
+<h2 id="q05">Q5 Thrashing、LRU與COW</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. Regarding virtual memory management techniques• specifically Thrashing&#x27; Working-
+Set ModeI, page Replacement Algorithms&#x27; and COPY-on-Write (COW)&#x27; which 0f the
+following statements are TRUE?
+(a)A classic symptom Of thrashing is 10w CPU utilization• This occurs because
+processes spend the majority oftheir time waiting for the paging device ( Ⅰ / 0 ) , which
+often misleads the standard OS scheduler intO increasing the degree Of
+multiprogramming, thereby worsening the thrashing•
+(b)Belady&#x27;s anomaly refers tO the phenomenon where increasing the number ofavailable
+page frames results in an increase in the number Of page faults• This anomaly can
+occur in the FIFO algorithm but is mathematically proven tO be impossible in LRU
+(Least RecentIy Used), which belongs t0 the class 0f stack algorithms•
+(c) When fork() is executed with Copy-on-Write enabled&#x27; the parent and child processes
+share the same physical pages. TO detect when a COPY is needed&#x27; these shared pages
+are initially marked as read-write in the page table SO that the hardware allows the
+write tO proceed immediately without OS intervention•
+(d)The Working-Set MOdeI prevents thrashing by estimating the current locality 0f each
+process. If the sum Ofthe working-set sizes Of all active processes exceeds the tOtal
+number Of available frames&#x27; the operating system selects a process tO suspend (swap
+out) tO release frames•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>關於虛擬記憶體選正確敘述。(a)抖動使行程多等分頁I/O而CPU利用率低，排程器若因此提高多工程度會更惡化；(b)增加頁框卻增加缺頁稱Belady異常，可發生FIFO、不能發生具堆疊性質的LRU；(c)寫入時複製的共享頁起初標可讀寫，使硬體立即寫而不經OS；(d)工作集總需求超過可用頁框時，OS可暫停/換出部分行程釋出頁框。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b、d。</strong>a描述經典thrashing惡性循環：大量page fault使程序等I/O、CPU使用率下降，若因此再提高多工程度，反而使可用frame更不足。</p>
+<p>b正確：FIFO可出現增加frame卻增加fault的Belady anomaly；LRU具有stack property，較小frame集合包含於較大者，因此不會有這種反常。d正確：working-set總需求超過可用frame時，可暫停／換出部分程序，讓留下者取得足夠的局部工作集空間。</p>
+<p>c錯：COW共用但可能被寫入的頁面通常先設為不可寫，寫入引發fault後再複製並調整映射。若一開始就讓兩方直接read-write同一頁且不攔截寫入，便無法維持各自位址空間的寫入隔離。</p>
+<h2 id="q06">Q6 排程敘述中的always</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大115硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , Which of following statement(s) about CPU scheduling are correct?
+(a)The turnaround time 0f the non•preemptive Shortest-Job-First (SJF) scheduling
+remains even when the rate ofjobs varies•
+(b)The turnaround time Of the SJF is always shorter than that Of the First-ln-First-Out
+一 . ( Ⅰ FO ) scheduling when a11 jObs arrive in the system simultaneously•
+(c) We define the response time as the time from when thejOb arrives in a system tO the
+first time it is scheduled for execution• The average response time Ofthe round robin
+(RR) scheduling is shorter than that 0f preemptive SJF scheduling•
+(d)We can periodically increase the priority Of all jObs in the system tO mitigate the
+starvation problem exhibited in Multi-Level Feedback Queue (MLFQ) scheduling•
+7 · The atomicity violation bug occurs when multiple operations intend tO run an indivisible
+atomic unit but are interru ted b another thread in COncurrent ro The
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確的CPU排程敘述。(a)即使工作到達率改變，非搶先SJF周轉時間仍有界；(b)所有工作同時到達時，SJF周轉時間總嚴格短於FIFO；(c)反應時間定義為到達至首次執行，RR平均反應時間短於搶先SJF；(d)定期提升所有工作優先權可減輕MLFQ飢餓。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：依「shorter」為嚴格較短的字面解讀，選d。</strong>d指MLFQ定期priority boost，使長時間停留低優先級的工作有機會回到高優先級，減少starvation；不是無上限地對所有數字加同一常數卻維持完全相同的相對優先順序。</p>
+<p>a錯：到達率改變會改變佇列等待，SJF的turnaround並非不受影響。b在同時到達、burst已知的模型下，SJF可使平均turnaround不大於FIFO，但不保證嚴格小於；FIFO順序恰好就是短到長，或所有burst一樣時兩者相同。若命題者將shorter寬鬆地當作「不較差」，b會被列入，須分清≤與&lt;。</p>
+<p>c也不普遍成立。三個工作同時到達，burst為100、1、1，RR量子10且先排長工作時，第一次回應時間為0、10、11，平均7；SRTF先排兩個短工作，回應時間為0、1、2，平均1，反而較小。RR的互動回應優點不能直接寫成對所有輸入都嚴格優於SRTF。</p>
+<h2 id="q07">Q7 Atomicity violation的型態</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大115硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<pre><code data-language="text">國立陽明交通大學 1 1 5 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 含作業系統及計算機組
+織 ) ( 8103 )
+系所班別 : 資訊聯招
+考試日期 : 115 年 2 月 4 日第 3 節
+第 3 瓦共頁
+【 不可使用計算機 】 * 作前請先核對試題 、 案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+atomicity violation bugs result in the desired serializability among multiple memory
+accesses being ViOlated, leading tO lOSt updates• Please choose the correct atomicity
+violation bug code pattern(s) below.
+(a)
+static inti = 0 ;
+static objecta, b =default;
+vartidl =Task.Run( 0 &gt; (
+v d2 =Task.Run( 0 = &gt; (
+TaskWhenAll (tidl, tid2);print(i);
+(c)
+staticinti=0;
+vartid1=Task.Run(0=&gt;{
+if(atomic-load(&amp;i) 一 0 ) (
+atomic_add(&amp;i, 1);
+vartid2=Task.Run(0=&gt;{
+if(atomic load(&amp;i)=0) (
+atomic add(&amp;i, l);
+TaskVvmenAll(tid1,tid2); print(i);
+staticpthread cond varWorkDone=
+PTHREAD_COND INIT;
+void main 0 (
+pthread id tid=null;
+pthread_create(&amp;tid,NULL, &amp;fun&#x27;
+NULL);
+pthread—wait(&amp;WorkDone);
+void n0 {pthread—singal(&amp;WorkDone);)
+(d)
+static long int i 101 ;
+vartidl =Task.Run(O=&gt; (
+vartid2 =Task.Run(0=&gt; (
+TaskWhenAII (tidl, d2 ) ;
+8. The spin lOCk ensures the correctness Of prOceSSOrS•
+Please choose the correct spin-lock implementation(s) and usage(s) including the Test-
+And-Set, Compare-And-Swap, Load-Linked and Store-Conditional&#x27; and Fetch-And-Add
+instructions. (N0te that the LoadLinked() and StoreConditional() , respectivelY&#x27; perform
+Load-Linked and Store-ConditionaI operations)•
+(a) intTestAndSet (int*old-ptr&#x27; intnew) (
+int old= *old_ptr;
+01d 一 ;
+tum Old;
+intCompareAndSwap (int *ptr, int
+expected, intnew) (
+intoriginal =expected;
+if(*ptr—expected)
+original=ne 、 M;
+retum 0 in
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原子性違反是原應不可分割的多個操作，被另一執行緒插入操作的並行錯誤。判斷原文(a)至(d)四組執行緒讀寫交錯程式，哪些會產生原子性違反。R/W代表讀/寫，程式與各交錯順序依原圖保留。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：按a、b為不同有效鎖物件的偽碼意圖，選a、c；若逐字當C#執行，a的default物件為null而會先拋例外。</strong>原題混用語言風格，本解分清其並行意圖與字面程式。</p>
+<p>a以不同鎖保護同一個i++，不能互斥；兩方都可能讀0、各自加1後各寫1，造成lost update。正確做法是同一共享鎖或原子read-modify-write。c即使load與add各自原子，整個「若i=0才加1」仍非原子：兩方可先各讀0，然後各加1，最後i=2；整體序列化執行時卻只會加一次，這是check-then-act的atomicity violation。</p>
+<p>b是signal可能先於wait的lost wakeup／ordering問題，與題目要找的複合記憶體操作atomicity pattern不同。d只有一個更新者，print可能在更新前或後，反映未指定先後的競爭，不會像兩個i++那樣有兩筆更新互相覆蓋。</p>
+<p>若要把a改成可實際執行的C#，需先建立不同的非null lock物件，且等待兩個Task真正完成；否則不能直接聲稱原字面程式一定印1或2。用相同的有效lock物件則可避免此項lost update。</p>
+<h2 id="q08">Q8 TAS、CAS、LL/SC與FAA</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大115硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. The spin lOCk ensures the correctness Of prOceSSOrS•
+Please choose the correct spin-lock implementation(s) and usage(s) including the Test-
+And-Set, Compare-And-Swap, Load-Linked and Store-Conditional&#x27; and Fetch-And-Add
+instructions. (N0te that the LoadLinked() and StoreConditional() , respectivelY&#x27; perform
+Load-Linked and Store-ConditionaI operations)•
+(a) intTestAndSet (int*old-ptr&#x27; intnew) (
+int old= *old_ptr;
+01d 一 ;
+tum Old;
+intCompareAndSwap (int *ptr, int
+expected, intnew) (
+intoriginal =expected;
+if(*ptr—expected)
+original=ne 、 M;
+retum 0 in
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原文列出(a)測試並設定TestAndSet、(b)比較並交換CompareAndSwap、(c)LoadLinked/StoreConditional鎖、(d)FetchAndAdd四組偽碼。選出正確實作；函數、回傳值、條件判斷及迴圈程式依原文保留。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，前提是框內程式表示硬體保證原子的指令語義。</strong>TAS正確語義是同一個原子步驟中讀出舊值、寫入新值、回傳舊值；a符合。普通C的三行讀寫本身不會自動變成原子操作，不能直接拿一般函式取代硬體原語。</p>
+<p>b錯：original應先讀*ptr，成功時應寫*ptr=new；原碼只將區域變數original設new，根本沒改共享位置，也未正確回傳原共享值。</p>
+<p>c錯：flag=1代表已被持有，LoadLinked讀到1不應直接return，否則未取得鎖也進入CS；StoreConditional成功才應結束取得流程，失敗則重新LoadLinked再試。原碼的while與return位置都不能保證這件事。</p>
+<p>d錯：標準Fetch-And-Add回傳加法前的舊值，原碼回傳加完後的*ptr，實際是add-and-fetch型介面；且同樣須有原子保證。正確LL/SC鎖可寫成：反覆LL讀0，接著SC嘗試寫1，只有SC成功才return，其餘重試；SC成功回傳0或1依實際ISA介面而定，不能混用。</p>
+<h2 id="q09">Q9 cat的system call trace</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大115硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. The Linux cat command opens the file for reading. On Linux, the strace tool can dump the trace of every
+system call made by the cat Linux command shown below. Please choose the correct description(s) for
+system calls used by the cat Linux command.
+prompt&gt; strace cat hello
+open (&quot;hello&quot;, O_RDONLYI O_LARGEFILE)
+read (3, &quot;helloworld\n&quot;, 4096)
+write (X, &quot;helloworld\n&quot;, I l)
+helloworld
+read(3, 4096)
+close(3)
+(a) The return value of the first open system call is 3.
+(b) The return value of the first read system call is II.
+(c) The first argument (X) Of the write system call represents the file descriptor and the
+value of X is I.
+(d) The return value of the second read system call is 0.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Linux的cat開檔讀取，strace列出原文系統呼叫：open hello、read、write(X,...)、再read及close。選正確敘述。(a)第一次open回傳3；(b)第一次read回傳11；(c)write第一參數X是檔案描述子，值為1；(d)第二次read回傳0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b、c、d。</strong>依題示trace，open回傳檔案描述元3，後續read與close都使用它；不是回傳檔案大小。</p>
+<p>第一個read要求最多4096 bytes，實際讀出helloworld加換行共11 bytes，所以回傳11。write的第一參數是目的file descriptor；輸出到標準輸出為1，因此X=1。下一個read已到EOF，回傳0；EOF與系統呼叫失敗的−1不同。</p>
+<p>這些數字是此trace的具體結果：一般open不一定回3，而是取得當時可用的描述元；一般read也不保證一次填滿請求長度。</p>
+<h2 id="q10">Q10 磁碟轉速、傳輸與SCAN</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大115硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. The hard drive (disk) has become the main form of persistent data storage in computer
+systems. In the disk, the motor spins the platters around at a constant rate. The rate of
+hard drive rotation is measured in Rotations Per Minute (RPM). Please choose the
+correct description(s) about the performance of disks below.
+(a) Each rotation takes 6 milliseconds (ms) when the RPM of this disk is 10,000.
+(b) When the transfer rate of a disk is 100MB/second, transferring a 1024 KB block
+takes IO milliseconds (ms) to complete.
+(c) The SCAN disk scheduler is invented to shorten the seek time of the disk.
+(d) The SCAN disk scheduler can resolve the starvation problem is shown in the Shortest
+Seek Time First (SSTF) SSTF disk scheduler when a steady stream of requests is
+always directed to the inner track of the disk, where the head currently is positioned.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>硬碟馬達固定轉速，以RPM表示每分鐘轉數。選正確效能敘述。(a)10000RPM每圈6ms；(b)100MB/s傳輸1024KB需10ms；(c)SCAN設計為縮短尋道時間；(d)若請求持續送往磁頭當前所在內軌，SCAN可解決SSTF產生的飢餓。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b、c、d，b採傳統教材KB/MB均為二進位倍率的慣例。</strong></p>
+<p>a：10000 RPM每轉需60/10000秒=0.006秒=6ms，平均旋轉等待才是約3ms，不能混淆。b：1024KB=1MB，以100MB/s傳輸需1/100秒=10ms，這只計資料傳輸，不含seek與rotational latency。</p>
+<p>c、d：SCAN沿固定方向掃描並服務沿途請求，減少任意跳動的尋道開銷，也避免SSTF在某區持續有近距離新請求時讓遠方請求一直等不到的情況。</p>
+<p>若採SI的KB=1000B、MB=10⁶B，1024KB/100MB/s為10.24ms；若1024KB解作1024KiB卻將MB/s解作十進位，則約10.49ms。因此「精確10ms」依賴單位慣例，不能將不同倍率混算。題目沒有計入I/O命令等其他開銷。</p>
+<h2 id="q11">Q11 效能指標與多晶片系統</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大115硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. Which Of the following statements are true?
+(a)The metric Of ops/sec is not the absolute performance metric for AI accelerators;
+instead, the metric Of tokens/sec is a good indicator for LLM inference•
+(b)The CPU performance metric MIPS is 10t fair indicator since it does not consider
+the complexity Of machine instructions• A machine instruction set Of short and fast
+instructions tends tO have higher MIPS•
+c NVIDIA NVLink and AMD lnfinit Fabric are used tO im rove the data transfer rate
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些正確？(a)ops/s不是AI加速器絕對效能指標，LLM推論適合以tokens/s衡量；(b)MIPS未考慮指令複雜度，短且快的ISA較易有高MIPS；(c)因LLM訓練與推論無法在單一AI晶片完成，NVLink/Infinity Fabric用來加速晶片間資料傳輸；(d)需求快速增加使資料中心資源一直高度利用，跨中心不平衡可透過網路重分需求有效緩解。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b。</strong>a：峰值ops/s不能單獨代表LLM端到端生成速度；對相同模型、精度、batch與序列條件，tokens/s更直接反映推論吞吐。b：MIPS只算指令數，忽略每條ISA指令完成的工作及實際程式所需指令總數，不適合單獨比較不同ISA的工作完成速度。</p>
+<p>c的互連可改善晶片間傳輸這一部分正確，但「LLM的訓練與推論不能在單晶片執行」太絕對；模型大小、精度與記憶體容量不同，小型模型可單晶片執行，因此整句不能普遍成立。</p>
+<p>d也太強：需求增加不代表所有資料中心資源持續高使用率；資源異質、保留容量、流量尖峰與資料位置都可能導致閒置或不平衡，不能把需求重新分派視為無條件有效的保證。</p>
+<h2 id="q12">Q12 MIPS設計原則、basic block與lazy linking</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大115硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 , Which of the following statements are true?
+(a)The machine instruction (add St0, $s2, $t0) tells us two CPU design principles: l•
+SimpIicity favours regularity, and II. Smaller is faster•
+(b)Each basic block in a machine 00d0 program has a single-entry point&#x27; which may be
+a branch target, and a single exit point&#x27; with no branch instructions except possibly
+at the end. A basic block serves a purpose similar t0 blocks in C programs&#x27; in that it
+provides a unit for analyzing the lifetime 0f variables within the block•
+(c)lf the clock period of a CPU is set as n ns and the CPU supports multi-cycle
+instructions, comparison and branch instructions&#x27; like bge&#x27; that require 2n ns can be
+included the instruction set without increasing the clock period•
+(d)The key idea of lazy linkage is to use an indirection table that initially holds the
+address of a linker/loader resolver for a DLL routine and is later updated with the
+address Of the loaded DLL routine, making subsequent calls more efficient•
+會一會一一三</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些正確？(a)add $t0,$s2,$t0體現「簡單有利規則性」及「越小越快」；(b)基本區塊只有一個入口與出口，除結尾外無分支，和C區塊類似可作變數生命期分析單位；(c)週期n ns且支援多週期指令時，可納入需2n ns的bge而不增週期；(d)延遲連結以間接表先指向解析器，載入DLL副程式後改為其位址，讓後續呼叫更有效率。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、c、d，按經典MIPS設計原則與語言生命期的區分理解。</strong>a的規則三暫存器運算格式對應regularity；MIPS小型register file對應smaller-is-faster，這是已知ISA背景，而不是單憑一條add就能測出實際電路延遲。可對照<a href="https://www.cs.cornell.edu/courses/cs3410/2014sp/lecture/06-cpu-i-g-notes.pdf">Cornell MIPS register file講義</a>。</p>
+<p>b前半的single-entry、single-exit與branch通常只在結尾，是basic block的核心性質；但machine-code basic block不是C語言的lexical scope，不能決定C變數的宣告生命期。變數可跨多個basic block存活，liveness分析還需計算live-in/live-out。若將後半的lifetime寬鬆地只當作liveness分析單位，須另說明這個用語差異，不能與C區塊生命期混為一談。</p>
+<p>c正確：多週期指令若可分成兩個各不超過n ns的週期階段，總需2n ns仍可用原n ns clock period；前提是設計確實有相應的分階段資料路徑與控制。d正確：lazy linking經間接表先跳resolver，解析後把entry改成實際例程地址，後續呼叫省下再次解析成本。</p>
+<h2 id="q13">Q13 ALU控制與Set訊號</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大115硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. Consider the above ALU design• The control signals are grouped as (Ainvert&#x27; Binvert&#x27;
+Operatio 可 1 亅 , Operation[O])• Which Of the following statements are ?
+0 CO r01 signal group 0 , l) performs a : • instruction•
+(b) following code sequence performs an OV OW detection for unsigned addition
+(St1+St2): addu $t0, $tl&#x27; $t2; nor $t3, $tl&#x27; Szero; sltu $t3&#x27; St3&#x27; $t2; beq St3&#x27; $zerm
+Overflow.
+(c)The Set signal is introduced tO implement the · instruction and
+corresponds tO the sum output ofALU31•
+erforms a se ~ SS · instruction.
+d The control si nal rou 0 1 1 1
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>針對原圖ALU，控制訊號順序為(Ainvert,Binvert,Operation[1],Operation[0])，哪些正確？(a)原列控制組合執行nor；(b)原列addu/nor/sltu/beq序列可偵測無號加法$t1+$t2溢位；(c)Set訊號為實作slt，對應ALU31的sum輸出；(d)(0,1,1,1)執行slt。控制位元與指令完整寫法依原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、c、d，c依原圖的基本ALU資料路徑解讀。</strong>控制群組為Ainvert、Binvert、Operation兩位，operation 00/01/10/11分別選AND、OR、sum、Less。</p>
+<p>a的1101將兩輸入皆反相，再作OR，輸出¬a∨¬b=¬(a·b)，正是原選項的NAND；原圖橫線覆蓋整個a·b，不能只讀成¬a·b。d的0111以b反相與初始carry-in=1形成a−b，最後選Less，對應set-less-than路徑。</p>
+<p>c的Set是從ALU31的adder sum另引出的位元，接到ALU0的Less，其他高位Less接0。這項簡化圖解可見<a href="https://www.cs.umd.edu/~meesh/cmsc311/links/handouts/HP_AppB.pdf">Patterson/Hennessy邏輯設計附錄B.5</a>。對完整signed比較還須考慮減法overflow，正確比較位元為sign(a−b) XOR overflow；不能將「Set來自圖中sum」誤用成有overflow時仍可直接以結果符號比較。</p>
+<p>b錯：nor產生~t1；sltu判斷~t1&lt;t2恰是unsigned加法會溢位的條件，成立時$t3=1。原碼卻以beq $t3,$zero,Overflow跳向overflow，是把條件反過來；應在$t3≠0時跳轉。</p>
+<h2 id="q14">Q14 乘法、恢復除法與Booth</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大115硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14 、 Which ofthe following statements are true?
+Shift
+Shifileft
+Write
+Control
+(a)Consider the above ALU design and a multiplication 0f 001012 × 000112 , the value
+of Remainder register is 00011110002 after three iterations Of multiplication is
+conducted.
+(b)Consider the same ALU design and now a division Of 011012 ÷ 000112 using the
+restoring scheme is conducted. The value 0f Remainder register is 00000100012
+after four iterations Of division is conducted. NOte that the shift operation iS
+performed at the end Of each iteration rather than at the beginning.
+(c)Consider the 5-bit non-restoring division algorithm that performs shift-left operation
+at the d Of each iteration rather than at the beginning. The algorithms require 6
+but not 5 iterations tO Obtain corre Ct quotient.
+(d)Consider a multiplication Of 001012 × 010012 applying the Booth algorithm. This
+multiplication requires tWO additions and tWO subtractions.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>針對原圖乘除法器與演算法選正確敘述。(a)00101₂×00011₂乘法3輪後暫存值為0001111000₂；(b)01101₂÷00011₂恢復除法4輪後值為0000010001₂，移位在每輪結尾；(c)5位元非恢復除法若結尾移位需6輪而非5輪；(d)Booth計算00101₂×01001₂需兩次加與兩次減。暫存器欄位配置保持原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、c、d。</strong>依題圖採5-bit操作數與10-bit合併暫存器，除法把shift放在每輪結尾，初始低半部放dividend且沒有預先左移。</p>
+<p>a錯：5×3的逐位加法／右移乘法，合併暫存器從0000000011開始，前3輪依序為0001010001、0001111000、0000111100。選項0001111000是第2輪，不是第3輪；完成5輪後為0000001111，即15。</p>
+<p>對13÷3的restoring版本，每輪先試減高半部；負值則恢復，然後整個暫存器左移並寫入本輪商位：</p>
+<div class="tablewrap"><table><thead><tr><th>完成輪數</th><th>10-bit Remainder暫存器</th></tr></thead><tbody><tr><td>初始</td><td>0000001101</td></tr><tr><td>1</td><td>0000011010</td></tr><tr><td>2</td><td>0000110100</td></tr><tr><td>3</td><td>0001101000</td></tr><tr><td>4</td><td>0000010001</td></tr><tr><td>5</td><td>0000100010</td></tr><tr><td>6</td><td>0001000100</td></tr></tbody></table></div>
+<p>b因此正確。此初始化把第一輪留給開頭的試減／位移，需n+1=6輪才把5個有效商位完成；non-restoring的同一種「末尾才shift且無預移」初始化也要6輪，故c正確。最後須依該末尾shift版本撤回高半部多做的一次位移並完成負餘數修正，得到商4、餘1；不能把上表最後高半部2直接當最終餘數。</p>
+<p>d：Booth把multiplier 01001補上q₋₁=0，由低到高的(qᵢ,qᵢ₋₁)為10、01、00、10、01；10作減、01作加，因此正好兩加兩減。若改採每輪開頭shift的另一除法初始化，通常寫成5輪；那不是本題明列的時序。</p>
+<h2 id="q15">Q15 自訂16-bit浮點格式</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大115硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. Consider a 16-bit FIoating-Point format following IEEE Std 754 with 0n0 signed bit,
+4-bit exponent and ll-bit fraction. x = (—I)S × ( 1 +Fraction) × 2 。 一 ) , Which of
+the following statements are ue ?
+(a)The maximum positive FP number this format is 1 1111111t x 2 乙
+(b)The smallest positive de-normalized number is 1 × 2 一 17
+(c)To 0 re exponent is unsigned&#x27; the bias should be 15 ,
+(d)FIoating-point addition requires aligning the binary points by shifting the operand
+with the smaller exponent; otherwise, shifting the operand with the larger exponent
+90u1d make its fraction 0x00 ive | y large and result in overflow, while excessive
+shifting Of the smaller exponent operand may ca se its fraction to be truncated.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依IEEE754概念自訂16位浮點格式：符號1位、指數4位、小數11位，x=(−1)^S(1+Fraction)2^(Exponent−Bias)。哪些正確？(a)最大正浮點值為1.11111111111₂×2^7；(b)最小正非正規值1.0×2^−17；(c)為使指數無號，偏移量應為15；(d)加法須將較小指數運算元移位對齊二進位小數點，否則移較大指數者可能使小數過大而溢位；較小指數運算元過度移位可能截斷小數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b、d。</strong>此題是1個sign、4個exponent、11個fraction的自訂格式，不能套用一般half precision的5-bit exponent與10-bit fraction。</p>
+<p>4-bit exponent的bias=2³−1=7。E=1111保留給∞／NaN，最大有限正常值用E=1110，真指數14−7=7，fraction全11個1，所以最大為(2−2⁻¹¹)×2⁷=255.9375，a正確。</p>
+<p>最小正subnormal用E=0000、fraction只有最低位1，真值2^(1−7)×2⁻¹¹=2⁻¹⁷，b正確。c的bias15是把別種exponent位數混入，錯。d描述加法對齊：將小指數的有效數右移至大指數的尺度，以固定寬度運算；過度右移會丟低位。若反過來將大有效數左移到小指數尺度，會需要更多位元，固定寬度下可能溢出。</p>
+<h2 id="q16">Q16 Microarchitecture與architectural results</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大115硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16 , The following statements describe three pairs Of pipelined processors. each pair,
+the proce 0 are identical except for the $ peci ed feature. ln all cases, the processors
+execute the same compiled program. lgnore differences in execution time, pipeline
+stalls, and throughput. Consider 0 y whether the processors may produce different
+architectural results.
+Case A, processor A resolves data hazards using interlocks, while processor B uses
+full bypassing.
+Case B, Processor A handles CO ro | hazards by stalling the pipeline until the branch
+target is known. Proc $ or B uses a &#x27;predict-not•taken&#x27; $ 0h0m0 and flushes the pipeline
+if the branch is taken.
+Case C, processor A has a single memory port shared betwee instruction fetch and
+data access while B ha structural hazards•
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>三對處理器執行相同編譯程式，忽略時間只比較架構結果：A組為有互鎖與完整轉送；B組為分支停等與預測不跳轉後清管線；C組為共用與分離指令/資料埠。哪些敘述正確？(a)A組在load後立即使用其值時可不同；(b)B組因投機執行可能不同；(c)C組因資料存取延遲取指、改變架構可見存取順序而不同；(d)全都僅微架構差異，不改變架構結果。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d。</strong>在兩個處理器皆正確實作相同ISA、必要的load-use等待及錯誤路徑取消都存在的前提下，三種變化只改執行時序。</p>
+<p>Case A：interlock等資料就緒，bypass則轉送正確的新值；forwarding不能處理的load-use情況仍須等待，不能逕用舊值。Case B：預測失敗的指令必須在架構狀態提交前被flush，不能留下錯誤路徑的暫存器或記憶體寫入。Case C：單port衝突使取指延後，正確仲裁會等待，不會因此偷偷交換架構上要求的記憶體效果。</p>
+<p>因此a、b、c把stall或推測執行當成必然改變正確結果，均不成立。本題已要求忽略執行時間，不把計時器、裝置即時事件或資料競爭等另一組外部條件混進來。</p>
+<h2 id="q17">Q17 Cache參數改變的影響</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大115硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. A cache designer considers modifying a cache while keeping all parameters fixed
+except for the single change described. Assume a conventional set-associative cache
+with Least RecentIy Used (LRU) replacement• Which Of the following statements is
+(are) correct?
+(a)DoubIing the cache line size while keeping cache capacity and associativity fixed
+strictly reduces the number Of tag entries that must be compared on each cache
+access.
+(b)DoubIing the cache associativity while keeping cache capacity and line size fixed
+doubles the tOtal number Of tag entries in the cache•
+(c)Doubling the capacity 0f a direct-mapped cache tends tO reduce conflict misses but
+has minimal effect 0 compulsory misses•
+(d)DoubIing the cache li 0 size tends t0 reduce compulsory misses by exploiting spatial
+locality and can increase conflict while typically increasing the miss penalty.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>一般LRU組相聯快取每次只改一參數，其餘固定，哪些正確？(a)容量及相聯度固定而線長加倍，必減少每次比對的tag數；(b)容量與線長固定而相聯度加倍，總tag項目加倍；(c)直接對映容量加倍傾向降低衝突失誤，對強制失誤影響小；(d)線長加倍可藉空間區域性降低強制失誤，也可能增加衝突及失誤懲罰。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c、d。</strong>設總容量C、line大小B、相聯度A。總tag entry數為C/B，每次set查找通常比較A個tag。</p>
+<p>a錯：B加倍使整體entry減半，但A不變，每次仍比較A路tag，不會因而嚴格減少比較路數。b錯：C、B不變，C/B個entry數不變；A加倍會使set數減半。</p>
+<p>c正確：增大direct-mapped容量可減少某些地址映到同一位置造成的conflict，而同一個line首次載入的compulsory性質大致不變。d正確：大line有機會用空間局部性減少首次載入次數，但固定容量下line數變少，可能增加conflict，且一次miss要搬更多資料，通常提高miss penalty。這些是tends/can的趨勢，不是對每一組trace都單調改善的保證。</p>
+<h2 id="q18">Q18 不經TLB的cache indexing</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大115硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. A byte-addressable machine uses 36-bit virtual addresses and 30-bit physical
+addresses. TO achieve high performance, the bits used tO index a physical cache set must
+be obtainable without performing virtual-to-physical address translation through the
+TLB. The cache block size is fixed at 64 bytes.
+Which ofthe following statements is (are) correct?
+(a)Assuming a page size Of 2 bytes and an 8-way set-associative physically tagged
+cache, the maximum physical cache size that satisfies the above constraint iS 32 KB•
+(b)lf the cache block Offset is contained within the page offset, then cache indexing
+does not require virtual-to-physical address translation.
+(c)Given a page size Of 2 bytes and a physical cache size Of 2 | 8 bytes. the minimum
+cache associativity required tO avoid virtual-to-physical address translation during
+cache indexing is 32 ·
+(d)lf a 215-byte direct-mapped physical cache is used, the minimum page size that
+supports this cache configuration without requiring address translation for cache
+indexing is 2 | 5 bytes•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>位元組定址機器VA36位、PA30位，區塊64B；實體快取的組索引位元須能不經TLB轉譯取得。哪些正確？(a)2^13B頁大小配8路實體標籤快取時最大32KB；(b)只要區塊位移在頁內位移中，索引就不需轉譯；(c)2^13B頁大小及2^18B快取要至少32路；(d)2^15B直接對映快取所需最小頁大小為2^15B。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c、d。</strong>要在翻譯前取得set index，必須讓block offset與set index全部包含在page offset，不是只包含block offset就夠。</p>
+<p>若page大小P、相聯度A、容量C、line大小B，則set數C/(AB)，要求log₂B+log₂(C/(AB))≤log₂P，等價於C≤A·P。</p>
+<p>a的P=2¹³ bytes、A=8，容量上限為2¹⁶=64KiB，不是32KB，故錯。b漏掉set index位元，錯。c的C=2¹⁸、P=2¹³，需要A≥2⁵=32，正確。d的direct-mapped A=1、C=2¹⁵，需要page至少2¹⁵ bytes，正確。36-bit virtual與30-bit physical決定其餘tag／位址欄位，不能拿兩者差值取代此page-offset限制。</p>
+<h2 id="q19">Q19 BTB、兩位元預測與CSEL</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大115硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. Which of the following statements about branch prediction and conditional execution
+is (are) true?
+(a)The Branch Target Buffer (BTB) is typically accessed during the instruction decode
+stage tO enable early redirection•
+(b)lndirect branches, such as those used in switch statements, are generally easier tO
+predict than conditional branches because their targets remain fixed once the branch
+outcome has b001 resolved.
+(c)The 2-bit dynamic branch prediction scheme improves prediction accuracy primarily
+by exploiting glObal branch history and correlations among nearby branches•
+d pro rams that use the CSEL instruction in ARMv8 architecture can otentiall
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>關於分支預測與條件執行哪些正確？(a)BTB通常在解碼級存取以提早重導取指；(b)switch等間接分支目標在結果確定後固定，因此比條件分支易預測；(c)2位元預測主要利用全域分支歷史與鄰近分支相關性；(d)ARMv8的CSEL能以條件資料選擇減少分支及預測失敗成本。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d。</strong>ARMv8的CSEL可依條件直接選資料，將某些短控制分支改成資料選擇，因而減少conditional branch數；是否更快還取決於相依與其他成本。</p>
+<p>a錯：要在取指時預測下一個PC，典型BTB會在IF階段查找；等到ID才查通常太晚。b錯：indirect branch的目標可隨執行期資料改變，通常比只有taken/not-taken且目標固定的conditional branch更難。c錯：單純兩位元飽和計數器主要利用同一分支的傾向及hysteresis，不必使用global history或附近分支之間的相關性；後者是更複雜預測器的機制。</p>
+<h2 id="q20">Q20 兩部機器的roofline比較</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大115硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">織 ) ( 8103 )
+系所班別 : 資訊聯招
+考試日期 : 115 年 2 月 4 日第 3 節
+第瓦共頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+reduce the number Of conditional branch instructions by replacing control flOW with
+conditional data selection•
+2 Consider tWO compute systems&#x27; Machine A and Machine B&#x27; designed to accelerate
+linear-algebra workloads• Machine A can issue 3 multiply operations per cycle and
+sustains a memory bandwidth Of 1 words per cycle• Machine B can issue 1 multiply
+operation per cycle and sustains a memory bandwidth of 5 words per cycle• BOth
+machines have a multiplier latency 0f 1 cycle and operate at the same clock frequency•
+Assume the following throughout this problem: instructions execute in program
+in each cycle, all multiplications whose dependencies are satisfied are issued&#x27; up to the
+number ofavailable multipliers; only multiplications and loads from main memory incur
+cost; load latency is fully hidden once data is available; all kernels execute in steady
+state 0 large inputs; results are kept on-chip and are not written back tO main memory;
+and at any time at most 0n0 is executing on a machine•
+Consider the following kernels•
+Matrix—vector multiplication Of.an NxN matrix with an N-element vector•
+Matrix—matrix multiplication Of tWO NxN matrices•
+Which Of the following statements is (are) correct?
+(a)The operational intensity Of matrix¯vector multiplication increases linearly with
+while the operational intensity Of matrix¯matrix multiplication increases
+quadratic ally with N•
+(b)For sufficiently large matrix—vector multiplication is memory-bandwidth bound
+0 both machines, and Machine B achieves higher performance due tO its higher
+memory bandwidth.
+(c)For sufficiently large matrix—matrix multiplication becomes compute-bound on
+Machine A, allowing it tO outperform Machine B despite having lower memory
+bandwidth.
+(d)The roofline model a 】 0n0 is insufficient tO compare the performance of the two
+machines on these kernels, because instruction ordering and multiplier latency
+dominate performance.
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題全答對得 5 分 , 这錯任一小題或未
+作得 0 分 · 題組 A 包含題號 21 一 25 , 題組 B 包含題號 26 一 28 , 題組 C 包含題號 2 9 -
+32 , 題組 D 包含題號 33 一 35 ,
+A. Consider a byte-addressable computer system with a 13-bit logical address&#x27; a total
+physical memory size Of 4 KiB&#x27; and a page size 0f 64 Bytes• The system uses a
+segmented paging architecture where the logical addréss is divided into a Segment
+Number and a Segment Offset. The segment table provides a Base Address which is
+added tO the Segment Offset tO form a linear Address• This Linear Address is then
+translated via a sin | · 10v0 | pa 0 Table tO a Ph sical Address•
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>兩機同時脈、乘法延遲皆1週期：A每週期3次乘法及載入1word；B每週期1次乘法及載入5words。依程式順序且資源可用即發送，一次執行一個核心，僅乘法/載入計成本、載入延遲可隱藏、結果能保留。哪些正確？(a)N階矩陣向量乘強度∝N、矩陣乘矩陣強度∝N²；(b)矩陣向量乘兩機都受記憶體限制，B較快；(c)大型矩陣乘矩陣受計算限制，A較快；(d)因指令順序及延遲主導，roofline不足以比較。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、c。</strong>原圖頻寬為A=0.1、B=0.5 words/cycle；OCR會漏小數點，不能誤算成1與5。峰值分別為3與1個multiply/cycle。</p>
+<p>按理想資料重用與題目不計output寫回的模型，matrix-vector有N²次乘法、N²+N words載入，intensity=N/(N+1)→1；matrix-matrix有N³次乘法、2N² words載入，intensity=N/2，呈線性成長。因此a所說的線性／平方都不對。</p>
+<p>matvec大N時，A上限min(3,0.1×1)≈0.1、B上限min(1,0.5×1)≈0.5，兩者均memory-bound，B較快，b正確。matmul對充分大N，A的0.1(N/2)可達峰值3（N≥60），B可達峰值1，A因運算資源更多而勝，c正確。</p>
+<p>d錯：題目特別指定load latency隱藏、multiply latency為1、穩態大輸入，未提供會使指令排序主導的額外瓶頸。上述roofline已能在這個模型比較兩者。若沒有足夠的輸入重用空間，matrix-matrix需重載資料時應重新算intensity，不能默認仍是N/2。</p>
+<h2 id="q21">Q21 Segment index</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q21及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大115硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">21. What is the segment lndex derived from the logical address 16A4 ?
+(a)3
+(b)4
+(c)5
+(d)6</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共用題幹：分段後分頁，虛擬位址13位元、實體記憶體4KiB、頁64B。先以段基底加段內位移得線性位址，再查單層頁表；段表/頁表均見原圖。邏輯位址0x16A4的段索引為何？(a)3；(b)4；(c)5；(d)6。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，segment index=5。</strong>segment table有8個entry，所以13-bit logical address高3bits為segment index，低10bits為segment offset。</p>
+<p>0x16A4用13bits寫為101 1010100100，高3bits 101₂=5；低10bits為0x2A4。這一步尚未加入segment base，也尚未查page table。</p>
+<h2 id="q22">Q22 Segment base address</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大115硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">22. What is the Segment Base Address (in hexadecimal) retrieved from the Segment
+Table?
+(a) Ox200
+(b)Ox400
+(c)0x500
+(d)Ox600</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共用題幹：13位元虛擬位址、4KiB實體記憶體、64B頁，先分段再分頁，表格依原圖。邏輯0x16A4使用的段基底為何？(a)0x200；(b)0x400；(c)0x500；(d)0x600。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，0x400。</strong>由前題index5查segment table，對應0100,0000,0000₂，轉十六進位即0x400。不能拿logical address低位當base，也不能把表中二進位誤讀為十進位字串。</p>
+<h2 id="q23">Q23 Linear address</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q23及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大115硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">23. What is the calculated Linear Address (in hexadecimal)?
+(a) Ox2A4
+(b)Ox6A4
+(c) Ox4A4
+(d)Ox5A4</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共用題幹：13位元虛擬位址、4KiB實體記憶體、64B頁，先分段再分頁，表格依原圖。邏輯0x16A4經分段後的線性位址為何？(a)0x2A4；(b)0x6A4；(c)0x4A4；(d)0x5A4。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，0x6A4。</strong>依題目先分段後分頁，linear address=segment base+segment offset=0x400+0x2A4=0x6A4。先取logical address的VPN再加base，會混淆兩個翻譯階段。</p>
+<h2 id="q24">Q24 VPN與page offset</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q24及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大115硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">24. What the VirtuaI page Number (VPN) index used tO 100k up the Page Table?
+( a ) 24
+( b ) 25
+( c ) 26
+( d ) 27</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共用題幹：13位元虛擬位址、4KiB實體記憶體、64B頁，先分段再分頁，表格依原圖。邏輯0x16A4所得線性位址的虛擬頁號為何？(a)24；(b)25；(c)26；(d)27。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，VPN=26。</strong>page大小64B=2⁶，故linear address低6bits是page offset，高位是VPN。</p>
+<p>0x6A4=1700，1700=26×64+36，所以VPN26、page offset36=0x24。offset必須保留到最後與physical frame組合，不能把整個0x6A4直接當page-table索引。</p>
+<h2 id="q25">Q25 最終physical address</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q25及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大115硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">25 · What is the final Physical Address ()n hexadecimal)?
+( a ) 0x864
+( b ) 0x424
+( c ) 0x244
+(d)0xD44
+B. Consider a file system called TFS that is divided i 0 a series Of blOCkS&#x27; the size Of
+each block is 4 KB. The blocks are indexed from 0 tO 31 , assuming we have a tiny disk&#x27;
+with just 32 blocks. Let&#x27;s refer tO the region Of the disk used for user data as the data
+g | 0 which consists Of the last 24 Of the 32 blocks on the disk• AdditionallY&#x27; we
+allocate 5 Of 0 町 32 blocks for inode table denoted bY l&#x27;s the diagram• An inode table
+is artitioned intO multi | 0 i-blocks indexed b i•block IB 0 tO IB 4 · A i-block stores
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>共用題幹：13位元虛擬位址、4KiB實體記憶體、64B頁，先分段再分頁，表格依原圖。邏輯0x16A4最後的實體位址為何？(a)0x864；(b)0x424；(c)0x244；(d)0xD44。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，0x864。</strong>page table的VPN26對應physical frame33（表中為十進位）。physical address=33×64+36=2148=0x864。</p>
+<p>也可寫成(frame33&lt;&lt;6) OR 0x24。總physical memory4KiB足以包含此位址；頁內offset在虛實翻譯前後不變。</p>
+<h2 id="q26">Q26 inode數量與檔案上限</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q26及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大115硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q26.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">26. What is the maximum number Of files where the TFS file system can manage?
+(a) 24
+(b) 80
+(c) 5
+(d) 16</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>TFS使用4KB區塊共32塊，其中24塊資料、5塊inode，每inode256B，另inode bitmap、data bitmap及superblock各1塊。inode表自12KB開始，索引0–79。最多可存幾個檔案？(a)24；(b)80；(c)5；(d)16。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，80個檔案。</strong>每個4KiB的IB可放4096/256=16個inode，5個IB共80個。題目以inode數決定可管理的檔案上限，允許空檔案；24個data blocks不表示整個系統最多只能建立24個空檔。若每個檔案另被要求至少占一個data block，就會是另一個有額外限制的問題。</p>
+<h2 id="q27">Q27 inode16所在的IB</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q27及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大115硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q27.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">27 · The start address 0f the inode table on the TFS file system is 12 KB• This TFS file
+system uses five lBs tO store the entire inode table• An IB stores multiple inodes&#x27; and
+the inode index starts om 0 in IBO and is incrementally increased• The last inode is
+preserved in the lB4 with the index 79. Which IB preserves the inode where its index
+is 16 ?
+(a)3
+(b)2
+(c) 1
+(d)0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>TFS共32個4KB區塊，5塊inode、每inode256B，inode表起點12KB。inode16位於哪個inode block？(a)IB3；(b)IB2；(c)IB1；(d)IB0。區塊配置依共用原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，IB1。</strong>每IB放16個inode，IB0保存index0–15，IB1保存16–31，因此floor(16/16)=1。inode index為零起算，不能把第16號誤當成IB0的最後一個。</p>
+<h2 id="q28">Q28 inode16的sector位址</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q28及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大115硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q28.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">28. The disk typically consists 0f a large number 0f addressable sectors, each 0f which is
+512 bytes size. TO fetch the inodes where its index is 16 , which sector 0f the disk
+would the file system issue a read t0?
+(a) 32
+(b) 16
+(c) 8
+(d) 4
+C. Ⅰ recent general PUrpose processors have increasingly b004 supplemented&#x27; and
+in some cases replaced&#x27; by specialized accelerators such as GPUS and TPUS• These
+accelerators depart from traditional CPU designs bY prioritizing high throughput
+computation, data level parallelism&#x27; and memory bandwidth over single thread latency
+and complex control flow• While such designs can deliver orders Of magnitude
+improvements for selected workloads&#x27; they also introduce new architectural tradeoffs
+at the system level• The following questions examine the architectural principles that
+distinguish accelerators from CPUS&#x27; and the system-level 001s0qu0 ces Of these design
+choices.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>TFS inode表起點12KB，每inode256B、區塊4KB、磁區512B。inode16位於哪個磁區？(a)32；(b)16；(c)8；(d)4。共用配置圖依原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，sector32。</strong>inode table從12KiB開始，inode16的byte address=12×1024+16×256=16384=16KiB。每sector512B，所以16384/512=32；16號inode位於該sector的起點。</p>
+<h2 id="q29">Q29 大型tensor collective的互連</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大115硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q29.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">29. Consider a multi-accelerator system executing a workload that performs frequent
+00 ective operations ( 0. g ” all-reduce) on large tensors•
+、 VhiCh interconnect ro ert is most critical for sustained throu h ut?
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>多加速器系統執行大型張量collective（例如all-reduce）時，哪個互連特性對效能最重要？(a)最小單跳延遲；(b)峰值對分頻寬；(c)硬體快取一致性；(d)封包亂序路由能力。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，peak bisection bandwidth。</strong>大量tensor的all-reduce需讓大量資料跨越整個互連網路，網路兩半之間可同時通過的總頻寬直接限制穩態吞吐。</p>
+<p>最低single-hop latency對小訊息很重要，但不等於大流量的整體吞吐。Cache coherence不是所有accelerator collective都必需的機制；packet out-of-order只是一種傳輸／路由選擇，不能取代足夠的總頻寬。實務上要看可持續頻寬與拓樸，本題在所列性質中選b。</p>
+<h2 id="q30">Q30 Chiplet的架構代價</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=12">PDF第12頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第12頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" alt="陽明交大115硬體原卷第12頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q30.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">30. Compared tO a monolithic accelerator with the same aggregate compute resources&#x27; a
+chiplet-based accelerator design necessarily introduces which architectural tradeoff?
+(a)Reduced arithmetic throughput per cycle
+(b)lncreased on-chip memory capacity
+(c)Additional communication latency and bandwidth overhead
+(d)Lower instruction issue width</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>相較總計算資源相同的單晶片加速器，chiplet設計必然引入哪項架構取捨？(a)每週期算術吞吐下降；(b)片上記憶體容量增加；(c)額外通訊延遲與頻寬成本；(d)較低指令發送寬度。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，增加跨die通訊的延遲與頻寬開銷。</strong>相同總運算資源被分散至不同die後，原本可由單晶片內部線路交換的資料，部分必須經die-to-die介面、封裝連線與相應協定。</p>
+<p>這不必然減少每cycle的算術單元吞吐，也不必然增加記憶體容量或縮小instruction issue width；這些取決於具體設計，並非chiplet本身所必然帶來的選項。</p>
+<h2 id="q31">Q31 Roofline數值計算</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=12">PDF第12頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第12頁，請依本節題號Q31及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" alt="陽明交大115硬體原卷第12頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q31.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">31. An accelerator sustains a peak compute throughput Of 100 TFLOP/S and a sustained
+memory bandwidth of 10 TB/s.
+A kernel has an arithmetic intensity Of 4 FLOPs per byte•
+Which statement is correct?
+(a)The kernel is compute-bound at 100 TFLOP/s
+(b)The kernel is memory-bound at 40 TFLOP/s
+(c)The kernel is control-bound due to insufficient parallelism
+(d)The roofline model cannot be applied t0 this kernel</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>加速器峰值100TFLOP/s、持續記憶體頻寬10TB/s，核心算術強度4FLOP/B。哪項正確？(a)計算受限100TFLOP/s；(b)記憶體受限40TFLOP/s；(c)平行度不足導致控制受限；(d)不能使用roofline模型。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，memory-bound於40TFLOP/s的roofline上界。</strong>算術強度4FLOP/B，乘以10TB/s得到40TFLOP/s；與峰值100TFLOP/s取小值。</p>
+<pre><code data-language="text">P ≤ min(100, 10×4) TFLOP/s = 40 TFLOP/s</code></pre>
+<p>這是模型的可達上界，不保證任何實作都恰好跑到40；控制、同步或非理想記憶體存取仍可使實測更低。原題未提供額外的control-bound證據，因此不能改選c，也不能因現實有額外成本就說模型完全不能用。</p>
+<h2 id="q32">Q32 大模型推論的投資方向</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=12">PDF第12頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第12頁，請依本節題號Q32及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" alt="陽明交大115硬體原卷第12頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q32.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">32. Given a fixed power and area budget for an accelerator intended primarily for large-
+m0d01 inference, which architectural investment most directly improves end-to-end
+throughput?
+(a)lncreasing peak floating-point units per cycle
+(b)lncreasing instruction window size
+(c)lncreasing sustained on-chip and inter-chip data bandwidth
+(d)lncreasing branch prediction accuracy
+u intfib (unsigned 可 (
+Name $zero $vo-$vl $aO-Sa3
+31 •
+00
+4 阝
+Reg. no.
+$tO-$t7
+8 一 15
+0 ( OOO ) ( 001
+R40rmat “
+Addlu
+TLB
+Lb
+0
+$sO-$s7 $t8-St9
+16-23
+24-25
+Op 1 :
+2 ,
+3 ,
+4 ,
+5 ,
+6 ·
+8 ,
+11.
+12 ,
+addi Ssp,Ssp,-12
+sw
+$sl, 4(Ssp)
+sw
+SaO, 8(Ssp)
+$ t0 , $ aO , 2
+slti
+$ $ 0 , LI
+beq
+addi $ v0 , $ aO , 0
+j
+EXIT
+LI:
+addi $ , 0 ,
+jal
+addi $sl, $ , 0
+3.
+addi SaO, $ aO , · 1
+14.
+jal
+add SvO, Sv0, $ $ !
+17.
+EXIT•
+lw Sra,O(Ssp)
+lw $aO, 8(Ssp)
+lw Ss | , 4 ( $ )
+20 ,
+addi Ssp, Ssp,12
+21.
+. jr $
+10
+Jump
+Sld
+LWI
+JaI
+SWu
+Beq
+Andi
+$sp
+29
+Bn• Blez Bg
+0 XO Lul
+D. Consider the above 00d0 and its related 32-bit MIPS assembly 00d0s ·</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>主要用於大型模型推論的加速器，在固定功率與面積下，哪項投資最直接改善端到端吞吐？(a)增加每週期峰值浮點單元；(b)增加指令視窗；(c)增加持續的片上與晶片間資料頻寬；(d)改善分支預測。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，提高可持續的on-chip與inter-chip資料頻寬。</strong>在題目大型模型推論的資料搬移瓶頸情境，持續把權重、activation與collective資料送到計算單元，比單純堆高峰值FPU數更直接改善端到端吞吐。</p>
+<p>增加instruction window或branch prediction主要針對複雜控制與指令層並行；這不是此題大型規則tensor工作負載的主要缺口。若實際kernel已轉成compute-bound，應重新用roofline分析，但不能把那個額外前提當作原題預設。</p>
+<h2 id="q33">Q33 遞迴fib的暫存器替換與指令格式</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=12">PDF第12頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第12頁，請依本節題號Q33及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p12.webp" alt="陽明交大115硬體原卷第12頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q33.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">33 , Which statement is correct?
+(a)lf register $ is replaced with $ , register utilization can be improved without
+side-effects.
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依原文fib函數、32位元MIPS組合語言與編碼表，哪項正確？(a)將原列$s1改為$t1可改善暫存器利用且無副作用；(b)不必在函數開頭保存$s1，可少一指令；(c)為避免被呼叫者再呼叫別人時遺失資料，每次開頭須保存$ra及原列引數暫存器；(d)用slti再beq而不用單一blti的理由之一，是blti需要兩個立即數欄位，無法放進32位元MIPS格式。程式與暫存器名稱以原卷為準。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：替換範圍及指令格式解讀影響單選答案，保留條件式分析。</strong>若把所有$s1出現處連同sw/lw一致替成$t0，a其實能保持結果；不能只因$t0通常為caller-saved就直接斷言程式一定錯。</p>
+<p>一致替換後，每次函式進入仍會把舊$t0存入自己的stack frame，離開再還原。即使callee使用$t0做slti與暫存第一個遞迴結果，最終也會恢復caller原有的$t0，所以caller的第一個fib結果能保留。依原碼無delay-slot模型模擬n=0至10，原版與一致替換版皆得到相同fib值、還原$a0與$sp。因此a在這個解讀成立；若只改運算用法、卻不改save/restore，則不能得到同一結論。</p>
+<p>b錯：原$s1存放跨jal的值，而且callee-saved約定要求還原caller原值，不能任意刪去原程式的保存。c對此份非leaf路徑確實需要保護返回位址及仍會用到的參數，但「每個函式起點一律必須保存$ra與$a0」過強；leaf或不再需要舊參數的函式可免，保存位置也可由其他正確配置替代。</p>
+<p>d若指標準MIPS I-format中要同時容納<strong>兩個完整16-bit立即值</strong>（比較常數與branch offset），6-bit opcode+5-bit來源暫存器+32-bit立即值已超32bits，需拆指令，這個設計取捨成立。但若允許另設格式、縮小其中常數欄位，不能說任何32-bit encoding都絕不可能容納兩種立即值。</p>
+<p>故a的一致替換解讀與d的完整範圍格式解讀可能同時成立；原卷未充分限定，不能以唯一選項作確定結論。這裡提供可重現的模擬與位元計數，等待評分規則或勘誤確認。</p>
+<h2 id="q34">Q34 fib(2)的控制指令cycle數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=13">PDF第13頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第13頁，請依本節題號Q34及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p13.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p13.webp" alt="陽明交大115硬體原卷第13頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q34.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">34 , Assume that the execution 0f each 丿 , beq• &quot; d instruction takes 3 clock cycles•
+As invoking the function fib(2)&#x27; the tOtal number 0f clock cycles to performing all 丿 ,
+丿 al, beq, a r instructions is:
+( a ) 30
+( b ) 27
+( c ) 24
+( d ) 33</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿用原文fib組合語言，j、jal、beq、jr每次各3週期。呼叫fib(2)時，全部這四種指令合計執行多少週期？(a)30；(b)27；(c)24；(d)33。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，30cycles。</strong>只計fib(2)開始後函式本身及其遞迴呼叫所執行的j、jal、beq、jr；不額外計未列出的caller跳入fib之jal。</p>
+<p>fib(2)呼叫fib(1)與fib(0)，共3次函式執行，所以beq執行3次、jr執行3次。只有非base的fib(2)執行兩個jal，共2次；兩個base case各執行j EXIT，共2次。</p>
+<p>總控制指令數3+3+2+2=10，每條3cycles，故10×3=30。其餘load、store、add等即使也有成本，本題沒有要求將它們算入。若連函式外的起始呼叫jal也算，會多3cycles成33，這是不同的計數範圍。</p>
+<h2 id="q35">Q35 MIPS beq的機器碼</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/115/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf#page=13">PDF第13頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第13頁，請依本節題號Q35及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p13.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p13.webp" alt="陽明交大115硬體原卷第13頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/q35.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">35. The above tables present the register numbers and the corresponding translations Of
+assembly instructions into machine codes. The machine COde Ofthe instruction beq $
+$ 0 , LI ( L 0 7 ) is:
+(a) 000 100 01000 00000 Ⅱ Ⅱ Ⅱ 1 Ⅱ 仇
+( b ) 100 000 01000 00000 0000 0000 0000 001 仇
+( c ) 000 100 01000 00000 0000 0000 0000 0010.
+(d) 100 000 01000 00000 1 1 1 1 ll 1 1 Ⅱ 】
+掃描全能王創建</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依原文暫存器編號及指令機器碼表，第7行beq $t0,$zero,L1的機器碼為何？(a)至(d)四組二進位編碼逐位保留於上方原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，000100 01000 00000 0000000000000010，十六進位0x11000002。</strong>beq opcode=000100、$t0編號8=01000、$zero編號0=00000。</p>
+<p>branch immediate以PC+4為基準、單位是instruction word。beq後有addi $v0,$a0,0與j EXIT兩條真正指令，接著才到L1的addi；label本身不占4bytes，因此offset=2。</p>
+<p>不能以原卷印出的行號直接相減，因為其中包含fib、L1、EXIT等label；也不能把opcode000100與load的100000混淆。此處是正向跳兩條，所以立即值為正2而非負2。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

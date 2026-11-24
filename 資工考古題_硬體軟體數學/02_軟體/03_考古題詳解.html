@@ -1,0 +1,114 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>軟體講義對應考古題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>軟體講義對應考古題詳解</h1>
+<p>本批按S01–S14選原題，中文整理題意後提供答案、推導與選項理由。答案為自行解題，未與官方或付費解答對照。題號與PDF頁碼均可回原卷核對。</p>
+<p><a href="../09_考古題詳解.html">詳解總入口與進度</a> · <a href="02_實際教學.html">軟體課文</a> · <a href="00_範圍與重點.html">軟體範圍</a></p>
+<h2 id="s01">S01 中正115軟體設計Q1：字串陣列容量</h2>
+<p>原題：<a href="中正/115/中正_115_軟體設計.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#s01">S01課文</a>。</p>
+<p><strong>答案：c、d、e。</strong>題目要儲存字串常值<code>&quot;123456&quot;</code>作完整C字串，六個可見字元之外，還要一個<code>&#x27;\0&#x27;</code>終止字元，至少7個char位置。大小5、6不足；7、8、9均可，故選str3[7]、str4[8]、str5[9]。</p>
+<p><strong>易錯點：</strong>C有特殊初始化情況可用恰6格放六個字元而沒有終止符，但那不會形成完整的null-terminated string，不能據此把6格當成安全儲存此C字串的答案。</p>
+<h2 id="s02">S02 中正115軟體設計Q25：operator+=</h2>
+<p>原題：<a href="中正/115/中正_115_軟體設計.pdf#page=10">PDF第10頁</a>。對應<a href="02_實際教學.html#s02">S02課文</a>。</p>
+<p><strong>答案：</strong>在原類別public部分加入以下5行，保留原有x、y欄位。</p>
+<pre><code data-language="cpp">vector_2d&amp; operator+=(const vector_2d&amp; rhs) {
+    x += rhs.x;
+    y += rhs.y;
+    return *this;
+}</code></pre>
+<p>member function可以讀同類別另一物件的private欄位，因此rhs.x、rhs.y合法。const reference避免不必要複製，也不透過rhs修改右運算元。返回目前物件的reference支持連續<code>(a += b) += c</code>，不把後續操作錯放到值返回的副本上。若a=(1,2)、b=(3,4)，結果a=(4,6)，b保持(3,4)。</p>
+<p><strong>易錯點：</strong>題目是<code>+=</code>，必須修改左操作數；只建立新向量但不改this的x、y不符合要求。</p>
+<h2 id="s03">S03 台大115軟體Q3：47次乘法的分治指數</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#s03">S03課文</a>。</p>
+<p><strong>答案：C，k=log₄47。</strong></p>
+<p>依題目假設，將n×n矩陣分成4×4個block，每個block大小n/4；以47次較小矩陣乘法加上平方級的block加減組合，得到T(n)=47T(n/4)+Θ(n²)。比較n^(log₄47)與n²，前者指數約2.777，比2大，故乘法遞迴主導，T(n)=Θ(n^(log₄47))。</p>
+<p>A把縮小因子誤用2；B與D把舊49次和新47次相加，但題目是改用新方法，不是兩套都做；E把block數16誤當每個子問題的邊長縮小因子。</p>
+<p><strong>易錯點：</strong>此解依題目「special arithmetic及可遞迴整合」的假設，不額外聲稱47次方法適用所有數域與所有數值穩定性要求。</p>
+<h2 id="s04">S04 台大115軟體Q14：兩stack queue的攤銷成本</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=4">PDF第4頁</a>。對應<a href="02_實際教學.html#s04">S04課文</a>。</p>
+<p><strong>答案：A，Θ(1)。</strong></p>
+<p>原碼在Sout空時才把Sin全部搬到Sout；因此每個元素最多push Sin一次、pop Sin一次、push Sout一次、pop Sout一次。m次合法queue操作總基本操作為O(m)，而每次入／出隊至少有常數工作，總成本也為Ω(m)，攤銷Θ(1)。</p>
+<p>取基本stack操作成本1，可用potential Φ=2|Sin|驗證：enqueue實際1、ΔΦ=2，攤銷3；直接dequeue實際1、ΔΦ=0；搬k個再出隊實際2k+1、ΔΦ=−2k，攤銷1。Φ起始0且不為負，故上界有效。</p>
+<p>B、C、D把單次昂貴搬移或其他成本誤套到每次攤銷；E因A正確而不選。單次dequeue最壞仍可Θ(m)，與攤銷Θ(1)並不矛盾。</p>
+<h2 id="s05">S05 台大115軟體Q1：stack與Horner法</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=1">PDF第1頁</a>。對應<a href="02_實際教學.html#s05">S05課文</a>。</p>
+<p><strong>答案：B，u·x+v。</strong></p>
+<p>stack最上面是aₙ，下面是aₙ₋₁。第一次pop取得u=aₙ、v=aₙ₋₁，應push aₙx+aₙ₋₁。下一回合再把這個累積值乘x，加上aₙ₋₂，最後得到(((aₙx+aₙ₋₁)x+aₙ₋₂)… )x+a₀，正是Σaᵢxⁱ。</p>
+<p>例a₂=2、a₁=3、a₀=4、x=5：先push 2×5+3=13，再算13×5+4=69，與2×25+3×5+4相同。</p>
+<p>A把高低次係數位置顛倒；C把係數相乘；D同樣把兩個係數乘在一起，均不形成Horner展開。原卷迴圈需在至少兩個值時執行，直到只剩一個累積答案。</p>
+<h2 id="s06">S06 台大115軟體Q10：bottom-up BUILD-MAX-HEAP</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#s06">S06課文</a>。</p>
+<p><strong>答案：A，[10,5,7,4,2,1]。</strong>採0-based array，最後內部節點index為⌊6/2⌋−1=2。</p>
+<div class="tablewrap"><table><thead><tr><th>處理</th><th>陣列</th><th>理由</th></tr></thead><tbody><tr><td>起始</td><td>[4,5,1,10,2,7]</td><td>尚未heapify</td></tr><tr><td>i=2</td><td>[4,5,7,10,2,1]</td><td>1與唯一孩子7交換</td></tr><tr><td>i=1</td><td>[4,10,7,5,2,1]</td><td>5與較大孩子10交換</td></tr><tr><td>i=0，先下移</td><td>[10,4,7,5,2,1]</td><td>4先與10交換</td></tr><tr><td>沿路繼續</td><td>[10,5,7,4,2,1]</td><td>4再與5交換</td></tr></tbody></table></div>
+<p>B等其他陣列即使有的也滿足max-heap條件，問題問的是指定bottom-up過程的結果，不是任意合法heap。C是升序，D也非上述追蹤結果。build-heap的整體時間為Θ(n)，不能把每個節點都當成要走log n層。</p>
+<h2 id="s07">S07 台大115軟體Q16：double hashing何時遍歷全表</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=4">PDF第4頁</a>。對應<a href="02_實際教學.html#s07">S07課文</a>。</p>
+<p><strong>答案：C，gcd(h₂(k),m)=1。</strong></p>
+<p>固定key後令步長d=h₂(k)。第一次回到起點需最小正整數t使td≡0 mod m，因此週期長度m/gcd(d,m)。要在重複前走遍m個槽，充要條件就是gcd=1。</p>
+<p>A不是必要：m=10、d=3仍可走遍。B也不是充要：m=9、d=3雖為奇數卻只訪3槽；m=9、d=2為偶數卻能走遍。D只影響不同key的初始槽是否碰撞，不決定某key的probe週期。E不選。</p>
+<p><strong>易錯點：</strong>題目是對固定key的充要條件；不需要將所有key的h₁做成單射。</p>
+<h2 id="s08">S08 台大115軟體Q13：最壞線性時間找中位數</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#s08">S08課文</a>。</p>
+<p><strong>答案：D，median-of-medians。</strong></p>
+<p>將n個互異元素以5個一組，找各組中位數，再遞迴選這些中位數的中位數作pivot。此pivot保證兩側都能排除常數比例元素，最差遞迴可界為T(n)≤T(⌈n/5⌉)+T(7n/10+O(1))+O(n)，所以T(n)=O(n)。讀取一般輸入需Ω(n)，因此線性級。</p>
+<p>A先排序需O(n log n)，不是最壞線性。B隨機pivot quickselect的期望為O(n)，最壞仍可平方。C若逐次extract直到中位數，一般為O(n log n)。E不選。</p>
+<p><strong>易錯點：</strong>要分清「保證最壞」與「期望」。只說選pivot而不寫排除比例，還沒有解釋線性上界從何而來。</p>
+<h2 id="s09">S09 台大115軟體Q24：BFS距離的不等式</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=7">PDF第7頁</a>。對應<a href="02_實際教學.html#s09">S09課文</a>。</p>
+<p><strong>答案：A，d[v]≤d[u]+1。</strong>原卷的符號是≤，不是OCR有時辨識出的&lt;。</p>
+<p>對可達的u，既有一條長度d[u]的s到u最短路，再接(u,v)就得到長d[u]+1的s到v路；最短距離不會比任何合法路更長，所以A成立。不可達點以∞處理；若u可達且有u→v，v必可達。</p>
+<p>B錯：多條不同邊都可能從第k層接到第k+1層，但一個v在BFS tree只會有一個parent，不是每條這種邊都tree edge。C錯：有向圖可能有cycle，根本沒有拓樸序。D錯：改用adjacency matrix仍可正確BFS，只是通常掃描成本變O(V²)。E錯：BFS只保證相對所選來源s的層次，不提供任意兩點對的共同最短路順序。</p>
+<p><strong>易錯點：</strong>u→v是一條候選路徑，所以得到上界≤；不能把它改成所有邊必定「恰增加1」。</p>
+<h2 id="s10">S10 清大109計算機科學Q8：LIS的O(n²)動態規劃</h2>
+<p>原題：<a href="清大/109/清大_109_計算機科學.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#s10">S10課文</a>。</p>
+<p><strong>答案：以dp[i]代表以A[i]作最後一項的最長嚴格遞增子序列長度。</strong></p>
+<pre><code data-language="text">for i = 1..n:
+    dp[i] = 1
+    parent[i] = NONE
+    for j = 1..i-1:
+        if A[j] &lt; A[i] and dp[j]+1 &gt; dp[i]:
+            dp[i] = dp[j]+1
+            parent[i] = j
+answer = max_i dp[i]</code></pre>
+<p>以原題A=(4,1,7,5,2,5,8,4)追蹤，dp依序為(1,1,2,2,2,3,4,3)，最長長度4，可回溯得到(1,2,5,8)。嚴格遞增用&lt;，不能用≤把相等的5也接上。</p>
+<p>正確性：以i結尾的最優序列，若長度大於1，倒數第二項一定是某個j&lt;i且A[j]&lt;A[i]。去掉A[i]後的前綴若不是以j結尾的最優解，就能換成更長前綴而矛盾；枚舉所有合法j便涵蓋所有可能。依i遞增，所需dp[j]已算好。總比較Σ(i−1)=n(n−1)/2，時間O(n²)，dp與parent空間O(n)。</p>
+<p><strong>易錯點：</strong>子序列可跳過元素，與必須連續的substring／subarray不同。</p>
+<h2 id="s11">S11 台大115軟體Q6：哪些NP敘述已知成立</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#s11">S11課文</a>。</p>
+<p><strong>答案：D，3個敘述。</strong></p>
+<p>第1項成立：對任意NP問題，都可歸約至某個NP-hard問題，選SAT即可。第2項同樣成立：SAT是NP-complete，所有NP問題依定義均可多項式歸約至它。</p>
+<p>第3項「每個NP問題都可歸約至某個P問題」不是目前可當成已知定理的敘述。若成立，把歸約和該P問題演算法串接，就會讓所有NP問題都在P。不能因為「歸約本身多項式」就誤以為被歸約問題也容易。</p>
+<p>第4項成立：NP⊆EXP。對任意NP decision problem，可枚舉多項式長certificate並驗證，總時間至多2^(poly(n))；取該問題自身作目標，以identity reduction即可，或同樣歸約至可指數時間求解的SAT。</p>
+<p>選項A/B/C/E分別說0/1/2/4個，皆非3。這裡的exponential time按常見EXP=2^(poly(n))語意。</p>
+<h2 id="s12">S12 台大115軟體Q7：二分圖matching</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=2">PDF第2頁</a>。對應<a href="02_實際教學.html#s12">S12課文</a>。</p>
+<p><strong>答案：E，存在perfect matching。</strong></p>
+<p>W1可做T1/T2，W2只能T1，W3可做T2/T3。要三人都成功，W2必配T1，W1接著只能T2，W3則配T3。得到{W2–T1,W1–T2,W3–T3}，大小3，已等於兩側頂點數。</p>
+<p>A、B錯在把最大匹配大小低估成2或1；C聲稱不存在匹配，更不成立。D說有恰兩個最大匹配也錯，上述強制選擇表明這個perfect matching唯一。E正確。</p>
+<p><strong>易錯點：</strong>每個人至少會一件事，不一定保證perfect matching；這題要用具體分配或Hall條件等方法確認。</p>
+<h2 id="s13">S13 台大115軟體Q8：KMP failure function</h2>
+<p>原題：<a href="台大/115/台大_115_軟體.pdf#page=3">PDF第3頁</a>。對應<a href="02_實際教學.html#s13">S13課文</a>。</p>
+<p><strong>答案：A，π=[0,0,1,0,1,2,0,0]。</strong>依原卷S=wuwvwuuv，π[i]為S[0..i]最長proper prefix且同時為suffix的長度。</p>
+<div class="tablewrap"><table><thead><tr><th>i</th><th>字元</th><th>π[i]</th><th>說明</th></tr></thead><tbody><tr><td>0</td><td>w</td><td>0</td><td>單字元沒有非空proper border</td></tr><tr><td>1</td><td>u</td><td>0</td><td>wu無非空共同首尾</td></tr><tr><td>2</td><td>w</td><td>1</td><td>w同時為prefix與suffix</td></tr><tr><td>3</td><td>v</td><td>0</td><td>wuwv沒有非空border</td></tr><tr><td>4</td><td>w</td><td>1</td><td>重新匹配w</td></tr><tr><td>5</td><td>u</td><td>2</td><td>wu同時為首尾</td></tr><tr><td>6</td><td>u</td><td>0</td><td>期待下一個w卻遇u，退回後仍不符</td></tr><tr><td>7</td><td>v</td><td>0</td><td>沒有以v結尾的非空prefix</td></tr></tbody></table></div>
+<p>其餘選項的第6／7格等值不符合最長共同首尾的定義。計算時不要把−1起始的另一版KMP next表混進來；原卷已給明確定義。</p>
+<h2 id="s14">S14 台大115硬體Q14：兩佇列排程的DP詳解</h2>
+<p>本題主檔在硬體：<a href="../01_硬體/台大/115/台大_115_硬體.pdf#page=6">PDF第6頁</a>。對應<a href="02_實際教學.html#s14">S14課文</a>，也可搭配S10。</p>
+<p><strong>答案：A、B。最短完成時間164，X=1、Y=6、Z=4。</strong></p>
+<p>依原卷讀得S的到達時間(0,25,50,100,107,108,141)，執行時間(16,8,24,8,10,5,4)；T的到達時間(0,25,50,75,101,108,142)，執行時間(8,16,4,4,6,4,16)。同列相鄰任務至少間隔W=1、跨列W*=3；第一個任務沒有前一任務切換成本。</p>
+<p>定義Fs(i,j)、Ft(i,j)為已完成S前i件與T前j件，最後任務分別來自S或T的最早完成時間。只留i,j不夠，因下一次切換成本依last不同。</p>
+<pre><code data-language="text">Fs(i,j) = max(A[i], min(Fs(i-1,j)+W,
+                        Ft(i-1,j)+W*)) + E[i]
+Ft(i,j) = max(B[j], min(Fs(i,j-1)+W*,
+                        Ft(i,j-1)+W)) + F[j]</code></pre>
+<p>不可達狀態為∞，第一件另初始化Fs(1,0)=16、Ft(0,1)=8，其餘軸依同列W遞推。答案min(Fs(7,7),Ft(7,7))=164。原題將switching time定義為前任務完成與後任務開始間所需的時間，因此開始取max(到達時間,前次完成+切換成本)；若另加「到達後才能開始切換」的限制，就是不同模型。</p>
+<p>一組最優排程如下：</p>
+<div class="tablewrap"><table><thead><tr><th>任務</th><th>開始</th><th>完成</th></tr></thead><tbody><tr><td>s1</td><td>0</td><td>16</td></tr><tr><td>s2</td><td>25</td><td>33</td></tr><tr><td>t1</td><td>36</td><td>44</td></tr><tr><td>t2</td><td>45</td><td>61</td></tr><tr><td>s3</td><td>64</td><td>88</td></tr><tr><td>t3</td><td>91</td><td>95</td></tr><tr><td>t4</td><td>96</td><td>100</td></tr><tr><td>t5</td><td>101</td><td>107</td></tr><tr><td>t6</td><td>108</td><td>112</td></tr><tr><td>s4</td><td>115</td><td>123</td></tr><tr><td>s5</td><td>124</td><td>134</td></tr><tr><td>s6</td><td>135</td><td>140</td></tr><tr><td>s7</td><td>141</td><td>145</td></tr><tr><td>t7</td><td>148</td><td>164</td></tr></tbody></table></div>
+<p>DP的最優子結構來自：同(i,j,last)下，較早完成的前綴不會使未來變差，因後續只有到達時間下界與非負執行／切換成本。每狀態從兩個前驅取min，共2(m+1)(n+1)個狀態，時間O(mn)，因此B成立。</p>
+<p>另可將t3排62–66、s3排69–93，之後t4仍96–100，總完成時間仍164，故A成立。獨立枚舉全部C(14,7)=3432種合法交錯，亦找到164及12個達此值的最早排程順序。</p>
+<p>C錯：1+6+4=11，不是12。D錯：6²+4²=52，不小於50。E錯：1²+2×6+4×4=29，不大於30。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

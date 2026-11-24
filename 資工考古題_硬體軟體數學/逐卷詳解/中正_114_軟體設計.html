@@ -1,0 +1,403 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正114｜軟體設計逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正114｜軟體設計逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中13題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>cde：7,8,9</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>cd</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>a</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>d：90</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>c</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>bcd；matching3</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>通常ad；策略/效率措辭待確認</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>bd</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>abcd；最短7</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>be；maxflow23</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>15</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>10, 40</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>常見小端1, 40；模型待確認</td><td>疑義待確認</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>A3 B2 C4 D1</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>D,D,D,B2,D,B2,B1,B2</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 百節點AVL的可能高度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正114軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. ( 5 % ) (SeIect correct answers) Please select all the possible height(s) for an AVL tree 0f 100 nodes
+from the following options. NOte that the height ofatree with only one node is l• (Hint: | 0g10 2
+0.3010 )
+(a) 5 (b) 6 (c) 7 (d) 8 (e) 9 (f) 10 (g) None ofthe above•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選：100節點AVL可能有哪些高度？單點高度1，提示log₁₀2≈0.3010。a5、b6、c7、d8、e9、f10、g皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c、d、e，即7、8、9。</strong>高度以層數算。高度h最多2ʰ−1點，100&gt;2⁶−1=63，所以h≥7。AVL最少節點N(h)=1+N(h−1)+N(h−2)，N(0)=0,N(1)=1。</p>
+<pre><code data-language="text">h:    0 1 2 3 4  5  6  7  8  9  10
+N(h): 0 1 2 4 7 12 20 33 54 88 143。</code></pre>
+<p>因此100點高度最多9；7/8/9的最少節點均≤100且最大節點均≥100，可由適當AVL形狀達成。5/6容量不足，10至少143點。</p>
+<h2 id="q02">Q2 B樹與紅黑樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正114軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , ( 5 % ) (Select ! correct answers) Please select all the correct statement(s)•
+( ) A2 一 34 tree is a B-tree oforder 5.
+(b) Ared-bIack tree is a binary tree form 0f 2-3 tree•
+(c) AII the external nodes a B-tree are on the same level•
+(d) Any internal node (excluding the root) has at least 丨一 children in B-tree Of order m•
+(e) None of the above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選正確：a 2-3-4樹為order5 B樹；b紅黑樹是2-3樹的二元形式；c B樹全部外部點同層；d order m的B樹每非根內部點至少ceil(m/2)子女；e皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c、d。</strong>order m按最多m子女解讀，非根內部節點至少ceil(m/2)子女，所有外部葉位於同層。2-3-4樹最多4子，為order4，不是5，a錯。一般紅黑樹與2-3-4樹相對應，並非僅2-3樹；單一額外限制的紅黑樹變種可對應2-3，不能套到此一般敘述，b錯。</p>
+<h2 id="q03">Q3 Bottom-up建最大堆</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正114軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (5%) (Choose best answer) Consider the integer array {52, 21, 40, 33, 88, 57, 46, 71}. What will the
+array look like after heapifying it to a Max Heap? Note that we use the bottom-up method that nms in
+O(n) time.
+(a) {88, 71, 57, 52, 21, 40, 46, 33)
+(b) {88, 71, 57, 52, 46, 40, 33, 21}
+(c) {21, 33, 40, 46, 52, 57, 71, 88}
+(d) {88, 71, 57, 52, 33, 40, 46, 21}
+(e) None of the above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單選：陣列[52,21,40,33,88,57,46,71]，用O(n) bottom-up heapify建最大堆後為何？各陣列選項依原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，[88,71,57,52,21,40,46,33]。</strong>從最後非葉索引3往0做下沉，各步結果：</p>
+<pre><code data-language="text">i3: [52,21,40,71,88,57,46,33]
+i2: [52,21,57,71,88,40,46,33]
+i1: [52,88,57,71,21,40,46,33]
+i0: [88,71,57,52,21,40,46,33]。</code></pre>
+<p>每次與較大子女交換至符合父≥子，最後結果不是排序陣列。由下而上總成本Σ高度k的節點數×k=O(n)，不等於逐項插入的O(n log n)上界。</p>
+<h2 id="q04">Q4 紅黑樹紅點總和</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正114軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (5%) (Choose one best answer) Consider the red-black tree resulting from sequentially inserting the
+following numbers into an empty red-black tree: 40, 60, 55, 15, 20, 5, 25, 30. What is the sum of the
+numbers in the red nodes in the red-black tree?
+(a) 145 (b) 125 (c) I IO (d) 90 (e) None of the above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單選：空紅黑樹依序插40,60,55,15,20,5,25,30，紅色節點鍵總和？a145、b125、c110、d90、e皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d，90。</strong>採標準紅黑樹插入與修復，最後樹形顏色為</p>
+<pre><code data-language="text">          55B
+         /   \
+       20R   60B
+      /   \
+    15B   30B
+    /     / \
+   5R   25R 40R</code></pre>
+<p>紅點20、5、25、40總和90。前3鍵40/60/55先旋成55黑根；插20使左側旋成20；插5時15/40換黑、20變紅；插30時在40下先左後右旋，形成30黑、25/40紅。每輪驗證BST次序、無紅紅相鄰及所有根至NIL黑高相同。</p>
+<h2 id="q05">Q5 雙指標partition</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正114軟體設計原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 5 % ) (Choose g best answer) Consider the integer array 52 , 21 , 40 , 88 , 33 , 57 , 46 , 71 卜 Using the
+two-pointer version Of quicksort, what will the array | 00k like after moving the first pivot (i•e•&#x27; 52 ) tO its
+correct position? NOte that the first and the second pointers start at the positions Of 21 and 71 ,
+respectively.
+(a) 121 , 40 , 33 , 46 , 52 , 71 , 57 , 8
+(b) ( 21 , 33 , 40 , 46 , 52 , 57 , 71 , 8
+(c) 133 , 21 , 40 , 46 , 52 , 57 , 88 , 7
+(d) 卩 6 , 21 , 40 , 33 , 52 , 57 , 88 , 7
+(e) None Of the above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>單選：陣列[52,21,40,88,33,57,46,71]，雙指標Quicksort第一次pivot52移到正確位置後為何？左/右指標由21/71位置開始。各候選陣列依原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，[33,21,40,46,52,57,88,71]。</strong>pivot=52，左掃停88、右掃停46，交換得[52,21,40,46,33,57,88,71]；再左掃停57，右掃停33，此時指標已交錯。交換首pivot與右指標33，得到所示結果。</p>
+<p>pivot左全&lt;52、右全&gt;52，但兩側尚未排序；不能選看起來較整齊的已排序序列。</p>
+<h2 id="q06">Q6 最短路、NP與二分匹配</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正114軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 5 % ) (Select multiple correct answers) Which ofthe following statements is (are) true?
+(a) Given a dense graph with negative weight edges but no negative weight cycles,
+applyingJohnson&#x27;s a gorithm on this graph will be fasterthan running
+Floyd-WarshaII algorithm.
+(b) The class NP contains problems that are solvable in polynomial time.
+(c) The halting problem is NP-hard problem.
+(d) Ford-Fulkerson method can be used to find a maximum matching from the graph
+L
+R
+at the right sid e
+(e) Following (d), the graph has maximalcardinality 4 ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選正確：a稠密、有負邊無負環圖Johnson比Floyd快；b NP包含多項式可解問題；c停機問題NP-hard；d可用Ford–Fulkerson求右圖最大匹配；e右圖最大基數4。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、c、d。</strong>P⊆NP，所以NP包含多項式可解問題。停機問題可承接SAT的多項式歸約，為NP-hard但不可判定、不在NP。二分匹配可把s→左點、左→右邊、右點→t容量全設1，用Ford–Fulkerson整數流求最大匹配。</p>
+<p>原圖最大匹配只有<strong>3</strong>，不是e的4。例如由上至下編L1…L5、R1…R4，可取L1R1、L3R2、L4R3。點覆蓋{R1,L3,R3}蓋住全部邊，故匹配≤3，與構造達成相等。a的dense graph不保證Johnson比Θ(V³)的Floyd快；稀疏才是Johnson常見優勢。</p>
+<h2 id="q07">Q7 排序與演算法策略的措辭</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正114軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 5 % ) (Select multiple correct answers) Which ofthe followingstatements is (are) true?
+(a)lnsertion sort performs in-place sorting operations.
+(b) Finding the longest simple path from an unweighted graph can be solved by divided and conquer
+strategy.
+(c) Recursion tree is a full binarytree.
+(d) Quicksort is not an asymptotically optimal algorithm.
+(e) An algorithm with fewer lines ofcodes has lowertime complex•ty than the one with more lines of
+codes.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選正確：a插入排序原地；b無權圖最長簡單路可用分治策略解；c遞迴樹必full binary；d Quicksort不是漸近最優算法；e較少程式行數即較低時間複雜度。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：按一般「有效率的標準策略」答案a、d；b未限制效率而有語意餘地。</strong>a插入排序只需常數額外空間。d標準Quicksort最壞Θ(n²)，相對比較排序可達的最壞Θ(n log n)並非最壞漸近最優；平均/期望則可達Θ(n log n)，應註明比較情境。</p>
+<p>b若指一般無權圖最長簡單路徑的多項式分治解，沒有這個標準保證：包含Hamiltonian path的困難性。可是原句僅說「can be solved by divide and conquer」，沒有寫多項式；枚舉下一個未用點、遞迴求最佳剩餘路徑再取最大，確可正確解，只是指數時間。因此不能以NP-hard直接證明所有分治皆不可能。</p>
+<p>c遞迴樹可是一元鏈、三叉等，不必full binary。e程式行數與輸入成長成本沒有這種必然關係。</p>
+<h2 id="q08">Q8 五個遞迴的大O界</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正114軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 5 % ) (Select multiple correct answers) Which ofthe following statements is (are) true?
+(a)The solution ofthe recurrence 丆 ( n ) = 16 n / 4 ) + n2 is 0 ( n2
+(b) The solution ofthe recurrence n 4 丆 ( n / 5 ) + n4/3is 0 ( n4 ,
+(c) The solution ofthe recurrence ( n ) = 丆 ( n / 4 ) + n / 2 ) + n2 is 0 ( ogn
+(d) The solution ofthe recurrence T(n) = 27 」 ( ; ) , 5 0((logn)( | og | og ).
+(e) The solution ofthe recurrence 丆 ( ) = ( 小 1 ) + 1 is 0 ( | og 扚 ).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選遞迴界正確：a T(n)=16T(n/4)+n²為O(n²)；b T(n)=4T(n/5)+n^(4/3)為O(n^(4/3))；c T(n)=T(n/4)+T(n/2)+n²為O(n log n)；d T(n)=2T(n^(1/4))+√log n為O(log n log log n)；e T(n)=T(n−1/n)+1/n為O(log n)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、d。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>項目</th><th>實際緊界與判斷</th></tr></thead><tbody><tr><td>a T(n)=16T(n/4)+n²</td><td>Θ(n² log n)，非O(n²)。</td></tr><tr><td>b T(n)=4T(n/5)+n^(4/3)</td><td>log₅4&lt;4/3，Θ(n^(4/3))，對。</td></tr><tr><td>c T(n)=T(n/4)+T(n/2)+n²</td><td>每層平方成本比1/16+1/4=5/16&lt;1，Θ(n²)，非O(n log n)。</td></tr><tr><td>d T(n)=2T(n^(1/4))+√log n</td><td>令x=log n，U(x)=2U(x/4)+√x，得Θ(√x log x)；當然也在較鬆O(x log x)，所以原O(log n log log n)為真。</td></tr><tr><td>e T(n)=T(n−1/n)+1/n</td><td>令下一參數x′=x−1/x，每步成本1/x=x−x′，總成本望遠鏡和為n−最後參數，加常數基底，Θ(n)，非O(log n)。</td></tr></tbody></table></div>
+<p>e按實數參數與固定小值停止門檻；不是把n−1/n誤讀為n−1。d不可因題目界不夠緊就判錯，大O只要求上界。</p>
+<h2 id="q09">Q9 多階段最短路</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正114軟體設計原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 5 % 》 (Select multiple correct answers) Given a graph at the right side, which ofthe following statements
+is (are) true?
+(a) TO find the shortest path (i.e., path with
+minimum weight) from Vo to V3 correctly,
+greedy algorithm is applicable.
+StageO
+Stage 2
+Stage3
+2
+(b) Following the same task as (a), dynamic
+丨 3
+3
+programming is applicable.
+3
+(c) From the stage perspective, the problem of
+7
+finding the shortest path between the 4 stages
+2
+7
+shows optimal substructure.
+4
+(d) The path from V0to V3has minimum weight 7 ·
+(e) The path from Voto V3 has minimum weight 6.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原四階段圖求v₀至v₃最短路，哪些真？a可用貪婪算法；b可用DP；c按stage看有最優子結構；d最短重7；e最短重6。完整邊與權重依原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a、b、c、d，最短距離7。</strong>邊重皆非負，Dijkstra是可用的貪婪法，因此a成立；不代表每一階段只挑局部最便宜邊就正確。也可沿stage倒推DP，令d(v)=min₍ᵥ,ᵤ₎{w(v,u)+d(u)}、d(v₃)=0，具有最優子結構，b/c對。</p>
+<p>Stage2三點至終點成本分別13、1、2。從v₀→v₁,₁→v₂,₂→v₃可得3+3+1=7；對Stage1/Stage0完整套DP，沒有比7小的路，故d真、e的6假。題圖邊不能只看畫線交叉而新增交點。</p>
+<h2 id="q10">Q10 強連通分量與最大流</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正114軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 · 阝 % ) (Select p correct answers) Given a graph at the right side. which Ofthe following statements
+is (are) true?
+(a) KruskaI algorithm is applicable tO find a correct answer•
+(b) G&#x27;ven the necessary inputs, executing Floyd-Warshall
+algorithm on this graph takes mo 戺 time than executing
+Bellman-Ford algorithm.
+(c)lf specifying node A as the source and node D as the sink&#x27;
+executing Edmonds-Karp algorithm will return us &#x27; 24 &#x27; as an
+answer.
+(d) Topological sort is applicable tO find a correct answer•
+(e) NOde B, C, E, F form a strongly connected component•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原有向圖哪些真？a Kruskal可用以求正確答案；b給必要輸入後Floyd比Bellman–Ford耗時；c A源D匯的Edmonds–Karp回傳24；d可拓樸排序；e B,C,E,F形成強連通分量。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b、e，b按標準複雜度/操作量比較。</strong>原圖有向且有循環，不能直接以無向Kruskal求MST，也不能拓樸排序，a/d不適用。Floyd–Warshall標準Θ(V³)求全點對，Bellman–Ford O(VE)求一來源；在這類稀疏圖通常前者工作量較大。這不表示量不同問題的實際牆鐘時間必有嚴格大小。</p>
+<p>B→C→F→B為環，且F→E→C，所以B/C/E/F互相可達，形成SCC，e真。從A至D的最大流是<strong>23</strong>，不是24。給一個容量23的cut：S={A,B,F,E}、T={C,D}，跨邊B→C12、E→C7、E→D4，共23。可行流可走A-B-C-D12、A-F-E-C-D7、A-F-E-D4，總23，達到cut上界。</p>
+<h2 id="q11">Q11 八進位常數與十六進位輸出</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正114軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 5 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果
+#include &lt;stdio.h&gt;
+B
+1
+4
+12
+9
+13
+20
+7
+4
+int main() (
+int numl
+int num2
+= e25 ;
+numl;
+num2);
+printf(&quot;%X\n&quot;
+return ;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求原C程式輸出：int num1=025；int num2=num1；printf(&quot;%X\n&quot;,num2)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：印出15並換行。</strong>C整數常數025以0開頭，為八進位2×8+5=21；指定給num2後，%X用大寫十六進位輸出21，即15。不能把原常數當成十進位25，也不是直接印字面025。</p>
+<h2 id="q12">Q12 const指標與可修改物件</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正114軟體設計原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 , ( 10 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果
+#include &lt;stdio.h&gt;
+void modifyvalues(const int *ptrl&#x27; int *const Ptr2)
+* p 廿 、 2 * 二 2 ;
+int main( )
+IØ;
+a
+int b 二 20,
+const int *PI &amp;a;
+int *const p2 = &amp;b;
+const int *const p3
+modifyVa1ues(p1, p2),
+printf(&quot;%ds %d\n&#x27;
+return e;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求原C程式輸出。a=10,b=20，p1指const a、p2為固定指向b的指標，modifyValues(const int*ptr1,int*const ptr2)執行*ptr2*=2，再印a,b。完整宣告依原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：10, 40並換行。</strong>ptr1為指向const int的指標，不能透過它改a；ptr2為不能重新指定目標的指標，但它所指b不是const，因此*ptr2*=2把20改40。p3同時限制指標及所指物件的介面，且此程式未用它修改值。</p>
+<p>指標自身是否可改與所指資料是否可改是兩個獨立限制；函式參數int*const ptr2不能改ptr2，仍能改*ptr2。</p>
+<h2 id="q13">Q13 端序與字元檢視</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正114軟體設計原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. ( 10 % ) 請回答以下 c 語言程式碼執行後在螢幕上顯示之結果
+#include &lt;stdio.h&gt;
+int main(void) (
+unsigned int a = øxFFFF0101;
+unsigned char b
+(unsigned char)a;
+char *C
+(char * ) &amp;a;
+unsigned int *p = (unsigned int *)c;
+p ( ㄑ : 6 ;
+printf(&quot;%x, % × &quot;
+return Ø;
+本科目共 5 頁
+第 4 頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求原C程式輸出。unsigned int a=0xFFFF0101；unsigned char b=(unsigned char)a；char*c=(char*)&amp;a；unsigned int*p=(unsigned int*)c；*p&lt;&lt;=6；printf(&quot;%x, %x&quot;,b,*c)。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原題未指定unsigned int寬度、端序與plain char符號。</strong>在常見32位unsigned int、8位char、little-endian模型下，答案為<strong>1, 40</strong>，沒有換行。</p>
+<p>b在位移前由a低8位截取，故為0x01，之後不隨a變。c指向a第一個byte，轉回unsigned int*的p仍指原a；*p&lt;&lt;=6按32位無號模2³²得到a=0xFFC04040。小端記憶體依序40 40 C0 FF，*c=0x40，所以printf(&quot;%x, %x&quot;,b,*c)印1, 40，而不是印a整個FFC04040。</p>
+<p>若big-endian第一byte為FF，且plain char可為signed或unsigned，讀值/提升後的格式解讀也不同，故無法在未給機器模型時保證同一字串。此處char*檢視物件表示是允許的；不應把原本對齊的&amp;a繞經char*再轉回同型指標誤判為必然未對齊。</p>
+<h2 id="q14">Q14 四個語言概念配對</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正114軟體設計原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. ( 9 % ) Match the concepts on the left with the (simplistic) definitions on the right by writing a letter from
+1 to 4 in each of the blanks.
+A. ( 2 % ) overloading
+B. ( 2 % ) coercion
+0 ( 2 % ) aliasing
+D. ( 3 % ) polymorphism</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將A overloading、B coercion、C aliasing、D polymorphism配定義：1能處理多種型別；2自動轉需要型別；3同名多個東西；4同物有多個名字。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A→3、B→2、C→4、D→1。</strong>Overloading是同名稱對應多個操作/簽章；coercion是自動轉成需要型別；aliasing是多個名稱指同物件；polymorphism是同介面可處理多種型別。別把同名多義與同物多名對調。</p>
+<h2 id="q15">Q15 Overload hiding、virtual dispatch與slicing</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=6">PDF第6頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/114/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正114軟體設計原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正114軟體設計原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_114_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+15 , ( 16 % )
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std,
+class B {
+public.
+virtual void m(int i) (
+cout &lt; &lt; &quot;BI&quot; ㄍ endl;}
+virtual void m(double f) (
+cout &lt; &lt; &quot;B2&quot; ㄍ endl;
+class D : public B (
+public:
+1. able tO work with multiple types
+2. converting automatically to the desired type
+3. multiple things with the same name
+4 multiple names forthe same thing
+int main (int argc, char * argv[)) (
+D* dP=newD( ) ;
+B* bP =dP;
+Bbo= *dP•
+B&amp; br= *dP,
+br.m(l);
+br.m(2.0);
+bo.m(l);
+bo.m(2.0);
+/ / Line A
+/ / Line B
+/ / Line C
+/ / Line D
+/ / Line E
+/ / Line F
+/ / Line G
+/ / Line H
+
+〔PDF 第 7 頁〕
+系所組別 : 資訊工程學系一甲組
+void m(int i){ cout &lt;&lt;&quot;D&quot; &lt; &lt; endl;
+A 2 % ) What is printed by Line A?
+B. ( 2 % ) What is printed by Line B?
+C. ( 2 % ) What is printed by Line C?
+D. ( 2 % ) What is printed by Line D?
+E. ( 2 % ) What is printed by Line E?
+F. ( 2 % ) What is printed by Line F?
+G. ( 2 % ) What is printed by Line G?
+扎 ( 2 % ) What is printed by Line H?
+本科目共 5 頁
+第 5 頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原C++中B有virtual m(int)印B1及virtual m(double)印B2，D繼承B並定m(int)印D。建立D*dP、B*bP=dP、B bo=*dP、B&amp;br=*dP。A/B為dP分別呼叫m(1)/m(2.0)，C/D為bP，E/F為br，G/H為bo。分別列A至H印什麼；全部類別與呼叫保留原文。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案依A至H：D、D、D、B2、D、B2、B1、B2，各自一行。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>行</th><th>結果</th><th>原因</th></tr></thead><tbody><tr><td>A dP→m(1)</td><td>D</td><td>D::m(int)覆寫B的virtual int版本。</td></tr><tr><td>B dP→m(2.0)</td><td>D</td><td>D內同名m隱藏B的整組overload，只有int候選，double轉int後呼叫D。</td></tr><tr><td>C bP→m(1)</td><td>D</td><td>靜態B*先選int簽章，動態物件D派送至覆寫。</td></tr><tr><td>D bP→m(2.0)</td><td>B2</td><td>靜態B*可見double版本，D沒有覆寫該簽章。</td></tr><tr><td>E br.m(1)</td><td>D</td><td>B&amp;仍引用原D，virtual派送。</td></tr><tr><td>F br.m(2.0)</td><td>B2</td><td>同D的double簽章理由。</td></tr><tr><td>G bo.m(1)</td><td>B1</td><td>B bo=*dP產生object slicing，bo本身是B。</td></tr><tr><td>H bo.m(2.0)</td><td>B2</td><td>bo為B物件的double版本。</td></tr></tbody></table></div>
+<p>選overload時看靜態型別及名稱查找，再對選定的virtual簽章作動態派送。用本機g++編譯同一組類別與八個呼叫，輸出逐行核對相同。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

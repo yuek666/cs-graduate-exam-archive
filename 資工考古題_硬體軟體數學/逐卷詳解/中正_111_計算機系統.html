@@ -1,0 +1,868 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正111｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正111｜計算機系統逐題詳解</h1>
+<p>本卷共28題，已逐題分析全部題號。 其中22題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>保留分區對照：MC1–15為第1部分選擇、SA1–4為第2部分簡答；第3至6部分用原3.1等題號，第7部分保留7，共28個獨立配分題號。4內容頁先補記；MC1/4/5/9/10/12的機制、課堂語意與誤印另列條件解析。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>QMC1</td><td>spin預期C；interrupt-disable則A，機制未定</td><td>疑義待確認</td><td><a href="#qmc1">閱讀解析</a></td></tr><tr><td>QMC2</td><td>D：synchronization</td><td>已詳解</td><td><a href="#qmc2">閱讀解析</a></td></tr><tr><td>QMC3</td><td>E：current process</td><td>已詳解</td><td><a href="#qmc3">閱讀解析</a></td></tr><tr><td>QMC4</td><td>預期B但E同非優點，單選疑義</td><td>疑義待確認</td><td><a href="#qmc4">閱讀解析</a></td></tr><tr><td>QMC5</td><td>一般預期A；授課we內容未附</td><td>疑義待確認</td><td><a href="#qmc5">閱讀解析</a></td></tr><tr><td>QMC6</td><td>A：TLB</td><td>已詳解</td><td><a href="#qmc6">閱讀解析</a></td></tr><tr><td>QMC7</td><td>A：invalid/notpresent語意</td><td>已詳解</td><td><a href="#qmc7">閱讀解析</a></td></tr><tr><td>QMC8</td><td>C：per address space/process</td><td>已詳解</td><td><a href="#qmc8">閱讀解析</a></td></tr><tr><td>QMC9</td><td>metadata journal預期A；mode未定</td><td>疑義待確認</td><td><a href="#qmc9">閱讀解析</a></td></tr><tr><td>QMC10</td><td>字面D；偵測不等於阻止修改</td><td>疑義待確認</td><td><a href="#qmc10">閱讀解析</a></td></tr><tr><td>QMC11</td><td>B：VMs</td><td>已詳解</td><td><a href="#qmc11">閱讀解析</a></td></tr><tr><td>QMC12</td><td>DMA修正後D；原印Dynamic</td><td>疑義待確認</td><td><a href="#qmc12">閱讀解析</a></td></tr><tr><td>QMC13</td><td>D：kernel</td><td>已詳解</td><td><a href="#qmc13">閱讀解析</a></td></tr><tr><td>QMC14</td><td>B：interrupt number非每command必要</td><td>已詳解</td><td><a href="#qmc14">閱讀解析</a></td></tr><tr><td>QMC15</td><td>C：locality</td><td>已詳解</td><td><a href="#qmc15">閱讀解析</a></td></tr><tr><td>QSA1</td><td>延後載入vs延後link/symbol解析</td><td>已詳解</td><td><a href="#qsa1">閱讀解析</a></td></tr><tr><td>QSA2</td><td>重用cache/TLB及NUMA位置</td><td>已詳解</td><td><a href="#qsa2">閱讀解析</a></td></tr><tr><td>QSA3</td><td>H等L的lock被M拖延；inheritance</td><td>已詳解</td><td><a href="#qsa3">閱讀解析</a></td></tr><tr><td>QSA4</td><td>長等待block；短spin可適用</td><td>已詳解</td><td><a href="#qsa4">閱讀解析</a></td></tr><tr><td>Q3.1</td><td>IC×CPI×cycle time</td><td>已詳解</td><td><a href="#q3-1">閱讀解析</a></td></tr><tr><td>Q3.2</td><td>IC常降；CPI/clock需重新量測</td><td>已詳解</td><td><a href="#q3-2">閱讀解析</a></td></tr><tr><td>Q4.1</td><td>structural/data/control hazards</td><td>已詳解</td><td><a href="#q4-1">閱讀解析</a></td></tr><tr><td>Q4.2</td><td>列RF-read與branch例；split不必生WAR/WAW</td><td>已詳解</td><td><a href="#q4-2">閱讀解析</a></td></tr><tr><td>Q5.1</td><td>branch direction history/prediction</td><td>已詳解</td><td><a href="#q5-1">閱讀解析</a></td></tr><tr><td>Q5.2</td><td>10輪TTTTN：1bit19/2bit10 misses</td><td>已詳解</td><td><a href="#q5-2">閱讀解析</a></td></tr><tr><td>Q6.1</td><td>10miss，全部compulsory</td><td>已詳解</td><td><a href="#q6-1">閱讀解析</a></td></tr><tr><td>Q6.2</td><td>7miss：6cold+1conflict</td><td>已詳解</td><td><a href="#q6-2">閱讀解析</a></td></tr><tr><td>Q7</td><td>能效/UMA整合/專用加速，技術推論</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="qmc1">QMC1 Application為何不直接用Hardware locking</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正111計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(l) What is a possible reason that applications may not use the hardware instructions provided for
+locking and unlocking?
+D
+E.
+Because the instructions are pri 、 &#x27;ileged
+Because high levellanguages don &#x27;t support them
+Because they wasle CPU cycles
+Because they are Ot atomic
+None Of the above is the reason that applications don 、 t use hardware locking•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>何者是applications可能不直接使用hardware locking/unlocking instructions的理由？(A)指令privileged；(B)high-level languages不支持；(C)浪費CPU cycles；(D)不是atomic；(E)以上皆非理由。原題沒指定atomic instructions或disable-interrupt機制。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若指以atomic instructions反覆spin等待，C「浪費CPU cycles」是合理預期；若指disable interrupts等privileged方法，A也可成立。原題未指定是哪種instructions。</strong></p>
+<p>一般test-and-set/CAS等atomic operations可以提供user-space同步，並非全部privileged；app也可透過compiler atomics或library使用，所以不能普遍選A/B。它們正是atomic，D反而否定鎖的基礎性質。</p>
+<p>在等待較長、lock owner未被排程等情況，反覆spinning會消耗CPU但無法前進，故通常選blocking mutex/semaphore，C可解釋這種設計取捨。若課程談的是user program不可disable interrupts，則應具體寫該privileged mechanism再選A；不可把兩類hardware機制混稱一個唯一理由。</p>
+<h2 id="qmc2">QMC2 Shared memory仍需同步</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正111計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 2 ) Shared memory IS a very fast mechanism fOt• interprocess communication because bOth
+can see any changes instantly. What is the main drawback tO shated
+A.
+E.
+lt is limited tO a small space.
+lt requires an OS call.
+lt is limited tO tWO processes atone time.
+lnay require synchronization.
+None ofthe above is a drawbackto shared memory.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Shared memory是快速IPC，主要drawback是什麼？(A)只能small space；(B)需OS call；(C)最多兩個process；(D)可能需要synchronization；(E)以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D。</strong>共享同一data storage能避免每次IPC都複製訊息，但多process同時讀寫仍可能race，需mutex、semaphore、atomic operations及適當memory ordering維護正確性。</p>
+<p>A沒有固定只能小空間的限制，C也不是最多兩個process。B在建立mapping時可能要OS call，但不是每次讀寫共享data都必須syscall，因此不是本題所問的主要代價。原句「instantly」只是簡化，比較嚴謹仍須考慮可見性與同步規則。</p>
+<h2 id="qmc3">QMC3 exec替換目前Process映像</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正111計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 3 ) Whatdoes the UNIX exec system call dO?
+D.
+Creates a new empty process.
+Creates a copy Of the parent ,
+creates a new proceSS om another pfogram fi le.
+StartS a new program running in another process.
+starts a new program runn ing in current process.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>UNIX exec做什麼？(A)建新empty process；(B)複製parent；(C)從另一program file建新process；(D)在另一process啟動新program；(E)在current process啟動新program。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：E，在目前process執行新的program。</strong>成功exec會載入新program image，替換目前的code/data/stack等，process identity通常保留，成功後不返回原呼叫位置。</p>
+<p>fork才是建立child並複製parent的address-space語意；exec本身不新增另一個process，所以A至D關於new/another process的敘述均不符。典型shell先fork，再由child exec，不能把兩步合稱exec會建立process。</p>
+<h2 id="qmc4">QMC4 Kernel threads的非優點選項</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正111計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 4 ) Which ofthe following is NOT an advantage ofusing a kernel thread library?
+A.
+B.
+0
+D.
+Threads can use multiple CPUS.
+Library calls involve an intert•upt.
+SimpIified programming uodel.
+B locking calls dO not block entire process•
+They are not &quot;thread safZ&quot;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪個不是kernel thread library的advantage？(A)可用multiple CPUs；(B)library calls涉及interrupt；(C)簡化programming model；(D)blocking call不block整個process；(E)它們不thread safe。原題單選措辭另見詳解。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：通常預期B（kernel transition overhead）；但原E「not thread safe」同樣不可能是優點，題目單選措辭有疑義。</strong></p>
+<p>A可利用multiple CPUs，D一個thread blocking不必停整個process，都是相較many-to-one user threads的優點；C的simplified programming model也是常見thread abstraction好處。B若涉及system call/trap進kernel，增加mode switch等成本，確實非優點；不是每一個library call都必定發硬體interrupt，原敘述本身亦較粗略。</p>
+<p>E若逐字是「它們不thread-safe」，顯然也非好處，而且不是kernel thread library的普遍性質。因此教學可指出預期B，但不能把E當成成立的優點以製造唯一答案；需官方配分或原講義上下文才能確認單選處理。</p>
+<h2 id="qmc5">QMC5 Address binding的課堂用語</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正111計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 5 ) Which of these did we NOT say was a time we could bind source program address tO physical
+memolY addt•esses?
+C
+E.
+Coding
+Linking
+Loading intO RAM
+PrOCeSS execution
+AII of the above are times that addresses can be bound tO physical addresses•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原題問『我們沒有說過』哪個是source program address綁定physical memory的時間？(A)Coding；(B)Linking；(C)Loading into RAM；(D)Process execution；(E)全部皆可binding。未附原授課內容。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：一般預期A Coding；但題文問「we did NOT say」，沒有提供授課記錄，不能據此核定唯一課堂答案。</strong></p>
+<p>通常OS分類為compile-time、load-time、execution-time binding。若程式實體起始地址編譯時已知，可產生absolute code；若載入時才知道，loader relocation；若執行中仍可搬移，以MMU動態轉換。</p>
+<p>Coding是撰寫source的階段，通常還未有確定physical placement，因此A是合理預期。Linking可處理symbols與relocations，某些absolute-link配置可決定地址，但不等於所有linking都已綁physical memory。原選項沒有compile-time，不能直接用三分類字面排除B或聲稱知道老師當時說過什麼；詳解提供可驗證的技術概念與預期選項。</p>
+<h2 id="qmc6">QMC6 TLB減少Page-table Memory fetch</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正111計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 6 ) What hardware was added to computers to reduce fhe multiple memory fetch thatwould ha 、 ℃ been
+necessary with memoty paging?
+B
+C.
+TLB
+Page limi tregister
+Valid bit
+Relocati on register
+None of the abo 、 &#x27;e hatdware options relates to the multiple memory fetch problem.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪個hardware可減少paging所需多次memory fetch？(A)TLB；(B)page limit register；(C)valid bit；(D)relocation register；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，TLB。</strong>TLB cache最近的VPN→PFN translations，hit時不必再走memory中的page table，可降低每次存取附帶的多次memory fetch。</p>
+<p>Page limit register/valid bit用於範圍與合法性檢查，relocation register處理base relocation，均不是cache page translations來減少page walk的答案。TLB miss不必然是page fault，可能只需從resident page table取映射。</p>
+<h2 id="qmc7">QMC7 VM中的Present/Valid語意</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正111計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 7 ) With paged memory hardware there was a bit in each page table entry called the &quot;valid ” bit that
+originally meant the page was not a part of the logical address space for the process. W hen Virtua1
+Memory was implemented on top ofthishardware we changed the significance ofthat bit. What did
+lt nOW lnean?
+A. The page was notcurrently in memory.
+B. The page had not been referenced lately.
+C. Thepage was read only.
+D. The page was part of the kernel space.
+E. The page was not a part ofthe logical address space.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>早期PTE的valid bit被原文用來描述page不屬logical address space。VM加到硬體上後，該invalid狀態改表示什麼？(A)目前不在memory；(B)最近沒reference；(C)read only；(D)kernel space；(E)不屬logical address space。原文正反bit命名保留並在詳解說明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A，該頁目前不在physical memory，按原句描述的是bit為invalid/not-present時的情況。</strong>Demand paging允許一個合法virtual page暫時不resident，access時page fault，OS可從backing store載入。</p>
+<p>早期簡化paged memory常用invalid區分不在logical address space；VM後還需區分合法但不在RAM。實際硬體/OS可能用present bit與另一份mapping/protection metadata分別表示兩件事，不能說單一bit就足以區分全部fault原因。B是reference/use bit類資訊，C是permission，D是privilege範圍，均非此題重點。</p>
+<h2 id="qmc8">QMC8 Single-level Page table的數量</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正111計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 8 ) How many page tables are there in a normal single-level paged memory system?
+A. 0n0
+B. One per thread
+C. One per process
+D. One per CPU
+E. None of the above is the correct num bet• of page tables.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>一般single-level paged memory system有多少page tables？(A)一份；(B)每thread一份；(C)每process一份；(D)每CPU一份；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，通常每個process/address space一份。</strong>不同process可將同一VA映到不同physical frames，因此各有自己的page table；同process內threads共享address space，也共享該table。</p>
+<p>CPU切換到另一process時選用不同page-table base，並依TLB/ASID機制管理translations。題目normal single-level model不是所有process共一個唯一table，也不是每個thread各一份。</p>
+<h2 id="qmc9">QMC9 Log-based file system的範圍</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正111計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc9.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9) What is the function ofa log based file system?
+A. Log transactions of file system metadata updates to increase reliability.
+B. Log all data writes for security auditing.
+C. Log all file opens to limit access to files.
+D. Log all data transactions to increase reliability.
+E. None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Log-based file system的功能？(A)記metadata update transactions提升reliability；(B)為security audit記所有data writes；(C)記file opens以限制access；(D)記全部data transactions提升reliability；(E)皆非。原題未界定journal mode或是否log-structured。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若指常見metadata journaling，預期A；若包含data journaling或log-structured filesystem，原題沒有足夠限定可排除其他log範圍。</strong></p>
+<p>A：先將metadata updates作transaction記到journal，crash後可replay/rollback至一致狀態，提升recoverability，是常見OS課程的log-based recovery。B的security auditing、C的記錄open以限制access，均不是此主要機制。</p>
+<p>D說全部data transactions也記錄，可在full data journaling模式成立，卻不是每種journal都保證。Log-structured filesystem則把data/metadata寫成append-oriented log，還有cleaning等設計，不等於只journal metadata。以ext4為例，不同data modes的journal範圍不同，可核對<a href="https://www.kernel.org/doc/html/latest/filesystems/ext4/journal.html">Linux jbd2文件</a>。因此列A為限定模型答案，保留原用語未定範圍。</p>
+<h2 id="qmc10">QMC10 數位簽章是偵測竄改而非鎖住Bytes</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正111計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(IO) What does message signing accomplish?
+A. It verifies the sender.
+B. It prevents repudiation of the message.
+C. It prevents modification of the message after receipt.
+D. Both A and B are true.
+E. All of the above are true.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Message signing達成何事？(A)驗證sender；(B)防止repudiation；(C)原文『阻止訊息在接收後被修改』；(D)A與B；(E)以上全對。保留prevents modification措辭，不自行改成detects。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：按C「prevents modification after receipt」的字面意思，選D（A與B）；若課堂把C寬鬆當成偵測竄改的integrity，可能預期E，兩者須區分。</strong></p>
+<p>在私鑰受保護、public key身分可信等標準條件下，valid signature支持signer authentication與non-repudiation，故A/B是通常簽章功能。收件者或其他有寫入權者仍可改檔案bytes，但改後signature verification會失敗；簽章沒有阻止修改的storage access control能力。</p>
+<p>因此C若改成「detect unauthorized modification」才準確，原印prevents是過強敘述，不能默默改字。此區分也見<a href="https://csrc.nist.gov/pubs/fips/186-5/final">NIST DSS摘要</a>：其功能是偵測未授權變更、驗證signatory，並提供簽署證據，不是讓資料在接收後物理不可變。</p>
+<h2 id="qmc11">QMC11 同機執行多個OS</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正111計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-5">PDF 第 5 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工學系一甲組
+本科目共 4 頁第 3 頁
+(l I) What technique allows us tO multiple operating systems at the same time on the same machine?
+A.
+B.
+C.
+D.
+E.
+lnterrupt Vectors
+Virtual Machines
+So Real-Time
+Network OS
+Distributed OS
+( 12 ) Which ofthe following mechanisms is NOT fot• increased performance Ofdisk systems?
+A. Tagged queui ng (native command queuing)
+B. Disk (contro ller) hardware buffering
+C. Dynamic Memory Access
+D. Sector Sparing
+&amp; AII ofthe above were for increased performance.
+( 13 ) Whatdo we call that po 冚 on Ofan OS that is always in the memory afterthe OS •s b00ted?
+A.
+B.
+D.
+E.
+Shell
+Command lnterface
+[)evice l)river
+Kernel
+Schedu ler
+04 ) When a program is going tO instruct a device controller tO dO some 0 operation it needs several
+pieces 0f information. Wh ich Of these is NOT a parameter that needs tO be passed 0 a contro ller for
+an I/O operation?
+A , Memo ry (buffer) address
+B. lnterrupt number
+C. Device StOt•age address
+D. Operation control (type)
+E. AII ofthe above are parameters passed tO a controllerfor an I/O operation•
+05 ) What is the basic principle that allows caching at all levels t0 increase system performance?
+A.
+B.
+C.
+The OS can bu fTer ahead when reading the d isk
+Memory is faster than di sks
+Programs don &#x27;t access memory randomly 一 they ha 、 &quot;loca lity 0f
+lt ㄖ iminates rotationallatency
+None ofthe above allows caching tO work so well•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>同一machine同時執行multiple OS的technique？(A)interrupt vectors；(B)virtual machines；(C)soft real-time；(D)network OS；(E)distributed OS。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，Virtual Machines。</strong>Hypervisor將physical resources虛擬化，讓多個guest OS各在自己的VM中執行，隔離彼此的privileged state與資源。</p>
+<p>Interrupt vectors只是中斷分派，soft real-time是deadline容忍模型；network/distributed OS也不等同同一machine上隔離執行多個OS images。不能把共用同一kernel的containers直接當本題獨立guest OS模型。</p>
+<h2 id="qmc12">QMC12 Disk效能與Sector sparing的誤印</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正111計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 12 ) Which ofthe following mechanisms is NOT fot• increased performance Ofdisk systems?
+A. Tagged queui ng (native command queuing)
+B. Disk (contro ller) hardware buffering
+C. Dynamic Memory Access
+D. Sector Sparing
+&amp; AII ofthe above were for increased performance.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>何者主要不是為了提升disk performance？(A)tagged/native command queuing；(B)controller hardware buffering；(C)原印Dynamic Memory Access；(D)sector sparing；(E)全部皆為效能。Dynamic與Direct的誤印疑義在詳解保留。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若將C原印Dynamic Memory Access視為Direct Memory Access（DMA）的誤印，預期答案D Sector Sparing；逐字原C並非標準DMA名稱。</strong></p>
+<p>Tagged/native command queuing能重排requests，controller buffering可緩衝與重疊傳輸，DMA降低逐word CPU搬資料負擔，三者皆可改善performance。Sector sparing用備用sector替代bad sectors，主要目的是可靠運作與容錯，不是以提升正常disk throughput為主。</p>
+<p>不能在原文/翻譯把Dynamic直接改成Direct後不留記錄；本解析保留誤印並說明採DMA解讀時為D。Sparing也可能影響實際access cost，但不改它主要處理bad-sector reliability的設計目的。</p>
+<h2 id="qmc13">QMC13 常駐OS核心</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正111計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(13) What do we call that portion ofan OS that is always in the memory after the OS is booted?
+A. Shell
+B. Command Interface
+C. Device Driver
+D. Kernel
+E. Scheduler</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>OS boot後始終在memory的那部分叫什麼？(A)shell；(B)command interface；(C)device driver；(D)kernel；(E)scheduler。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：D，Kernel。</strong>OS boot後持續提供核心服務、掌管資源與privileged execution的常駐部分稱kernel。</p>
+<p>Shell/command interface是使用者介面，可是一般process；scheduler與device drivers是kernel功能或組件，不是題目要求整個常駐OS核心的名稱。現代kernel也可有loadable modules，此題是在基本定義層次。</p>
+<h2 id="qmc14">QMC14 每筆I/O Command的必要參數</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正111計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(14) When a program is going to instruct a device controller to do some 1/0 operation it needs several
+pieces of information. Which ofthese is NOT a parameter that needs to be passed to a controller for
+an 1/0 operation?
+A. Memory (buffer) address
+B. Interrupt number
+C. Device storage address
+D. Operation control (type)
+E. All of the above are parameters passed to a controller for an 1/0 operation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>每次發出I/O operation時，哪個通常不需作為controller command參數？(A)memory buffer address；(B)interrupt number；(C)device storage address；(D)operation control/type；(E)全部都需。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B，Interrupt number通常在裝置/queue初始化時配置，而非每筆I/O都必須傳。</strong>常見block I/O command需buffer address、device storage address與read/write等operation type，對應A/C/D。</p>
+<p>裝置完成後透過已設定interrupt或polling通知，command不必每次另帶interrupt number。某些介面可有不同queue/vector設定，但不使它成為所有per-operation commands的必備參數；本題按通常controller command模型解讀。</p>
+<h2 id="qmc15">QMC15 Cache有效的根本原理</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正111計算機系統原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15) What is the basic principle that allows caching at all levels to increase system performance?
+A. The OS can buffer ahead when reading the disk
+B. Memory is faster than disks
+C. Programs don&#x27;t access memory randomly they have &quot;locality of reference&quot;
+D. It eliminates rotational latency
+E. None of the above allows caching to work so well.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>使各層caching提升performance的基本principle？(A)OS read-ahead；(B)memory快於disk；(C)程式有locality of reference；(D)消除rotational latency；(E)皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C，Locality of reference。</strong>Temporal locality讓剛用過的data很可能再用，spatial locality讓附近data很可能接著用，因此小而快的cache能涵蓋大量references。</p>
+<p>A的read-ahead只是利用locality的技術，B的memory比disk快只說明層級速度差，不能單獨保證cache hit；D也不是所有層cache都以消除disk rotation為主要目的。若trace完全uniform random且working set遠大於cache，效果就可能有限。</p>
+<h2 id="qsa1">QSA1 Dynamic loading與Dynamic linking</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QSA1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsa1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part2簡答1：區分dynamic loading與dynamic linking；原要求每題約3–5sentences。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：Dynamic loading延後載入routine；dynamic linking延後解析與連接外部symbols。</strong>前者只在需要時將某module/routine放入memory，節省未使用程式碼的載入成本。後者讓executable引用shared libraries，在load time或第一次呼叫時由loader/linker解析address並完成bindings。兩者可同時使用，延後載入與延後連接是不同工作。</p>
+<h2 id="qsa2">QSA2 Processor affinity的目的</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QSA2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsa2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 2 ) What is the purpose ofprocessor affinity?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part2簡答2：processor affinity的purpose為何？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：盡量讓thread在先前的CPU上執行，重用已暖的cache/TLB等狀態。</strong>搬到不同CPU可能造成cold cache與translation warm-up成本。NUMA系統也要考慮thread與memory的近遠關係。Soft affinity是scheduler偏好，hard affinity則以mask限制允許的CPUs，並需與load balancing折衷。</p>
+<h2 id="qsa3">QSA3 Priority inversion與緩解</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QSA3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qsa3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 3 ) Briefly describe the concept of priority inversion.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part2簡答3：簡述priority inversion。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：高priority thread等待由低priority thread持有的lock，卻被中priority工作間接拖延。</strong>例如L持lock，H來後被block，M又搶占L，使L不能釋lock而H持續等，執行順序反映出priority inversion。Priority inheritance可暫時把L提升到H的priority，讓L盡快完成critical section後恢復原priority。Priority ceiling也是常見方案；只有調高H的priority並不能讓已blocked的H取得lock。</p>
+<h2 id="qsa4">QSA4 Application的Spin與Block選擇</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QSA4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part2簡答4：applications為何通常不使用spin-locks？改用什麼？原題廣泛用語的適用條件另見詳解。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：一般application在可能長等候時使用blocking mutex/semaphore，讓OS睡眠等待者並在可用時喚醒。</strong>純spin會占CPU，尤其lock owner未被排程或單CPU時，等待者可能反而阻礙owner前進。Library可用atomic fast path，只有競爭時透過futex等機制阻塞。不是所有app絕對不能spin：短critical section、有其他CPU正在執行owner時，短暫adaptive spinning也可能合理；原題應讀為避免無限制busy waiting的理由。</p>
+<h2 id="q3-1">Q3.1 CPU Performance equation</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q3.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part3小問1：寫CPU performance equation，提示CPU execution time=?×?×?。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：CPU execution time = Instruction Count × average CPI × clock cycle time。</strong>亦即T=IC·CPI/f，f為clock frequency。三項需針對同一程式、同一實作與相同量測範圍；average CPI按dynamic instruction mix加權。</p>
+<p>提高frequency、減少instructions或減少CPI可降低時間，但它們可能互相影響，不能只比較單項MIPS或GHz便判定程式一定較快。</p>
+<h2 id="q3-2">Q3.2 MAC對三個Performance參數的影響</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q3.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part3小問2：加入multiply-accumulate instruction Rd+=Rs*Rt，合併multiply與add以加速AI。簡述CPU performance equation的三項可能如何改變。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：合併可用的multiply/add通常降低IC；CPI與cycle time則由微架構決定，整體需看三者乘積。</strong>一個MAC完成acc←acc+x·y，取代相應的multiply再accumulate，減少dynamic instructions、decode與中間結果搬運。</p>
+<p>若MAC unit有較長latency或高dependency，average CPI可能增加；若良好pipeline且吞吐佳，也可能降低所需cycles。若新datapath拉長critical path，clock cycle time可能增加；另設pipelined execution unit則未必。故須比較IC_new·CPI_new·cycle_new，而非只說兩條變一條就必定兩倍。</p>
+<h2 id="q4-1">Q4.1 Pipeline hazard的意義</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q4.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part4小問1：什麼是pipeline hazard？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：某種狀況使後續instruction無法在原定cycle安全執行下一階段。</strong>Structural hazard為硬體資源衝突；data hazard為所需operand尚未準備或名稱關係；control hazard為下一個PC尚未確定。</p>
+<p>例如single-port memory的instruction fetch與load衝突；<code>add r1,r2,r3</code>後緊接<code>sub r4,r1,r5</code>有RAW；branch outcome未定可能fetch錯路徑。可依情況用分離資源、forwarding、stalls、renaming或branch prediction等方法處理，不能將所有hazards一律說成插NOP。</p>
+<h2 id="q4-2">Q4.2 ID拆成兩級後可能新增的Hazards</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q4.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part4小問2：原IF/ID/EX/MEM/WB五級CPU，critical path在decoder，將ID拆為ID1/ID2，成IF/ID1/ID2/EX/MEM/WB六級。列出可能增加的hazards，並提供instruction sequences。原未指定RF read與branch resolution的位置。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：可能擴大operand等待與branch控制延遲；要先指定register read在哪級、forwarding終點與branch resolution。只拆stage名稱本身不會必然新增WAR/WAW。</strong>以下給兩個可檢查的設計例子。</p>
+<p>例1：原無forwarding，RF在ID讀、WB前半寫/ID後半讀；新設計RF改在ID1讀且ID2不重讀/旁路。序列：</p>
+<pre><code data-language="asm">add r1,r2,r3
+nop
+nop
+sub r4,r1,r5</code></pre>
+<p>舊五級add在cycle5 WB，sub在cycle5 ID能讀新r1，無需stall。新六級add在cycle6 WB，但sub在cycle5 ID1就讀r1，若不修正會拿舊值，需額外stall或加bypass/ID2 refresh。若RF放ID2，sub在cycle6讀，這個新增hazard便不存在，說明split placement不可省略。</p>
+<p>例2：branch原在EX決定，新增ID2後EX相對fetch晚一cycle。對<code>beq r1,r2,L; add r3,r4,r5; sub r6,r7,r8; ...</code>，若predict-not-taken而實際taken，resolution前可多進一條wrong-path instruction，需多flush一級；若要在ID2決定，還需比較operand availability並補相應forwarding/stalls。</p>
+<p>若仍in-order issue、in-order fixed WB，write順序沒反轉，不因加ID2就出現WAW；read仍早於之後instruction的write，也不必然有WAR。Structural hazard亦需具體共享port衝突才成立，不是stage數增加就自動多一種。這些是題問「may occur」的條件式例子，非宣稱所有六級設計都同樣停等。</p>
+<h2 id="q5-1">Q5.1 BHT是什麼</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part5小問1：BHT是什麼？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：Branch History Table，用branch PC的部分bits等索引，儲存過去outcomes或小型prediction state，預測conditional branch taken/not-taken。</strong>簡單entry可為1-bit last outcome或2-bit saturating counter。</p>
+<p>Prediction可在實際condition算出前幫助選下一路徑；resolution後更新state，猜錯則flush並改PC。BHT的direction prediction與BTB儲存target address角色不同，不能只回答BHT就是branch target table。</p>
+<h2 id="q5-2">Q5.2 為何2-bit BHT可優於1-bit</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part5小問2：以simple case說明2-bit BHT為何可能優於1-bit BHT。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：2-bit hysteresis不會因一次loop exit就翻成下一次loop entry也猜錯。</strong>例同一branch重複outcome <code>T T T T N</code>，每次loop末端一次not-taken。</p>
+<p>1-bit只記上次結果：exit N誤判後state變N，下次loop第一個T又誤判，steady state每輪2次。2-bit counter若原strongly taken，遇一個N只退到weakly taken，下一次T仍猜T，通常每輪只錯exit那一次。</p>
+<p>具體以1-bit初始T、2-bit初始strongly taken，跑10輪共50次：1-bit <strong>19 misses</strong>（第一輪1、後9輪各2），2-bit <strong>10 misses</strong>。已逐步simulation核對。不是所有branch patterns都讓2-bit更佳，這是一個題目要求的simple case。</p>
+<h2 id="q6-1">Q6.1 One-word Direct cache的3C分類</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q6.1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part6 word references為8,11,21,22,17,30,134,38,43,48。Direct-mapped cache有10blocks，每block1word，求misses次數及每個miss的3C分類。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：10次miss，全部compulsory。</strong>10個blocks，每block1word，block number就是word address，index=address mod10。原10個word addresses全部不同，都是第一次access該block。</p>
+<div class="tablewrap"><table><thead><tr><th>address</th><th>8</th><th>11</th><th>21</th><th>22</th><th>17</th><th>30</th><th>134</th><th>38</th><th>43</th><th>48</th></tr></thead><tbody><tr><td>index</td><td>8</td><td>1</td><td>1</td><td>2</td><td>7</td><td>0</td><td>4</td><td>8</td><td>3</td><td>8</td></tr><tr><td>result</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td><td>cold</td></tr></tbody></table></div>
+<p>即使21會替換index1的11、38會替換index8的8，<strong>這次miss仍是該block第一次出現的compulsory</strong>。不能看到eviction就一律叫conflict；3C分類先問first touch，再與同容量fully associative cache比較。</p>
+<h2 id="q6-2">Q6.2 Ten-word Blocks的Hit/Miss與3C</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q6.2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>沿Part6相同word references與10-block direct-mapped cache，改每block10words，再求miss數與3C分類。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：7次miss＝6 compulsory＋1 conflict，無capacity miss；3次hit。</strong>仍是10個blocks，每block10words，所以block number=⌊address/10⌋，index=block number mod10。</p>
+<div class="tablewrap"><table><thead><tr><th>address</th><th>8</th><th>11</th><th>21</th><th>22</th><th>17</th><th>30</th><th>134</th><th>38</th><th>43</th><th>48</th></tr></thead><tbody><tr><td>block</td><td>0</td><td>1</td><td>2</td><td>2</td><td>1</td><td>3</td><td>13</td><td>3</td><td>4</td><td>4</td></tr><tr><td>index</td><td>0</td><td>1</td><td>2</td><td>2</td><td>1</td><td>3</td><td>3</td><td>3</td><td>4</td><td>4</td></tr><tr><td>result</td><td>cold</td><td>cold</td><td>cold</td><td>H</td><td>H</td><td>cold</td><td>cold</td><td>conflict</td><td>cold</td><td>H</td></tr></tbody></table></div>
+<p>134所在block13把index3的block3替換，後續38回block3而miss。相同10-block容量的fully associative cache此時只見過6個不同blocks，仍能保留block3，所以38是conflict而非capacity。每個cache block含10words，不是把總cache改成10words；已用direct與fully associative雙模型核對分類。</p>
+<h2 id="q07">Q7 Apple自行設計SoC的三個技術理由</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正111計算機系統原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+科目名稱 : 計算機系統
+系所組別 : 資訊工程學系一甲組
+本科目共 4 頁第 4 頁
+2 Sh01t Answer ( 5 pt each) : Your answers should be as concise as possible; aim fot. three to five sentences.
+( I) Describe the diffet ℃ nce between dynamic loading and dynamic linking.
+( 2 ) What is the purpose ofprocessor affinity?
+( 3 ) Briefly describe the concept of priority inversion.
+( 4 ) Why do applications ot use spin-locks? What do they do instead?
+3 ( 5 pt each)
+( 1) Write down the &quot;CPU performance equation&quot;. (Hint: CPU execution ti me = ? * ? * ? )
+( 2 ) A design team adds a &quot;multiply-accumulate ” instruction (i.e., Rd + = Rs * (t) to combine separate
+&quot;multiply ” (Rd— Rs*Rt) and &quot;add ” ()d =Rs + (t) instructionsforA1performance. Briefly
+describe how the parameters in the CPU performance equation can be affected.
+4 ( 5 pt each)
+5
+6
+7
+(I) What is a pipeline hazard?
+( 2 ) A custom 5-stage processor datapath (i.e., TF/ID/EX/MEM/WB; same in the textbook) has its critical
+path in the instruction decoder, and the design team plans to pipeline (1) i 0 2 stages (i.e.,
+IF/ID I/ID2/EX/MEM/WB) for better performance. List what additional hazards may occur (show
+insttuction sequences).
+( 5 pt each)
+(1) What is BHT?
+( 2 ) Use a simple case to illustrate why a 2-bit BHTcan ha 、 better performance than a l_bit BHT.
+( 5 pt each) Given the followingmemoryreferences (word addresses in decimal): 8 , Ⅱ , 21 , 22 , 17 , 30 ,
+134 , 38 , 43 , 48.
+(I) What is the number of misses for a direct-mapped cache with 10 blocks, each of which contains only
+1 word? Show the type of each cache miss (i.e., one of 3 C).
+( 2 ) Repeat ( l) if each cache block contains 10 words.
+( 10 (t) List 3 possible technical reasons why Appl e wants to develop its ow processor soc (e g., M l)
+tO replace lntel&#x27;s CPU for Mac.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Part7：列3個可能的technical reasons，解釋Apple為何可能自行設計processor SoC（例M1）取代Mac中的Intel CPU。原要求possible reasons，不是公司內部決策事實。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：可提出energy/performance控制、整合與共享memory、工作負載專用加速三項。以下是合理技術推論，非宣稱掌握公司內部決策。</strong></p>
+<ol>
+<li>自行設計CPU cores、cache與power management，可依Mac的thermal/battery需求折衷效能與耗電，並將performance與efficiency cores交由OS協同排程。</li>
+<li>將CPU/GPU與其他controllers整合成SoC，採unified memory，使CPU/GPU可分享同一data pool，減少獨立裝置間copy與傳輸開銷，亦可設計共同bandwidth與package。</li>
+<li>對video encode/decode、ML與matrix workloads加入專用accelerators，再與compiler/framework/OS共同調整，取得通用CPU單獨執行難以達到的能效與吞吐。</li>
+</ol>
+<p>上述架構方向可由<a href="https://developer.apple.com/videos/play/wwdc2020/10686/?time=1078">Apple WWDC20系統架構說明</a>與<a href="https://www.apple.com/uk/newsroom/2020/11/apple-unleashes-m1/">M1發表資料</a>核對。此題要求possible technical reasons，不必聲稱所有ARM都比所有x86快，或把當年產品宣傳數字當跨workload定理。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

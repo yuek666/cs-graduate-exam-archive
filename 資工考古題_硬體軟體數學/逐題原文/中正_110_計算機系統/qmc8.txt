@@ -1,0 +1,10 @@
+﻿( 8 ) , A thread using POSIX condition variables, a thread
+0
+must lock the associated mutex | 00k before calling pthread cond wait() and unlock it
+after calling pthtead cond_signal().
+must lock the associated mutex lock before calling pthread cond wait(), but doesn't need
+t0 unlock it after calling pthread cond signal().
+doesn't need tO lock the associated mutex lock before calling pthread cond wait(), but
+must un lock it after calling pthread cond_signal().
+doesn't need tO lock the associated mutex lock before calling pthread cond wait() and
+doesn't need tO unlock it after calling pthread cond signal()

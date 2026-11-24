@@ -1,0 +1,33 @@
+D. Assume 4KB pages, a 4-entry two-way set associative TLB and true LRU replacement. If pages must be brought in from disk, increase the next largest page number. Given the virtual address references, and the initial TLB and page table states provided below. Which of following statements is(are) true?
+
+Virtual address references: 4669, 2227, 13916, 34587, 48870, 12608
+
+    TLB
+    Set  valid  tag  Physical page number
+    0    0      11   12
+    0    1      3     6
+    1    1      7     4
+    1    0      4     9
+
+    Page Table
+    valid  Physical page number or in disk
+    1       5
+    0       Disk
+    0       Disk
+    1       6
+    1       9
+    1       11
+    0       Disk
+    1       4
+    0       Disk
+    0       Disk
+    1       3
+    1       12
+
+For the given address references, list the corresponding virtual page numbers.
+
+(a) 0, 0, 0, 2, 2, 0
+(b) 1, 0, 3, 0, 3, 3
+(c) 1, 0, 3, 8, 11, 3
+(d) 0, 0, 1, 4, 5, 1
+(e) 1, 0, 1, 0, 1, 1

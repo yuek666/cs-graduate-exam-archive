@@ -1,0 +1,12 @@
+(18 pt) Implement the inner product calculation of two 64-entry vectors (i.e. ∑ᵢ₌₀⁶³ xᵢ×yᵢ).
+(a) Assume xᵢ and yᵢ are signed integers (int). Write a C program to calculate their inner product. Use a loop to accumulate the products (i.e. with the loop body of “acc += x[i]*y[i];”)
+(b) Assume xᵢ is {1, -2, 3, -4, 5, -6, ..., -62, 63, -64}, where odd numbers are positive and even numbers are negative. Find the binary representations (2’s complement) of x₀, x₁, x₂, and x₃ respectively.
+(c) The leading bits of the binary representations for small numbers (such as those in xᵢ in (b)) are all sign bits (i.e. 0’s for positive and 1’s for negative). Therefore, the inner product calculation of (b) will have significant bit transitions (due to the alternated signs) and thus consume large power. Someone unrolled the loop body in (a) as
+ 
+```c
+acc += x[2*j]*y[2*j];
+acc -= x[2*j+1]*y[2*j+1];
+```
+ 
+with all-positive xᵢ = {1, 2, 3, 4, 5, 6, ..., 62, 63, 64} to reduce bit transitions (i.e. the leading sign bits are all zeroes now), but found it did not actually save power for some processors (also with a single hardware multiplier only). List two possible reasons.
+(d) An alternative to implement the low-power inner product in (c) is to use two separate loops: one for “acc += x[2*j]*y[2*j];” and the other for “acc -= x[2*j+1]*y[2*j+1];”. Can this approach help to save power? Briefly explain your answer.

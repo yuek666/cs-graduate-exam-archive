@@ -1,0 +1,248 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成大110｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大110｜軟體逐題詳解</h1>
+<p>本卷共9題，已逐題分析全部題號。 其中7題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>9原主題號全部小問三段；3內容頁先核圖補記，跨頁MST與shuffle程式完整附回。Huffman284、hash、126MST子集、7225shuffle與Floyd/全simplepaths核算。Q4 sum初值、Q7 heap-height慣例保留疑義，迴圈條件sum0已實際C++編譯。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>5層；逐層列keys</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>284bits；codeword lengths和34</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>碰撞3次/6對；加權hash6,2,4,1零碰撞</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>sum0時46；Θn，初值未給</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>17；五邊及枚舉證書</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>√nlogn/n²logn/nlogn/n²log²n/n^log2(7)</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>F F T F；height edge則F/level則T</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>三個&amp;&amp;/OR右式；7225三字串驗證</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>ΘV³；min遞推；sum−13，路徑表</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 BST的層數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10 Please show the level ofthe binary search tree which constructed from given preorder traversal.
+The preorder trgversel: SO, 15, 11, 3, 2, 22, 84, 80, 77, 90, 95.
+Note: In a tree, each step from top to bottom is called as level of a tree. The level count starts with 1
+and increments by I at each level or step.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>由前序50,15,11,3,2,22,84,80,77,90,95建立BST，求其level數。原註解明定根從level1開始，每往下一層加1。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：共5層；各層如下。</strong>以原題root level=1計算。</p>
+<div class="tablewrap"><table><thead><tr><th>Level</th><th>由左至右的keys</th></tr></thead><tbody><tr><td>1</td><td>50</td></tr><tr><td>2</td><td>15,84</td></tr><tr><td>3</td><td>11,22,80,90</td></tr><tr><td>4</td><td>3,77,95</td></tr><tr><td>5</td><td>2</td></tr></tbody></table></div>
+<p>前序根50把序列分成左側15,11,3,2,22及右側84,80,77,90,95，再各自以首項為根。最長根到葉路徑50→15→11→3→2含5個節點、4條邊，因此本題要求的level數為5，不能把edge height=4當答案。</p>
+<h2 id="q02">Q2 Huffman的總編碼位元</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Let input is an array of unique characters along with their frequency of occurrences, shovm as
+following table. Please show the total bits ofthe constructed Huffinan code.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>輸入字元A,L,G,O,R,I,T,H,M，其出現頻率依序12,3,13,23,1,5,16,21,6。建構Huffman code，求總位元數；解析區分編碼整份輸入與把不同碼字各列一次。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：依給定出現次數編碼整份輸入需284bits；若只把九個不同碼字各寫一次，其長度和為34bits，兩者不同。</strong>頻率共100。</p>
+<p>Huffman依序合併1+3=4、4+5=9、6+9=15、12+13=25、15+16=31、21+23=44、25+31=56、44+56=100。每次合併使其下所有字元碼長增加1，所以weighted cost為這八個合併權重的和<strong>284</strong>。</p>
+<div class="tablewrap"><table><thead><tr><th>字元</th><th>A</th><th>L</th><th>G</th><th>O</th><th>R</th><th>I</th><th>T</th><th>H</th><th>M</th></tr></thead><tbody><tr><td>頻率</td><td>12</td><td>3</td><td>13</td><td>23</td><td>1</td><td>5</td><td>16</td><td>21</td><td>6</td></tr><tr><td>碼長</td><td>3</td><td>6</td><td>3</td><td>2</td><td>6</td><td>5</td><td>3</td><td>2</td><td>4</td></tr></tbody></table></div>
+<p>Σfrequency·length=284，平均2.84bits/字元。這不含儲存碼表的檔案標頭成本，因題目未指定碼表格式；不能把34誤當編碼100個出現位置的總成本。</p>
+<h2 id="q03">Q3 字元順序加權雜湊</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Assume that you have to store the four strings: &quot;abcdef&#x27;, &quot;bcdefa&quot;, &quot;edefab&quot;; and &quot;defabc&quot;, in the
+hash table by using the hashing technique.
+(1) (5%) Consider the hash function: the index for a specific string will be equal to the sum of the ASCII
+values of the characters modulo 11. Please determine how many collisions if we use this hash function.
+(2) (5%) Consider the hash function: the index for a specific string will be equal to sum of ASCII values of
+characters multiplied by their respective order in the string aner which it is modulo with 11. Please
+determine how many collisions if we use this hash function.
+Note: The ASCII values of a, b, c, d, e, and fare 97, 98, 99, 100, 101, and 102 respectively.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>把abcdef、bcdefa、cdefab、defabc四字串存入hash table。(1)以字元ASCII總和mod11為home slot，求碰撞數。(2)改用ASCII乘在字串中的位置、全部相加再mod11，求碰撞數。a..f的ASCII為97..102。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(1)3次後續插入碰撞；(2)0次。若把collision定義為碰撞的key pairs，(1)則是6對。</strong></p>
+<p>四個字串皆為a..f排列，其ASCII和97+98+99+100+101+102=597，mod11均為3。第一個落slot3，另外三個插入時都碰到同一home slot，所以通常記3次；成對定義則C(4,2)=6，兩種數量不要混用。</p>
+<p>第二式按字串位置1..6加權，四個home slots依序為<strong>6,2,4,1</strong>，互異而無碰撞。即使位置改從0起，因每字串減掉同一597，所有hash同移一個常數，仍不碰撞。單純求字元和忽略排列，加上位置權重才區分了此組循環位移。</p>
+<h2 id="q04">Q4 兩段迴圈的和與未給初值</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) Consider the following algorithm:
+for (i = l; i 2n; i-H-)
+sum = sum + i;
+for (i = n; i i; i—)
+sum = sum + i;
+cout &lt;&lt; sum;
+(1) (5%) What is the output when n = 4?
+(2) (5%) What is the time cornplexity T(n)?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>程式第一圈i=1到2n，每次sum+=i；第二圈i=n遞減到1，每次sum+=i；最後cout&lt;&lt;sum。(1)n=4輸出？(2)時間複雜度T(n)？原片段沒有sum的初始化，解析明列此條件。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原片段沒有sum初值；若sum先設0，n=4輸出46；時間Θ(n)。</strong>若sum有已定初值s₀，輸出為s₀+46；不能僅因名稱叫sum就認定自動是0。若它是未初始化的區域int，讀取其值沒有可保證的正確輸出。</p>
+<p>在sum=0且算術未overflow的條件下，第一圈i=1..2n，和為n(2n+1)；第二圈i=n..1，和為n(n+1)/2。合計<strong>n(5n+3)/2</strong>，代n=4為46。兩圈是先後相接，總執行2n+n=3n次加法，故Θ(n)，不是相乘為Θ(n²)。已將sum=0的版本實際C++編譯執行核對46。</p>
+<h2 id="q05">Q5 最小成本生成樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+5. (10%)Pleaseshowthecostoftheminimumcostspanningtreeforthef0110winggraph.
+
+〔PDF 第 3 頁〕
+: 203
+國立成功大學 110 學年度碩士班招生考試試題
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 程式設計
+第 2 頁頁
+5
+7
+2
+6
+5
+8
+考日期 : , 節次 : 2
+4
+2
+6
+PartII. 演算法 ( 50 % )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求下一頁無向加權圖的minimum-cost spanning tree總成本。邊為1–5:5、5–6:4、1–6:2、1–2:7、6–2:6、6–3:8、2–3:5、2–4:2、3–4:3。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：17。</strong>圖在下一頁，連同本頁題幹附回原文。</p>
+<p>Kruskal選(1,6):2、(2,4):2、(3,4):3、(5,6):4，再選(2,6):6連起兩個剩餘元件，共5條邊涵蓋6點，權重<strong>2+2+3+4+6=17</strong>。</p>
+<p>權重5的(1,5)在{1,5,6}中成環，(2,3)在{2,3,4}中也成環，均須跳過；不能見到5小於6就照收。已枚舉全部C(9,5)=126個候選邊子集並檢查連通無環，最小確為17。</p>
+<h2 id="q06">Q6 Master Method五小題</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (15%)tJsethemastermethodtogivetightasympt0ticboundsforthef0110wingrecurrences.Ifthemaster
+me 山 oddoesnot p | y , you ouldpo t0 嘁 a 0 ,
+( 3 ) ( 3 % ) 八 n ) = 盯 ( n / 4 ) + g
+( 4 ) ( 3 % ) 八 ) = 4 八 n / 2 ) + gn
+( 5 ) ( 3 % ) ) = 7 八 n / 2 ) + ( 2 )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用Master Method給以下遞迴式的緊確漸近界；不適用時指出並解釋。(1)2T(n/4)+√n。(2)T(n−1)+n lg n。(3)3T(n/4)+n lg n。(4)4T(n/2)+n²lg n。(5)7T(n/2)+Θ(n²)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案依序：Θ(√n log n)、Θ(n²log n)、Θ(n log n)、Θ(n²log²n)、Θ(n^log₂7)。</strong>採固定小規模常數基底。</p>
+<div class="tablewrap"><table><thead><tr><th>小題</th><th>方法與理由</th></tr></thead><tbody><tr><td>(1)2T(n/4)+√n</td><td>a=2,b=4，n^log₄2=√n與f同階；每層Θ(√n)，共Θ(log n)層。</td></tr><tr><td>(2)T(n−1)+n lg n</td><td>不是Master的T(n/b)縮放式。展開Σₖ₌₂ⁿk lg k，上界n項各≤n lg n；後半n/2項各Ω(n lg n)，故Θ(n²log n)。</td></tr><tr><td>(3)3T(n/4)+n lg n</td><td>log₄3&lt;1，f以多項式差距較大，且3f(n/4)/f(n)趨3/4&lt;1，Case3得Θ(n log n)。</td></tr><tr><td>(4)4T(n/2)+n²lg n</td><td>臨界指數2；擴充Case2中k=1得Θ(n²log²n)。若只准最基本f=Θ(n^d)版Master，需說該版不能直接套，再用每層n²(log n−j)的和推導。</td></tr><tr><td>(5)7T(n/2)+Θ(n²)</td><td>log₂7≈2.807&gt;2，Case1由葉成本主導，Θ(n^log₂7)。</td></tr></tbody></table></div>
+<p>第(2)明列不能直接套；第(4)亦區分所用定理版本，不把演算法課不同版本的適用條件混為一談。</p>
+<h2 id="q07">Q7 複雜度與Heap高度的真假</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (15%)AnswerTrueorFalseforthef0110wingstatementsandals0justiÜyourreasons.
+(1)(3%) IfanNP-completeproblem can reduced to a problem L inpolynomialtime, then L isNP-
+complete
+(2)(3%)Ifaproblem canbereducedtoaproblem and AEP,then B eP.
+(3)(3%)Ifaproblem AEP,then A e NP.
+(4)(3%)IfP*NP,thereexistsa2-approximationalgorithmforthegeneraltraveling-salesmanproblem.
+(5)(3%)1hemaximumnumbersofelementsinaheapofheight is 2h 一 1.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判T/F並說明：(1)一個NP-complete問題可在多項式時間歸約到L，則L為NP-complete。(2)A可歸約到B且A∈P，則B∈P。(3)A∈P則A∈NP。(4)若P≠NP，一般TSP仍有2-approximation演算法。(5)高度h的heap最多有2ʰ−1個元素。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：前四項F、F、T、F；第(5)依height慣例，root edge-height=0時F，若以層數作height則T。</strong></p>
+<p>(1)F：NP-complete問題≤ₚL只保證L為NP-hard，還需L∈NP才可稱NP-complete。例如把SAT轉成「這個程式會否停機」的實例可歸約到更廣且不可判定的問題，並不會因此證其在NP。</p>
+<p>(2)F：A容易且A≤ₚB不能推B容易，方向相反。取容易的非空非全語言A，讀入即能判其yes/no，再分別輸出一個固定可滿足/不可滿足SAT式，就有A≤ₚSAT；這不構成SAT∈P的證明。正確方向是B∈P且A≤ₚB ⇒ A∈P。</p>
+<p>(3)T：確定性多項式演算法也是非確定性多項式驗證/計算的特例，故P⊆NP。</p>
+<p>(4)F：一般TSP沒有三角不等式限制。給Hamiltonian-cycle圖，原邊成本1，非邊設M&gt;2n。若有Hamiltonian cycle，OPT=n、2-approx輸出≤2n；若無，任一tour必用非邊而成本&gt;2n，藉結果即可判NP-complete問題，與P≠NP矛盾。Metric TSP的2-approx不能搬到general TSP。</p>
+<p>(5)若高度h按邊數，滿二元樹最多1+2+…+2ʰ=<strong>2^(h+1)−1</strong>，原2ʰ−1錯。若h代表含根的層數，則最大2ʰ−1正確。Q1雖定義level從1開始，本小題用height而未明定兩者是否同義，因此分別列出，待授課/官方口徑核定。</p>
+<h2 id="q08">Q8 Shuffle的動態規劃填空</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大110軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+8. (10%)Giventhreestrings 40 , … , - 11 , 0 , … , 一 11 and z[O, … ,r—1].Wesaythat , isashume
+Ofx ~ y ifitcontainsallcharactersof and Y andthelefi-to-rightorderingofthecharactersfrom
+x mdthecharactersfrom y ispreserved.Forexample,&#x27;NcCKsiUe ” isashufileof&quot;NCKV&#x27;md&quot;csie&quot;.
+Thedynamicprogrammingalgorithmusesatable tocheck x, Y and z,where 囝 [j] istrueifand
+yif e i+j charactersofz areashuffleofthefirst ~ charactersofx together 、
+charactersofy. CompletethefOllowingpseudocodeforcheckswhether z isashuffleofx and Y by
+fi11ing(l),(2)and(3).(pleaseuseC-stYleexpression)
+
+〔PDF 第 4 頁〕
+號 :
+系所 : 電機資訊學院一資訊招
+考試科目 : 程式設計
+第 3 頁 , 共 3 頁
+isShume(X,y,
+Let 0 … | 0 … a w
+r 十 m
+return ! se
+for ~ = 1 to
+for 丿 = 1 10
+for = 1 to
+for 丿 = 1 to m
+return S Ⅱ 司
+3 4 % )
+考試日期 : 0202 , 節次 : 2
+2
+3</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>x長n、y長m、z長r。z為x與y的shuffle是指包含兩者全部字元且各自左右順序保留，例如NcCKsiUe交錯自NCKU及csie。S[i][j]表示z前i+j字元可由x前i與y前j字元交錯。原程式先令S00=true、長度不等回false，再填S[i][0]、S[0][j]及S[i][j]三空，最後回S[n][m]。請以C-style expression填三空。完整程式跨第2至3內容頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong>三個C-style右式如下；x,y,z採原題0-based字元index。</p>
+<pre><code data-language="c">/* (1) */ S[i-1][0] &amp;&amp; (x[i-1] == z[i-1])
+/* (2) */ S[0][j-1] &amp;&amp; (y[j-1] == z[j-1])
+/* (3) */ (S[i-1][j] &amp;&amp; (x[i-1] == z[i+j-1])) ||
+          (S[i][j-1] &amp;&amp; (y[j-1] == z[i+j-1]))</code></pre>
+<p>S[i][j]表示前i個x字元與前j個y字元可交錯組成z的前i+j個字元。若最後字元來自x，就須前狀態S[i−1][j]成立且x[i−1]匹配最後字元；來自y則走另一個前狀態。兩者擇一即可，所以用OR。邊界只剩一個來源，要整個先前前綴仍匹配，不能只比較最後字元而漏掉S。</p>
+<p>長度不等先回false；S[0][0]=true處理空前綴。空字串及重複字元均適用。填表時間/空間O((n+1)(m+1))，兩者非空時常寫O(nm)。已把n,m≤3的二元字母字串共7,225組(x,y,z)與直接枚舉全部交錯結果比對，也核原例NcCKsiUe。</p>
+<h2 id="q09">Q9 Floyd–Warshall與負邊最短路徑</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大110軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 , (10%)Considerthegivendirectedgraph.
+一 4
+2
+4
+3
+2
+7
+5
+10
+5
+一 8
+6
+1 0 Floyd-Warshall algorithmcansolve the a1J-pairs shortest_paths problem ona directedgraph G=
+(V,E).Answerthef0110wingquestions.
+(1) (2%)WhatisthetimecomplexityofFloyd-WarshaIIalgorithm?
+( 2 ) ( 3 % ) Let d(k) betheweightofashortestpathfromvertex i tovertexj ch i ¢ rmedi 0
+vettices are 山 es ( 1 , 2 , … , k ) and D(k) = d(k) bea × matrix. F10yd-warshalIalgorithm
+computes D(k) om D(k-1) asthefollowingformula.
+Pleasecompletetheaboveformula.
+( 3 ) ( 5 % ) L d t 刀 oftheshortestpathfromnode to node What is dist(1,5)+
+d ( 2 , 5 ) + d ( 3 , 5 ) + d ( 4 , 5 ) + d ( 6 , 5 ) ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依給定有向加權圖回答：(1)Floyd–Warshall時間複雜度。(2)dᵏᵢⱼ只允許{1,…,k}作中繼，補出由Dᵏ⁻¹計算Dᵏ的公式。(3)求dist(1,5)+dist(2,5)+dist(3,5)+dist(4,5)+dist(6,5)。原弧為2→1:1、3→2:2、4→1:−4、1→5:−1、2→4:2、4→5:3、5→2:7、6→2:5、6→3:10、3→6:−8。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(1)Θ(|V|³)；(2)min遞推如下；(3)−13。</strong></p>
+<p>dᵏᵢⱼ=min(dᵏ⁻¹ᵢⱼ, dᵏ⁻¹ᵢₖ+dᵏ⁻¹ₖⱼ)。最短路徑若不以k為中繼，沿用前者；若經過k，則由i→k及k→j兩段構成。D⁰對角0、弧取原權，無弧∞。外圈k、內圈i/j各走n次，故Θ(n³)，距離矩陣空間Θ(n²)。</p>
+<div class="tablewrap"><table><thead><tr><th>起點i</th><th>到5的最短路徑</th><th>距離</th></tr></thead><tbody><tr><td>1</td><td>1→5</td><td>−1</td></tr><tr><td>2</td><td>2→4→1→5</td><td>2−4−1=−3</td></tr><tr><td>3</td><td>3→6→2→4→1→5</td><td>−8+5+2−4−1=−6</td></tr><tr><td>4</td><td>4→1→5</td><td>−4−1=−5</td></tr><tr><td>6</td><td>6→2→4→1→5</td><td>5+2−4−1=2</td></tr></tbody></table></div>
+<p>相加−1−3−6−5+2=<strong>−13</strong>。已核Floyd最終每個對角仍0，沒有負環，並從六個起點獨立枚舉simple paths比對到5的最小值。不能看到3→6權−8就直接用Dijkstra的非負邊保證。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

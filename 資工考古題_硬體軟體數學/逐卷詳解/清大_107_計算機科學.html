@@ -1,0 +1,194 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大107｜計算機科學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大107｜計算機科學逐題詳解</h1>
+<p>本卷共8題，已逐題分析全部題號。 其中6題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 8 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>（a）120。（b）1224</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>（a）n=2。（b）3 邊</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>按恰有 k 個位置不是固定點分類</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>是偏序，非全序</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>T、T、F、T、F、F</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>（a）K₄ 刪除 0–3。（b）依邊記錄為 K₄，指標印法有矛盾</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>（a）[10,20,15,30,25]。（b）[10,65,70,45,15,20,25,50,60,40,35]。（c）[空,10,70,15,30,60,50,20,25,40,35]。（d）新根 8。（e）新根 [30,40]</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>HP→HC 加一個全連新點。HC→HP 將任一頂點拆為兩副本，各掛一個度 1 的葉</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 隔板法與模 3 的組合計數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大107計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (12%)
+(a) (6%) How many integer solutions of x + y+ z s 15 satisfy x 2::: 0, y 2::: 3, z
+2::: 5?
+(b) ( 6%) In how many ways can we select three distinct integers from l to
+29 such that their sum is a multiple of 3?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>（a）求 x+y+z≤15 且 x≥0,y≥3,z≥5 的整數解數。（b）從 1 到 29 選三個相異整數使總和被 3 整除。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> （a）120。（b）1224。</p>
+<p>（a）以 y′=y−3、z′=z−5 移除下限，加 slack s≥0，使 x+y′+z′+s=7。隔板數為 C(10,3)=120。（b）三餘數只能全相同或恰為 0,1,2。各類大小 9、10、10，同餘選法 C(9,3)+2C(10,3)=324，三類各一為 9×10×10=900，合計 1224。</p>
+<h2 id="q02">Q2 樹的度數和與補成 Euler 圖</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大107計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (8%) A tree T has 2n vertices of degree 1, 3n vertices of degree 2, and n vertices
+of degree 3.
+(a) (6%) Determine the value of n.
+(b) (2%) What is the minimum number of edges that can be added to Tso
+that the resultant graph will have an Euler circuit?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>樹有 2n 個一度點、3n 個二度點、n 個三度點，求 n，及最少補幾邊使有 Euler circuit。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> （a）n=2。（b）3 邊。</p>
+<p>頂點總數 6n、邊數 6n−1，度數和 2n+6n+3n=11n=2(6n−1)，所以 n=2。共有 4 個葉和 2 個三度點是奇度，一邊至多改正兩點，至少三邊。即使要求簡單圖，也能讓兩個三度點各配一個未相鄰且互異的葉：每個三度點至少有兩個不相鄰葉，因有其他非葉需連通而至多鄰接兩葉。餘下兩葉彼此不相鄰，配成第三邊。連通性保留且全點偶度，故存在 Euler circuit。</p>
+<h2 id="q03">Q3 依錯位位置數雙重計數排列</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大107計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Given a k E I+, the number of derangements dk is defined as the number
+of arrangements of 1, 2, ... , k where none of the numbers 1, 2, ... , k are in their
+natural positions. Take k = 4 as an example, 4, 3, 2, 1 is considered as one of
+the derangements. We define d0 = 1 for convenience.
+For all n E I+, use combinatorial arguments to prove the following equation
+n! = (~) do + (~) d1 + (;) d2 + · ·· + (:) dn = L~=o (;) dk.
+Remarks: No marks will be given if your proof is not a combinatorial one.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用組合論證證明 n!=Σₖ C(n,k)dₖ，dₖ 為 k 元錯排數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 按恰有 k 個位置不是固定點分類。</p>
+<p>左邊直接排列 n 元素。右邊對每個排列先記它改變的 k 個位置，有 C(n,k) 種選法。其餘位置固定後，這 k 個位置只能容納相應 k 個元素，且沒有任何一個在原位，故有 dₖ 種排列。反之任取該位置集與錯排，就唯一還原一個 n 元排列。k=0 對應恆等排列。</p>
+<h2 id="q04">Q4 差為非負偶數的序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大107計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) On the set I, define relation .&#x27;.R by a.Rb if a - b is a nonnegative even
+integer.
+(a) (5%) Prove or disprove that .&#x27;.R is a partial order on I.
+(b) (5%) Prove or disprove that .&#x27;.R is a total order on I.
+Remark: No marks will be given if you do not show your work.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>定義 aRb 當 a−b 是非負偶整數，證明是否是偏序及全序。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 是偏序，非全序。</p>
+<p>a−a=0 故反身。若 aRb、bRa，兩個差皆非負，必同為 0，故反對稱。若 aRb、bRc，則 a−c=(a−b)+(b−c) 仍是非負偶數，故遞移。0 與 1 奇偶性不同，彼此不可比較，否定全序。</p>
+<h2 id="q05">Q5 六個漸近關係</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大107計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (6%) Please answer whether each of the following statements is correct.
+(a) (1%) logn is in O(n°·1 ) .
+(b) (1 %) n! + nn is in 0(nn).
+(c) (1 %) zn + nn is in 0(2n) .
+(d) (1 %) n! is in nczn).
+(e) (1 %) zn is in O(n 100 ).
+(f) (1 %) n log n is in il(n 2).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依序判斷題給的 log n、n!、nⁿ、2ⁿ 和 n log n 的漸近敘述。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> T、T、F、T、F、F。</p>
+<p>（a）log n/n^0.1→0。（b）n!≤nⁿ，故和夾在 nⁿ 與 2nⁿ。（c）nⁿ/2ⁿ=(n/2)ⁿ→∞。（d）n! 的 2 至 n 因子皆 ≥2，所以 n!≥2^(n−1)。（e）log(2ⁿ/n^100)=n log 2−100 log n→∞。（f）(n log n)/n²=log n/n→0。</p>
+<h2 id="q06">Q6 由緊縮鄰接表和 multilist 還原圖</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大107計算機科學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (6%)
+(a) (3%) Please draw the graph with the following sequential representation.
+[O] 5 [4] 15 [8] 2 [12] 3
+[1] 7 [5] 1 [9] 3 [13] 1
+[2] 10 [6] 2 (10] 0 [14] 2
+[3] 13 [7] 0 [11] 1 (15] NULL
+(b) (3%) Please draw the graph with the following representation of
+adjacency multilists .
+Nll 0 1 N3 I N4
+0 N210 2 NS I NULL&#x27;
+1
+N310 NULL&#x27; N6 2 3
+3
+N411 2 NULL&#x27; N6
+Nsl 1 3 Nl I N2 I
+N612 3 NULL&#x27; NULL&#x27;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>畫出（a）sequential 表、（b）adjacency multilist 表示的圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> （b）邊記錄可判讀為 K₄，但 head 與 link 不能構成一致的 adjacency multilist。</p>
+<p><strong>答案：</strong> （a）K₄ 刪除 0–3。（b）依邊記錄為 K₄，指標印法有矛盾。</p>
+<p>（a）頂點 0、1、2、3 的鄰接段起點是 5、7、10、13，結束上界 15。各鄰居是 {1,2}、{0,2,3}、{0,1,3}、{1,2}。畫四點方框 0–1–3–2–0，再加 1–2。（b）每個 N1–N6 的兩個端點給邊 01、02、03、12、13、23，畫四角並補兩條對角線即 K₄。按原圖從 head[0]=N1 只沿到 N3 後結束，找不到 02，且 N2 的 0 側指 N5 不包含 0。因此不能用原鏈當作一致鄰接表，答案以端點記錄為準。</p>
+<h2 id="q07">Q7 四種堆刪最小與 2-3-4 樹轉換</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大107計算機科學原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大107計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+7. (18%)
+(a) (3%) Please draw the min heap (shown as follows) following a delete
+mm.
+(b) (3%) Please draw the min-max heap (shown as follows) following a
+delete min.
+(c) (3%) Please draw the deap (shown as follows) following a delete min.
+40
+
+〔PDF 第 4 頁〕
+#_4 _]l , J_4 _]l
+(d) (3%) Please draw the min leftist tree (shown as follows) following a
+delete min.
+(e) (3%) Please draw the 2-3-4 tree (shown as follows) following the
+deletion of 15.
+15
+(f) (3%) Please draw the red-black representation of 2-3-4 tree shown in (e).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>（a）–（d）對 min heap、min-max heap、deap、min leftist tree 做 delete min。（e）2-3-4 樹刪 15。（f）轉紅黑樹。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> （f）分列原圖與刪除後兩種可能指涉。</p>
+<p><strong>答案：</strong> （a）[10,20,15,30,25]。（b）[10,65,70,45,15,20,25,50,60,40,35]。（c）[空,10,70,15,30,60,50,20,25,40,35]。（d）新根 8。（e）新根 [30,40]。</p>
+<p>（a）尾端 30 填根，先與 10 再與 20 交換。</p>
+<p>（b）65 填根，挑子孫最小的 10 交換，再因 65 大於 max-level 父 60，與 60 交換。繼續在該 min-level 檢查孩子 50、45，和較小的 45 交換，故該節點最後為 45、原 45 的位置變成 60。</p>
+<p>（c）根留空，左側是 min heap、右側是 max heap。取走 5，尾端 50 暫留，左洞由位置 2 沿較小孩子 10、30 降到位置 10。其右側對應位置 14 缺席，取父位置 7 的 40 作對應。50&gt;40，故 40 補左洞，50 在右堆位置 7，不大於其父 70。<a href="https://www.sciencedirect.com/science/article/pii/0020019087900330">Carlsson 的 deap 原始論文</a></p>
+<p>（d）meld 子堆 8、9。8 的右堆 50 與 9 合併時，50 成為 9 的右子，左子保留 12。新右子樹 9 的 null-path length 比 8 的左子 10 大，於 8 交換子樹。完整非葉關係為 8(9,10)、9(12,50)、12(20,18)、50(80,∅)、10(15,∅)。</p>
+<p>（e）[15] 與相鄰兄弟 [25] 皆是單鍵葉。下沉分隔鍵 20 把兩葉合成 [15,20,25]，再移除 15。根剩 [30,40]，三個子葉是 [20,25]、[35,36,37]、[45]。</p>
+<p>（f）原圖可表示成黑根 30、紅孩子 20 和 40。20 的子樹為黑 15、黑 25，40 的子樹為黑 36、黑 45，36 再帶紅 35、37。若題意指刪除後，取黑根 40、紅左子 30、黑右子 45。30 的左為黑 25（帶紅左子 20），右為黑 36（帶紅子 35、37）。</p>
+<h2 id="q08">Q8 Hamiltonian 路徑與迴路的雙向歸約</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大107計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (30%) For an input connected undirected graph G,
+• the HP problem asks if G contains a Hamiltonian path; and
+• the HC problem asks if G contains a Hamiltonian circuit.
+(a) (5%) Describe a polynomial-time reduction from HP to HC, and
+(10%) explain why such a reduction works.
+(b) (5%) Describe a polynomial-time reduction from HC to HP, and
+(10%) explain why such a reduction works.
+Remark: No marks may be given if the reduction does not work, or the
+explanation is incomplete.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>對連通無向圖，給 HP 到 HC、HC 到 HP 的多項式時間歸約，各證充分及必要。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> HP→HC 加一個全連新點。HC→HP 將任一頂點拆為兩副本，各掛一個度 1 的葉。</p>
+<p>（a）G 至少兩點時加入 s，接到原圖每點。若 G 有一條 Hamiltonian path，接 s 到兩端便成環；反過來刪掉新圖 Hamiltonian cycle 中的 s，留下 G 上涵蓋所有舊點的路。若單點的 HP 依慣例為真，直接輸出三角形作固定 HC 是實例。</p>
+<p>（b）對至少三點的 G，選 x，刪 x 並加入 x₁、x₂。x₁、x₂ 各接 x 原來的所有鄰居，再給 x₁、x₂ 各接一個新葉 s、t。原圖 Hamiltonian cycle 從 x 打開後，可把出發與返回分別換成 x₁、x₂，再在兩端接 s、t。反過來，兩個度 1 的葉必為新圖 Hamiltonian path 的端點，故除葉後路徑由 x₁ 到 x₂。把兩副本黏回 x，即是原圖的 Hamiltonian cycle。新圖連通，因為原圖刪 x 後的每個分量都至少有一個 x 的原鄰居。若原圖少於三點且環定義需三點，輸出固定 HP 否實例 K₁,₃。兩構造只加常數個點及 O(|V|) 條邊。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

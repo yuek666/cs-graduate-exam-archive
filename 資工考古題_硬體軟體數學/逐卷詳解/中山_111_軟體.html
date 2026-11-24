@@ -1,0 +1,230 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山111｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山111｜軟體逐題詳解</h1>
+<p>本卷共9題，已逐題分析全部題號。 其中7題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>9個原題號，各小問合併詳解；卷首允許先明說assumptions。Q5題幹跨頁、empty/data/index計數分開；Q7尋道時間原數矛盾分情況。程式輸出已實際C++編譯核對。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>16 22 15 17 14；六排列順序見解</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>不可能A1/B1/C3/D5</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>root4；右6的left5</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>Floyd：19/18/17；pop後18</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>最大data1074791434；含index1075842061</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>hit≥90%</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>1502/1052ms，題給cyl時間矛盾</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>256KiB</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>2³⁶ entries</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 指標別名與三字元排列的輸出</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. What are printed by each of the following C program?
+void f (int v [ ] , int *w, int *x, int ] , int z [ ] )
+printf (&quot;%d Xn&quot; ,
+int main( )
+int e [ ]
+&amp;eC2+4], e, e+4, &amp;eC2));
+(b) (10%)
+void g (char a [ J, int k, int m)
+if (k
+for (int i — cout &lt;&lt; a [i]
+cout endl;
+for (int i =
+swap (a [k] , // exchange
+swap (a [k) ,
+int main( )
+char a [ ) = &quot; abcde&quot; ;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求原程式輸出。(a)e={10,11,…,20}，呼叫f(&amp;e[2]+4,&amp;e[2+4],e,e+4,&amp;e[2])；f的五個參數依序v,w,x,y,z，先w[2]+=4，再印v[0]、w[2]、x[5]、*(y+3)、z[2]。(b)a=&quot;abcde&quot;，g(a,0,2)；k==m時印a[0..m]，否則對i=k..m先swap(a[k],a[i])、呼叫g(a,k+1,m)、再swap back。原(b)用了C++ cout/swap，完整code見原圖。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)16 22 15 17 14；(b)六行依序abc、acb、bac、bca、cba、cab，各字元間有空格。</strong></p>
+<p>(a)傳入的v=w=e+6、x=e、y=e+4、z=e+2。先做w[2]+=4，改的是e[8]，18變22。故v[0]=e[6]=16，w[2]=22，x[5]=e[5]=15，*(y+3)=e[7]=17，z[2]=e[4]=14。<code>&amp;e[2]+4</code>與<code>&amp;e[2+4]</code>此次恰好相同地址，不能把+4解成4bytes。</p>
+<p>(b)g只交換indices0..m，m=2，因此d/e不參與也不印出。每次recursive call後swap back，下一分支恢復原來prefix；i依序遞增決定輸出順序：</p>
+<pre><code data-language="output">16 22 15 17 14
+a b c
+a c b
+b a c
+b c a
+c b a
+c a b</code></pre>
+<p>原題雖稱C program，(b)使用cout/swap，需以C++並補標準headers/namespace編譯。已實際編譯，逐字核對輸出（含各排列行末空格），並檢查遞迴結束後a仍為abcde。</p>
+<h2 id="q02">Q2 Stack permutation的不可能序列</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Suppose four symbols A, B, C, D are input into a stack sequentially. Four PUSH operations and
+four POP operations are used for the stack. There are some sequences are impossible output from the
+all possible combinations of PUSH and POP. Please give the number of each impossible case with
+Axxx, BXXX, cxxx, Dxxx separately.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>ABCD四個符號依序輸入stack，使用四次PUSH與四次POP。將所有不可能的output permutations按AXXX、BXXX、CXXX、DXXX分類，各有多少個？題目問不可能個數。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：以A/B/C/D起頭的不可能數分別為1、1、3、5。</strong>每個起頭有3!=6種候選，全部24種排列中只有Catalan C₄=14種可行，因此不可能共10種。</p>
+<div class="tablewrap"><table><thead><tr><th>起頭</th><th>不可能的完整輸出</th><th>個數</th></tr></thead><tbody><tr><td>A</td><td>ADBC</td><td>1</td></tr><tr><td>B</td><td>BDAC</td><td>1</td></tr><tr><td>C</td><td>CABD、CADB、CDAB</td><td>3</td></tr><tr><td>D</td><td>DABC、DACB、DBAC、DBCA、DCAB</td><td>5</td></tr></tbody></table></div>
+<p>例如要先D，必先把ABCD全部push，之後只能DCBA，另外5種皆不可；要先A，先pop A後剩BCD的5種stack permutations皆可，唯DBC不可。對其餘各串可模擬：為得到下一個target，持續按ABCD順序push到target出現；若target已壓在另一未pop元素底下便失敗。已枚舉全部合法push/pop交錯並與24個排列交叉核對。</p>
+<h2 id="q03">Q3 BST刪Root後以Inorder successor替代</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) The following numbers are input into an empty binary search tree sequentially: 3, 6, 4, 5, 2, 7,
+I. And, then 3 is deleted from the tree. When a nonleafnode is deleted, its inorder successor will replace
+its position. Please draw the tree after the deletion of 3.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將3,6,4,5,2,7,1依序插入空BST，再刪3。刪nonleaf node時，以inorder successor取代其位置。畫刪除完成後的tree。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：新root為4，其右子樹root6、左child5、右child7；左子樹為2的left child1。</strong>插完3,6,4,5,2,7,1後，3有左右孩子；右子樹最小元素4就是inorder successor。</p>
+<p>將root key改4，再從原6的left child位置刪4。原4只有right child5，所以將6.left改指5。結果：</p>
+<pre><code data-language="tree">        4
+       / \
+      2   6
+     /   / \
+    1   5   7</code></pre>
+<p>Inorder traversal為1,2,4,5,6,7，既刪掉3又保持BST ordering。不能把右子樹root6直接當successor；原題明訂用inorder successor而非predecessor。</p>
+<h2 id="q04">Q4 Floyd建Max heap與第一次Extract</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山111軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (a) (10%) If we use the heap sort method to sort 14, 4, 19, 2, 18, 7, 17, 9, 16, 13 into increasing order,
+the first phase is to build a maximum heap. Please draw the heap tree after the first phase finishes.
+(b) (5%) The second phase of the heap sort is to output the solution. Please draw the heap tree after the
+first maximum is output and the heap is restored.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用heapsort將14,4,19,2,18,7,17,9,16,13排為increasing order。(a)第一phase build maximum heap完成後畫heap tree。(b)第二phase輸出第一個maximum並restore heap後，畫剩餘heap tree。可依卷首指示先說明建堆方法假設。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：先聲明採heapsort標準bottom-up Floyd build。</strong>原array為14,4,19,2,18,7,17,9,16,13，從最後internal node向root逐一sift-down，時間Θ(n)。</p>
+<p>(a)建好heap的level-order為<strong>[19,18,17,16,13,7,14,9,2,4]</strong>：</p>
+<pre><code data-language="tree">             19
+          /      \
+        18        17
+       /  \      /  \
+      16  13    7   14
+     / \  /
+    9  2 4</code></pre>
+<p>(b)root19與最後4交換，heap size減為9，對4做sift-down，依序與18、16、9交換。剩餘heap level-order為<strong>[18,16,17,9,13,7,14,4,2]</strong>：</p>
+<pre><code data-language="tree">             18
+          /      \
+        16        17
+       /  \      /  \
+      9   13    7   14
+     / \
+    4   2</code></pre>
+<p>輸出的19位於sorted區，不留在heap。建堆若用依序insert可以得到另一個合法heap；此答案完整標示所用方法，沒有宣稱heap arrangement唯一。兩個arrays都已檢查每個parent≥children。</p>
+<h2 id="q05">Q5 i-node最大檔案的Data與Index blocks</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山111軟體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+5.
+( 10 % ) Suppose fo symbols A, B, C, D are input into a stack sequentially. Four PUSH operations and
+four POP operations are used for the stack. There are some sequences are impossible output 丘 om the
+all possible combinations Of PUSH and POP. PIease give the number Of each impossible case with
+AXXX, BXXX, CXXX, DXXX separately.
+( 10 % ) The following numbers are input into an empty binary search tree sequentially: 3 , 6 , 4 , 5 , 2 , 7 ,
+1. And, then 3 is deleted 丘 om the tree. When a nonleafnode is deleted, its inorder successor will replace
+its position. Please draw the tree after the deletion Of
+(a) ( 10 % ) lfwe use the heap sort method to sort 14 , 4 , 19 , 2 , 18 , 7 , 17 , 9 , 16 , 13 into increasing order,
+the first phase is to build a maximum heap. PIease draw the heap tree after the first phase finishes.
+(b) ( 5 % ) The second phase of the heap sort is to output the solt 冚 0 Please draw the heap tree after the
+first maximum is output and the heap is restored.
+Given an i-node with ten direct blocks and three levels of indirect blocks and assuming that the sizes
+Ofa Ointer and a block are, res ectivel , 8 b es and 8 Kbytes, answerthe followin uestions.
+試題請隨卷繳回 , 請留意背面是否有題
+
+〔PDF 第 3 頁〕
+※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
+(a) ( 5 % ) How many blocks are needed for the smallest file?
+(b) ( 5 % ) How many blocks are needed for the largest file?
+題號 : 434003
+共 2 頁第 2 頁</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>i-node有10個direct blocks，以及single/double/triple三level的indirect blocks。Pointer size8bytes、block size8KiB。(a)Smallest file需多少blocks？(b)Largest file需多少blocks？題幹在第2頁，問句在第3頁；是否計empty、data/index/i-node的歧義另列。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：題目未說smallest可否為empty，或blocks是否包括indirect metadata；以下分開列明。</strong>每block可放8192/8=1024個pointers，設m=1024。三levels表示single/double/triple indirect各有一個入口，另有10 direct。</p>
+<div class="tablewrap"><table><thead><tr><th>範圍</th><th>data blocks</th><th>indirect index blocks</th></tr></thead><tbody><tr><td>10 direct</td><td>10</td><td>0</td></tr><tr><td>single</td><td>m</td><td>1</td></tr><tr><td>double</td><td>m²</td><td>1+m</td></tr><tr><td>triple</td><td>m³</td><td>1+m+m²</td></tr><tr><td>合計</td><td>1,074,791,434</td><td>1,050,627</td></tr></tbody></table></div>
+<p>(a)若允許empty regular file，不需data block，為<strong>0</strong>；最小nonempty file為<strong>1 data block</strong>，只用direct pointer，不需indirect block。i-node本身屬metadata，是否與其他i-nodes共用一個disk block未給，不能固定再加一整block。</p>
+<p>(b)若只問最多能address多少data blocks：<strong>10+1024+1024²+1024³=1,074,791,434</strong>，最大data bytes為8,804,691,427,328。若問完整存放該最大檔案所需blocks，還要加全部indirect blocks，得<strong>1,075,842,061 blocks（未計i-node所在block）</strong>。不可把data capacity與含索引的disk consumption混為一個數。</p>
+<h2 id="q06">Q6 TLB Hit rate達成100ns額外成本</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , ( 10 % ) A computer whose processes have 4096 pages in their address spaces keeps its page tables in
+memory. The overhead required for reading a word from the page table is 500 nsec• TO reduce this
+overhead, the computer has a TLB, which hOlds 128 (page, frame) pairs and can dO a lOOkup in 50
+nsec. What hit rate IS needed tO reduce the mean overhead tO 100 nsec or assuming thepage
+table CO dO t / miss?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Process address space有4096 pages，page tables在memory；讀PTE word額外500ns。TLB有128組(page,frame)，lookup50ns。要使平均translation overhead≤100ns，需要多少hit rate？原文強調只有TLB miss才consult page table。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：h≥0.9，至少90%。</strong>題目明訂只有TLB miss才consult page table；每次lookup50ns，miss額外讀PTE500ns。平均translation overhead為50+(1−h)500。</p>
+<p>令50+(1−h)500≤100，得1−h≤0.1，h≥0.9。這裡只問translation overhead，不再加最終讀取資料word的時間。128-entry TLB與4096 virtual pages不能單獨決定實際hit rate，仍取決於locality；本題是在求需要達到的門檻。</p>
+<h2 id="q07">Q7 磁碟讀取時間與原題矛盾</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 , (10%)Adiskhas 10000 cylinders, each 、 vith 10 tracks 0f512 blocks. Aseek takes 1 msec percylinder
+moved.lf no attempt is made tO put the blocks Of a file close tO each Other, tWO blocks that are logically
+consecutive (i.e., fOllOW one another in the flle) will require an average seek&#x27; wh1Ch takes 5 msec•lf&#x27;
+however, the operating system makes an attempt tO cluster related blOCkS&#x27; the mean interblock distance
+can be reduced tO 2 cylinders and the average seek time reduced tO 500 microsec• HOW long does it
+take tO read a 100 block file in bOth cases, ifthe rotationallatency is 10 msec and the transfer time is
+20 microsec per block?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>磁碟有10000 cylinders，每cylinder10 tracks、每track512 blocks。Seek每移1cylinder耗1ms。未安排相關blocks相鄰時，logical consecutive blocks平均seek5ms；clustering後mean distance為2cylinders且原印mean seek500μs。Rotation latency10ms、transfer20μs/block，讀100-block file兩種情況各耗多久？保留1ms/cyl與500μs的矛盾。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：採明列mean seek time、每個block一次seek/rotation的通常簡化，未cluster為1502ms、cluster為1052ms；但原題每cylinder 1ms與2-cylinder只需0.5ms互相矛盾。</strong></p>
+<p>每block transfer20μs=0.02ms，rotational latency10ms。依題給平均seek5ms/0.5ms，T_uncluster=100(5+10+0.02)=<strong>1502ms</strong>；T_cluster=100(0.5+10+0.02)=<strong>1052ms</strong>。在此簡化模型改善450ms。</p>
+<p>若優先使用每cylinder 1ms，cluster的2-cylinder seek應為2ms，而非0.5ms，則同模型改為100(2+10+0.02)=<strong>1202ms</strong>。兩種數值不能同時聲稱符合全部題設。</p>
+<p>此外mean interblock seek嚴格只描述後99次轉移，初始seek s₀未給。若分開計，未cluster=1002+99·5+s₀=1497+s₀ ms；cluster=1002+99·0.5+s₀=1051.5+s₀ ms。上面的1502/1052採各情境第一筆也用其平均seek的課本慣例。不能由tracks/blocks資訊自行保證連續讀取不再付rotation，原題沒有給完整layout。</p>
+<h2 id="q08">Q8 Free-memory Bitmap所需容量</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , (10%)Acomputerhas 8 GB ofRAMallocated inunits 0f4 KB. Howmany KB areneededifabitmap
+is used tO keep track Of free memory?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>8GB RAM以4KB單位分配。以bitmap記錄free memory需多少KB？詳解採二進位容量單位。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：256KiB，按題中GB/KB作2的冪單位。</strong>8GiB/4KiB=2³³/2¹²=2²¹個allocation units，每unit只需1bit記錄free/allocated。</p>
+<p>因此bitmap=2²¹bits=2¹⁸bytes=2⁸KiB=256KiB。常見錯誤是每unit用一個byte，會高估8倍；此計數不包括bitmap管理結構的額外metadata。</p>
+<h2 id="q09">Q9 Page table按Virtual pages計Entries</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/111/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山111軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_111_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 10 % ) A machine has 48 -bit virtual addresses and 32-bit physical addresses. Pages are 4 KB• HOW
+many entries are needed for the page table?
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Machine有48-bit virtual addresses、32-bit physical addresses、page4KB。Page table需要多少entries？題目問entries而不是bytes。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：2³⁶=68,719,476,736 entries，指完整flat page table。</strong>Page size4KiB=2¹²bytes，48-bit VA有VPN48−12=36bits，每個possible virtual page一個PTE，所以2³⁶。</p>
+<p>32-bit PA只使physical frame number為20bits，影響每PTE內frame欄的寬度，不將entry數降為2²⁰。若實作multi-level/sparse page tables，實際allocated storage可隨映射範圍減少；題問的是完整virtual address space需對應的entries，且沒有給PTE bytes，不能從此直接算總byte容量。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

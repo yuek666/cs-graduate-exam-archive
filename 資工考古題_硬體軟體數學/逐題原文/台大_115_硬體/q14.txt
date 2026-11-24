@@ -1,0 +1,27 @@
+﻿14 10 ts Regarding system desiB1 and scheduling, consider the following system and requirements:
+• There is one CPU executing tasks. The CPU cannot execute multiple tasks at the same time, and the task execution is
+nonpreemptive.
+• There are two queues of tasks: Sl, s2, ..., sm and u, t2, ..., tn. The task execution must follow the order of each queue, meaning
+that Si must be executed before sj if i < j, and ti must be executed before tj if i < j.
+• Each task has its arrival time: Al, A2, ...,Am and Bl, B2, Bn, representing the earliest time that the CPU can execute the task.
+• Each task has its execution time on the CPU: El, E2, ..., Em and Fl, F2, ..., Fn, representing the time from the start to the
+completion of the execution of the task.
+• The execution between two tasks has a switching time, representing the required time switching from the completion of the
+execution of one task to the start of the execution of the other task. The switching time of the tasks from the same queue is W,
+and the switching time of the tasks from different queues is W*.
+• The goal of system design is to decide the start time of each task so that the requirements above are satisfied and the completion
+of the last-completed task (which is either sm or tn) is minimized.
+•ven the following problem instance with m = n = 7, W = I, and W* = 3:
+Task
+Arrival Time (Ai) 25 50 100 107 108 141
+Execution Time (ED 16 8 24 8 10 5 4
+Task t2 t3 t4 t5 t7
+Arrival Time (Bi) 25 50 75 101 108 142
+Execution Time (FD 16 4 4 6 4 16
+e minimized objective is I OOX + IOY+ Z, where X, Y, Z are integers and O X, Y, Z S 9. Select correct description(s).
+A) There are multiple optimal solutions to this problem instance (some tasks can have different start times that lead to the minimized
+bjective).
+B) There exists a polynomial time (to m and n) algorithm which solves the problem optimally.
+C)X+Y+Z= 12.
+D) Y2+ Z2 < 50.
+30.

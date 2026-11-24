@@ -1,0 +1,219 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中山110｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山110｜軟體逐題詳解</h1>
+<p>本卷共9題，已逐題分析全部題號。 其中8題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>9原主題號及全部小問全三段，2內容頁先補記。S7原pre/in標籤集合不一致，保留無相容樹並明示兩修正示例。完整320000陣列writes含instruction-page LRU、磁碟各軌跡、hash/AVL驗算，C輸出已實際編譯；POSIX題依API追蹤，未冒稱Windows執行。新增AVL前後雙圖與放大。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>1:Hello，scanf回assignment1</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>FCFS3155/LOOK1465/CLOOK1555/SCAN1815/CSCAN1925</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>hit≥80%</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>empty0B；max9016003946217472B</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>column160000/row3200faults</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>4；102 85，C實編譯</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>原A重複缺C無樹；兩明示修正見解</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>0:19/1:35/3:24/5:3/6:22/8:16/11:9</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>BST+全節點balance；root8→6，附雙圖</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Pipe、Dup與Scanf的回傳值</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 10 % ) What would the output ofthe following C program? ( Ⅳ 0 , , &quot; areforrefeænce
+#include &lt;stdio , h&gt;
+*1nc1ude &lt;unistd , h&gt;
+#include &lt;sys/types. h&gt;
+#include &lt;sys/vait , &gt;
+int main()
+int f 〔 2 〕 ,
+pipe (fd) ;
+pid-t pid fork 0 ;
+if (pid &gt; 0 ) (
+close(fd[l 〕 );
+c10se(O) ;
+dup(fd[O]);
+c10se(fdLOJ);
+int status;
+vaitpid()l , &amp;status , 0 ) ,
+char buf L128 〕 ;
+int n · scanf(&quot;%s&quot;, buf);
+printf(&quot;%d:%s\n&quot;, , buf) ,
+else if (pid - 0 ) (
+close ()d 〔 0 〕 ) ;
+close ( 1 ) ;
+dup(fdLIJ) ;
+close ()d 〔 (l) ;
+(voad*) 0 ) ;
+execl ( &#x27; &#x27; /bin/echo&quot;
+&#x27; &#x27; he110 &quot;
+&#x27; orld ! &#x27; &#x27;
+else (
+return 1 ,
+return 0 ;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>問原C/POSIX程式輸出。先pipe及fork；parent關pipe寫端、close stdin後dup讀端、關原讀descriptor、waitpid，再n=scanf(&quot;%s&quot;,buf)、printf(&quot;%d:%s\n&quot;,n,buf)。Child關讀端、close stdout後dup寫端、關原寫descriptor，再execl(&quot;/bin/echo&quot;,&quot;echo&quot;,&quot;Hello&quot;,&quot;world!&quot;,NULL)。完整原碼與fd操作順序保留原頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：標準POSIX、原fd0/1/2皆開啟且系統呼叫成功時，輸出<code>1:Hello</code>再換行。</strong>本題依API語意追蹤；本機僅有Windows編譯環境，未將此POSIX原碼冒稱已實際執行。</p>
+<p>fork後parent關pipe寫端，close(0)後dup讀端，最低可用descriptor為0，所以stdin改接pipe；再關原read descriptor。Child關讀端，close(1)後dup寫端使stdout接pipe，執行/bin/echo，將<strong>Hello world!</strong>與換行寫進pipe。</p>
+<p>Parent的stdout仍是原stdout；waitpid等child完成後，scanf(&quot;%s&quot;,buf)只讀第一個空白分隔字Hello，回傳成功指派的欄位數<strong>1</strong>，不是讀入字元長度5。printf(&quot;%d:%s\n&quot;,n,buf)因此印1:Hello。world!仍是pipe後續未讀資料，不是另一行由parent輸出。原echo參數的H為大寫。</p>
+<h2 id="q02">Q2 五種磁碟排程的實際移動</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. ( 10 % ) Suppose that a disk drive has 1001 cylinders, numbered from 0 tO 川 Ⅸ ). The drive is currently serving
+a request at cylinder 175 , and the previous request was cylinder 125. The queue Of pending requests, in
+FIFO order,is
+50 , 500 , 225 , 825 , 350 , 550 , 400 , 600 , 100.
+Starting from the current head position, what is the t d tt ()n cylinders) thatthe disk arm moves tO
+satisfy all the pending requests for each 0f the tOIIowing disk scheduling algorithms?
+(a) ( 2 % ) FCFS
+(b) ( 2 % ) LOOK
+(c) ( 2 % ) 0L00K
+(d) ( 2 % ) SCAN
+(e) ( 2 % ) C-SCAN</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>磁碟cylinders0..1000，目前175、前次125。FIFO請求50,500,225,825,350,550,400,600,10,100。從目前位置開始，分別求(a)FCFS、(b)LOOK、(c)C-LOOK、(d)SCAN、(e)C-SCAN完成全部請求的總移動cylinders。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：FCFS3155、LOOK1465、C-LOOK1555、SCAN1815、C-SCAN1925 cylinders。</strong>起點175、前次125，沿用向上方向；計入回繞的實際磁頭移動，最後一個pending request完成即停止。</p>
+<div class="tablewrap"><table><thead><tr><th>方法</th><th>依序移動/服務；括號為端點</th><th>總距離</th></tr></thead><tbody><tr><td>FCFS</td><td>50,500,225,825,350,550,400,600,10,100</td><td>3155</td></tr><tr><td>LOOK</td><td>225,350,400,500,550,600,825,100,50,10</td><td>650+815=1465</td></tr><tr><td>C-LOOK</td><td>225,350,400,500,550,600,825,10,50,100</td><td>650+815+90=1555</td></tr><tr><td>SCAN</td><td>225,350,400,500,550,600,825,(1000),100,50,10</td><td>825+990=1815</td></tr><tr><td>C-SCAN</td><td>225,350,400,500,550,600,825,(1000),(0),10,50,100</td><td>825+1000+100=1925</td></tr></tbody></table></div>
+<p>SCAN反轉須到磁碟端1000，LOOK只到最後請求825；Circular只在向上方向服務，回低端時不順便服務。若某教材不計circular jump，數字會不同，但題目問磁臂實際總distance，本答案已明示計入。各路徑已逐段差值加總核算。</p>
+<h2 id="q03">Q3 TLB所需命中率</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山110軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 10 % ) A computer whose processes ha 、 &#x27;e 2048 pages in their address spaces keeps its page tables in memory.
+The overhead reqmred for reading a word from the page table is 500 nsec. TO reduce this 0 、 erhead, the
+computer has a TLB, which holds 32 (page, frame) pairs and can d0 a 100kup in 50 nsec. What hit rate is
+needed tO reduce the mean overhead tO 150 nsec or less, g 丆 ㄥ 0 d r 0 the p
+挔 e read?
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Process位址空間2048pages，讀記憶體page-table word的overhead500ns；TLB可存32組page/frame、查詢50ns，且先查TLB再讀page table。要使平均翻譯overhead≤150ns，hit ratio至少多少？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：至少80%。</strong>題目問地址翻譯的overhead，不把最後真正資料存取再加一次。先查TLB50ns，hit後不需讀page table；miss再花500ns讀PTE。</p>
+<p>平均overhead=h·50+(1−h)·550=50+500(1−h)≤150，得1−h≤0.2、h≥0.8。TLB有32entries、process有2048pages不表示命中率固定32/2048；命中率還依reference locality，本題只求達時間目標的門檻。</p>
+<h2 id="q04">Q4 四層Indirect Inode的容量</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 · ( 10 % ) Given a UNIX 卜 node with sixteen direct blocks and four levels of indirect blocks (i.e., a single, a
+double, atriple, andaquadruple) and assumingthatthesizesofapointerandablockare,respectively, 8 bytes
+and 8 Kbytes, answer the following questions.
+(a) (5%)What would bethesize ofthesmallest fileallowed in bytes?
+(b) ( 5 % ) Whatwouldbe thesizeofthe largestfile allowedin bytes?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>UNIX inode有16個direct blocks與single/double/triple/quadruple各一個indirect pointer，pointer8B、block8KiB。(a)最小檔案允許多少bytes？(b)最大檔案多少bytes？邏輯檔長與已配置block空間分開說明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)最小logical file為0B；(b)9,016,003,946,217,472B。</strong>UNIX可有empty file；若另限nonempty logical file，最小1B；若問最小已分配data block，才是8KiB，這些不是同一個量。</p>
+<p>一個8KiB index block能存8192/8=1024個指標。16個direct pointers及single/double/triple/quadruple間接各一個，最多指向<strong>16+1024+1024²+1024³+1024⁴</strong>個data blocks。</p>
+<p>乘每塊8192B即為上述最大資料byte數。這不把索引塊、inode本體再加進logical file length；也未自行加上題目未給的其他filesystem/i_size實作上限。</p>
+<h2 id="q05">Q5 Row-Major初始化的缺頁數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 10 % ) Consider the two-dimensional array a:
+double a 囗囗 double 〔 400 〕 〔 400 〕 ;
+whereeachdoubleoccupies 8 bytesanda[0] 〔 0 」 is atlocation400,inapaged system 、 vith pages ofsize40()
+bytes. A small process is in page 0 (locations 0 to 399 ) for manipulating the matrix; thus, every instruction
+fetch willbe frompage 0 , Forthreepage frames, how manypagefaults are generated by the following array
+initializationloops, usingLRUreplacementand assuming 0 ) pageframe 0 has theprocessin it, ( 2 ) theother
+twoareinitiallyempty, and(3) the array is storedin memory row-major.
+(a) ( 5 % )
+for (int j 0 ; j &lt; 400 ; j++)
+for (int i
+0 ; i &lt; 400 ; i++)
+(b) ( 5 % )
+for (int i = 0 ; i &lt; 400 ; i++)
+for (int j = 0 ; j &lt; 400 ; jH)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>400×400的row-major double陣列，每元素8B、a[0][0]在地址400，page400B。三個frames中frame0已含程式page0、其他兩空，每次取指都用page0。LRU下初始化全陣列：(a)j外圈、i內圈寫a[i][j]=0；(b)i外圈、j內圈同樣寫0，分別多少page faults？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)160,000faults；(b)3,200faults。</strong>page400B可放50個double；矩陣共400²個double，且a[0][0]從地址400即page1邊界開始。指令page0已在frame且每次取指會使用它，所以三frames只容納兩個可輪替data pages；初始code page不另算一次fault。</p>
+<p>(a)j外圈、i內圈沿column訪問，row-major相鄰row相差400·8=3200B，即8pages。一輪走400個不同pages，兩data frames留不住下一輪還會用的各row；因此每次write都fault，共400²=160,000。</p>
+<p>(b)i外圈、j內圈連續走整個data區，每page50個double，載入後可把該page寫完才到下一頁，共(400²·8)/400=<strong>3200pages/faults</strong>。已逐次模擬兩個完整160,000-write序列，並在資料引用間加入page0取指，核LRU結果；未漏算程式頁占一frame。</p>
+<h2 id="q06">Q6 Lowbit與XOR消去</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 10 % ) What are printed by each ofthe followingprogram segments&#x27;?
+(a) ( 5 % )
+int a = 48 ;
+(b) ( 5 % )
+int a = 68 , b = 34 , c = 25 ;</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原兩段程式印什麼？(a)int a=48；printf整數(a&amp;(-a))&gt;&gt;2。(b)a=68,b=34,c=25；依序印a^a^b^a與(a^b^c^b^a^c^a)+17，^為XOR。二補數假設在答案開頭明示。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)4；(b)102 85。</strong>採一般二補數int，原卷允許先明說必要assumptions。</p>
+<p>(a)48=二進位110000，a&amp;−a取最低位的1，得16，再右移2得4。被shift的是正16，不涉及負數右移的另一層語意。</p>
+<p>(b)XOR有x^x=0且可交換結合，a^a^b^a=b^a=34^68=102。第二式a^b^c^b^a^c^a中b/c各兩次抵消，a三次留一次，所以再加17為68+17=85。原碼兩段已以C17實際編譯執行，輸出4與102 85。</p>
+<h2 id="q07">Q7 前序與中序字元不一致</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (10%) Suppose that the preorder sequence of a binary tree is ABCDEFGH, and the inorder sequence is
+ABDAFGHE. What is the postorder sequence of the binary tree ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原前序ABCDEFGH、中序ABDAFGHE，求後序。原圖已放大核對：中序確有兩個A而缺C；解析不得把原字串默改成另一個。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原題無相容的樹，因此不能給唯一postorder。</strong>放大原圖確認preorder為<strong>ABCDEFGH</strong>，inorder確為<strong>ABDAFGHE</strong>。</p>
+<p>前者A至H各一次；後者A兩次、沒有C。同一棵帶標籤二元樹的任意遍歷都必列出相同的標籤multiset，這個必要條件已不成立，甚至尚未進入遞迴分左右子樹就可判矛盾。</p>
+<p>僅作明示假設的修正示例：若把inorder第一個A改C成CBDAFGHE，postorder為<strong>CDBHGFEA</strong>；若改第二個A成C，變ABDCFGHE，則為<strong>DHGFECBA</strong>。兩者都可重建但答案不同，證明不能自行挑一處改字後冒充原題解。已以multiset比對及兩個條件重建分別核驗。</p>
+<h2 id="q08">Q8 從i1開始的Rehash</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (15%) In the hash method, suppose that a rehash frnction hi(x)=(5i+x) mod 13 is applied sequentially
+when a new element is inserted into the hash table, but a hash collision occurs. In other words, ) is
+applied for the first time; ) is applied if a hash collision occurs; h3( ) is applied if a hash collision
+occurs again; and so on. What is the content of the hash table after the elements 35, 22, 9, 24, 16, 19, 3,
+are inserted sequentially into an empty hash table of size 13, indexed as O through 12 ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>空hash table大小13、index0..12。Rehash hᵢ(x)=(5i+x)mod13，第一次用h₁、碰撞再h₂/h₃依序。插入35,22,9,24,16,19,3後，列出全部table內容。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：index0..12為[19,35,空,24,空,3,22,空,16,空,空,9,空]。</strong>原明定第一次h₁，不能從h₀開始。</p>
+<div class="tablewrap"><table><thead><tr><th>key</th><th>嘗試的slots</th><th>最終slot</th></tr></thead><tbody><tr><td>35</td><td>1</td><td>1</td></tr><tr><td>22</td><td>1,6</td><td>6</td></tr><tr><td>9</td><td>1,6,11</td><td>11</td></tr><tr><td>24</td><td>3</td><td>3</td></tr><tr><td>16</td><td>8</td><td>8</td></tr><tr><td>19</td><td>11,3,8,0</td><td>0</td></tr><tr><td>3</td><td>8,0,5</td><td>5</td></tr></tbody></table></div>
+<p>每次碰撞i加1，再計(5i+x)mod13。因gcd(5,13)=1，每個key的probe sequence可走遍全部13格，不會在表未滿時困於較短循環。表與每次i/slot已直接模擬核對。</p>
+<h2 id="q09">Q9 AVL定義與插入前後圖</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山110軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (a) ( 5 % ) PIease give the definition of AVL binary searchtree.
+(b) ( 5 % ) Assume thatthe initial AVL tree is empty. Please drawthe AVL tree afterthe numbers 8 , 9 , 6 ,
+3 and 2 are inserted into the tree sequentially.
+(c) ( 5 % ) PIease draw the AVL tree after the number 5 is inserted into the above AVL obtained in (b).
+試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a)定義AVL BST。(b)從空樹依序插8,9,6,3,2並畫樹。(c)再插5並畫新AVL。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)BST且每個節點左右高度差絕對值≤1；(b)根8；(c)再插5後根6。</strong>定義須同時保留BST排序與每個節點的平衡條件，不能只檢根。</p>
+<p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1110_AVL.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1110_AVL.svg" alt="中山110 AVL兩階段" loading="lazy"></a></p>
+<p><a href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1110_AVL.svg">放大AVL圖</a></p>
+<p>(b)插8,9,6,3後仍平衡；插2讓6的左側形成3→2的LL，對6右旋。結果根8、左3（子2/6）、右9，如上圖。</p>
+<p>(c)再插5，先成6的左子，導致8左重且左子3右重，是LR。先對3左旋、再對8右旋，得到根6、左3（子2/5）、右8（右子9），如下圖。已以標準AVL插入與高度更新逐次核對兩棵樹，圖的連結也按此結果繪製。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

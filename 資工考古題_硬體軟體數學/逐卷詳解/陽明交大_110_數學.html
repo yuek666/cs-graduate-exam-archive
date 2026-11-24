@@ -1,0 +1,333 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陽明交大110｜數學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大110｜數學逐題詳解</h1>
+<p>本卷共10題，已逐題分析全部題號。 其中8題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>10個原主題號全部小問三段；5頁先核原圖補記入Markdown。Q7原E recurrence與incidence名稱、Q10 −24皆保留正確原印。Q8(h)任意V缺finite-dimension前提、Q9(d)2×2 b卻要求2×1投影，分條件解析，不把原題默改。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>0，702的中位</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>16；依finite定義及proper subset證明</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>max g·l^(n−1)；min l·g^(n−1)</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>2132</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>x³(1−x⁵)(1−x⁴)/(1−x)³</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>RST三性分別保留</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>T F F F F，最短path三條</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>有限維TFTFFTF TFT；h一般V需條件</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>a iv；b iii；c−1/3,1/3；d型別不符；e11,3,1</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>T/T/20；G100=3·2¹⁰⁰+2⁵²；任意k證明</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 偶數連接小數的第1000位</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大110數學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (5 points) Consider the following real number:
+0.02468101214161820 ..
+The 1st digit after the decimal point is O; the second digit is 2; the 13th digit
+is 6; etc. What is the 1,000th digit after the decimal point?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>小數0.02468101214161820…由0,2,4,…各非負偶數連接。首digit0、第二digit2、第13digit6，求小數點後第1000個digit。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：0。</strong>小數依序串接0,2,4,6,8,10,12,…。一位偶數5個，貢獻5digits；兩位偶數10至98共45個，貢獻90digits，累計95。</p>
+<p>第1000位落在三位偶數區，為此區第1000−95=905位。905−1=904=301·3+1，故落在zero-based第301個三位偶數，即100+2·301=702的第2個digit，為0。已直接串接數列核對第13位6及第1000位0，避免把起首0略去。</p>
+<h2 id="q02">Q2 Set去重與無限集合的定義證明</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大110數學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (15 points)
+(a) (5 points)
+Let P = {2, (2)}, (2), (2, 2), {2, (2), (2), 2}, 2), (2, 2),
+How many elements are there in 2P (which is the set of all subsets of P)?
+(b) (5 points) What is the definition of an infinite set W?
+(c) (5 points) Let N be the set of natural ntlmbers. Assume that we already
+know N is an infinite set. Let S = {k/ 2n I n = O, 1, 2, . ; k e N}. Note that
+/ in this question is the division of real numbers. For example, 5/2 = 2.5.
+Prove that S is an infinite set strictly according to your definition of an infi-
+nite set.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a)P={2,{(2)},{(2),(2)},(2),(2,2),{2,(2),(2)},{(2,2),(2,2),((2),2)}}，求power set 2ᴾ的elements數。(b)給infinite set W的definition。(c)N為natural numbers且已知infinite，S={k/2ⁿ|n=0,1,…;k∈N}，除法為實數除法，例如5/2=2.5。嚴格依(b)的definition證S infinite。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)16；(b)(c)以「不是finite set」定義並證明，另給proper-subset bijection見證。</strong></p>
+<p>(a)單獨括號(2)只是數字2；{(2)}={2}，{(2),(2)}亦={2}，{2,(2),(2)}仍={2}。Ordered pair (2,2)則與數字2、singleton set {2}不同；((2),2)也是(2,2)，最後那個集合因此只含此pair。</p>
+<p>所以P實際只有<strong>2、{2}、(2,2)、{(2,2)}</strong>四個不同元素，|2ᴾ|=2⁴=16。不能將原列重複寫法當成七個互異元素。</p>
+<p>(b)定義：W finite指存在m≥0，使W與{1,…,m}有bijection（m=0為empty）；W infinite指不滿足此條件。</p>
+<p>(c)S={k/2ⁿ:n≥0,k∈N}含N，因取n=0即得每個k。若S finite，N作其subset也必finite：限制S至有限index集合的bijection即可給N有限個indices，重新編號得到finite enumeration，與已知N infinite矛盾。因此按(b)定義S infinite。</p>
+<p>若課程採Dedekind定義「與某個proper subset等勢」，亦可直接構造f:S→S+1，f(x)=x+1。對x=k/2ⁿ，x+1=(k+2ⁿ)/2ⁿ仍在S；f對image為bijection，但1/2∈S不在S+1（S皆nonnegative），故S+1⊊S。這提供與該另一種定義完全對應的證明，不只說S有很多元素。</p>
+<h2 id="q03">Q3 固定GCD與LCM下的乘積極值</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大110數學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 , ( 5 points) Assume n ~ 2. Let 一 4 = , ,
+necessarily distinct) natural numbers. Let 9 = gcd@1.T2,
+, ) , Assume , 9 , and / are appropriate fixed integers. Let
+1 , .T2 ,
+•xn, the product Of What is the largest possible value Of
+p in terms 0f &quot; , , and What is the smallest possible value 0f P in terms
+Of n, 9 , and / ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n≥2，x₁..xₙ為不必互異的natural numbers，g=gcd(x₁,…,xₙ)、l=lcm(x₁,…,xₙ)為適當固定整數。以n/g/l表示product p=x₁…xₙ的最大與最小可能值。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：最大g·lⁿ⁻¹，最小l·gⁿ⁻¹。</strong>採positive整數且g|l，n≥2，原題允許xᵢ重複。</p>
+<p>對任一prime p，令g與l的exponents為α≤β。各xᵢ的exponents aᵢ介於α與β，且至少一個取α、至少一個取β。因此(n−1)α+β≤Σaᵢ≤α+(n−1)β，對所有primes相乘，便得下上界。</p>
+<p>下界可由(g,g,…,g,l)達成；上界可由(g,l,…,l)達成，兩組的gcd/lcm確為g/l，所以是可達的minimum/maximum。n=2時兩界皆gl，回到兩數乘積=gcd·lcm。已對小g/l與n2/3的全部可用tuples核對。</p>
+<h2 id="q04">Q4 1000至5000排除三種倍數</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( 5 points) HOW many integers between 1000 and 5000 are not divisible by 4 , 5 , or
+6 ?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>1000至5000之間，有多少integers不被4、5或6任一者整除？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：2132。</strong>按含端點計，共4001個整數。4/5/6的倍數個數分別1001、801、667；兩兩LCM20/12/30的倍數分別201、333、133；三者LCM60的倍數67。</p>
+<p>Inclusion–exclusion給至少被一者整除者1001+801+667−201−333−133+67=1869，故不被任何一者整除者4001−1869=<strong>2132</strong>。</p>
+<p>端點1000與5000本來都被4/5整除，所以若between採不含端點，最後排除後的答案仍相同。已逐一檢查區間整數核對，不能把「not divisible by4,5,or6」只解成不是三者共同倍數。</p>
+<h2 id="q05">Q5 受限整數解的Generating function</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 5 points) Let ak be the number ofintegersolutions Of XI 十 X2 十 X3 = where
+XI ~ 2 , 1 X2 5 , and 0 X3 3 · Show the generating function for {ak).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>aₖ為x₁+x₂+x₃=k的integer solutions數，限制x₁≥2、1≤x₂≤5、0≤x₃≤3。寫出序列{aₖ}的generating function。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：Σₖ₌₀∞aₖxᵏ=x³(1−x⁵)(1−x⁴)/(1−x)³。</strong>x₁≥2給x²+x³+…=x²/(1−x)；1≤x₂≤5給x+x²+…+x⁵=x(1−x⁵)/(1−x)；0≤x₃≤3給1+x+x²+x³=(1−x⁴)/(1−x)。</p>
+<p>三者相乘，每個選出的monomial對應一組(x₁,x₂,x₃)，exponents相加正好k，所以xᵏ係數為所求aₖ。最小sum為3，生成函數也以x³起頭。已用bounded tuples與分式展開係數核對k0至29。</p>
+<h2 id="q06">Q6 Equivalence relations交集仍為Equivalence</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , ( 5 points) Let RI and R2 be equivalence relations on the set S. Prove that RI n
+R2 iS an equivalence relation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>R₁/R₂皆為同一set S上的equivalence relations，證R₁∩R₂亦為equivalence relation。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：R₁∩R₂為equivalence relation。</strong>對所有x∈S，兩個relations皆含(x,x)，故intersection反身。</p>
+<p>若(x,y)∈R₁∩R₂，分別用R₁/R₂的symmetry得(y,x)同時在兩者，所以intersection對稱。若(x,y)、(y,z)同在intersection，分別用兩者的transitivity得(x,z)也同在兩者，所以遞移。</p>
+<p>Reflexive、symmetric、transitive三性俱備，證畢。此證法不要求R₁=R₂；也不能把intersection的結論直接改成union，union一般不保證transitivity。</p>
+<h2 id="q07">Q7 Hypercube與加權圖的五個判斷</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大110數學原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 ·
+( 5 points) HOW many integers between 1000 and 5000 are not divisible by 4 , 5 , or
+6 ?
+( 5 points) Let ak be the number ofintegersolutions Of XI 十 X2 十 X3 = where
+XI ~ 2 , 1 X2 5 , and 0 X3 3 · Show the generating function for {ak).
+( 5 points) Let RI and R2 be equivalence relations on the set S. Prove that RI n
+R2 iS an equivalence relation.
+Please answer TRUE or FALSE for the following statements and give CONCISE
+explanations.
+( b)
+( 2 points) A simple graph is called regular if every vertex Of this graph has
+the same degree. An n-cube, denoted by Qn, is a graph that has vertices
+representingthe 2 bitstrings oflength n.Twovertices are adjacentifand
+only if the bit strings that they represent differ in exactly one bit position.
+Qn is regular.
+( 2 points) Let and En respectively be the numberofvertices and edges
+of Qn, the n-cube.Then, = 1 , 2 = 4 , and + 1 = 2 十 ·
+( 2 points) The complete bipartite graphs K23 and K3 3 are planar.
+( 2 points) There are exactly 2 shortest paths between and in the
+graph represented by the adjacency matrix
+0 0 0
+1 0 1
+1 1 0
+0 1 1
+with | el | = 1 e2 | = 2 , | e3 | = 1 , | e4 丨 = 4 , 丨 % | = 1 , 丨 | = 4 , l%l—
+( 2 points) ln the graph given by the previous question, there exists an Euler
+path from 5 tO VI.
+e1 e2 e3 e4
+1 0 0 0
+0
+1
+0
+0
+5.
+0
+1
+0
+0
+1
+e6 e7
+0 1
+1 1
+1 0
+0 0
+0 0</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>T/F並簡述。(a)Qₙ的vertices為長n bitstrings，兩者恰差一bit才相鄰，Qₙ為regular。(b)Vₙ/Eₙ為其vertex/edge數，原稱E₁=1、E₂=4、Eₙ₊₁=2Vₙ+Eₙ。(c)K₂,₃與K₃,₃皆planar。(d)原5×7 vertex–edge表的加權圖，v₁到v₂恰有2 shortest paths；edges為v₁v₃:1、v₃v₄:2、v₄v₅:1、v₃v₅:4、v₂v₅:1、v₂v₃:4、v₁v₂:5。(e)該圖有v₅到v₁的Euler path。原表被稱adjacency，實際依incidence解讀。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)T、(b)F、(c)F、(d)F、(e)F。</strong></p>
+<p>(a)每個n-bit vertex可翻轉任一位，恰有n個不同neighbors，Qₙ為n-regular。(b)正確recurrence是Eₙ₊₁=2Eₙ+Vₙ（兩份Qₙ加matching edges）；原印卻是2Vₙ+Eₙ，n=1給5而E₂=4，故false。</p>
+<p>(c)K₂,₃ planar，但K₃,₃ nonplanar，合取敘述false。(d)原說adjacency matrix但5×7表實為vertex–edge incidence，按每column兩個1讀邊。v₁到v₂的minimum length為5，共三條simple paths：v₁→v₂；v₁→v₃→v₂；v₁→v₃→v₄→v₅→v₂，長分別5、1+4、1+2+1+1。故不是恰兩條。</p>
+<p>(e)各degree依v₁..v₅為2,3,4,2,3，兩個odd vertices是v₂/v₅。連通圖的open Euler trail需以odd vertices為兩端，因此可從v₅到v₂，不能從v₅到even-degree的v₁。已枚舉全部simple paths核對最短路徑數與degree條件。</p>
+<h2 id="q08">Q8 十個Linear algebra判斷與有限維前提</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p03.webp" alt="陽明交大110數學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , ( 10 (t) True or false: NO need to justify your answer. No credit for unanswered questions.
+lncorrect answers will deduct the credit until zero point is earned in this section.
+(a) (correct: 1 ; incorrect: -1 ; unanswered: 0 ) For any square real matrix 一 4 丆十一 4 is
+always symmetric.
+(b) (correct: 1 ; incorrect: -1 ; unanswered: 0 ) For a square real matrix 」 4 , if Ax = 0
+has a non-zero solution, then 一 4 is invertible.
+(c) (correct: 1 ; incorrect: · 1 ; unanswered: 0 ) 巜 0 , 0 , 0 ) ) is the orthogonal complement
+of R3 in R3.
+(d) (correct: 1 ; incorrect: 1 ; unanswered: 0 ) Let be a m × real matrix, where
+m &lt; &quot; , with full row rank. Ax = b has either 0 or 1 solution.
+(e) (correct: 1 ; incorrect: · 1 ; unanswered: 0 ) Let v be a vector in S and u be a vector
+such that &lt; u,v &gt; = 0 , then u S-L.
+(f) (correct: 1 ; incorrect: -1 ; unanswered: 0 ) Let 一 4 be a symmetric matrix. C ( 一 4 丆 )
+and N(AT) are orthogonal complement.
+(g) (correct: 1 ; incorrect: -1 ; unanswered: 0 ) Let ul “ … , un be linearly dependent.
+Then ul, … .,un—l are linearly dependent.
+(h) (correct: 1 ; incorrect: -1 ; unanswered: 0 ) Let U be a subspace of a vector space V.
+Then ( U 丄 ) 丄
+(i) (correct: 1 ; incorrect: -1 ; unanswered: 0 ) The null space of 一 4 is equal to the column
+space 0f 一 4 4.
+correct: 1 ; incorrect: -1 ; unanswered: 0 ) Let 」 4 and 召 be n × n real matrices.
+Then, k ( 一 4 min(rank(A), rank(B))</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>十個T/F：(a)任意實square A的Aᵀ+A symmetric。(b)Ax=0有非零解則A invertible。(c){(0,0,0)}為R³在R³內的orthogonal complement。(d)m&lt;n且A full row rank，Ax=b有0或1solution。(e)v∈S且u⊥v，則u∈S⊥。(f)A symmetric，C(Aᵀ)與N(Aᵀ)互為orthogonal complements。(g)u₁..uₙ dependent則前n−1個也dependent。(h)U是vector space V的subspace則U⊥⊥=U。(i)N(A)=C(AᵀA)。(j)實n階A/B有rank(AB)≤min(rankA,rankB)。原(h)沒有明列finite dimension，詳解分條件。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：通常有限維Euclidean課程模型下依序T/F/T/F/F/T/F/T/F/T；原(h)只寫任意vector space V，若容許無窮維inner-product space，雙正交補未必回原U。</strong></p>
+<div class="tablewrap"><table><thead><tr><th>項</th><th>判斷與理由</th></tr></thead><tbody><tr><td>(a)T</td><td>(Aᵀ+A)ᵀ=A+Aᵀ。</td></tr><tr><td>(b)F</td><td>Ax=0有非零解即kernel非零，A singular。</td></tr><tr><td>(c)T</td><td>在R³與所有向量垂直者只有0。</td></tr><tr><td>(d)F</td><td>full row rank m&lt;n時，每個b都有解，nullity n−m&gt;0，所以無限多解。</td></tr><tr><td>(e)F</td><td>只與S某一個v垂直不足；S=span(e₁,e₂)、v=e₁、u=e₂是反例。</td></tr><tr><td>(f)T</td><td>C(A)⊥=N(Aᵀ)；A symmetric令C(Aᵀ)=C(A)，故兩者互補。</td></tr><tr><td>(g)F</td><td>例如e₁,e₂,e₁+e₂ dependent，刪最後後e₁,e₂ independent。</td></tr><tr><td>(h)有限維T</td><td>U⊆U⊥⊥且dimensions相同，故相等；一般無窮維需額外條件。</td></tr><tr><td>(i)F</td><td>A=I時N(A)={0}，但C(AᵀA)=全space。</td></tr><tr><td>(j)T</td><td>AB的image含於image A，且經B後dimension至多rank B，所以rankAB≤兩者min。</td></tr></tbody></table></div>
+<p>原(h)的具體無窮維反例：V為所有finite-support實sequences，inner product為Σxᵢyᵢ；U={x∈V:Σxᵢ=0}。若z∈U⊥，對所有eᵢ−eⱼ內積0，故z所有coordinates相同；finite support迫使z=0，因此U⊥={0}、U⊥⊥=V≠U。這說明不能不經前提就把一般V的敘述視為普遍真；原卷慣用有限維答案與嚴格範圍分開列明。</p>
+<h2 id="q09">Q9 五組Subspace與Projection計算</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=3">PDF第3頁</a>、<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p03.webp" alt="陽明交大110數學原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p04.webp" alt="陽明交大110數學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+9. ( 15 (t) Multiple choice questions and fill-in-the-blank questions. NO need to justify your
+answer. NO credit for unanswered questions. lncorrect answers will deduct the credit until
+zero point iS earned in this section.
+(a) (correct: 3 ; incorrect: -1 ; unanswered: 0 ) Let Ⅳ be a subspace of Rn and WL
+denotes its orthogonal complement. If WI is a subspace of IRTI such that x e WI, then
+xTu = 0 for all u e WL. Justify whether the following statements are true or false.
+(i) dim()+ ) dim (WL)
+(ii) dim(WiL ) dim(W)
+(iii) dim()+ ) ~ dim (W)
+(iv) dim(WiL ) ~ dim(Wl)
+(b) (correct: 3 ; incorrect: -1 ; unanswered: 0 ) Let A be a 7 × 5 matrixwith r ( 一 4 ) = 5.
+Justify whether the following statements are true or false.
+(i)
+(ii)
+(iii)
+(iv)
+There exists at least one b e R7 such that Ax = b has infinite number of least square
+solutions.
+For any b e R7 Ax = b has infinite number of solution.
+There exists at least one b R7 such that Ax = b has a unique least square solution.
+For any b e R7 」 4x = b has a unique solutio
+
+〔PDF 第 4 頁〕
+考試日期 : 110 年 2 月 3 日第 2 節
+系所班別 : 資訊聯招
+第頁 , 共頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+(c) (correct: 3 ; incorrect: · 1 ; unanswered: 0 ) Let B
+R2 be the least-squares
+solution that minimize IIY 一 XB 丨 | where
+一 1 1 and
+Y =
+0
+1
+Find the value for (i) and (ii) ,
+(d) (correct: 3 ; incorrect: -1 ; unanswered: 0 ) Let
+be the orthogonal projection
+of b onto u, where
+24
+Find the value for (i) and (ii).
+(e) (correct: 3 ; incorrect: · 1 ; unanswered: 0 ) Let
+(ii) be the closest point to y in
+the subspace W spanned by tll and t12, where
+12
+一 0 1
+2
+Find the value for (i), (ii), and (iii).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a)W⊆Rⁿ為subspace，W₁中每個x皆滿足xᵀu=0對所有u∈W⊥。判i dim(W₁⊥)≤dim(W⊥)、ii dim(W₁⊥)≤dimW、iii dim(W₁⊥)≥dimW、iv dim(W₁⊥)≥dim(W⊥)。(b)7×5 A、rank5，判i某b有無限多LS solutions、ii所有b有無限多exact solutions、iii某b有唯一LS solution、iv所有b有唯一exact solution。</p>
+<p>(c)X=[[2,0],[−1,1],[0,2]]，Y=[−1,0,1]ᵀ，求使||Y−XB||²最小的兩個B̂ entries。(d)原印b=[[-24,2],[−10,−10]]為2×2，u=[2,−10]ᵀ，卻要求b投影到u後的2×1答案(i)/(ii)；矩陣型別保留不自行刪column。(e)y=[12,−1,2]ᵀ，W由u₁=[−1,0,1]ᵀ與u₂=[2,1,2]ᵀ張成，求W中距y最近的三entries。題跨第3、4頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：(a)僅iv必真；(b)僅iii真；(c)(−1/3,1/3)；(e)(11,3,1)；(d)原b是2×2 matrix卻要求2×1 projection，型別/答案格式不符，以下列可核對的條件結果。</strong></p>
+<p>(a)由每個x∈W₁皆與W⊥垂直，可得W₁⊆W，所以W⊥⊆W₁⊥，必有dim(W₁⊥)≥dim(W⊥)，即iv。i反方向不保證；ii/iii比較的是dim(W₁⊥)與dimW，沒有固定大小關係。例W=Rⁿ、W₁=W使左0右n；W=W₁={0}使左n右0，足以反駁兩種普遍不等式。</p>
+<p>(b)7×5 A有full column rank5，所以AᵀA正定可逆，對每個b的least-squares solution唯一，iii成立而i錯。Exact equation若consistent也唯一，不會無限多，ii錯；column space只有R⁷中的5維，存在不在image的b無解，故iv也錯。</p>
+<p>(c)XᵀX=[[5,−1],[−1,5]]、XᵀY=[−2,2]ᵀ，解得<strong>B̂=[−1/3,1/3]ᵀ</strong>。Residual Y−XB̂=[−1/3,−2/3,1/3]ᵀ，與X兩個columns內積0，核對normal equations。</p>
+<p>(d)原印b=[[-24,2],[−10,−10]]，u=[2,−10]ᵀ。若逐column投影，Pᵤ=uuᵀ/(uᵀu)=uuᵀ/104，結果<strong>Pᵤb=[[1,2],[−5,−10]]</strong>，是2×2而非原要求的2×1。若題目原意只取第一column b=[−24,−10]ᵀ，則projection是<strong>[1,−5]ᵀ</strong>；若只取第二column，則已是u，結果[2,−10]ᵀ。沒有依據可默默刪掉其中一column，故此小問保留原印疑義。</p>
+<p>(e)u₁=(-1,0,1)、u₂=(2,1,2)互相orthogonal，norm squares分別2與9，y與兩者內積分別−10與27，所以proj_Wy=−5u₁+3u₂=<strong>(11,3,1)</strong>。Residual(1,−4,1)與兩者都垂直，故確為closest point。全組數值均已用精確分數核算。</p>
+<h2 id="q10">Q10 行列式、百階遞迴與Eigenvectors證明</h2>
+<p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/110/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8_p05.webp" alt="陽明交大110數學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_110_%E6%95%B8%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 · ( 25 points)
+a. Determine.
+(i)(l points) True (T) orfalse :
+IfA is an invertible matrix, then det(A-1) = [det(A)]-1.
+(ii)(l points) True ( or false (F):
+IfM is an nxn matrix and can be written in the form
+0 C &#x27;
+where A, B, C, 0 are square matrices, and 0 is all zero matrix. Then
+det(M) = det (A)• det (
+(iii) ( 3 points) Find the determinant Of the followmg matrix:
+0
+2
+2
+一 1
+1
+一 1
+0
+4
+0
+1
+0
+3
+3
+b 10 points) Given a sequence 7 , 一 6 , 20 , 4 , 64 , -96 , … comes from Gk+3 =
+-2Gk.2 + 2Gk41 + 4Gk for k ~ 0 , with Go = 7 , GI = · 6 and G2 : 20. PIease find
+the number G100.
+c. ( 10 points) Prove generally that eigenvectors of an nxn matrix
+corresponding tO distinct eigenvalues are linearly independent. NOtice that
+the number of distinct eigenvalues k is not necessarily equal tO n (i.e. a
+general case with k . (Please leave it blank if you don&#x27;t OW the
+correct answer, or you will get at most minus 5 points for the wrong
+answer. 不會寫請留白 , 答錯最多扣 5 分 , 扣至本題組 0 分為止 。 )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>(a)i判det(A⁻¹)=1/detA；ii判block upper triangular M=[[A,B],[0,C]]有detM=detA·detC；iii求det([[2,0,−1,1,3],[0,−1,0,−2,0],[2,1,4,0,3],[2,−1,−1,−3,3],[0,2,0,3,1]])。(b)Gₖ₊₃=−2Gₖ₊₂+2Gₖ₊₁+4Gₖ，G₀=7/G₁=−6/G₂=20，序列7,−6,20,−24,64,−96,…，求G₁₀₀。(c)一般證明n階matrix對不同eigenvalues的eigenvectors線性獨立，特別注意不同eigenvalues數k不一定等於n，只知k≤n。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：(a)i T、ii T、iii det=20；(b)G₁₀₀=3·2¹⁰⁰+2⁵²=3,802,951,800,684,692,708,089,736,986,624；(c)不同eigenvalues對應的eigenvectors線性獨立，證明如下。</strong></p>
+<p>(a)i：det(A⁻¹)detA=detI=1。ii：block upper triangular matrix的det是diagonal blocks的det相乘。iii：在原5×5中做R₃←R₃−R₁、R₄←R₄−R₁，不改det；沿第一column展開取factor2，再沿剩餘matrix最後column展開，得到</p>
+<pre><code data-language="matrix">det = 2 det([[-1,0,-2],[1,5,-1],[-1,0,-4]])
+    = 2·5·det([[-1,-2],[-1,-4]]) = 2·5·2 = 20.</code></pre>
+<p>(b)Characteristic polynomial r³+2r²−2r−4=(r+2)(r²−2)，故Gₙ=a(−2)ⁿ+b(√2)ⁿ+c(−√2)ⁿ。由G₂−2G₀=6得a=3；再由G₀=7與G₁=−6得b+c=4、b−c=0，所以b=c=2。n100為even，兩個√2項合為4·2⁵⁰=2⁵²，得答案。已以原recurrence精確迭代至100獨立核對；原第三後項是<strong>−24</strong>，不是OCR漏字後的4。</p>
+<p>(c)設Avᵢ=λᵢvᵢ、vᵢ≠0，λ₁..λₖ兩兩不同且k≤n。若Σcᵢvᵢ=0，固定任意j，對等式施作operator ∏ᵢ≠ⱼ(A−λᵢI)。各i≠j項被相應factor消掉，只剩cⱼ[∏ᵢ≠ⱼ(λⱼ−λᵢ)]vⱼ=0。</p>
+<p>Product內每factor非零、vⱼ亦非零，故cⱼ=0。j任意，因此全部coefficients0，證獨立。此論證只用k個不同eigenvalues，不假定k=n，也不先假定整個A可對角化。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

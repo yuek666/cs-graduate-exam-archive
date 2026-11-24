@@ -1,0 +1,37 @@
+8. [15%] To create a new process from processes, the multitasking operating systems such as Unix-like systems provide a “fork” system call. The fork function will create a copy of itself to a child process, and then other programs are executed in the child process.
+(a) [5%] In the following example with the fork function, how many lines of “NCKU” will be shown in the console?
+int main(int agrc, char **argv)
+{
+    int i;
+    for (i=0;i<5;i++)
+    {
+        fork();
+    }
+    printf("NCKU\n");
+    return 0;
+}
+
+(b) [5%] In the following example with the fork function, how many lines of “NCKU” will be shown in the console?
+int main(int agrc, char **argv)
+{
+    int i;
+    for (i=0;i<10;i++)
+    {
+        printf("NCKU\n");
+        fork();
+    }
+    return 0;
+}
+
+(c) [5%] In the following example with the fork function, what content will be printed in the console?
+int main(int agrc, char **argv)
+{
+    int x=0, i=0;
+    for(i=0;i<3;i++)
+    {
+        fork();
+        x=x+5;
+    }
+    printf("x = %d\n", x);
+    return 0;
+}

@@ -1,0 +1,28 @@
+﻿6.
+( 20 % ) The following are 川 sequential "word addresses ” in decimal :
+18 , 121 , 26 , 123 , 168 , 169 , 126 , 68 , 85 , 89 ·
+(a) l)etermine each access has a cache "hit", a "compulsory' m1SS, a “ co 产 miss, or a "capacity ”
+miss, if there exists a direct-mapped cache with 10 blocks and each block contains only 1 word. (i.e.,
+Choose one Of the 4 access types for each Of the 10 word addresses given above.)
+(b) Repeat (a) if each cache block contains 川 words.
+( 15 % ) The CPU performance equation is defined as
+CPU execution time = IC × CPI × clock cycle time.
+An N-stage pipelined CPU has an ideal speedup ofN over a non-pipelined CPU. However, it is obvious
+that we cannot have an infinite speedup with Ⅳ = ,
+(a) Describe hOW pipelining affects the CPU performance by ' CPI" and "clock cycle time" respectively.
+(NOte thatpipelining does not change "IC ” ).
+(b) List two "CPI"-related issues that prevent the infinite speedup with Ⅳ = ·
+(c) List tWO "clock cycle time ” -related issues that prevent the infinite speedup with Ⅳ 一
+( 15 % ) The following is a MIPS assembly code to move data.
+# assume $SO has an initial value 0f400
+LOOP: lw t 一 4 ( s0 )
+sw t0 , 996 ( s0 )
+addi SO , SO , 一 4
+bne $SO, $zero,LOOP
+trap
+(a) ldentify all pipeline hazards for executing the above code on a classical 5-stage pipelined MIPS (i.e.,
+IF/ID/EXE/MEM/WB).
+(b) lfthere is no hardware for hazards (i.e., 加 interlock, no branch predictor, no forwarding … ) , rewrite
+the code with mmnnally-insetted NOP(s) to pre 、 'enthazards. DO NOTchange the instruction order,
+and assume branches (i.e., bne) are resolved at EXE.
+(c) How many cycles needed for executing the code in (b)? (i.e., till t rap completes WB)

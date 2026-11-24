@@ -1,0 +1,52 @@
+﻿〔PDF 第 4 頁〕
+13 , ( 9 % ) Fine-Grained Multithreading (FGMT):
+Consider a design "Machine I" with five
+pipeline stages: fetch, decode, execute, memory, and 、 、 Tite back. Each stage takes 1 cycle.
+The instruction and data caches have 100 % hit rates 仜 e ” there is never a stall for a cache
+miss). Branch directions and targets are resolved in the execute stage. The pipeline stalls
+when a branch is fetched, until the branch is resolved. Dependency check logic is
+implemented in the decode stage tO detect flow dependences. The pipeline does not have
+any forwarding paths, so it must stall on detection 0f a flow dependence.
+ln order to avoid these stalls, we will consider modifying Machine Ⅰ tO use fine-grained
+multithreading.
+
+〔PDF 第 5 頁〕
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+共一 7 一頁 , 第
+國立清華大學 106 學年度碩士班考試入學試題
+5 一頁
+* 請在 【 答案卷 、 卡 】 作答
+(a) ( 2 % ) ln the five-stage pipeline of Machine I shown above, the machine's designer first
+focuses on the branch stalls, and decides t0 use fine-grained multithreading t0 keep the
+pipeline busy no matter hOW many branch stalls occur• What is the minimum number Of
+threads required tO achieve this? Why?
+(b) ( 2 % ) The machine's designer now decides to eliminate dependency-check logic and
+remove the need for flow-dependence stalls (while still avoiding branch stalls). HOW many
+threads are needed tO ensure that no flOW dependence ever occurs in the pipeline?
+A rival designer is impressed by the throughput improvements and the reduction in
+complexity that FGMT brought t0 Machine I. This designer decides t0 implement FGMT
+on another machine, Machine II. Machine Ⅱ is a pipelined machine with the following
+stages.
+Fetch
+Decode
+Executc
+Memory
+Writeback
+1 stage
+1 stage
+8 stages (branch direction/target are in the first execute stage)
+2 stages
+1 stage
+Assume everything else in Machine Ⅱ is the same as in Machine L
+(c) ( 2 % ) ls the number of threads required to eliminate branch-related stalls in Machine Ⅱ
+the same as in Machine I? IfYES, why? IfNO, how many threads are required?
+
+〔PDF 第 6 頁〕
+系所班組別 : 資訊工程學系 ( 0521 )
+考試科目 ( 代碼 ) : 計算機系統 ( 2102 )
+共一 7 一頁 , 第一 6 一頁
+* 請在 【 答案卷 、 卡 】 作答
+(d) ( 3 % ) Now consider flo 、 v-dependence stalls. Does Machine Ⅱ require the same
+minimum number of threads as Machine I to avoid the need for flow-dependence stalls? If
+YES, why? If NO, how many threads are required?

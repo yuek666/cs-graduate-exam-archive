@@ -1,0 +1,647 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中央114｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央114｜硬體逐題詳解</h1>
+<p>本卷共20題，已逐題分析全部題號。 其中17題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>BCD</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>D確定；A模組、C效能假設待確認</td><td>疑義待確認</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>AC；D的independent範圍待確認</td><td>疑義待確認</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>AD；2^19 entries</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>BD</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>C</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>C</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>ABD</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>BC</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>BD；比較範圍見解析</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>B</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>AD</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>BC</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>原文D；A需改virtual machine monitor</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>AC</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>BD；C限hosted/KVM模型</td><td>疑義待確認</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>ABC</td><td>已詳解</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>BC</td><td>已詳解</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>BD</td><td>已詳解</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>AE</td><td>已詳解</td><td><a href="#q20">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 虛擬記憶體的功能</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央114硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. Virtual memory is a fundamental concept in modern operating systems that provides an
+abstraction of the physical memory available in a computer system. Which of the
+following are true about virtual memory systems?
+A. Virtual memory eliminates the need for physical memory.
+B. Virtual memory swap uses a portion of secondary storage as if it were main
+memory.
+C. Page tables are used to map virtual addresses to physical addresses.
+D. Virtual memory improves the system&#x27;s security and isolation.
+E. None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>虛擬記憶體抽象化實體記憶體。哪些敘述正確？</p>
+<p>A.虛擬記憶體消除實體記憶體的需求。B.swap把部分次級儲存裝置當作主記憶體使用。C.page table把虛擬位址映至實體位址。D.虛擬記憶體改善安全與隔離。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C、D。</strong>B以磁碟等secondary storage作為被換出pages的backing store，讓虛擬位址空間可超過當前實體記憶體。C由page table把virtual page number對應physical frame number，page offset保留。D以每個address space的映射及read/write/execute、user/supervisor權限隔離程序。</p>
+<p>A錯：CPU實際執行與資料使用仍須有可存取的physical memory，虛擬化不會消除它。swap中的資料須載入可用frame後才可直接用。已有B、C、D成立，E錯。</p>
+<h2 id="q02">Q2 ECC的晶片數與效能成本</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央114硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Which of the following statements regarding ECC (Error-Correcting Code) memory are
+accurate?
+A. ECC memory modules have an extra memory chip compared to non-ECC modules,
+which stores the parity bits used for error detection and correction.
+B. DRAM-based memory systems usually employ advanced ECC mechanisms, like
+LDPC or BCH codes, capable of detecting and correcting multiple-bit errors to
+ensure data integrity and reliability.
+C. The performance overhead introduced by ECC memory is negligible in modern
+systems due to advancements in memory controllers.
+D. ECC memory relies on redundancy in data encoding to perform error detection and
+correction.
+E. None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些關於ECC記憶體的敘述正確？</p>
+<p>A.ECC模組比非ECC多一顆記憶體晶片，存放偵錯／更正的parity bits。B.DRAM記憶體系統通常採用LDPC、BCH等可偵測／更正多bit的進階ECC。C.由於記憶體控制器進步，現代ECC的效能成本可忽略。D.ECC利用編碼冗餘偵測與更正錯誤。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：D確定正確；A與C取決於所指模組及效能模型。</strong>傳統單rank、x8顆粒、64-bit data加8-bit ECC的示例可選A、D；若再假定ECC正常路徑額外延遲對工作負載可忽略，C也可能成立，原題未給明確範圍。</p>
+<p>A的「多一顆」是常見8顆data加1顆check DRAM的示例，不是所有ECC模組共同定義；x4顆粒、多rank、DDR5不同check寬度都可能有不同顆數。<a href="https://www.kingston.com/en/support/technical/products/server-memory">Kingston技術說明</a>列出DDR3/4的x72，以及DDR5的x72或x80 ECC模組，故不能把唯一晶片差額當通則。</p>
+<p>B把通常DRAM主記憶體ECC概括為LDPC/BCH並不準確。傳統常見SECDED與更強的symbol／device-level設計要依控制器區分；LDPC、BCH則可在<a href="https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3A3e6db2c4-d096-425e-91f4-1355e5262cc3/renditions/original/as/3d-nand-flyer.pdf">Micron NAND資料</a>直接看到，不能據此推論是所有DRAM通常採用的碼。</p>
+<p>C的negligible須指定比較基準、時序、error path與workload；controller進步不能推出任何系統都可忽略成本。D是ECC核心原理：加入冗餘check information，使不同codewords有足夠距離，以偵測並更正有限範圍的錯誤。由D已真，E錯。</p>
+<h2 id="q03">Q3 Banks與channels的平行性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央114硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央114硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+3. A system employs various techniques to maximize memory bandwidth and minimize
+latency, including memory banks, interleaving, and multiple memory channels. Given
+this context, which of the following statements accurately describe the interaction and
+impact of memory banks and related memory parallelism techniques on overall system
+performance?
+
+〔PDF 第 2 頁〕
+-k 114
+A. Memory banks allow for simultaneous access to different memory locations,
+increasing memory bandwidth.
+B. More memory banks always result in higher performance, regardless of access
+patterns.
+C. Interleaving distributes consecutive addresses across banks to maximize parallel
+access during sequential reads/writes.
+D. Memory parallelism techniques, such as using multiple memory channels, are
+independent of the concept of memory banks.
+E. None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>系統使用banks、interleaving與多channels增加記憶體頻寬並降低延遲，哪些敘述正確？</p>
+<p>A.banks可同時存取不同位置以增加頻寬。B.banks越多，無論存取型態如何都必定更快。C.interleaving把連續位址分散至不同banks，使循序讀寫可平行。D.多channels等記憶體平行技術與banks概念互相獨立。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：A、C正確；D的independent用語需界定。</strong>若D只說channel parallelism與bank parallelism是可分別增加的不同層次，可成立；若指兩者的效能與運作完全無關，則不成立，原文未區分。</p>
+<p>A：不同bank可各自維持row／進行部分操作，讓多筆存取重疊，提高可用頻寬；同一共享bus仍會限制真正同時傳輸。C：以低位interleaving把連續cache blocks分配到不同banks，可減少連續需求撞在同一bank。</p>
+<p>B的always錯：若stride使所有位址仍落同一bank，或需求量不足、bus已飽和，加bank不保證更快。D中channels通常提供不同匯流排，而每channel內又有ranks與banks；兩種平行度可並存，但實際throughput取決於地址映射、排程及共享資源。E因A、C成立而錯。</p>
+<h2 id="q04">Q4 Page table的空間與查詢時間</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央114硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. Which of the following statements are true?
+A. The number of bits in a virtual address determines the maximum addressable
+memory space.
+B. Usually, a single-level page table is more memory-efficient than a multi-level page
+table.
+C. For a system with a 32-bit virtual address and 8 KB page size, the page table must
+store 220 entries in a single-level page table.
+D. Multi-level page tables increase address translation time compared to single-level
+page tables.
+E. None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些敘述正確？</p>
+<p>A.虛擬位址的位元數決定最大可定址記憶體空間。B.單層page table通常比多層更省記憶體。C.32-bit虛擬位址、8KB page時，單層表必須存2²⁰筆。D.相較單層表，多層表增加位址轉譯時間。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、D（D按需要page walk的通常模型）。</strong>A的v-bit byte address最多可表達2ᵛ個byte位址；這是virtual space上限，不代表RAM已裝到相同大小。</p>
+<p>B：稀疏使用的虛擬空間中，多層表可不配置未用分支，通常較省記憶體；若完全密集才可能付出額外中間表成本。C：8KiB=2¹³ bytes，VPN bits=32−13=19，所以單層表需2¹⁹ entries，不是2²⁰。</p>
+<p>D：沒有TLB hit及walk-cache抵銷時，多層須依序讀多層PTE，增加轉譯記憶體存取；TLB hit會略過walk，所以不能延伸成「每次存取都必然較慢」。E錯。</p>
+<h2 id="q05">Q5 Memory wall與資料搬移</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央114硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.
+ln modern computer architecture, the increasing gap between CPU processing speeds
+and the rate at which data can be accessed from main memory has created a significant
+bottleneck. This bottleneck impacts overall system performance and has led tO the
+development ofvarious techniques tO mitigate its effects. Considering the challenges
+posed bythis bottleneck, which Ofthe following statements are correct?
+A.
+The memory wall is solved by simply increasing the amount Of RAM in a system.
+The memorywall refers tO the increasing disparity between CPU processing speed
+and memory acCeSS speed.
+0
+ln-memory computing is only applicable tO small datasets that can fit entirely
+within the CPU cache.
+D.
+BOth in-memory computing and near-data processing aim tO reduce the impact Of
+the memory wall by minimizing data movement.
+E.
+None ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>針對CPU速度與主記憶體存取速度差距形成的瓶頸，哪些敘述正確？</p>
+<p>A.只增加RAM容量即可解決memory wall。B.memory wall指CPU處理速度與記憶體存取速度差距增大。C.in-memory computing只能處理完全放得進CPU cache的小資料集。D.in-memory computing與near-data processing都藉減少資料搬移降低memory wall影響。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、D。</strong>B描述CPU計算速度進步快於主記憶體延遲／頻寬改善，使處理器等待資料的瓶頸。D的in-memory／near-data processing把部分運算移到記憶體內或附近，目的包括減少跨記憶體階層搬移資料的能量與時間。</p>
+<p>A增加容量可能減少paging，但不直接提高既有memory bus頻寬或降低每次DRAM延遲，不能單靠容量解決memory wall。C把in-memory computing與CPU cache混淆；它可作用於DRAM等較大資料所在處，不限於完整裝進CPU cache的資料。E錯。</p>
+<h2 id="q06">Q6 Forwarding的主要目的</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央114硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">系所 :
+科目 :
+國立中央大學 114 學年度碩士班考試入學試題
+資工類
+作業系統與計算機組織
+第頁 / 共頁
+* 本科考試禁用計算器
+6.
+7.
+8 ,
+9.
+What is the primary purpose Of forwarding (bypassing) in a pipelined processor?
+A.
+B.
+C.
+E.
+To reduce the clock cycle time.
+To eliminate structural hazards.
+To reduce data hazard stalls.
+TO predict branch outcomes more accurately•
+None of the abo 、
+Which ofthe following is a characteristic Of a structural hazard?
+A. lt occurs when an instruction depends on the result Of a previous instruction•
+lt arises when the pipeline needs tO fetch the wrong instruction•
+C. lt occurs when multiple instructions require the same hardware resource at the
+sametime.
+D. lt occurs when an instruction modifies the PC•
+E. None of the above
+Which ofthe following are common techniques for resolving data hazards in pipelined
+processors?
+A. Forwarding (bypassing)
+stalling (inserting bubbles)
+0 Branch prediction
+D. Code scheduling
+E. None ofthe above
+Why is it important tO consider associativity in parallel programming when working with
+floating-point arithmetic?
+A.
+B.
+D.
+E.
+Because integer arithmetic iS not associative•
+Because the order offloating-point operations can affect the results•
+TO optimize the execution on multiple cores•
+To reduce the amount Of data tO be exchanged between threads•
+None ofthe above
+注意 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>pipeline中的forwarding／bypassing主要目的為何？</p>
+<p>A.縮短clock cycle；B.消除structural hazards；C.減少data hazard的stalls；D.更準確預測branch；E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C。</strong>將較早指令的結果由EX/MEM或MEM/WB等pipeline register直接送到較晚指令需要的operand端，不必等寫回register file再讀取，減少RAW data hazard的停頓。</p>
+<p>它不提供新的memory port或functional unit，故不解決B的structural hazard；也不是branch predictor，D錯。增加bypass mux與控制甚至可能拉長critical path，所以A縮短clock cycle並非其主要目的。load-use等資料還未產生的情況仍可能stall，不能說forwarding消除全部data stalls。</p>
+<h2 id="q07">Q7 Structural hazard的資源衝突</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央114硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">系所 :
+科目 :
+國立中央大學 114 學年度碩士班考試入學試題
+資工類
+作業系統與計算機組織
+第頁 / 共頁
+* 本科考試禁用計算器
+6.
+7.
+8 ,
+9.
+What is the primary purpose Of forwarding (bypassing) in a pipelined processor?
+A.
+B.
+C.
+E.
+To reduce the clock cycle time.
+To eliminate structural hazards.
+To reduce data hazard stalls.
+TO predict branch outcomes more accurately•
+None of the abo 、
+Which ofthe following is a characteristic Of a structural hazard?
+A. lt occurs when an instruction depends on the result Of a previous instruction•
+lt arises when the pipeline needs tO fetch the wrong instruction•
+C. lt occurs when multiple instructions require the same hardware resource at the
+sametime.
+D. lt occurs when an instruction modifies the PC•
+E. None of the above
+Which ofthe following are common techniques for resolving data hazards in pipelined
+processors?
+A. Forwarding (bypassing)
+stalling (inserting bubbles)
+0 Branch prediction
+D. Code scheduling
+E. None ofthe above
+Why is it important tO consider associativity in parallel programming when working with
+floating-point arithmetic?
+A.
+B.
+D.
+E.
+Because integer arithmetic iS not associative•
+Because the order offloating-point operations can affect the results•
+TO optimize the execution on multiple cores•
+To reduce the amount Of data tO be exchanged between threads•
+None ofthe above
+注意 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪個敘述描述structural hazard？</p>
+<p>A.指令依賴前一指令的結果。B.pipeline必須fetch錯誤指令。C.多個指令同時需要同一硬體資源。D.指令修改PC。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：C。</strong>例如單一共用memory port在同一cycle同時被IF取指與MEM存取資料需求占用；若無額外port，必須排程或停頓。</p>
+<p>A是data dependence；B涉及取錯路徑的control hazard；D只說修改PC，並不代表硬體資源衝突。structural hazard可用分離instruction/data memory、增加ports或functional units等改善。E錯。</p>
+<h2 id="q08">Q8 Data hazard的三種處理</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央114硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">系所 :
+科目 :
+國立中央大學 114 學年度碩士班考試入學試題
+資工類
+作業系統與計算機組織
+第頁 / 共頁
+* 本科考試禁用計算器
+6.
+7.
+8 ,
+9.
+What is the primary purpose Of forwarding (bypassing) in a pipelined processor?
+A.
+B.
+C.
+E.
+To reduce the clock cycle time.
+To eliminate structural hazards.
+To reduce data hazard stalls.
+TO predict branch outcomes more accurately•
+None of the abo 、
+Which ofthe following is a characteristic Of a structural hazard?
+A. lt occurs when an instruction depends on the result Of a previous instruction•
+lt arises when the pipeline needs tO fetch the wrong instruction•
+C. lt occurs when multiple instructions require the same hardware resource at the
+sametime.
+D. lt occurs when an instruction modifies the PC•
+E. None of the above
+Which ofthe following are common techniques for resolving data hazards in pipelined
+processors?
+A. Forwarding (bypassing)
+stalling (inserting bubbles)
+0 Branch prediction
+D. Code scheduling
+E. None ofthe above
+Why is it important tO consider associativity in parallel programming when working with
+floating-point arithmetic?
+A.
+B.
+D.
+E.
+Because integer arithmetic iS not associative•
+Because the order offloating-point operations can affect the results•
+TO optimize the execution on multiple cores•
+To reduce the amount Of data tO be exchanged between threads•
+None ofthe above
+注意 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些是處理pipeline data hazards的常見技術？</p>
+<p>A.forwarding；B.stalling／插入bubbles；C.branch prediction；D.code scheduling；E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、D。</strong>A在資料可用時forward到使用者；B插入bubble延後使用，等待結果可用；D由compiler或排程器在dependent instructions間放入獨立工作，減少需求早於產生的情況。</p>
+<p>C的branch prediction處理控制流不確定性，不能讓尚未完成的data result提早出現，因此不是本題的data hazard處理。E錯。排程時仍須保持原程式資料相依與例外語義，不能任意交換指令。</p>
+<h2 id="q09">Q9 浮點結合律與平行reduction</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央114硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9.
+What is the primary purpose Of forwarding (bypassing) in a pipelined processor?
+A.
+B.
+C.
+E.
+To reduce the clock cycle time.
+To eliminate structural hazards.
+To reduce data hazard stalls.
+TO predict branch outcomes more accurately•
+None of the abo 、
+Which ofthe following is a characteristic Of a structural hazard?
+A. lt occurs when an instruction depends on the result Of a previous instruction•
+lt arises when the pipeline needs tO fetch the wrong instruction•
+C. lt occurs when multiple instructions require the same hardware resource at the
+sametime.
+D. lt occurs when an instruction modifies the PC•
+E. None of the above
+Which ofthe following are common techniques for resolving data hazards in pipelined
+processors?
+A. Forwarding (bypassing)
+stalling (inserting bubbles)
+0 Branch prediction
+D. Code scheduling
+E. None ofthe above
+Why is it important tO consider associativity in parallel programming when working with
+floating-point arithmetic?
+A.
+B.
+D.
+E.
+Because integer arithmetic iS not associative•
+Because the order offloating-point operations can affect the results•
+TO optimize the execution on multiple cores•
+To reduce the amount Of data tO be exchanged between threads•
+None ofthe above
+注意 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>平行程式使用浮點數算術時，為何須考慮associativity（結合律）？</p>
+<p>A.因為整數算術不具結合律。B.因浮點運算順序會影響結果。C.為了最佳化多核心執行。D.為減少threads間交換的資料量。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C。</strong>B直接指出有限精度使加括號／改順序可能改答案；C是分析可否重排並安排平行reduction的效能動機。考慮結合性並不表示任何浮點重排都與原結果相同。</p>
+<p>例如binary64算術取a=10¹⁶、b=−10¹⁶、c=1，(a+b)+c可得1，而a+(b+c)可得0，因b+c捨入時丟失1。多核心reduction的樹形與加總順序可能依thread數改變，故須評估允許誤差及reproducibility。</p>
+<p>A不是此處原因：精確整數加法具結合律，固定寬度無號加法的模運算也具結合律；有號overflow的語言規則須另論。C可用結合性分析在速度與重排誤差間取捨。D的減少通訊是某些reduction安排的可能利益，並非浮點不結合的必然結果。E因B成立而錯。</p>
+<h2 id="q10">Q10 浮點exponent bias</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央114硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. What is the purpose of adding a bias to the exponent in a floating-point representation?
+A. TO increase the range Of representable numbers.
+B. TO simplifythe arithmetic operations.
+TO reduce the amount ofstorage space needed for exponents.
+D. To allow easy comparison offloating-point numbers as ifthey were integers.
+E. None ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>浮點數的exponent加入bias有何目的？</p>
+<p>A.增加可表示數值範圍。B.簡化算術運算。C.減少exponent所需儲存位元。D.使浮點數可較容易像整數一樣比較。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、D，按教材的編碼設計語境。</strong>以binary32正常數為例，儲存E=e+127，正負的實際指數可用無號欄位表示，使exponent比較、對齊等硬體處理較規則，B成立。相同sign、正常正數時，先比較exponent再比較fraction可對應數值大小，D是常見設計目的。</p>
+<p>bias本身沒有多提供exponent bits，因此A不是增加可編碼指數數量，C也不會降低儲存位元數。特殊值、NaN、signed zero及負數仍須處理；D不能解讀成所有bit patterns一律直接作unsigned integer比較就得到IEEE浮點順序。乘法也須扣回一次bias，並非所有算術完全不需額外規則。E錯。</p>
+<h2 id="q11">Q11 TLB快取的映射方向</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央114硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 , Choose the correct statements from the multiple choices
+A.
+B.
+D.
+E.
+A TLB caches translations from frame numbers tO page numbers.
+TLBs are more beneficial with multi-level page tables than with single-level page
+tables.
+The number Of pages is always identical tO the number offrames.
+Each thread has its own page table.
+None ofthe above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.TLB快取frame number至page number的轉換。B.多層page table比單層表更能從TLB受益。C.pages數量永遠等於frames數量。D.每個thread有自己的page table。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B。</strong>TLB hit可略過page table walk，多層walk本來要讀較多PTE，因而通常省得更多。</p>
+<p>A方向反了，通常快取virtual page number至physical frame number及權限，並搭配ASID等context。C把virtual pages數與physical frames數混淆，兩者可以相差很大。D中同一process的threads通常共享address space與page tables，並非每thread各一張。E錯。</p>
+<h2 id="q12">Q12 Deadlock avoidance與context switch</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央114硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. Choose the correct statements from the multiple choices
+A.
+C.
+D.
+E.
+The Banker&#x27;s Algorithm is an example of a technique for deadlock avoidance.
+A deadlock-free solution is guaranteed tO be starvation-free.
+A context switch always involves updating the page table, whether it is between
+processes or threads
+Average context switching overhead for threads is usually | e55 than average context
+switching overhead for processes
+None ofthe above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.Banker演算法是deadlock avoidance。B.deadlock-free一定保證starvation-free。C.無論切換process或thread，context switch永遠必須更新page table。D.thread的平均context switch成本通常低於process。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、D。</strong>Banker先假想配置，再檢查是否仍有safe sequence，屬deadlock avoidance；prevention則直接破壞deadlock的必要條件，兩者不同。</p>
+<p>B不成立：某thread一直競爭不到資源，其他threads持續完成，可能沒有deadlock卻starve。C的always也錯，同一address space的threads切換不用更換page table；不同process亦可能切換page-table root／ASID，而非更新所有PTE。</p>
+<p>D以通常同process threads比較不同processes，少了address-space切換等成本，平均通常較低；具體架構與工作集會影響數值。E錯。</p>
+<h2 id="q13">Q13 Little&#x27;s Law與工作遷移</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央114硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13 , Choose the correct statements from the multiple choices
+A.
+0
+D.
+E.
+Little&#x27;s Law cannot be applied tÖ a system with multiple queues.
+Pull migration occurs when an idle processor pulls a waiting task from a busy
+processor
+push migration and pull migration dO not need tO be mutually exclusive on load-
+balancing systems.
+push migration Often enhances the benefits ofprocessor affinity.
+None ofthe above.
+注 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.Little&#x27;s Law不能用於有多個queues的系統。B.pull migration是閒置CPU從忙碌CPU拉走等待工作。C.push、pull migration在負載平衡系統不必互斥。D.push migration經常強化processor affinity的好處。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C。</strong>B是work stealing式的pull migration：閒置CPU主動從忙碌CPU取得工作。C可同時有週期性push balancing與閒置時pull，並非只能二選一。</p>
+<p>A錯：在穩定、平均流率與系統邊界一致的條件下，L=λW可用於整個多queue系統，也可對個別queue使用；多個queue不會自動破壞此定律。</p>
+<p>D遷移可能丟失原CPU cache／TLB locality，通常是負載平衡與processor affinity的取捨，不能一律說會增強affinity。E錯。</p>
+<h2 id="q14">Q14 Paravirtualization與名詞誤植</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央114硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. Choose the correct statements from the multiple choices
+A. The virtual memory manager runs the guest operating systems, manages their
+resource use, and protects each guest from the others.
+B. In paravirtualization, the guest operating system has direct control over hardware
+resources.
+C. Paravirtualization presents the guest with a system that is identical to the guest&#x27;s
+preferred system.
+D. The guest must be modified to run on the paravirtualized virtual hardware
+E. None of the above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.virtual memory manager執行guest OS、管理其資源並隔離不同guests（此處名稱依原文保留）。B.paravirtualization讓guest OS直接控制硬體資源。C.paravirtualization提供與guest偏好的系統完全相同的系統。D.guest必須修改以在paravirtualized硬體上執行。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：按原文為D；A若改成virtual machine monitor才成立。</strong>原A印virtual memory manager，這是記憶體管理者的名稱，不是負責執行與隔離guest OS的hypervisor／virtual machine monitor；翻譯與原文均保留此差異。</p>
+<p>B在paravirtualization中，guest透過與hypervisor協作的介面／hypercalls使用受控資源，不是任意直接控制全部硬體。C描述的是完整透明地模擬偏好系統的方向，不是paravirtualization特徵。D傳統完整paravirtualized guest須修改，以知道並使用hypervisor介面，故對。</p>
+<p>現代硬體輔助VM可只加入paravirtualized drivers，而不改整個OS核心；這是混合使用，不推翻原題所指完整paravirtualization模型。E因D成立而錯。</p>
+<h2 id="q15">Q15 安全攻擊與CIA概念</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央114硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. Choose the correct statements from the multiple choices
+A. Buffer-overflow attacks can occurwithin communication protocols•
+B. Breach ofconfidentiality involves unauthorized modification Of data.
+C. A worm is a process that uses the spawn mechanism tO duplicate itself•
+D. The DOS attacks are aimed at breaking a target hOSt and stealing its resources.
+E. None ofthe above.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.buffer overflow攻擊可能發生於通訊協定。B.機密性遭破壞是指資料被未授權修改。C.worm是使用spawn機制自我複製的process。D.DoS攻擊目的為侵入目標host並竊取其資源。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、C。</strong>A攻擊者可用網路訊息觸發協定實作中未檢查長度的buffer overflow；錯誤發生在實作，不表示所有協定本身都有overflow。</p>
+<p>C的worm會自我複製並傳播，spawn新執行個體是常見方式；與必須附著宿主檔的virus區別。B未授權修改資料破壞integrity，機密性confidentiality指未授權洩露／讀取。</p>
+<p>D的DoS主要破壞availability，藉耗盡或阻塞服務讓合法使用者無法使用，不必先侵入host並竊取資源所有權。E錯。</p>
+<h2 id="q16">Q16 Containers與hosted VM的範圍</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央114硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16 , Choose the correct statements from the multiple choices
+A.
+B.
+C.
+D.
+E.
+Each container includes the application, the necessary binaries and libraries and an
+entire guest operating system
+containers running on a single machine all share the same operating system kernel
+Virtual machine run as an isolated process in user space on the host operating
+system
+Containers are lightweight than virtual machines
+None of the above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.每個container都含應用程式、必要binaries與libraries，以及完整guest OS。B.同機containers共享同一OS kernel。C.VM在host OS的user space中，以隔離process執行。D.containers比VM輕量。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：通常container模型下B、D成立，C限特定VM架構。</strong>若採Linux KVM/QEMU或一般hosted VM對比，常見答案為B、C、D；若泛指所有VM，C不是普遍定義。</p>
+<p>A錯：container通常帶應用及user-space依賴，不各自啟動一個完整guest kernel。B在同一個普通container host的model中共享該host kernel，以namespaces、cgroups等隔離／分配資源。D省去每VM一套kernel與虛擬硬體等成本，通常較輕量。</p>
+<p>C在<a href="https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/configuring_and_managing_virtualization/introducing-virtualization-in-rhel_configuring-and-managing-virtualization">Red Hat的KVM/QEMU架構</a>中有明確對應：host userspace的QEMU process搭配kernel KVM運作。但bare-metal hypervisor不必具備原句所指完整host OS user-space process模型。</p>
+<p>另外，「同一實體機」若先分成多VM、各VM內再跑containers，可能共享不同guest kernels；B需以同一container host為邊界。原題只作典型直接比較，詳解將此模型明列。E因B、D成立而錯。</p>
+<h2 id="q17">Q17 Mechanism與policy分離</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央114硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. What are the purpose ofthe separation Of mechanism and policy?
+C.
+E.
+Easy tO programming
+Systems are easyto modify
+Flexibility tO suit its needs
+lncreasing utilization
+QuiCk and fast system response
+注意 : 背面有試</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>將mechanism與policy分離的目的有哪些？</p>
+<p>A.容易寫程式；B.系統容易修改；C.可彈性符合需求；D.提高利用率；E.使系統快速回應。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、B、C，按設計目的判斷。</strong>mechanism提供「如何執行」的能力，例如timer interrupt；policy決定「何時、給誰、多久」，例如round-robin quantum。</p>
+<p>A介面清楚後，policy程式可使用既有mechanism，不必每次重寫底層硬體操作；B修改排程策略通常不用重造context-switch機制；C可依互動、throughput、即時需求換不同policy，具有彈性。</p>
+<p>D利用率與E回應速度取決於具體policy、負載和成本，分離本身不保證提高。分離甚至可能增加介面呼叫成本，不能把設計上的可維護性直接當成效能定理。</p>
+<h2 id="q18">Q18 PCS與priority inversion</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央114硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. Choose the correct statements from the multiple choices
+A. Process-contention scope involves the decision ofwhich kernel thread tO schedule
+onto which CPU
+B. PCS will typically preempt the thread currently running in favor Of a higher-priority
+thread
+0 priority inversion occurs when lower-priority process hOlds a lock needed by
+higher-priority process
+D. A race condition results when several threads try tO access the same data
+concurrently
+E. None ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.PCS決定哪個kernel thread排至哪個CPU。B.PCS通常會用較高priority的thread搶占目前執行者。C.priority inversion發生於低priority process持有高priority process所需的lock。D.多個threads嘗試同時存取相同資料就會產生race condition。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、C。</strong>PCS由thread library在process內競爭可用的LWP／kernel-thread執行資源，常按priority選擇較高者搶占，因此B正確。A將kernel threads競爭CPU的SCS與PCS混淆。</p>
+<p>C高priority工作等低priority工作持有的lock，可能連帶被中priority工作延遲，形成priority inversion；priority inheritance可暫時提升lock holder以緩解。</p>
+<p>D僅「同時存取相同資料」不足以推出race condition。若皆為讀取不變資料，或受到正確mutex／atomic同步，結果不依賴未受控交錯順序，便沒有該race。需加入至少有衝突更新及缺乏足夠同步等條件。E錯。</p>
+<h2 id="q19">Q19 Monitor與copy-on-write</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央114硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19 , Choose the correct statements from the multiple choices
+A. The valid-invalid bit is adopted tO reduce the overhead Of page transfers
+B. Only one process may be active within the monitor at a time
+C. The Banker&#x27;s Algorithm is an example Of a technique for deadlock prevention
+D. Copy-on-Write allows more efficient process creation
+E. None ofthe above</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選正確敘述。</p>
+<p>A.valid-invalid bit用來減少page transfer的成本。B.同一時間monitor內只能有一個active process。C.Banker演算法是deadlock prevention。D.copy-on-write可提高process建立效率。E.以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：B、D。</strong>B的monitor提供mutual exclusion，同一時間只有一個active執行者在其中；condition wait會釋放monitor，讓其他人進入，等待者不算正在執行的active者。</p>
+<p>D在fork等建立process時先共享唯讀實體頁，真正寫入才複製，避免立即複製所有頁。A的valid-invalid bit主要標示映射是否合法／是否有效，與保護和fault判斷有關，不能與用來減少不必要回寫的dirty bit混淆。</p>
+<p>C Banker是avoidance，非prevention，理由同Q12。E錯。</p>
+<h2 id="q20">Q20 哪些指令須特權</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央114硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20 , Which ofthe following instructions should be privileged?
+A.
+B.
+0
+D.
+E.
+Set value oftimer.
+Read the clock.
+Clear memory.
+lssue a trap instruction.
+Turn Off interrupts.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些指令應受privilege限制？</p>
+<p>A.設定timer值；B.讀取clock；C.清除記憶體；D.發出trap指令；E.關閉interrupts。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：A、E。</strong>使用者若可任意延長或關掉OS timer，可能一直占CPU；若可關interrupts，可能阻斷排程與裝置處理，均須受privilege控制。</p>
+<p>B讀時鐘通常可經安全介面開放，不必修改系統狀態。C清除自己有權寫的記憶體可由一般store完成；跨越權限的存取由位址保護阻擋，不必把所有clear memory動作都列為特權。</p>
+<p>D trap是使用者受控進入kernel／system call的必要入口，指令本身可由user發出；進入後能做什麼仍由kernel檢查，不等於user取得任意kernel權限。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

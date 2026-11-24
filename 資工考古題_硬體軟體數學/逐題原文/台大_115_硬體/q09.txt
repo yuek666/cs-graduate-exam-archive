@@ -1,0 +1,25 @@
+﻿IO ts Regarding LLM inference, quantization, and memory hierarchy, consider running inference for a large language model
+n a CPU system with the following specifications:
+• LI cache: 32 KB per core, 4 cycles latency
+• L2 cache: 256 KB per core, 12 cycles latency
+• L3 cache: 32 MB shared, 40 cycles latency
+• Main memory: 64 GB DDR5, 200 cycles latency, 50 GB/s bandwidth
+• The model has 7 billion parameters
+e following code performs a single matrix-vector multiplication for one transformer layer:
+// Weight matrix W: 4096 x 4096, activation vector x: 4096
+// FPI 6: 2 bytes per element, INT8: 1 byte per element, INT4: 0.5 bytes per element
+void matvec(void *W, float *x, float *y, int N, int precision) {
+for (inti = 0; i < N; i-H-) {
+float sum = O;
+for (intj = O; j < N; j-H-) {
+float w = dequantize(W, i, j, precision);
+sum 4-— w * Xfi];
+y[i] = sum;
+elect correct description(s).
+A) With FP16 weights, the 4096<4096 weight matrix requires 32 MB and fits comfortably in L3 cache with room for activations and
+ther data.
+B) Quantizing from Fl) 16 to INT4 reduces memory bandwidth requirements by for weight loading.
+C) The activation vector x (4096 floats = 16 KB) can remain in LI cache throughout the computation if accessed with proper loop
+rdering.
+D) For a memory-bound workload, switching from FPI 6 to INT8 would approximately double the achievable tokens per second.
+E) The 7B parameter model in INT4 format requires approximately 3.5 GB, making it possible to fit entirely in L3 cache.

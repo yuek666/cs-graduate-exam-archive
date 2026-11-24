@@ -1,0 +1,355 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清大104｜計算機科學逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大104｜計算機科學逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中9題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 15 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>7ⁿ−2·6ⁿ+5ⁿ。</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>(2n)!/(2ⁿn!)，也等於 (2n−1)!!。</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>T 具自反、對稱和遞移性。</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>前六項 1、4、13、40、121、364。aₙ=(3ⁿ−1)/2。</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>成立，利用 3^(2n)=9ⁿ。</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>(a) 層序 [5,15,9,34,30,28]。(b) 取出 5,9,15，剩 [28,30,34]。(c) BST 根 5，左子 3，右子 9；9 右子 15；15 左子 12、右子 45。</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>可非零位置有 n(n+1)/2。逐列存時 Aᵢ,ⱼ 存 b[i(i−1)/2+j−1]，其中 1≤j≤i≤n。</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>(a) 8，(b) 5，(c) 5。</td><td>疑義待確認</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>(a) 最壞 Θ(log n)，若給定子樹高度 h 則 O(h+1)。(b) Θ(n)。(c) 最壞 Θ(n log n)。</td><td>疑義待確認</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>令基數 B=</td><td>S</td><td>，對 x−1 做四趟 LSD 基數排序，每趟用穩定計數排序。</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>(a) 實際至少五次，所以也至少四次。(b) 四次不可能，五次足夠。</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>以可達總和 DP 求解。時間 O(nm)、空間 O(m)，依數值 m 而非編碼位數成長。</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>不重複且檢查 ⌈n/2⌉ 題時，1、3 正確。2 永不誤判資優，另一類單人錯判機率小於 2⁻¹⁰。最壞時間依序 Θ(mn)、Θ(m)、Θ(mn)。</td><td>疑義待確認</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>六個碼字可依頻率順序取 11110、11111、1110、110、10、0，總加權長度 45。</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>在可保證剪掉約四分之一點的條件下，T(n)≤T(3n/4+O(1))+O(n)，最壞 Θ(n)。</td><td>疑義待確認</td><td><a href="#q15">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 必含兩數字的容斥</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (5%) Among all n-digit numbers, how many of them contain the digits 2 and 7 but not the digits 0, 8, 9?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>所有 n 位數中，不含 0、8、9 且 2、7 都至少出現一次的有幾個？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 7ⁿ−2·6ⁿ+5ⁿ。。</p>
+<p>各位可用 1 到 7，沒有前導零問題。共有 7ⁿ 個。扣掉缺 2 及缺 7 各 6ⁿ，再補回同時缺 2、7 的 5ⁿ。</p>
+<h2 id="q02">Q2 配成無序的兩人組</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (5%) In how many ways can 2n people be divided into n pairs?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>2n 個相異的人分成 n 組，每組兩人，有幾種方式？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (2n)!/(2ⁿn!)，也等於 (2n−1)!!。。</p>
+<p>先排列全部 2n 人，依每兩個切成一組。每個分組重複計入組內互換 2ⁿ 次及組間排列 n! 次，因此相除。也可先為某指定人選 2n−1 個伴侶之一，再遞迴配剩餘人。</p>
+<h2 id="q03">Q3 把自反遞移關係取對稱部分</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (7%) Let R be a transitive and reflexive relation on A. Let T be a relation on A such that (a,b) is in T if and only if both (a,b) and (b,a) are in R. Show that T is an equivalence relation.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>R 在 A 上自反且遞移。令 aTb 當且僅當 aRb 且 bRa。證明 T 是等價關係。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> T 具自反、對稱和遞移性。。</p>
+<p>任意 a 皆有 aRa，因此 aTa。若 aTb，則兩方向都在 R，交換次序後也得 bTa。若 aTb、bTc，從 aRb、bRc 得 aRc，從 cRb、bRa 得 cRa，因此 aTc。</p>
+<h2 id="q04">Q4 解三倍加一的遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (8%) Given a recursive definition of aₙ: a₁ = 1; aₖ₊₁ = 3aₖ + 1 for k ≥ 1, please derive a close-form formula for aₙ, and then prove that your formula is correct. (Hint: Write down the first six numbers (a₁,a₂,a₃,a₄,a₅,a₆) and guess the formula).</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>a₁=1、aₖ₊₁=3aₖ+1。列出前六項、求閉式並證明。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 前六項 1、4、13、40、121、364。aₙ=(3ⁿ−1)/2。。</p>
+<p>令 bₙ=2aₙ+1，則 b₁=3，且 bₖ₊₁=3bₖ，故 bₙ=3ⁿ。直接歸納也可：n=1 時 (3−1)/2=1。若 aₖ=(3ᵏ−1)/2，則 3aₖ+1=(3ᵏ⁺¹−1)/2。</p>
+<h2 id="q05">Q5 用歸納法證明整除</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (8%) Prove by induction that 3^(2n)−1 is divisible by 8 for all n ≥ 1.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>用數學歸納法證明對所有 n≥1，8 整除 3^(2n)−1。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 成立，利用 3^(2n)=9ⁿ。。</p>
+<p>n=1 時 9−1=8。假設 8∣9ᵏ−1。下一項 9ᵏ⁺¹−1=9(9ᵏ−1)+8，右側兩項都為 8 的倍數，故對 k+1 成立。</p>
+<h2 id="q06">Q6 最小堆的上浮、下沉與搜尋樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (10%) Answer the following questions about binary trees.
+(a) (4%) Given an initially empty min heap H, draw the min heap after the following operations: insert 34, insert 12, insert 28, delete-min, insert 9, insert 30, insert 15, and insert 5.
+(b) (3%) Treat H as a priority queue where a key with a smaller value is of higher priority. Draw H after popping three keys out of it.
+(c) (3%) Insert the three keys popped out from H in question (b) into an initially empty binary search tree T, and then insert three other keys 45, 3, and 12. Draw T after completing these operations.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依題目操作建最小堆，取出三個最小鍵，再將三鍵和 45、3、12 依序插入 BST。畫出三個結果。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> (a) 層序 [5,15,9,34,30,28]。(b) 取出 5,9,15，剩 [28,30,34]。(c) BST 根 5，左子 3，右子 9；9 右子 15；15 左子 12、右子 45。。</p>
+<p>初始三次插入得 [12,34,28]。刪最小得 [28,34]，依序插 9、30、15、5 後得到 [9,34,28]、[9,30,28,34]、[9,15,28,34,30]、[5,15,9,34,30,28]。每次取出根，以末鍵補根並與較小子節點交換。前三次刪除結果如下。</p>
+<pre><code data-language="text">取 5  -&gt; [9,15,28,34,30]
+取 9  -&gt; [15,30,28,34]
+取 15 -&gt; [28,30,34]
+
+(a)       5        (b)    28           (c)    5
+        /   \           / \                / \
+      15     9         30  34              3   9
+     /  \   /                                  \
+    34  30 28                                  15
+                                              / \
+                                             12 45</code></pre>
+<h2 id="q07">Q7 下三角矩陣的壓縮索引</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=1">PDF第1頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大104計算機科學原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (6%) Answer the following questions about triangular matrix.
+(a) (3%) In a lower triangular matrix, A, with n rows, what’s the total number of nonzero terms?
+(b) (3%) Since storing a triangular matrix as a two dimensional array wastes space, we would like to find a way to store only the nonzero terms of the triangular matrix in a one dimensional array. Find the index of Aᵢ,ⱼ in a one dimensional array b if we store A₁,₁ at b[0].</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>n 列的下三角矩陣有多少可非零位置？若把 A₁,₁ 存在 b[0]，求 Aᵢ,ⱼ 的一維索引。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 題面「nonzero terms」指對角線以下需保留的可非零位置。實際非零數仍依元素值，索引主解採逐列。</p>
+<p><strong>答案：</strong> 可非零位置有 n(n+1)/2。逐列存時 Aᵢ,ⱼ 存 b[i(i−1)/2+j−1]，其中 1≤j≤i≤n。。</p>
+<p>第 i 列保留 i 個位置，前 i−1 列共 1+⋯+(i−1)=i(i−1)/2 格。該列第 j 個在其起點後 j−1 格。上三角 j&gt;i 直接回 0。題面未限定存放次序，若用逐欄，索引是 (j−1)(2n−j+2)/2+i−j。若下三角允許實際為 0，仍通常為其保留索引。</p>
+<h2 id="q08">Q8 依 DFS 發現時間推導 low-link</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=2">PDF第2頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大104計算機科學原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大104計算機科學原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (8%) Consider the following graph G represented by an adjacency list. Assume that dfn[3] = 5 and dfn[4] = 6 after we invoke the function dfnlow (as shown below) with the call dfnlow(5, -1) being executed. Then, after the function dfnlow(5, -1) is invoked,
+(a) (2%) what is the value of dfn[1]?
+(b) (3%) what is the value of low[1]?
+(c) (3%) what is the value of low[2]?
+
+[Figure transcription. Undirected edges are 0–1, 1–2, 1–3, 2–4, 3–4, 3–5, 5–6, 5–7, 6–7, 7–8, 7–9.]
+
+The C declarations for adjacency list representation and function dfnlow():
+#define MIN2 (x, y) ((x) &lt; (y) ? (x) : (y))
+#define MAX_VERTICES 100
+typedef struct node *node_pointer;
+typedef struct node {
+    int vetex;
+    struct node *link;
+};
+node_pointer graph[MAX_VERTICES];
+int dfn[MAX_VERTICES], low[MAX_VERTICES];
+int num;
+
+void dfnlow (int u, int v)
+{
+    /* v is the parent of u (if any). It is assumed that all entries of all dfn[] and
+       low[] have been initialized to -1 and num has been initialized to 0. */
+    node_pointer ptr;
+    int w;
+    dfn[u] = low[u] = num++;
+    for (ptr = graph[u]; ptr; ptr = ptr-&gt;link) {
+        w = ptr-&gt;vertex;
+        if (dfn[w] &lt; 0) { /* w is an unvisited vertex */
+            dfnlow(w, u);
+            low[u] = MIN2(low[u], low[w]);
+        }
+        else if (w != v)
+            low[u] = MIN2(low[u], dfn[w]);
+    }
+}</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>由 dfnlow(5,−1) 探索原圖，已知 dfn[3]=5、dfn[4]=6。求 dfn[1]、low[1]、low[2]。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 依題目描述的 low-link 程序。原印 vetex 與 vertex 不一致，函式樣式巨集名後多一空格。</p>
+<p><strong>答案：</strong> (a) 8，(b) 5，(c) 5。。</p>
+<p>起點 5 為 0。唯一連到左側的是 5–3，因此 dfn[3]=5 代表右側四點 6、7、8、9 都先走完。3 後立即進 4，再只能走 2、1、0，所以 dfn 依序為 5,6,7,8,9。1 有非父回邊 1–3，故 low[1]=min(8,9,5)=5。2 可先沿樹邊到子節點 1 再利用該回邊，回傳更新 low[2]=min(7,5)=5。</p>
+<h2 id="q09">Q9 adjust、建堆和堆積排序複雜度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=3">PDF第3頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大104計算機科學原卷第3頁" loading="lazy"></a></p>
+<p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大104計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (9%) In heap sort, functions adjust, heapInitialization, and heapSort (as shown below) are used. The function adjust starts with a binary tree whose left and right subtrees are max heaps and rearranges records so that the entire binary tree is a max heap, and the functions heapInitialization and heapSort use a series of adjusts to initialize the heap and perform a heap sort on a[1: n], respectively. Please analyze the complexities of:
+(a) (3%) adjust.
+(b) (3%) heapInitialization.
+(c) (3%) heapSort.
+
+The C declarations for heap and functions adjust(), heapInitialization(), and heapSort():
+#define SWAP (x, y, t) ((t) = (x), (x) = (y), (y) = (t))
+typedef struct {
+    int key
+} element;
+
+void adjust (element a[], int root, int n)
+{
+    int child, rootkey;
+    element temp;
+    temp = a[root];
+    rootkey = a[root].key;
+    child = 2 * root; /*left child */
+    while (child &lt;= n) {
+        if ((child &lt; n) &amp;&amp; (a[child].key &lt; a[child+1].key))
+            child++;
+        if (rootkey &gt; a[child].key) /* compare root and max. child */
+            break;
+        else {
+            a[child / 2] = a[child]; /* move to parent */
+            child *= 2;
+        }
+    }
+    a[child / 2] = temp;
+}
+
+void heapInitialization (element a[], int n)
+{
+    int i;
+    element temp;
+    for (i = n/2; i &gt; 0; i--)
+        adjust (a, i, n);
+}
+
+void heapSort (element a[], int n)
+{
+    int i;
+    element temp;
+    for (i = n-1; i &gt; 0; i--) {
+        SWAP (a[1], a[i+1], temp);
+        adjust (a, 1, i);
+    }
+}</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>分析題給 max-heap 的 adjust、heapInitialization、heapSort。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 依原卷描述的 sift-down 及 heapsort。原碼 key 後缺分號，SWAP 的巨集名和左括號之間多空格。</p>
+<p><strong>答案：</strong> (a) 最壞 Θ(log n)，若給定子樹高度 h 則 O(h+1)。(b) Θ(n)。(c) 最壞 Θ(n log n)。。</p>
+<p>adjust 沿一條根到葉路徑向下，每級常數工作。建堆從 n/2 倒著做 adjust，越靠底的點越多，但高度短。按每個節點可下沉的層數計，至少高度 h 的節點至多 ⌊n/2ʰ⌋，加總 O(n)，迴圈本身有 Θ(n) 次，故線性。排序段 n−1 次交換根與末項並 adjust，成本上界 O(Σᵢ log i)=O(n log n)。配合建堆後可排序，通用比較排序下界也給整個演算法的最壞 Ω(n log n)，而建堆只有線性。</p>
+<h2 id="q10">Q10 整數範圍內的線性基數排序</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大104計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (6%) Let n be an integer, and S be a set of integers, with range from 1 to n². It is known that S has at least √n items. Explain in details how to sort S in O(|S|) time.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>S 的整數值介於 1 和 n²，且 |S|≥√n。說明如何在 O(|S|) 時間排序。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 令基數 B=|S|，對 x−1 做四趟 LSD 基數排序，每趟用穩定計數排序。。</p>
+<p>設 m=|S|，m≥√n，因此 n²≤m⁴。所有轉換後鍵在 0 至 m⁴−1，可用四個 base-m 位數。由最低位到最高位做穩定計數排序，每趟 m 個桶、m 個鍵，花 O(m) 時間及輔助空間。穩定性保留已排序的低位次序，四趟後即全序。m=1 時直接回傳。</p>
+<h2 id="q11">Q11 四個相異鍵的最少最壞比較次數</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大104計算機科學原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (4%)
+(a). (2%) Explain why it takes at least 4 comparisons, in the worst case, to sort four distinct numbers.
+(b). (2%) Show how to sort four distinct numbers with at most 4 comparisons.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明排序四個相異數在最壞情況至少需要四次比較，再檢查原卷是否能保證最多四次。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 原卷 (b) 的四次比較不可能保證排序四個互異鍵。最壞情況恰需五次。</p>
+<p><strong>答案：</strong> (a) 實際至少五次，所以也至少四次。(b) 四次不可能，五次足夠。。</p>
+<p>比較模型中四個相異鍵有 4!=24 個順序，深度四的二元決策樹至多 16 個葉，故最壞比較至少 ⌈log₂24⌉=5。要在五次內完成，先各用一次比較把兩對排序，再像合併排序一樣比較兩串列頭，選較小者移出。總共四個元素，至多再比較三次，最後一個直接接上。</p>
+<h2 id="q12">Q12 子集合和與偽多項式時間</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=4">PDF第4頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大104計算機科學原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大104計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (7%)
+(a). (5%) Let S be a set of n positive integers, and we are interested if we can select some of the integers from S so that their sum is exactly m. Explain in details how this can be done in O(nm) time.
+(b). (2%) The above problem is called a subset sum problem, which is NP-hard. So far, no polynomial-time algorithms are known to solve an NP-hard problem. Explain why an O(nm)-time algorithm is not considered as a polynomial-time algorithm for the subset sum problem.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>判斷 n 個正整數中是否有某子集合總和恰為 m，給出 O(nm) 演算法並解釋這為何不是輸入長度的多項式時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 以可達總和 DP 求解。時間 O(nm)、空間 O(m)，依數值 m 而非編碼位數成長。。</p>
+<p>初始 can[0]=true，其餘 false。每讀到一個正數 v，讓 s 由 m 遞減至 v，設定 can[s]←can[s]∨can[s−v]。遞減確保右側使用前一輪狀態，該元素至多被選一次。最後回 can[m]。每個輸入至多掃 m 格，共 O(nm)。二進位 m 只需 Θ(log m) 位元，而 m 可以是該位數的指數，因此稱偽多項式時間。</p>
+<h2 id="q13">Q13 三種考卷抽查策略</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大104計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (6%) Testing gifted or mediocre: m students take an exam which has n questions. Gifted students get all n answers right. Mediocre students get less than n/2 answers right. Grade all the exams, giving all gifted students an ‘A’ and all mediocre students a ‘C’.
+
+Algorithm 1:
+1. For each student, grade at most the first n/2 questions in order – stop as soon as you see a wrong answer.
+2. If you’ve seen a wrong answer, give grade ‘C’. Otherwise give grade ‘A’.
+
+Algorithm 2:
+1. For each student, choose 10 questions at random and grade them.
+2. If you’ve seen a wrong answer, give grade ‘C’. Otherwise give grade ‘A’.
+
+Algorithm 3:
+1. For each student, repeatedly choose a question at random and grade it, until you have graded n/2 correct answers or seen a wrong answer.
+2. If you’ve seen a wrong answer, give grade ‘C’. Otherwise give grade ‘A’.
+
+Explain the correctness and the running time of these three algorithms.
+             | Algorithm 1 | Algorithm 2 | Algorithm 3
+Correctness  | (a)         | (b)         | (c)
+Running time | (d)         | (e)         | (f)</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>m 位學生各有 n 題。資優全對，另一類答對不到 n/2。分析順序查半數、隨機查十題、隨機查到半數對或見錯三演算法的正確性和時間。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 以 n 為偶數、n≥10、不重複抽樣作主解。奇數與重複抽樣的差異另列。</p>
+<p><strong>答案：</strong> 不重複且檢查 ⌈n/2⌉ 題時，1、3 正確。2 永不誤判資優，另一類單人錯判機率小於 2⁻¹⁰。最壞時間依序 Θ(mn)、Θ(m)、Θ(mn)。。</p>
+<p>設 g 位資優。演算法 1 看到錯就停止，若檢查半數全對可排除另一類。演算法 2 抽十題，若學生答對 r&lt;n/2 題，不放回時錯判機率 C(r,10)/C(n,10)≤(r/n)¹⁰&lt;2⁻¹⁰，若 r&lt;10 則為 0。十題為常數，總 Θ(m)。演算法 3 每次選未評的題，亦需半數不同題全對才能判 A。對另一類，前 k 題都對的機率≤(r/n)ᵏ，期望檢查少於 2 題；資優會檢查半數，所以期望總 Θ(m+gn)，最壞 Θ(mn)。若 n 是奇數，需取 ⌈n/2⌉；取下整會讓剛好答對 floor(n/2) 者可能誤判。若演算法 3 容許重複選同題並累計，會失去必然正確性。</p>
+<h2 id="q14">Q14 費波那契頻率的 Huffman 樹</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大104計算機科學原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. (6%)
+(a). (3%) What is an optimal Huffman code for the set of frequencies, {1, 1, 2, 3, 5, 8}, based on the first six Fibonacci numbers?
+(b). (3%) Generalize your answer to find the optimal code when the frequencies are the first n Fibonacci numbers.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>為頻率 1,1,2,3,5,8 找一個最優 Huffman 碼，並一般化到前 n 個費波那契頻率。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 六個碼字可依頻率順序取 11110、11111、1110、110、10、0，總加權長度 45。。</p>
+<p>兩個 1 合併得 2，再依序與下一個 2、3、5、8 合併，權重依序 2、4、7、12、20，故總成本 45。一般令 F₁=F₂=1。前 k 個的合併節點權重 ΣFᵢ=Fₖ₊₂−1，小於未合併的第二個 Fₖ₊₂，因此它會和最小未合併頻率 Fₖ₊₁ 先合併。若 i≥3，Fᵢ 可取 n−i 個 1 後接 0。第一、第二個各取 n−2 個 1 再分別接 0、1。n=2 時正好用 0、1；只有一符號時可約定空碼或單一位元。</p>
+<h2 id="q15">Q15 線上最小包覆圓的剪枝遞迴</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" alt="清大104計算機科學原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. (5%) The constrained 1-center problem: Given n planar points and a straight line L, find a smallest circle, whose center is restricted to lying on L, to cover these n points. The following lists an algorithm for solving this problem. Evaluate the time complexity, T(n), of this algorithm using the recurrence relation of T(n).
+
+Input: n points and a straight line L: y = y′.
+Output: The constrained 1-center on L.
+Step 1. If n is no more than 2, solve this problem by a brute-force method.
+Step 2. Form disjoint pairs of points (p₁,p₂), (p₃,p₄), …, (pₙ₋₁,pₙ). If n is odd, let the final pair be (pₙ,p₁).
+Step 3. For each pair of points, (pᵢ,pᵢ₊₁), find the point xᵢ,ᵢ₊₁ on L such that d(pᵢ,xᵢ,ᵢ₊₁) = d(pᵢ₊₁,xᵢ,ᵢ₊₁).
+Step 4. Find the median of the ⌈n/2⌉ numbers of xᵢ,ᵢ₊₁’s. Denote it as xₘ.
+Step 5. Calculate the distance between pᵢ and xₘ for all i. Let pⱼ be the point which is the farthest from xₘ. Let xⱼ denote the projection of pⱼ onto L. If xⱼ is to the left (right) of xₘ, then the optimal solution, x*, must be to the left (right) of xₘ.
+Step 6. If x* &lt; xₘ, for each xᵢ,ᵢ₊₁ &gt; xₘ, prune the point pᵢ if pᵢ is closer to xₘ than pᵢ₊₁; otherwise prune the point pᵢ₊₁. If x* &gt; xₘ, for each xᵢ,ᵢ₊₁ &lt; xₘ, prune the point pᵢ if pᵢ is closer to xₘ than pᵢ₊₁; otherwise prune the point pᵢ₊₁.
+Step 7. Go to Step 1.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>圓心限制在直線 L 上，用配對等距交點、中位數和遠點判定刪減候選點。列出 T(n) 並求複雜度。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> Θ(n) 需線性中位數，且需處理等距交點、最大距離同分和奇數配對。照原印只刪嚴格大於或小於中位數者可能無進展。</p>
+<p><strong>答案：</strong> 在可保證剪掉約四分之一點的條件下，T(n)≤T(3n/4+O(1))+O(n)，最壞 Θ(n)。。</p>
+<p>各對到 L 的平方距離差是 x 的一次函數，除等距交點外不改誰較遠。先 O(n) 配對與求交點，用確定性線性選擇找中位數，再 O(n) 掃最大距離及刪點。若最優解在中位數左側，就可從交點在中位數右側的每對刪除在該半側始終較近者，反之亦然。至少一半配對可用，約刪 n/4 個點。奇數時可捨去重複 p₁ 的那一對以保留獨立刪除界，僅差常數。幾何級數給線性總工作，首輪掃描也需 Ω(n)。原文需補處理退化：交點剛好在中位數的配對，用選定半側的斜率比較，仍可刪一點；平行距離函數直接刪被支配者。中位數上若多個最遠點同分，需以全部活躍平方距離函數的斜率判方向，斜率範圍包含 0 時中位數已最優。若照原文遇同交點全跳過，不能保證收縮。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -1,0 +1,14 @@
+2. (6%) Write down the output of the following C program
+
+void reset_array(int a[])
+{
+    for (int i = 0; i < sizeof(a)/sizeof(a[0]); i++) a[i]=0;
+}
+
+void main()
+{
+    int a[]={1,2};
+    reset_array(a);
+    for (int i = 0; i < sizeof(a)/sizeof(a[0]); i++)
+        printf("%d ",a[i]);
+}

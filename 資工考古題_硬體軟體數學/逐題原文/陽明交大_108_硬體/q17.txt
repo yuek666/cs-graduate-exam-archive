@@ -1,0 +1,16 @@
+﻿17. We talk about the famous pipeline hazards in pipeliped processor design, in their
+names' alphabetic order:
+(a) For Control hazards, no matter how we restrict the branch condition complexity,
+how early we calculate the target (instruction) address and/or resolve the branch
+condition, how hard we predict the branch outcome and/or target address, pipeline
+stall(s) due to this kind of hazards are still unavoidable.
+(b) For Data hazards, we mean the pipeline stalls or errors which may be caused by
+immature (8 $ ) read-after-write, arithmetic overflow, divide-by-zero, etc.
+(c) For Memory hazards, we mean the pipeline stalls or errors which may be caused
+by data inconsistencies among different memory hierarchies, cache misses, page
+faults, errors occurring in data storage/transmission, etc.
+(d) For Structural hazards, it can be dealt with by properly scheduling the uses of the
+contended (4k $ ) hardware circuit and stalling the awaiting instructions,
+such that, for example, no matter how many instructions in the pipeline want to
+perform + operation at whenever for whatever number of times, only one hardware
+adder will suffice

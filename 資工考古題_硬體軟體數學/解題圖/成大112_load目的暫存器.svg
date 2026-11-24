@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" role="img" aria-labelledby="title desc">
+<title id="title">Load目的暫存器與控制隨同指令前進到WB</title>
+<desc id="desc">ID解出rd與控制，經ID/EX、EX/MEM、MEM/WB帶到register file的write address及enable；WB選擇memory或ALU結果。當前ID的rd不得直接接WB寫入位址。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#225c58"/></marker></defs>
+<rect width="1040" height="430" fill="#fbfaf6"/>
+<g font-family="Microsoft JhengHei,Arial,sans-serif" fill="#183c3a">
+<text x="30" y="40" font-size="23">正確：目的暫存器 rd 與控制必須跟著同一條 load</text>
+<g fill="#e7eee9" stroke="#48736d" stroke-width="2">
+<rect x="30" y="85" width="155" height="105" rx="4"/>
+<rect x="245" y="85" width="145" height="105" rx="4"/>
+<rect x="450" y="85" width="145" height="105" rx="4"/>
+<rect x="655" y="85" width="145" height="105" rx="4"/>
+<rect x="860" y="85" width="150" height="105" rx="4"/>
+</g>
+<g font-size="19" text-anchor="middle">
+<text x="108" y="115">ID 解碼</text><text x="108" y="145">rd + WB控制</text><text x="108" y="174">來自舊 load</text>
+<text x="318" y="115">ID/EX</text><text x="318" y="150">rd、RegWrite</text><text x="318" y="175">MemtoReg</text>
+<text x="523" y="115">EX/MEM</text><text x="523" y="150">rd、RegWrite</text><text x="523" y="175">MemtoReg</text>
+<text x="728" y="115">MEM/WB</text><text x="728" y="150">rd、RegWrite</text><text x="728" y="175">MemtoReg</text>
+<text x="935" y="115">Register file</text><text x="935" y="150">Write address</text><text x="935" y="175">Write enable</text>
+</g>
+<g stroke="#225c58" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M185 140H240"/><path d="M390 140H445"/><path d="M595 140H650"/><path d="M800 140H855"/>
+<path d="M800 270H835V215H935V194"/>
+</g>
+<rect x="655" y="225" width="145" height="85" rx="4" fill="#e7eee9" stroke="#48736d" stroke-width="2"/>
+<text x="728" y="254" text-anchor="middle" font-size="19">WB data mux</text>
+<text x="728" y="282" text-anchor="middle" font-size="17">Memory / ALU</text>
+<path d="M728 192V220" stroke="#225c58" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="842" y="295" font-size="17">Write data</text>
+<text x="30" y="250" font-size="20">例：load x5 在 WB；新指令在 ID 解出 x9。</text>
+<text x="30" y="282" font-size="20">應使用 MEM/WB.rd = 5，不能拿目前 ID.rd = 9。</text>
+<line x1="30" y1="335" x2="1010" y2="335" stroke="#b5c8bd"/>
+<text x="30" y="374" font-size="18">圖只畫此次修正的 rd／控制與 WB 資料選擇；各級其他 operands、PC、store data 另須緩存。</text>
+<text x="30" y="405" font-size="18">五級 IF／ID／EX／MEM／WB 的跨級資料，不可直接引用後來指令的欄位。</text>
+</g></svg>

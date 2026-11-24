@@ -1,0 +1,25 @@
+(10%) Here is a loop in C:
+ 
+```c
+Loop:   g = g + A[i];
+        i = i + j;
+        if (i != h) goto Loop;
+```
+ 
+Assume that A is an array of 100 elements and the variables g, h, i, and j are in registers $s1, $s2, $s3, and $s4, respectively. In addition, assume that the base of the array A is in $s5. Other registers that can be used are $t0 and $t1. A possible MISP assembly code corresponding to this C loop is showed as follows:
+ 
+```asm
+Loop:   add $t1, $s3, OPA
+        add $t1, $t1, $t1
+        add $t1, $t1, OPB
+        lw  $t0, 0(OPC)
+        add OPD, $s1, $t0
+        add $s3, $s3, $s4
+        bne $s3, OPE, Loop
+```
+ 
+Please determine proper values for the operands (OPA, OPB, OPC, OPD, OPE). Copy the Table 2 to your answer sheet and fill in the operand values.
+ 
+| Operand | OPA | OPB | OPC | OPD | OPE |
+| --- | --- | --- | --- | --- | --- |
+| Value | | | | | |

@@ -1,0 +1,44 @@
+﻿〔PDF 第 2 頁〕
+1. 阝 0 % 〕 CO 0 | ution neural networks (CNNS) have been widely adopted in many d , re application
+dOmains.Nevertheless,asCNNsmcurhighcomputationoverheadandlargememoryf00tprint,itis
+important task customize the designs Of embedded processors SO tO meet 0 timing
+constrains required by target p | ic 砳 0 AmOngother types ofcomputations, matrix operations 0
+time-consuming n i0 in CNNS are important targets fOr hardware and software
+0 imi " on 0 facilitate 0 CNN computations on such platforms. Gi 、 , 01 0 p | C 0 f0 「 0
+convolution oper i02 , there are 0 N-by-N matrices (), B, and C), and they keep double-
+precision noating-point numbers (each numberls eight bytes). Please answerthe following qu | 心
+relatedtoprocessordesrgnsandsoftwareoptimizations.
+for(intx=O;X<N;++X)
+fOr(inty=O;Y<N;++Y)
+for(intz=O;Z<N;z++)
+(1) L5%]PleasewritedowntheMIPSassemblycodefortheCstatement(a).NOTE:Assumethat
+thevariables,C[x+y*NJ,A[x+z*N],B[z+y*N],havealreadybeenloadedintotheCPUregisters,
+Sf4,Sf6,andSt8,respectivelY.
+( 2 ) 阝 Whichdatapath(s)ofthetargetCPU should beoptimized ifwewanttoacceleratethe
+computationspeedofaboveoperations?
+( 3 ) 【 5 sometimes,embeddedprocessorsmaynot ve 0 hardwaresupportoffloating-point
+operations.()nsuchembeddedplatforms,thefloatlng-pointoperationscouldbeemulatedbya
+software implementation ofthe floating-point operations ()s library rou 0 「 by integer
+operatiOnS. What is the technique Of 0 fioating-point emulatton 、 Yith integer operations?
+( 4 ) 阝 %)Continuewiththeabovequestion.Whichoneofthetwoemulationtechniquesisbetterfor
+computation effciency?
+( 5 ) 卩 0 昫 On a single-core embedded processor, which type of instructions is 0 n supported by
+the embedded processorto advantage ofthe data-level parallelism found the above
+example code? Please ri 帊止 0 above code int0 the version with such type ofinstructions.
+( 6 ) [5%]WhenNis64,whatisthesmallestL1 datacachesize,whichcanaccommodatethedata
+ofallthreematricesandprovidenocachecont1icts?NOTE:Thecacheshouldbesizedinpo 、 vers
+of
+( 7 ) [5%JUsually,toensurethematrixelementscanfitinthecacheenj0Yingspatialandtemporal
+locality, it is a common ac t0 w the code int0 the blocked version so that the
+computations are done within submatrices. P | 0 0 determine 0 maximum matrix size, M, so
+thatthethreesubmatricescanfitina16KBdatacache.
+
+〔PDF 第 3 頁〕
+: 2m
+國立成功大學 110 學年度碩士班招生考試試
+系所 : 電機資訊學院 - 資訊聯招
+考試科目 : 計算機組織與系統
+第 2 頁 , 共 2 頁
+考斌日期 : 0R2 , 節次 : |
+( 8 ) 卩 0 % 〕 Co i 吅 0 、 vith 1h0 above question. please rewrite the above c co i 0 the 吅 d
+version with the calculated M.

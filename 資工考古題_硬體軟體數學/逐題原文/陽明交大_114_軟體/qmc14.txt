@@ -1,0 +1,64 @@
+﻿〔PDF 第 5 頁〕
+14 · ( 3 % ) Consider the right graph and the following
+functions. V is the number veruces, graph[V][V]
+isthe adjacency matrix, and INF is the maximal
+numberthat can be stored in int. graph[u][v] is set
+to INF when there is no edge om utov. Please
+answer the following question. )
+0
+(A) DiJkstra's algorithm can beusedto getthe shortestpath om vertex4toall othernodes•
+) Function f001 can beused to getthe shortest path om vertex4 tO all othernodes•
+(C) Function 02 can be usedto getthe shortestpath om vertex4 tO all othernodes•
+(D) Function f003 can beused togetthe shortest path om Ⅶ 0x4 t0 all othernodes•
+(E) Function f002 is part of implementation Of Dijkstra's algorithm•
+void fool(int graph[V][V], int src)
+int dist[V],
+for (int i = 0 ; i < Ⅵ +H)
+dist[i] = graph[src][i];
+for (intk=2; k<V;++k)
+for(intu=O;u<V;++u){
+if(u ==src) continue;
+for(inti=0; i<V; 斗 i)
+if(i!=u & & graph[i][u] ! = INF & &
+dist[i] !=INF & &
+dist[u]>dist[i]+graph[i][u])
+dist[u]=dist[i]+graph[i] ;
+int minDistance(int dist[V], b001 sptSet[V]);
+void f002(int graph[V][V], int src)
+int dist[V];
+bool sptSet[V];
+for(int i = 0 ; i <V; i4+)
+dist[i] =INF, sptSet[i] = false;
+dist[src] = 0 ;
+for(intcount= 0 ; count <V- 1 ; count4+) (
+int u=minDistance(dist, sptSet);
+sptSet[u] = true;
+for(intv = 0 ; v <V; v*)
+if(sptSet[v]=false&& graph[u][v]!=INF
+& & dist[u] !=INF
+& & dist[u] + graph[u][v] <dist[v])
+dist[v] = dist[u] +graph[u][v];
+掃描全能王創建
+
+〔PDF 第 6 頁〕
+系所班別 : 資訊聯招
+考試日期 : 114 年 2 月 6 日第 1 節
+第瓦共頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+int minDistance(int dist[V], b001 sptSet[V])
+int min = INF, min index;
+for(intv?0;v<V;v4+)
+if (sptSet[v] = = false & & dist[v] <= min)
+min = dist[v], min index = v;
+retum min index;
+void f003(int graph[V][V], int src)
+int i, 玉 k,
+intdist[V][V];
+for(i=0; i<V;i+F)
+for(j=O;j<V;j++)
+dist[i][j]=graph[i][j];
+for (k = 0 ; k < V; k4+) (
+forG=0;j<V;j++){
+if(dist[i][k] +dist[k]fi] <diSt[i][j])
+dist[i]fi] = dist[i][k] + dist[k][j];
+part Ⅱ : Non Multiple Ch0ice questions ( 非選擇題 )

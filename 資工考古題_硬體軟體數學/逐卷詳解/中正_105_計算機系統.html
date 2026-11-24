@@ -1,0 +1,326 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中正105｜計算機系統逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正105｜計算機系統逐題詳解</h1>
+<p>本卷共12題，已逐題分析全部題號。 其中7題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>已核對全部原卷頁面並補記題目 Markdown。保留原有 0 題，補齊其餘 12 題。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>(1) B、(2) A、(3) A、(4) A、(5) B、(6) C、(7) B、(8) B、(9) C、(10) B</td><td>疑義待確認</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>直接／隨機存取慢；鏈結指標有空間與可靠性成本</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>SSD 能減輕同位碟瓶頸，但集中寫入會消耗耐寫度，資料碟仍限制延遲</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>讀者取得一個可用槽，寫者固定由低到高取得全部，再釋放</td><td>疑義待確認</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>有互斥與系統進展，沒有有界等待，因此不符合全部條件</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>區塊 carry-select 模型可達 1.4D_CLA；逐段串選為 1.6D_CLA</td><td>疑義待確認</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>符號 1，指數 01111110，尾數 01100000000000000000000，即 0xBF300000</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>時間區域性重用同址；空間區域性重用相鄰位址</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>管線化重疊不同請求階段，多 bank 可並行服務不同 bank 的請求</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>clk 低期間任何 din 跳變都置 dout=1，保持到 clk 拉高重設</td><td>疑義待確認</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>跳躍在 ID 決定且 WB 同拍先寫後讀時：兩個控制危障各 1 拍，JR 的 R31 RAW 額外 1 拍</td><td>疑義待確認</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>TLB 快取位址轉譯；BTB 快取預測分支的目標；AMAT＝命中時間＋失誤率×額外代價</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 十題作業系統與處理器選擇</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="中正105計算機系統原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正105計算機系統原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">選擇題 (2 pt each):
+
+(1) If a program terminates abnormally, a dump of memory may be examined by a _____ to determine the cause of the problem.
+A) module
+B) debugger
+C) shell
+D) control card
+
+(2) A boot block _____.
+A) typically only knows the location and length of the rest of the bootstrap program
+B) typically is sophisticated enough to load the operating system and begin its execution
+C) is composed of multiple disk blocks
+D) is composed of multiple disk cylinders
+
+(3) Which of the following statements is true?
+A) Shared memory is typically faster than message passing.
+B) Message passing is typically faster than shared memory.
+C) Message passing is most useful for exchanging large amounts of data.
+D) Shared memory is far more common in operating systems than message passing.
+
+(4) According to Amdahl&#x27;s Law, what is the speedup gain for an application that is 60% parallel and we run it on a machine with 4 processing cores?
+A) 1.82
+B) .7
+C) .55
+D) 1.43
+
+(5) Which of the following is true of multilevel queue scheduling?
+A) Processes can move between queues.
+B) Each queue has its own scheduling algorithm.
+C) A queue cannot have absolute priority over lower-priority queues.
+D) It is the most general CPU-scheduling algorithm.
+
+(6) _____ occurs when a higher-priority process needs to access a data structure that is currently being accessed by a lower-priority process.
+A) A race condition
+B) Deadlock
+C) Priority inversion
+D) A critical section
+
+(7) How many philosophers may eat simultaneously in the Dining Philosophers problem with 5 philosophers?
+A) 1
+B) 2
+C) 3
+D) 5
+
+(8) Suppose that there are ten resources available to three processes. At time 0, the following data is collected. The table indicates the process, the maximum number of resources needed by the process, and the number of resources currently owned by each process. Which of the following correctly characterizes this state?
+
+    Process   Maximum Needs   Currently Owned
+    P₀        10              4
+    P₁         3              1
+    P₂         6              4
+
+A) It is safe.
+B) It is not safe.
+C) The state cannot be determined.
+D) It is an impossible state.
+
+(9) Assume a system has a TLB hit ratio of 90%. It requires 15 nanoseconds to access the TLB, and 85 nanoseconds to access main memory. What is the effective memory access time in nanoseconds for this system?
+A) 22
+B) 100
+C) 108.5
+D) 176.5
+
+(10) Suppose that the operating system uses two internal tables to keep track of open files. Process A has two files open and process B has three files open. Two files are shared between the two processes. How many entries are in the per-process table of process A, the per-process table of process B, and the system-wide tables, respectively?
+A) 5, 5, 5
+B) 2, 3, 3
+C) 2, 3, 5
+D) 2, 3, 1</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>依序判斷：當機傾印工具、boot block 特性、共享記憶體和訊息傳遞、Amdahl 加速、多層佇列、優先權反轉、哲學家同食人數、銀行家安全性、TLB 平均時間、兩級開檔表大小。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 資源題按十個總實例，開檔題按兩個共用全系統表項；另列其他語意。</p>
+<p><strong>答案：</strong> (1) B、(2) A、(3) A、(4) A、(5) B、(6) C、(7) B、(8) B、(9) C、(10) B。</p>
+<p>(1) 除錯器可檢查 core dump 中的記憶體、暫存器與呼叫堆疊，選 B。</p>
+<p>(2) 小型第一階段 boot block 的主要工作是找到並載入後續 bootstrap；後者再載入核心，選 A。</p>
+<p>(3) 同機共享記憶體在建立映射後可以直接讀寫資料，通常少了訊息傳送涉及的切換或複製成本，選 A；仍需同步。</p>
+<p>(4) 40% 不能平行、60% 理想分攤到四核心，時間比例 0.4+0.6/4=0.55，加速 1/0.55≈1.82，選 A。</p>
+<p>(5) 多層佇列各可有自己的演算法，選 B。跨佇列移動是多層回饋佇列的特徵，佇列間可以用固定優先權。</p>
+<p>(6) 高優先工作需等待低優先工作持有的資源，形成優先權反轉，選 C。</p>
+<p>(7) 每個正在吃的人需左右兩叉，五叉最多供 ⌊5/2⌋=2 人同吃；坐在第 1 和第 3 位可達，選 B。</p>
+<p>(8) 總共 10 個、已配 4+1+4=9，Work=1。Need 依序是 6、2、2，沒有任一行程可先獲得其最大剩餘需求，因此不安全，選 B。若 10 指已配之外尚有 10 個空閒，則安全。</p>
+<p>(9) 命中時 15+85=100 ns，失誤要多一次記憶體頁表查詢為 185 ns，平均 0.9×100+0.1×185=108.5 ns，選 C。</p>
+<p>(10) A 和 B 的每行程表仍各有 2、3 筆。若其中兩對描述符各共用同一全系統開檔表項，聯集有 2+3−2=3 筆，選 B。若只是兩個檔案名稱相同、每個行程各自獨立開啟，開檔描述可有 5 筆；題意採共享表項。</p>
+<h2 id="q02">Q2 磁碟鏈結配置的限制</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pt) What are the two major problems associated with linked allocation of disk space routines?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>磁碟空間採 linked allocation 有哪兩項主要問題？</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 直接／隨機存取慢；鏈結指標有空間與可靠性成本。</p>
+<p>目錄通常只知起始區塊，讀第 k 塊須追過前 k−1 個指標，區塊散落時還增加尋道。每塊存下一塊位址會占空間；若中途區塊或指標損壞，後續鏈可能無法到達，甚至誤連其他區塊。將指標集中到 FAT 可減少為追鏈而讀資料塊的次數，但仍需維護配置表及其完整性。</p>
+<h2 id="q03">Q3 混合媒體 RAID 4 的寫入熱點</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8 pt) The read/write speeds of SSDs (solid state drives) are much higher than those of HDDs (hard disk drives). However, an SSD can only be written to a limited amount of data before it reaches its end-of-life. A professor builds a RAID 4 system and uses 7 HDDs as data drives and an SSD as the parity drive. Please discuss the pros and cons of his design.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>RAID 4 有七顆 HDD 資料碟、一顆 SSD 同位碟。從速度、壽命等角度討論優缺點。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> SSD 能減輕同位碟瓶頸，但集中寫入會消耗耐寫度，資料碟仍限制延遲。</p>
+<p>小寫入通常讀舊資料與舊同位，計算 P_new=P_old XOR D_old XOR D_new，再寫新資料和新同位。RAID 4 把每個 stripe 的同位都放在同一顆，SSD 可加速該顆的讀改寫並減少排隊。健康讀取多直接用 HDD，單次寫入仍需等待資料 HDD 及同步；SSD 也仍是共同裝置。大量小寫入集中到同位碟，易累積 NAND 寫入和寫入放大，需考慮耐寫度、備援重建及成本。此陣列只容忍任一單碟失效；同位碟壞後可讀仍健康的資料，但失去第二次失效的保護。</p>
+<h2 id="q04">Q4 C11 十萬自旋鎖的讀寫同步</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9 pt) A professor has a solution of the reader-writer problem. The solution is based on spin-locks. Assume that the system has 100,000 locks. A reader must acquire a lock to enter the critical section, and a writer must acquire 100,000 locks to enter the critical section. Please implement his solution in C language.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>以 C 實作題指定的讀者取任一鎖、寫者取全部 100,000 個自旋鎖的機制。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 按題指定的十萬鎖實作互斥，列出忙等和無有界等待的限制。</p>
+<p><strong>答案：</strong> 讀者取得一個可用槽，寫者固定由低到高取得全部，再釋放。</p>
+<pre><code data-language="c">#include &lt;stdbool.h&gt;
+#include &lt;stdatomic.h&gt;
+
+enum { LOCK_COUNT = 100000 };
+static atomic_bool held[LOCK_COUNT];
+
+void locks_init(void)
+{
+    for (int i = 0; i &lt; LOCK_COUNT; ++i)
+        atomic_init(&amp;held[i], false);
+}
+
+static bool try_lock(int i)
+{
+    bool expected = false;
+    return atomic_compare_exchange_strong_explicit(
+        &amp;held[i], &amp;expected, true, memory_order_acquire, memory_order_relaxed);
+}
+
+static void unlock(int i)
+{
+    atomic_store_explicit(&amp;held[i], false, memory_order_release);
+}
+
+int read_lock(void)
+{
+    for (;;) {
+        for (int i = 0; i &lt; LOCK_COUNT; ++i)
+            if (try_lock(i))
+                return i;
+    }
+}
+
+void read_unlock(int token)
+{
+    unlock(token);
+}
+
+void write_lock(void)
+{
+    for (int i = 0; i &lt; LOCK_COUNT; ++i)
+        while (!try_lock(i)) {
+        }
+}
+
+void write_unlock(void)
+{
+    for (int i = LOCK_COUNT; i &gt; 0; )
+        unlock(--i);
+}</code></pre>
+<p>建立工作執行緒前呼叫 locks_init。讀者在 read_lock 和 read_unlock 之間讀共享資料，每個只需持一把且允許多個不同槽的讀者並行。寫者在 write_lock 回傳後才寫，持有全部槽，故當時沒有讀者或其他寫者在臨界區。所有寫者以相同順序取得鎖，讀者持鎖時不再等其他鎖，因此沒有循環等待。取得和釋放使用 acquire／release，使受保護資料的可見性受同步保障。實際硬體自旋要求底層的 atomic_bool 操作為 lock-free，可在目標平台用 atomic_is_lock_free 檢查。此方案會忙等、寫者成本高，也沒有防飢餓或有界等待機制。<a href="https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf">C11 委員會草案 §7.17</a></p>
+<h2 id="q05">Q5 TestAndSet 的互斥與飢餓</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正105計算機系統原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8 pt) Consider a CPU that supports the “TestAndSet” instruction. An engineer uses the instruction to solve the critical section problem, and his solution is shown below. A correct solution must satisfy three conditions, i.e., mutual exclusion, progress, and bounded waiting. Please prove or disprove the correctness of his solution.
+
+    while (TRUE) {
+        while ( TestAndSet (&amp;lock))
+        ;   // do nothing
+
+        //   critical section
+
+        lock = FALSE;
+
+        //   remainder section
+    }</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>證明或反駁題列 TestAndSet 臨界區程式同時滿足互斥、進展和有界等待。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 有互斥與系統進展，沒有有界等待，因此不符合全部條件。</p>
+<p>假設初值 false、TestAndSet 原子地回傳舊值並寫 true，解鎖以同步寫回 false。兩次解鎖之間最多一次 TestAndSet 能讀到 false，故最多一人進入。若臨界區為空且有競爭者，在可運行的競爭者持續得到執行機會的假設下，第一個成功原子操作會進入，具有系統層級進展。但 A 等待時，排程可讓 B 每次解鎖後都先重新取得，A 即使反覆有機會執行也一直碰到 true。B 的插隊次數無固定上界，因此不滿足有界等待。</p>
+<h2 id="q06">Q6 四組 CLA 的兩層 carry select</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pt) If we want to design an adder to compute the addition of two 16-bit unsigned numbers with ONLY 4-bit carry-look-ahead (CLA) adders and 2-to-1 multiplexers. The delay time of a 4-bit CLA adder and a 2-to-1 multiplexer are D_CLA and D_MX, respectively. In addition, D_MX is equal to 0.2×D_CLA. Please determine the minimum delay time for this 16-bit adder in terms of D_CLA.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>僅用 4-bit CLA 及 2-to-1 MUX 做兩個 16 位元無號數相加。MUX 延遲是 CLA 的 0.2 倍，求最小延遲。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 最小延遲以完整 CLA 先產生候選、僅用 MUX 做區塊選擇的模型判定。</p>
+<p><strong>答案：</strong> 區塊 carry-select 模型可達 1.4D_CLA；逐段串選為 1.6D_CLA。</p>
+<p>切成四組，所有 4-bit CLA 並行產生進位假設 0／1 的候選。低 8 位的最低組用實際輸入進位，其輸出進位經一層 MUX 選出第二組的和與 C₈。高 8 位對每個可能的 C₈ 各保留一套結果：第三組在該假設下直接給 C₁₂，一層 MUX 即選出第四組的候選和及輸出進位。於是低 8 位的 C₈ 與高 8 位兩套結果都在 D_CLA+D_MX 時備好，再經一層 MUX 選出實際高 8 位，總延遲 D_CLA+2D_MX=1.4D_CLA。若各組只依實際前級進位逐段選，需三層 MUX，為 1.6D_CLA。在此候選模型，最高組的選擇受三個低組共同影響，至少需組合低組的候選，再選最高組輸出，不能以一層二選一接四組的獨立候選。若允許用大量 MUX 任意重建位元級邏輯，題面未給面積或延遲約束以判定全域最小。</p>
+<h2 id="q07">Q7 IEEE 754 表示 −0.6875</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pt) Based on IEEE 754 standard, the single precision numbers are stored in 32 bits with one sign bit, eight exponent bits, and 23 mantissa bits. Please show the representation of -0.6875.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>求 −0.6875 的 IEEE 754 32 位元單精度格式。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 符號 1，指數 01111110，尾數 01100000000000000000000，即 0xBF300000。</p>
+<p>0.6875=1/2+1/8+1/16=0.1011₂，規格化為 1.011₂×2⁻¹。負號位為 1，指數欄為 −1+127=126=01111110₂。略去隱含的領先 1，將 .011 的尾數補滿 23 位，無須捨入。</p>
+<h2 id="q08">Q8 時間及空間區域性</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pt) Caches take advantage of temporal locality and spatial locality to improve the performance of the memory. Please briefly explain what is temporal locality and spatial locality.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>說明快取如何利用 temporal locality 和 spatial locality。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 時間區域性重用同址；空間區域性重用相鄰位址。</p>
+<p>時間區域性指剛用過的資料或指令近期較可能再被用到，例如迴圈指令和累加變數；留在快取可以再次命中。空間區域性指使用某位址後近期較可能使用附近位址，例如依序掃描陣列；一次回填整個 cache line 就能涵蓋未來存取。</p>
+<h2 id="q09">Q9 管線化與多 bank 快取</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10 pt) The following techniques have been developed for cache optimizations: “Pipelined cache” and “multi-banked cache.” Please briefly explain these techniques and how they work.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>解釋 pipelined cache 和 multi-banked cache 的機制及用途。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> 管線化重疊不同請求階段，多 bank 可並行服務不同 bank 的請求。</p>
+<p>管線化快取把位址解碼、tag／資料陣列讀取與命中選擇等分級，讓前一請求在後級時下一請求可進前級。可增加吞吐率或支援較短時脈，單次 hit latency 的週期數可能變多。多 bank 將資料陣列分為可獨立存取的 bank，將位址按 bank 欄位分派；不同 bank 可並行，相同 bank 的單埠請求發生 bank conflict，需要仲裁或延後。兩法可同時用。</p>
+<h2 id="q10">Q10 雙邊緣活動偵測</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8 pt) The following circuit is composed of two D-type flip-flops (DFFs) and an OR gate, where the DFFs are reset when clk=1. Describe the function of the circuit and one possible application of it.
+
+Figure: Both D inputs are connected to clk̅. Both reset inputs are connected to clk. The rising-edge clock input of the upper DFF and the falling-edge clock input of the lower DFF are both connected to din. The Q outputs are ORed into dout.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>兩個 DFF 分別以 din 上升／下降緣取樣，D 都接反相 clk，clk=1 時重設，輸出做 OR。解釋功能及一項應用。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 採理想主動高位準重設；邊緣與重設切換過近時受元件時序限制。</p>
+<p><strong>答案：</strong> clk 低期間任何 din 跳變都置 dout=1，保持到 clk 拉高重設。</p>
+<p>clk=1 時兩個 Q 都被重設為 0，dout=0。clk 轉低後解除重設、D=1；若 din 發生上升緣，上一顆 Q 置 1，下降緣則下一顆 Q 置 1。只要其中任一曾發生，OR 輸出便持續為 1，直到下一次 clk=1。可用來監測某個觀察窗內輸入是否有跳變，例如測試訊號活動。若 din 邊緣貼近重設切換，真實 DFF 有 setup、hold 或重設解除的時序要求，此電路本身不保證跨時脈域同步。</p>
+<h2 id="q11">Q11 JAL／JR 的控制與 R31 RAW 危障</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8 pt) The following is a code segment in MIPS assembly, where JAL (jump and link) jumps to the label j_target and saves its return address in R31 and JR returns to the next instruction of JAL.
+
+    JAL j_target
+    ...
+    j_target   JR R31
+
+List all possible hazards when the code is executed on a classical 5-stage pipelined datapath (i.e. fetch, decode, execute, memory, and write_back). What are the minimum cycles for an interlock unit to resolve each hazard without data forwarding?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>經典五級 MIPS 執行 JAL j_target，目標第一條是 JR R31。列出所有危障，並算沒有轉送時 interlock 的最低停頓。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：</strong> 分列 ID、EX 解跳躍與暫存器同拍先寫後讀的條件。</p>
+<p><strong>答案：</strong> 跳躍在 ID 決定且 WB 同拍先寫後讀時：兩個控制危障各 1 拍，JR 的 R31 RAW 額外 1 拍。</p>
+<p>在無預測、無可利用 delay slot，且 R31 由 JAL 到 WB 才更新的五級模型，JAL 和 JR 都會改變 PC，各自有控制危障，JR 又讀前者寫入的 R31。若在 ID 決定跳躍，JAL IF1、ID2，目標 JR IF3、原定 ID4。JAL 在第 5 拍 WB；若前半拍先寫、後半拍再讀，JR 延到 ID5，新增 1 拍 RAW 等待。兩個跳躍各等到 ID 末才知正確下一 PC，各有一拍控制代價。若寄存器要等次拍才可讀，RAW 改為 2 拍。若兩個跳躍都在 EX 才決定，各有 2 拍控制代價，JR IF4、ID5，在同拍先寫後讀下已能讀到 R31，沒有額外 RAW 泡泡。假設指令與資料通路不衝突、各級資源充足，這兩指令不另有結構危障。</p>
+<h2 id="q12">Q12 TLB、BTB 與 AMAT</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/105/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正105計算機系統原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_105_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9 pt) Briefly describe the basic ideas of the following terms in computer designs: (a) TLB, (b) BTB, and (c) AMAT.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>簡述電腦設計中的 TLB、BTB、AMAT。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：</strong> TLB 快取位址轉譯；BTB 快取預測分支的目標；AMAT＝命中時間＋失誤率×額外代價。</p>
+<p>(a) TLB 以虛擬頁號查近期翻譯和權限，命中直接給實體頁號，否則查頁表。(b) BTB 用指令 PC 做索引，保存曾見分支的目標位址，便於取指階段直接推進到預測目標；方向預測可用另一結構。(c) AMAT 衡量一次存取的期望時間。若每次先花 hit time，miss 才另外支付 penalty，就以 miss rate 加權該額外成本；多級可遞迴計算。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

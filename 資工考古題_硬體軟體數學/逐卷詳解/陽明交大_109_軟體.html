@@ -1,0 +1,482 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陽明交大109｜軟體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大109｜軟體逐題詳解</h1>
+<p>本卷共15題，已逐題分析全部題號。 其中13題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>15原題號涵蓋全部36填答格，每小問皆說明選與不選理由，7頁先核圖補記Markdown。9組核驗含120root圖／1324Ham歸約圖、全部MST修改、28,697,814 edge-cap DP states、prefix DP與16assignments。Path compression C/D範圍與successor改x語意保留條件；B-tree鬆上界2t仍真，unit-cost Ologn不冒充bit-time。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>①BC ②A；root tree degree2/3必割點</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>③B ④E ⑤E；一般圖／最壞</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>⑥BC ⑦ABCD ⑧CD ⑨BCD；1324圖證</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>⑩ACE ⑪CD；2t是正確鬆界</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>⑫B17 ⑬D14 ⑭A22</td><td>已詳解</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>⑮D−41 ⑯D−13 ⑰B−48；完整DP</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>⑱B ⑲D目的／C需限path ⑳A</td><td>疑義待確認</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>㉑BC ㉒B ㉓BD；arith operations模型</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>㉔E5 ㉕BDE ㉖ACE；180實例核對</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>㉗ADE</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>㉘D ㉙B</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>㉚ACD ㉛ABDE ㉜DE；24，cut label反轉</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>㉝C ㉞E；35上浮至root</td><td>已詳解</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>原x0預期A；執行後x改寫則無普遍選項</td><td>疑義待確認</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>㊱E7；2019輪位移4035mod5=0</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Universal DFS Root與割點</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="陽明交大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. 廿 ( 6 % ) Let G be a connected undirected simple graph of 6 nodes and 8 edges, and let 7 &#x27; be a
+depth-first search (DFS) tree Of G rooted at node lt is known that r has degree 5 in G. Answer
+the following questions.
+· r may have degree @) in
+(A) 1 (B) 2 (C) 3 (D) 4 (E) 5
+· A node is an articulation pomt if a,nd only if removing it (and edges through (t) disconnects
+G. ls r always an articulation point in G for any possible G? ( )
+(A) Yes (B) Not necessary</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>6-node/8-edge connected simple undirected G，r degree5，T為root r的DFS tree。①r在T可degree(A)1/(B)2/(C)3/(D)4/(E)5，複選。②r對所有合法G是否必割點？A Yes/B Not necessary。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：①BC（2或3）；②A（Yes）。</strong>r在6-node graph中degree5，所以它與其他五個vertices全相連，8條edges中有5條接r，G−r只剩五點三邊。</p>
+<p>Undirected DFS從root出發時，一個child subtree會走完G−r的一整個component；因此root在DFS tree的degree恰為G−r的component數。五點三邊至少2components；若三邊成triangle，另外兩點isolated，可有3components。其餘三邊無cycle時是forest，components=5−3=2，所以只可能2/3，兩者均可構造。</p>
+<p>刪r後至少2components而原G connected，因此r對每個合法G都必是articulation point。不能只由原degree5就說DFS tree中也degree5；DFS會沿非root edges先走其他vertices。全部C(10,3)=120種G−r已枚舉核component數只2/3。</p>
+<h2 id="q02">Q2 2／3／4-Coloring的複雜度</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="陽明交大109軟體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , ( 6 % ) Let G be an n-node simple undirected graph. A k-coloring of G is to assign a value in
+k} tO each node SO that no two adjacent nodes have the same asslgned value. Answer the
+following questions.
+· For k = 2 , the best known algorithm has time complexlty (@)
+(A) 0 (B) 0 ) (C) 0 ( &quot; 21 。 g (D) 0 ( 3 ) (E) superpolynomial time
+· For 為 = 3 , the best known algorithm has time complexity @)
+(A) 0 ( n) (B) 0 ( n2 ) (C) 0(n210gn) (D) 0 ( 3 ) (E) superpolynomial time
+· For k = 4 , the best known algorithm has tirne complexity (
+(A) ( ) (B) 0 ( 2 ) (C) 0 ( 勺 。 g n) (D) 0 ( n3 ) (E) superpolynomial time</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>一般n-node simple undirected graph的k-coloring讓相鄰vertices不同色。③k2、④k3、⑤k4的best-known complexity各選A O(n)/B O(n²)/C O(n²logn)/D O(n³)/E superpolynomial。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：③B；④E；⑤E，依本卷一般圖與最壞輸入模型。</strong>2-coloring可對每component做BFS／DFS，沿邊交替染0/1，若遇兩端同色即拒絕；時間O(V+E)，simple graph最多Θ(n²)edges，所以只用n表示最壞界為O(n²)。Sparse adjacency-list圖可近線性，但不能在未限制edges時一概O(n)。</p>
+<p>一般圖的3-colorability為NP-complete；4-colorability也可由3-colorability加一個接所有原vertices的新vertex歸約，所以同屬NP-complete。本卷「best known」預期分類為E superpolynomial，沒有已知一般多項式exact algorithm；這不等於已證不存在多項式演算法，後者須涉及P≠NP。</p>
+<p>Four-color theorem只針對planar graphs，本題未給planarity，不能因此選4-coloring為常數或線性。也不能把驗證一組已給顏色的polynomial時間當成求是否存在coloring的時間。</p>
+<h2 id="q03">Q3 HamP2×3到HamC的單次呼叫歸約</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="陽明交大109軟體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="陽明交大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+3. 廿 ( 13 % ) A Ham11tonian cycle of a graph G is a symp e cyc e that visits all nodes in G. Suppose
+there exists an O (n7)-tirne algorithrn that decides HamC (G) for any n-node graph G.
+HamC(G)
+lnput: a S1mple undirected graph G.
+Output : &quot;true, ” if G has a Ham11tonian cycle; &quot;false,&quot; otherwise.
+Complete Algorithm 1 , an 0 (n7)-time algorithm that uses HamC at most once to dec&#x27;de HamP2 × 3
+for any n node graph G, for any distinct nodes - , a2 , TI , , 3 e (
+HamP2x3(G = ( Ⅵ ) , 1 , , 1 , 2 , )
+lnput: a simple undirected graph G = ( Ⅵ ) that contains at least the five distinct nodes
+Output: &quot;true, ” if G has a simple path of length Ⅳ 1 一 4 that starts at for some G 卩 , 2},
+visits every node in V \ {a1,a2,C1, 2 , : Ü3} exactly once, and finally stops at for some
+, 7 e , 2 , 3 otherwise, &quot;output false.
+
+〔PDF 第 2 頁〕
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 1 節
+第 2 頁 , 共 7 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+Algorithm 1 : HamP2W3(G = ( Ⅵ ) , X1,X2,C3)
+1 U+— VI 」 {t1,C2,C3,24};
+/ * Add sorne edges incident to node to .
+3 F U {
+/ * Add some edges incident to node ~ 2 to 尹 ,
+4 F 一尹 u {
+/ * Add some edges incident to node C3 to .
+5 尹一尹 CJ
+/ * Add some edges incident to node C4 七 0 尹 ,
+6 ÷ 一 - F LJ
+7 return HamC ( = (), F) ) ,
+Which of the following undirected edges shall be placed in the missing part
+(A) (C1,t2) (B) (tl,al) (C) (11,02) (D) ( 2 )
+· Which of the following undirected edges shall be placed in the missing part
+· Which of the following undirected edges shall be placed in the missing part
+(A) (C3,C1) (B) ) (C) (t3,X1) (D) (t3,X2)
+· Which of the following undirected edges shall be placed in the missing part</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>假設HamC可O(n⁷)判一般圖Hamiltonian cycle，完成最多呼叫一次HamC的HamP2×3算法：找原G一條長|V|−4的simple path，一端在a₁/a₂，另一端在x₁/x₂/x₃，且剛好訪其餘V−5每vertex一次。新增ℓ₁..ℓ₄，F初E。⑥Line3選ℓ₁接(A)ℓ₂/(B)a₁/(C)a₂/(D)x₂；⑦Line4ℓ₂接(A)a₁/(B)a₂/(C)x₂/(D)x₃；⑧Line5ℓ₃接(A)ℓ₁/(B)ℓ₂/(C)x₁/(D)x₂；⑨Line6ℓ₄接(A)ℓ₃/(B)x₁/(C)x₂/(D)x₃。原題兩頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：⑥BC；⑦ABCD；⑧CD；⑨BCD。</strong>新增ℓ₁..ℓ₄，保留原E，四行加邊依序為：</p>
+<div class="tablewrap"><table><thead><tr><th>Line</th><th>新增edges</th></tr></thead><tbody><tr><td>3</td><td>ℓ₁a₁、ℓ₁a₂</td></tr><tr><td>4</td><td>ℓ₂a₁、ℓ₂a₂、ℓ₂x₂、ℓ₂x₃</td></tr><tr><td>5</td><td>ℓ₃x₁、ℓ₃x₂</td></tr><tr><td>6</td><td>ℓ₄x₁、ℓ₄x₂、ℓ₄x₃</td></tr></tbody></table></div>
+<p><strong>Forward方向。</strong>若原圖有從某aᵢ到某xⱼ、訪完所有V\{a₁,a₂,x₁,x₂,x₃}的path，將剩下另一a及另兩x連同四個ℓ串成補充path，就可接成H的Hamiltonian cycle。左端兩種選擇用aᵢ→ℓ₁→a_other→ℓ₂；右段從ℓ₂可依所選終點反向接以下任一chain：</p>
+<pre><code data-language="text">ℓ2 → x3 → ℓ4 → x2 → ℓ3 → x1  （端點x1）
+ℓ2 → x3 → ℓ4 → x1 → ℓ3 → x2  （端點x2）
+ℓ2 → x2 → ℓ3 → x1 → ℓ4 → x3  （端點x3）</code></pre>
+<p><strong>Reverse方向。</strong>ℓ₁/ℓ₃在H各degree2，任何Hamiltonian cycle必用a₁–ℓ₁–a₂及x₁–ℓ₃–x₂。ℓ₂不能同接兩a，否則形成封閉a₁–ℓ₁–a₂–ℓ₂四cycle而漏其餘vertices；也不能同接x₂/x₃，否則配ℓ₃/ℓ₄會形成封閉右側cycle（或使某x degree3），無法涵蓋全H。因此ℓ₂必用one a、one x。ℓ₄不能只接x₁/x₂，否則也封成四cycle，故必用x₃與其餘某x。</p>
+<p>上述強制出一條經全部gadget及五terminal vertices的chain，恰在一a與一x各留一條接原圖的cycle edge；移除gadget chain，原圖餘下就是所需path，只訪另外的V−5各一次。兩個端點共使path含|V|−3 vertices、length |V|−4，吻合題意，不是誤解成原G的full Hamiltonian path。</p>
+<p>只加4vertices與11edges，建構O(n²)以內；呼叫一次HamC在n+4 vertices花O((n+4)⁷)=O(n⁷)。已對全部1024個5-node graphs及300個6/7-node samples，獨立比較指定path枚舉與增廣圖Hamiltonian-cycle搜尋，1324例全吻合。</p>
+<h2 id="q04">Q4 B-Tree上界與Split</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="陽明交大109軟體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 · 廿 ( 6 % ) Answer the following two questions about B-trees.
+of Line 3 ?
+of Line 4 ?
+ofLine 5 ?
+of Line 6 ?
+· Let be tbe minimurn degree of a B-tree Which of the following statements are ()r (s) TRUE?
+(ÄYEvery node can contain at most 2t keys. (B) The depth of every leaf can be
+different. (C) There exists one node which may have less than children. (D) Every node has
+at least t - 1 keys. (E) If &quot; ~ 1 , then for any n-key B-tree of height h and minimum degree
+t ~ 2 , the condition | 0 ( 2 ) logt (n 十 1 ) is true
+· When a new key is added to a B-tree, which of the following statements are ()r (s) TRUE?
+( . (A) If the key is inserted into a full node, the full node is split. Then the key must
+be placed in a new node which IS the parent node Of the nodes that are split from the fi
+Od ( The root node can be split even if it is not full. (C) When a full node is spht, it
+is split aro d the median key. (D) The height of the B-tree increases if and only if the root
+node is split. (E) After a full node is split, it is rmpossible that another node is split t00.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>⑩minimum degree t的B-tree複選：A每node至多2t keys；B leaves depth可不同；C某node可少於t children；D每node至少t−1keys；E n≥1/t≥2/height h時log_t(2tʰ)≤log_t(n+1)。⑪insert時複選：A full node split後new key必入新parent；B未滿root也可split；C split圍繞median；D height增加iff root split；E split一次後不可能再有node split。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：⑩ACE；⑪CD。</strong>以minimum degree t≥2的標準B-tree，最大keys為2t−1，非root最少t−1，nonempty root最少1，所有leaves同depth。</p>
+<p>⑩A「at most2t keys」是<strong>正確但不緊的上界</strong>，因≤2t−1當然也≤2t；不能把「實際最大不是2t」誤當此敘述false。B葉深不同錯。C某node可少於t children，root或leaf都可，真。D把root也要求≥t−1錯，例如t3、只有1key的root。E由n≥2tʰ−1得2tʰ≤n+1，log_t單調所以log_t(2tʰ)≤log_t(n+1)，真；height以edges計。</p>
+<p>⑪A錯：插入key不必成為新parent的median，split後它可落在左／右子node；B標準insertion不對未滿root任意split，錯；C按median split為真；D只有root split才令height增加一層，真；E錯，split可一路影響ancestors，並非一次split就永不再split。</p>
+<h2 id="q05">Q5 MST與單邊修改</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="陽明交大109軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5• (7%) G is a weighted graph (Figure 1).
+• The minimum spanning tree (MST) of G is @
+3 4 22 •
+Weighted graph G (B)
+(C) (D) (E)
+Figure 1: The numbers are weights of the edges.
+• A new graph can be obtained after the weight of an edge of graph G is changed to 1 so that
+the weight of the MST of the new graph has the lowest weight among all the possible resulting
+graphs. The weight of the MST of the new graph is @
+(A) 17 (B) 18 (C) 13 (D) 14 (E) 15
+• A new graph can be obtained after an edge of graph G is deleted so that the weight of the
+MST of the new graph has the highest weight among all the possible resulting graphs. The
+weight of the MST of the new graph is @
+(A) 22 (B) 23 (C) 19 (D) 20 (E) 21</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原圖weighted undirected graph，⑫選MST圖A–E；⑬把某一edge weight改1，使新MST最低，選17/18/13/14/15；⑭刪某一edge，使新MST最高，選22/23/19/20/21。解說暫命名A farleft/B upperleft/C lowerleft/D middle/E bottom/F upperright/G lowerright/H farright；edges AB3 AC6 AE2 AH5 BC1 BD4 CD3 CE3 DE5 DF4 EG9 FG2 FH2 GH7。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：⑫B（17）；⑬D（14）；⑭A（22）。</strong>原圖沒有vertex labels，以下為解說暫命名：far-left A、upper-left B、lower-left C、middle D、bottom E、upper-right F、lower-right G、far-right H，原圖未改。</p>
+<p>Edges為AB3、AC6、AE2、AH5、BC1、BD4、CD3、CE3、DE5、DF4、EG9、FG2、FH2、GH7。Kruskal可取<strong>BC1、AE2、FG2、FH2、CD3、CE3、DF4</strong>，共17，正是圖選項B；equal-weight交換可有另一MST，但不能選含cycle或不連通的圖。</p>
+<p>⑬把AH5改1，可用此邊連左右群，替掉原MST的DF4，總17−4+1=14。把EG9改1也可達14。遍歷原14edges逐一改1、各自求MST，最低14；不能只挑原MST最重邊改而忽略原不在tree的bridge candidate。</p>
+<p>⑭刪FG2，G原另有GH7／GE9，改用GH7接回最便宜，總17−2+7=22。其他刪邊的MST都不更大，故maximum22。已枚舉全部7-edge subsets，核全部spanning trees、每種單邊改值與刪除；不是用只在原一棵MST上做局部猜測。</p>
+<h2 id="q06">Q6 Negative Edges下的有界Walk</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="陽明交大109軟體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (8%) G is a directed weighted graph (Figure 2). Some edges of G have negative weights. If there is
+no specification, an edge or a node can be visited for more than one time. Determine a path with
+the lowest weight from node A to node F under three different conditions.
+5
+-6 11
+15
+-9 7
+2 -10
+Figure 2: The arrows indicate the directions. The nurnbers on the edges are weights.
+• Condition One: The same node is visited a maximum of two times. The weight of the path
+under Condition One is @
+(A) -12 (B) -13 (C) -29 (D) -41 (E) -43
+• Condition Two: The same node is visited at most once. The weight of the path under
+Condition Two is @
+(A) -10 (B) -11 (C) -12 (D) -13 (E) -17
+• Condition Three: The same edge is visited a maxirnurn of two times. The weight of the path
+under Condition Three is
+(A) -50 (B) -48 (C) (E) -37</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原圖directed weighted graph，A到F准重訪，除非受指定限制。⑮每vertex最多2次，選−12/−13/−29/−41/−43；⑯每vertex最多1次，選−10/−11/−12/−13/−17；⑰每directed edge最多2次，選−50/−48/−45/−44/−37。Arcs AB−6 BA5 AC−9 CA2 BC15 CB15 BD−17 DE3 ED3 DF11 FD11 EF7 FE7 EC−10。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：⑮D（−41）；⑯D（−13）；⑰B（−48）。</strong>本題准許按條件重訪，不能直接用Dijkstra或把所有情境當simple path。圖中BC/DE/DF/EF各為兩方向arcs，共用標示weight；每方向分開計edge使用次數。</p>
+<div class="tablewrap"><table><thead><tr><th>限制</th><th>一條最優Walk</th><th>cost</th></tr></thead><tbody><tr><td>每vertex最多2次</td><td>A→B→D→E→C→A→B→D→E→F</td><td>−41</td></tr><tr><td>每vertex最多1次</td><td>A→B→D→E→F</td><td>−13</td></tr><tr><td>每directed edge最多2次</td><td>A→B→D→E→C→A→C→A→B→D→E→F</td><td>−48</td></tr></tbody></table></div>
+<p>第二列cost=−6−17+3+7=−13。第一列利用cycle A–B–D–E–C–A，cost−28，再走第二列−13，總−41，所有vertices符合cap2。第三列另外利用A–C–A的−7 cycle，但A因此出現3次，在<strong>edge cap2</strong>可以、vertex cap2不行；每arc均≤2，總−48。</p>
+<p>為驗最優，使用finite-state DP：vertex-cap時state=(current vertex,每vertex已訪次數)，每步增加destination count；edge-cap時改記14條arc的0/1/2使用次數，state最多6·3¹⁴=28,697,814，以總已走步數的偏序向前relax。終點F的所有合法states取最小值，仍允許先到F後離開再回F，沒有過早停止而漏解。C++完整edge-state DP及獨立vertex-state DP皆回上述值，並將重建walk乘回原weights核總和與caps。</p>
+<h2 id="q07">Q7 DSU三個Heuristics</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="陽明交大109軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 4 % ) The following questions axe about disjoint sets (linked list representation) and disjoint-set
+forests (forest representation
+What is the purpose Of union by rank? ( )
+What is the purpose Of path compression?
+19
+What is the purpose Of weighted-union heuristic?
+(A) Append the smaller list ontO the longer list , with ties broken arbitrarily. (B) Make the root
+Of a disjoint-set forest with smal er rank point tO the root Of another disjoint-set forest with larger
+rank. (C) Make each node Of a tree the disjoint-set forest point tO the tree root during a certain
+operation. (D) Flatten a disjoint-set forest. (E) Union tWO dmsjoint-set forests intO a new forest
+and set their smallest element as the representative Of the new forest.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>DSU list/forest表示：⑱union-by-rank purpose；⑲path compression purpose；⑳weighted-union purpose。A較短list接較長；B小rank root指大rank root；C在某operation把tree每個node都指root；D flatten forest；E合併後令最小element為representative。本題無††複選標記，C原句未限定FIND path。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：Union-by-Rank選B、Weighted-Union選A；Path Compression的Purpose明確為D，C若按字面「整棵樹每個node」則過強。</strong>原Q7沒有††複選標記，故不可無說明把C/D都當唯一填空。</p>
+<p>⑱B：較小rank的root掛較大rank root，等rank時選一root並增加其rank。⑳A：linked-list representation把較短list接到較長list，只需更新較短list各node的representative，控制總更新次數。</p>
+<p>⑲問purpose，<strong>D「Flatten a disjoint-set forest」</strong>直接表達降低深度的目的。標準path compression是在FIND(x)過程中，把<strong>x到root那條path</strong>上的nodes改指root，並非每次FIND就巡整棵tree所有branches；因此C若把each node of a tree字面解作全樹，不能作正確機制描述。若授課把C省略的path視為默認，它也是常見預期配對，但原句缺這個限制，需註明。沒有任何heuristic要求representative一定是最小key，E錯。</p>
+<h2 id="q08">Q8 (1+2√3)ⁿ的整數Pair計算</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="陽明交大109軟體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. 廿 ( 6 % ) Consider the formula an 十 v = ( 1 十 2 、 / ) where &quot; is a positive integer.
+Algorithm 2 : . P(n)
+1 : if
+1 then
+return ( 1 , 2 )
+2 :
+3 : else
+4 :
+return (a 十 6b, 2a 十 b)
+5 :
+6 : end if
+(@) Which of the following statements are ()r (s) TRUE?
+(A)
+(B) b3 = 30
+( ℃ ) a5 = a4 十 6b4.
+(D) b5 = 2a4 十 4 ,
+(E) For some finite n, is not integeral.
+· Algorithrn 2 has running time in the worst case ()s close as possible).
+(A) 0 ( 1 。 g ) (B) 0 (C) O(n10gn) (D) 0 ( n2 ) (E) 0 ( 1 。 g ㄣ )
+Which of the following statements are ()r (s) TRUE?
+A Algorithm 2 is the most efficient algorithm tO compute an and bn
+( ) an and bn can be computed in O(logn) time.
+- ( C ) : 亻 1 十 2 、 )n •s not integral. Thus, there is no integral solution for and bn.
+(D) If is a positi 、 ℃ e 、 ren integer, then = a ” / 2 十 3b2
+(E) Ⅱ &quot; IS odd, then bn
+= 2a / 2 」 b 匝 / 2</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>aₙ+bₙ√3=(1+2√3)ⁿ，P(1)回(1,2)，其餘先P(n−1)=(a,b)，回(a+6b,2a+b)。㉑複選A a₂1/B b₃30/C a₅=a₄+6b₄/D b₅=2a₄+6b₄/E某有限n的aₙ非整數；㉒P worst time緊上界選O(logn)/O(n)/O(nlogn)/O(n²)/O(log²n)；㉓複選A P已最有效/B可O(logn)算a/b/C整數係數不存在/D even n的aₙ=a²n/2+3b²n/2/E odd n的bₙ=2a_floor(n/2)b_floor(n/2)。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：採Unit-Cost Arithmetic，㉑BC；㉒B；㉓BD。</strong>把(a+b√3)(1+2√3)展開得(a+6b)+(2a+b)√3，所以aₙ=aₙ₋₁+6bₙ₋₁、bₙ=2aₙ₋₁+bₙ₋₁，初(1,2)。</p>
+<p>㉑(a₂,b₂)=(13,4)，(a₃,b₃)=(37,30)。A a₂1錯；B b₃30真；C a₅=a₄+6b₄真；D原印b₅=2a₄+6b₄，應是2a₄+b₄，所以錯；E係數由整數初值與整數加乘保持integral，錯。</p>
+<p>㉒P每次只遞減n1、每層固定次arith operations，T(n)=T(n−1)+Θ(1)=Θ(n)，選B。㉓可用pair multiplication <strong>(a,b)⊗(c,d)=(ac+3bd,ad+bc)</strong> 作binary exponentiation，O(log n)次pair operations，故B真、A原線性法不是最有效。C把整個實數不整數誤推係數不整數，錯；even n=2k平方給aₙ=a_k²+3b_k²，D真。b₂ₖ=2a_kb_k，但odd n還須再乘(1+2√3)，所以E把even式套odd，錯。</p>
+<p><strong>模型限制：O(log n)是任意精度arith operations數，不是完整bit-time。</strong>輸出aₙ/bₙ需Θ(n)bits，若逐bit計成本，光寫出就Ω(n)，不能宣稱真正精確輸出只花O(log n)時間。Unit-cost是此選項的通常分析模型；fast exponentiation仍須計大整數乘法成本。已用精確integer pairs核到n100及even squaring identities。</p>
+<h2 id="q09">Q9 Prefix-Sum限制的Subsequence DP</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="陽明交大109軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (9%) Let A an) be a sequence of positive integers. We are interested in the
+subsequence of A: (an , ai2, . ) such that for any 1 &lt; j k, ail -4- -i- 6ai
+where 1 &#x27;il &lt; i2 &lt; i3 &lt; • &lt; ik n. We call this the Prefix-Sum condition. Given a sequence A,
+we want to find the largest possible k.
+For example, given 9 positive integers: IO, IO, IO, IO, IO, IO, 10, 10, and 100, we can select up to
+8 integers, IO, IO, IO, IO, IO, IO, IO, and 100, to satisfy the above condition.
+Consider the input: 2, 5, 3, 6, 2, 1, 2.
+What is the largest k?
+@ Consider the sequence (1, 1, 1, 1, 1, 1, w, 2, 3, 4, 4, c, y) that satisfies the above
+condition. Which of the following statements are (or is) TRUE?
+(C) The smallest possible w is 2.
+(D) There is a possible solution with w 4- 4- y 12.
+(E) This sequence can be extended to be an infinite sequence that satisfies the above condition.
+@ Denote D(i, s) to be the maximum number of elements that can be selected from the
+first i integers in A with a sum at most s, and satisfy the Prefix-Sum condition. Which of the
+following statements are (or is) TRUE?
+(A) This problem can be solved with Dynamic Programming.
+(B) D(i, s) max(D(i — 1, s), — 1, s — at&#x27;) + 1).
+(C) D(i, s) — 1, s), — 1, min(s — at&#x27;, 6ai)) -+- 1).
+(D) The answer is D(n, Gan).
+(E) The time complexity to find the answer is O(n</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>正整數sequence選subsequence，任一選中element之前的selected sum≤該element的6倍。㉔對2,5,3,6,2,1,2求最大長度，選6/4/3/7/5。㉕六個1,w,2,2,2,3,3,4,4,x,y整串合法，複選A x&gt;5/B y&gt;5/C最小w2/D存在w+x+y12/E可無限延長。㉖D(i,s)為前i項、sum≤s的最大合法長度，複選A可DP/B一般knapsack遞迴/C take項限制min(s−aᵢ,6aᵢ)/D答案D(n,6aₙ)/E可O(n max aᵢ)算。原精確遞迴式見圖及解答。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：㉔E（5）；㉕BDE；㉖ACE。</strong>合法條件為每個新選a，之前已選sum≤6a，保留原順序。</p>
+<p>㉔輸入2,5,3,6,2,1,2，一組最長subsequence為<strong>2,5,3,2,2</strong>：選前sums依次0,2,7,10,12，皆≤對應6a，長5。枚舉128subsets無長6／7合法者。</p>
+<p>㉕六個1後接w，再2,2,2,3,3,4,4,x,y。三個2的限制使1≤w≤2，故smallest w1，C錯。到x之前sum=26+w，故x≥ceil((26+w)/6)=5，A的x&gt;5不必。接y前sum=26+w+x≥32，故y≥6，B真。<strong>w1/x5/y6</strong>實際全部合法且和12，所以D真。之後每次可選至少ceil(current sum/6)的正整數，無限延長仍合法，E真。</p>
+<p>㉖定D(i,s)為前i項、sum≤s的最大合法長度。選aᵢ時，前sum既要≤s−aᵢ也要≤6aᵢ，所以：</p>
+<p><strong>D(i,s)=max(D(i−1,s),1+D(i−1,min(s−aᵢ,6aᵢ)))</strong>，僅在s≥aᵢ時允許第二項，base D(0,s)=0。故A/C真；B漏掉prefix constraint，不對。</p>
+<p>D的D(n,6aₙ)不保證涵蓋最佳解，例如(100,100,1)可選前兩個長2、sum200，但6aₙ6的state最多選最後1，錯。令Amax=max aᵢ，任一非空合法subsequence的最後一項≤Amax，前sum≤6Amax，所以總sum≤7Amax；算s0..7Amax需O(nAmax)時間，故E真（pseudo-polynomial，非input-bit polynomial）。180組random小實例逐subsets對照此DP通過。</p>
+<h2 id="q10">Q10 Hash、Heap與Balanced Trees</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="陽明交大109軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. t t (5 %) Which of the following statements are (or is) TRUE?
+(A) Let a be the load factor of a hash table. If the collisions are resolved by chaining in the hash
+table, then both of the successful search and the unsuccessful search take expected time 0(1 + a),
+under the assumption of simple uniform hashing. (B) The asymptotic time complexity of searching
+a key in a heap structure is O(log n), where n is the number of elements in the structure. (C)
+Suppose that a hash table has m slots. The table can store at most m keys if collision is resolved
+by chaining. (D) An AVL tree is a binary search tree. (E) In a red-black tree, a node has two
+children and one of the children is red. The node must be black.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>㉗複選A chaining＋uniform hashing時成功/失敗search expected O(1+α)；B heap任key search O(logn)；C m-slot chaining最多m keys；D AVL是BST；E RB有red child的node必black。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：㉗ADE。</strong>A在simple uniform hashing與chaining模型下，successful／unsuccessful search皆expected O(1+α)；α為每bucket平均keys，真。</p>
+<p>B錯：heap只保parent/child大小，找任意指定key最壞要掃Θ(n)，不是O(log n)；O(log n)常是insert／delete-root的修復。C錯：chaining同bucket可有多keys，不限總數m；那是open addressing的capacity限制。D AVL本身就是具balance條件的BST，真。E red node不能有red child，因此若child red，parent必black，真；一般binary tree則沒有這個color性質。</p>
+<h2 id="q11">Q11 降冪Sorting的Worst Case</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p05.webp" alt="陽明交大109軟體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 , ( 5 % ) What is the asymptotic time complexlty for the following algorithms to sort n elements in a
+descending order?
+· BUBBLESORT has running time complexity ) in the worst case.
+(A) O(10gn) (B) O(n10gn) (C) 0 (D) 0 ( n2 ) (E) 0 ( 1 )
+· HBAPSORT has running time complexity in the worst case.
+(A) O(10gn) (B) O(nlogn) (C) 0 (D) 0 ( ) (E) 0 ( 1 )</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>㉘bubble sort descending worst time；㉙heap sort descending worst time，選相應complexity。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：㉘D（Θ(n²)）；㉙B（Θ(nlog n)）。</strong>Bubble sort的反向input會引發Θ(n²)次相鄰比較／交換，即使有早停優化best case可線性，worst仍平方。</p>
+<p>Heap sort先O(n)build，再n次extract／sift，每次O(log n)，worst Θ(nlog n)。若要直接由左到右產生descending可用min-heap搭配尾端放最小值，或依指定輸出方式用max-heap；換排序方向不改漸近階。題目不是問一次heap search或一次extract的時間。</p>
+<h2 id="q12">Q12 Two-Processor Assignment與Min Cut</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p06.webp" alt="陽明交大109軟體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. 廿 ( 10 % ) The notation = 1 … Ⅳ means that is mside the interval 卩 。 Ⅳ Consider a two-processor
+computer system and a large program, which consists Of Ⅳ modules indexed from 1 to Ⅳ . Let
+and be the cost Of running module i = 1 … Ⅳ ) on processor 1 and 2 , respectively. Assigning two
+modtlles t,O differe,nt processors C()StS tO (•,Ommt_miC,at.i011. module
+ca,n be assigned tO 0 e processor on Let Ciå be the communication cost if modules i and , 7 are
+assigned tO different processors. We want tO assign the modules on the two processors tO minimize
+the total cost.
+Table 1 : COSt on processors
+6 5
+4 10
+) Consider the above table with Ⅳ
+10
+3
+4
+8
+4 and let the communication cost be: CI , 2
+5 , c23
+6 , C24
+2 , C3 4
+1 and the rest have 0 communication cost. Let X be the best
+answer. Which Of the following statements are ()r (s) TRUE?
+(A) Xmod 10 = 4
+(B) IX/IO]
+(C) x 25
+(D) Xmod2=0
+(E) None of the above is true.
+We can model this problem with an undirected graph G = ( Ⅵ ) , where 、 /
+{P1,P2,V1,
+1 … Ⅳ }IJ 巜 , ) : &gt; 0 Fori = 1 … Ⅳ ,
+the weight for edge ( PI , ) and for ( , P2 ) · The weight for ( , ) G •s Which
+of the following statements 田 ℃ ()r ) TRUE?
+(A) There are 2 Ⅳ possible ways to asslgn the modules to the two processors.
+(B)Let be the set of modules assigned to processor for i , 2 卜 Then the cost is
+〕 十 ㄣ 十 ” 小 ∕ ct,j
+(C) The cost relates to a cut of the graph G = ( Ⅵ 五 ) with PI and P2 on the same side.
+cost, relat,es t,0 a f10W frorn a proper source tO a sink.
+(E) LetAi be the set of modules assigned to processor i, for i e {1 , 2 Then ( {PI} IJAI , {P2} U
+一 42 ) is a cut.
+()ㄧ Which of the following statements are ()r (s) TRUE?
+(A) The above G = ( Ⅵ ) is a bipartlte graph.
+(B) The minimum cost can be found with the Prim algorithm.
+(C) The mimmum cost can be found with the Dijkstra algorithm
+(D) The minimum cost can be found with the Edmonds-Karp algorithm.
+(E) The minimum cost can be found with the Ford-Fulkerson algorithm.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>N modules各assign一個processor，run costs aᵢ/bᵢ，異processor modules間付cᵢⱼ。例a=(6,5,10,4)、b=(4,10,3,8)，c12=5/c23=6/c24=2/c34=1。㉚minimum X複選A Xmod10=4/B floor(X/10)=1/C X≤25/D X even/E皆非。模型edges p₁vᵢ weight aᵢ、vᵢp₂ weight bᵢ、module-pair weight c。㉛複選A 2ᴺassignments/B run＋cross comm sum/C terminals同cut側/D關聯maxflow/E({p₁}∪A1,{p₂}∪A2)是一cut。㉜G bipartite／Prim／Dijkstra／Edmonds–Karp／Ford–Fulkerson何者可解此minimum cost，選A–E。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：㉚ACD（X24）；㉛ABDE；㉜DE。</strong>四modules的processor1 costs6/5/10/4，processor2 costs4/10/3/8，communication c₁₂5/c₂₃6/c₂₄2/c₃₄1。</p>
+<p>㉚可把module4給processor1，其餘給processor2：run cost4+4+10+3=21，加跨processor的c₂₄2及c₃₄1，共24。全部16assignments枚舉最低24，故Xmod10=4真、floor(X/10)=2非1、X≤25真、Xmod2=0真，選ACD。</p>
+<p>㉛A有2ᴺ個assignments；B總成本Σ_A1 aᵢ+Σ_A2 bᵢ+Σ_cross cᵢⱼ，真；C把p₁/p₂放同側，沒有分離兩terminals，不是所需s–t cut；D mincut等maxflow，真；E所列partition確實是graph cut，真。</p>
+<p><strong>注意題目terminal edge weights的方向。</strong>它定p₁–vᵢ weight aᵢ、vᵢ–p₂ weight bᵢ，因此vᵢ若在p₁側，cut付bᵢ，應表示assigned processor2；要表示processor1須放p₂側。故對原assignment A1/A2的cost cut應是({p₁}∪A2,{p₂}∪A1)，不是E寫的同label對應；E只聲稱is a cut，仍為真，不能額外當它的capacity必等該assignment cost。也可交換兩terminal edges的weight慣例，使同側標籤直觀。</p>
+<p>㉜使用兩個反向capacity arcs表示undirected edges，可用Edmonds–Karp／Ford–Fulkerson求maxflow，再以residual reachable set取mincut，選DE；一般整數非負cost前提使FF可終止。G可能有p₁–v₁–v₂–p₁ triangle，不必bipartite，A錯。Prim解MST、Dijkstra解SSSP，都不是此最小partition成本。</p>
+<h2 id="q13">Q13 Heap插入後Traversal</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p07.webp" alt="陽明交大109軟體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (5%) A key with value 35 is inserted into a maximum heap which is shown below. After that, two
+methods are adopted to traverse the heap.
+What are the outputs by the post-order traversal? @
+What are the outputs by the in-order traversal?
+27
+19 21
+13 17 11 10
+ooo
+(A) 35, 27, 21, 13, 19, 11, 10, 9, 7, 8, 17
+(B) 35, 27, 13, 9, 7, 19, 8, 17, 21, 11, 10
+(C) 9, 7, 13, 8, 17, 19, 27, 11, 10, 21, 35
+(D) 9, 7, 13, 8, 17, 19, 27, 35, 11, 10, 21
+(E) 9, 13, 7, 27, 8, 19, 17, 35, 11, 21, 10</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原max-heap level-order [27,19,21,13,17,11,10,9,7,8]，插35後，㉝postorder與㉞inorder分別選原A–E sequences。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：㉝C；㉞E。</strong>初level-order為[27,19,21,13,17,11,10,9,7,8]。35插index11，是node5（17）的right child，bubble up路徑11→5→2→1，依次與17／19／27交換。</p>
+<p>得到level-order <strong>[35,27,21,13,19,11,10,9,7,8,17]</strong>。Postorder left–right–root為<strong>9,7,13,8,17,19,27,11,10,21,35</strong>，對C；inorder left–root–right為<strong>9,13,7,27,8,19,17,35,11,21,10</strong>，對E。</p>
+<p>Heap不是BST，inorder不會自動排序。已實作insert與兩traversals逐項核對，不把最終array順序當作postorder。</p>
+<h2 id="q14">Q14 Successor程式會改寫x的語意</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p07.webp" alt="陽明交大109軟體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. (5%) Consider a binary search tree which stores distinct elements. The keys in the left subtree
+Of a, node are smaller than those in the right subtree of the node (if any). Denote NIL as a null
+pointer. p and right are the pointers directing to a node&#x27;s parent node and the right child node,
+respectively. Function returns the minimum node (i.e., the node that has the
+smallest key) of a sub-tree rooted at node n. Assume that is a node in the binary search tree.
+The following code fragment is executed. After that, y is not equal to NIL.
+if right[x] # NIL
+then y Tree-Minimum(right return
+while y NIL and a; = rightly]
+do y and y ply]
+return;
+@ Which of the following statements are (or is) TRUE?
+(A) y must be the successor node of T. (B) y must be the predecessor node of x. (C) a; must be
+the maximum node of a sub-tree rooted at node y. (D) y must be the minimum node of a sub-tree
+rooted at node x. (E) y must be the parent node of c.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>BST不同keys。若right[x]≠NIL則y=Tree-Minimum(right[x])後return；否則y=p[x]，while y≠NIL且x=right[y]，執行x=y;y=p[y]，最後return，已知y≠NIL。㉟何者必成立：A y為x successor/B y為x predecessor/C x為y-subtree最大/D y為x-subtree最小/E y為x parent。原while會改x，未註明選項是否指原始x。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：若x指輸入原Node x₀，預期㉟A；若嚴格指執行後的變數x，沒有任何選項普遍成立。</strong>原程式在while內同時做<code>x=y; y=p[y]</code>，所以不能默認x未變。</p>
+<p>以原x₀看，這就是標準BST successor：有right subtree時取其minimum；否則向上越過自己位於right-child的ancestors，第一個從left側到達的ancestor就是successor，已知最後y≠NIL。所以<strong>A對原x₀成立</strong>。</p>
+<p>但例BST root10、left child5、5的right child8，初x8：無right，初y5；因8=right[5]，迴圈後<strong>x5、y10</strong>。Successor(目前5)=8，而非10，故A不適用字面after-code x。B y也不是predecessor；C x不是y-subtree最大，因y自身較大；D y不是x-subtree最小，因x自己較小；E只在向上分支可為parent，right-subtree分支則y可以是x的descendant而非parent。</p>
+<p>因此要讓選擇題有預期單一語意，應將選項的x改成original x₀，或使用另一個local variable向上搜尋；原碼與歧義均保留。這不是successor演算法錯，而是問題在執行後引用可變x時缺少原始值註記。</p>
+<h2 id="q15">Q15 Circular List的Modulo位移</h2>
+<p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94_p07.webp" alt="陽明交大109軟體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. ( 5 % ) ㄥ is a circular hnked 11St. lnitlally, 刀 is empty. The elements 3 , 4 , 5 , 9 , and 7 are appended to
+one by one. Assume that is a node Of 刀 . Denote next[T] and prev[a: as the next and prev10us
+nodes Of respectively. value[x] is the element stored in Given that stores element Thus
+value[next 丨亅 and value[prev[x]] are 3 ld 9 , respectively.
+(@) What is value[xJ after the following code fragment is executed?
+while n &lt; 2020
+do = next[next[æ]]
+n n 十 1
+= prev[prev[prev[æ]]]
+(A) 3 (B) 4 (C) 5 (D) 9
+(E) 7</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Circular list按3/4/5/9/7append，初x存7、next3/prev9。n1，while n&lt;2020每輪x=next[next[x]]、n++，loop後x=prev[prev[prev[x]]]。㊱求value[x]，選3/4/5/9/7。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：㊱E，7。</strong>Circle次序3→4→5→9→7→3，初x在7。n從1起，while n&lt;2020共執行2019次，每次next兩步，再於loop外prev三步。</p>
+<p>總位移2·2019−3=4035，4035 mod5=0，故回原node7。不能把loop次數算成2020，亦不能把最後prev三步當成每輪都做。已按index modulo與程式迭代界核對。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

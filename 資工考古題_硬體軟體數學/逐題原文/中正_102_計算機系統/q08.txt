@@ -1,0 +1,14 @@
+Consider the following MIPS assembly code
+ 
+```asm
+LOOP:   lw $t0,-4($s0)   # assume $s0 has an initial value of 100
+        sw $t0,996($s0)
+        addi $s0,$s0,-4
+        bne $s0,$zero,LOOP
+Exit:
+```
+ 
+How many cycles does it need for the above loop (i.e. till the last bne taking effect)?
+(a) (3 pt) on a single-cycle datapath;
+(b) (4 pt) on a classical 5-stage pipelined datapath (IF/ID/EX/MEM/WB) with interlock only (no forwarding or branch prediction); Assume bne is resolved at the EX stage.
+(c) (3 pt) on a classical 5-stage pipelined datapath with full forwarding.

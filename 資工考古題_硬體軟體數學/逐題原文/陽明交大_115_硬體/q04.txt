@@ -1,0 +1,15 @@
+﻿4 · Regarding the behavior of fork() and exec() system calls in a multithreaded process
+(specifically under POSIX standards), which Of the following statements are TRUE?
+(a)When fork() is invoked by a thread in a multithreaded process' the resulting child
+process contains duplicates Of all threads that were running in the parent process at
+the time of the call.
+(b)lf a thread (other than the 0n0 calling fork()) hOlds a lock ( 0. g ” a mutex) at the
+moment fork() is called, that lock will exist the child process in a locked state'
+but the thread holding it will not exist in the child tO unlock leading tO potential
+deadlocks if the child tries tO acquire this lock•
+(c)lt is generally unsafe tO call complex library functions (like printf or malloc) in the
+child process between fork() and exec() because these functions may rely on internal
+lOCkS that were left in an inconsistent state during the fork•
+(d)The exec() system call allows the child process tO retain the memory space and thread
+context Ofthe parent process while simply resetting the Program Counter (PC) tO the
+beginning Of the main() function.

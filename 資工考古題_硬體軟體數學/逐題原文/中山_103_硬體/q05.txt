@@ -1,0 +1,15 @@
+(14%)
+The latency of a block of digital logic is the time needed to do the work in the block. Assume that logic blocks needed to implement a processor's datapath have the following latencies:
+ 
+| I-Mem | Add | Mux | ALU | Reg’s | D-Mem | Sign-Extend | Shift-Left-2 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 200ps | 70ps | 20ps | 90ps | 90ps | 250ps | 15ps | 10ps |
+ 
+Consider the following datapath using the above logic blocks.
+ 
+[Datapath in the original PDF, p. 2: PC → instruction memory and PC+4 adder. The instruction supplies register addresses and a sign-extended immediate. ALUSrc selects the second ALU operand. The ALU result supplies the data-memory address and one write-back mux input, and the data-memory read value supplies the other. The sign-extended immediate is shifted left two bits and added to PC+4. PCSrc chooses PC+4 or the branch target.]
+ 
+(a) What is the clock cycle time if the only types of instructions we need to support are ALU instructions (ADD, AND, etc.)? (5%)
+(b) What is the clock cycle time if we only have to support LW (load word) instructions? (5%)
+(c) What is the clock cycle time if we must support ALU, branch, load/store instructions? (4%)
+(Hint: You need to find the overall latencies of the blocks in the longest path required to execute an instruction.)

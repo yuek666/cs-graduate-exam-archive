@@ -1,0 +1,31 @@
+Given the pipelined MIPS CPU below where assume both forwarding and stall mechanisms have been designed, which of following statements are correct?
+ 
+[Original pipeline drawing, p. 9: cut A is on the MEM/WB write-back value route from the final mux to the ALU operand muxes; cut B is on the EX/MEM ALU-result route back to the operand muxes.]
+ 
+(a) Assume the path labeled A has been cut, the following code snippet will fail.
+```asm
+add $s2, $s0, $s1
+add $s3, $s0, $s2
+```
+(b) Assume the path labeled A has been cut, the following code snippet will fail.
+```asm
+add $t1, $t1, $s2
+add $t1, $t0, $t2
+add $s2, $s1, $t1
+```
+(c) Assume the path labeled B has been cut, the following code snippet will fail.
+```asm
+add $t1, $t1, $s2
+add $t1, $t0, $t2
+add $s2, $s1, $t1
+```
+(d) Assume the path labeled A has been cut, the following code snippet will fail.
+```asm
+lw  $s0, 4($t1)
+add $s2, $s0, $s1
+```
+(e) Assume the path labeled B has been cut, the following code snippet will fail.
+```asm
+lw  $s0, 4($t1)
+add $s2, $s0, $s1
+```

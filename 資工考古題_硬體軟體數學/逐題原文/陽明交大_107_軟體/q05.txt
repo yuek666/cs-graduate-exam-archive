@@ -1,0 +1,44 @@
+﻿5. ( 10 % ) Please showthe resultofthe fOllOWi g code•
+#include <iostream>
+using namespace std;
+struct node (
+int value;
+struct node * left,
+} n1, n2, n3, n4, n5'
+int flag=ø, SUm=e;
+* right;
+n6, n7;
+void f001(struct node * p) (
+struct node * t;
+if (p!=NULL) (
+t=p->left;
+p->left=p->right;
+p 一 > right=t ,
+fool(p->left);
+fool(p->right);
+f002(struct node *
+VOid
+玕 (p!=NULL) {
+f002(p->1eft);
+f002(p->right);
+if (f1ag%2==O) sum+=p->va ue;
+flag++;
+int main() (
+n1.va1ue=6;
+n3.va1ue=1,
+n5.va1ue=12;
+n7.va1ue=4;
+nI.1eft=&n2;
+n2.va1ue=10;
+n4.va1ue=8;
+n6.va1ue=14;
+n1.right=&n3;
+n2 · 1eft=&n4; n2. right=&n 5 ,
+n3.1eft=&n6; n3.right=&n7;
+n4.1eft=n4.right=NULL;
+n5.1eft=n5.right=NULL;
+n6.1eft=n6.right=NULL;
+n7.1eft=n7.right=NULL;
+f001 ( & nl ) ;
+f002 ( & n1 ) ;
+COUt<<SUm;

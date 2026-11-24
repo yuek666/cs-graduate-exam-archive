@@ -1,0 +1,10 @@
+Below is the description of the Minimum Edit Cost (MEC) problem, described as follows. Assuming string A=a₁a₂…aₘ and string B=b₁b₂…bₙ, the MEC problem is to find a sequence of edit operations such that the total cost of the operations in the sequence is minimized. There are three types of operations of costs 1, 2 and 3, as shown below.
+
+Operation 1: Deletion of a character from A (cost 1)
+Operation 2: Insertion of a character into A (cost 2)
+Operation 3: Substitution of a character in A with another character (cost 3)
+
+The MEC problem can be solved by a dynamic programming algorithm, which stores in the array element c[i,j] the minimum cost of operations to transform substring a₁a₂…aᵢ of A to substring b₁b₂…bⱼ of B, where 0 ≤ i ≤ m and 0 ≤ j ≤ n. The recursive relations and the boundary conditions of c[i,j] are the core of the dynamic programming algorithm. Write down:
+
+A. The recursive relation of c[i,j] (8 points)
+B. The boundary conditions of c[i,j] (6 points)

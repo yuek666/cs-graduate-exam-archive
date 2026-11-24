@@ -1,0 +1,1945 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陽明交大109｜硬體逐題詳解</title><style>
+:root{color-scheme:light;--ink:#263632;--green:#27614b;--paper:#fcfbf7;--line:#dce1da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:17px;line-height:1.85}
+nav{padding:16px 6vw;border-bottom:1px solid var(--line);background:#eff3ed;font-size:15px}nav a{margin-right:24px;display:inline-block}main{max-width:1120px;margin:44px auto 88px;padding:0 32px}h1{font-size:34px;line-height:1.5;margin:0 0 28px}h2{font-size:25px;margin:48px 0 16px;padding-top:18px;border-top:1px solid var(--line)}h3{font-size:20px;margin-top:32px}p{margin:16px 0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#123b2b}strong{font-weight:700}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}ul,ol{padding-left:28px}li{margin:9px 0}.tablewrap{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:580px;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px}th{background:#e9eee7;font-weight:700}tr:nth-child(even) td{background:#f4f5ef}footer{border-top:1px solid var(--line);padding:20px 6vw;color:#62716b;font-size:13px}
+pre{padding:20px 22px;background:#edf0e9;border-left:3px solid #81a28c;overflow-x:auto;font-size:15px;line-height:1.65}pre code{font-size:inherit;white-space:pre;overflow-wrap:normal}details.answer{margin:20px 0;padding:16px 20px;border:1px solid #cbd6cb;background:#f4f6ef;border-radius:4px}summary{cursor:pointer;color:var(--green);font-weight:700}summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}details.answer[open] summary{margin-bottom:12px}h2[id]{scroll-margin-top:20px}.lessonlinks{margin-bottom:20px}
+main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,details.transcript{margin:18px 0;padding:14px 18px;border:1px solid var(--line)}details.source[open] summary,details.transcript[open] summary{margin-bottom:16px}.original-page{display:block}.original-page img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line)}
+details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
+@media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+</style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大109｜硬體逐題詳解</h1>
+<p>本卷共33題，已逐題分析全部題號。 其中28題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
+<p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html">先讀本卷題目文字</a>。文字檔保留原題頁序；自動轉寫的公式與圖表仍須對照PDF校正，再接續翻譯及解答。</p>
+<p>33原題號全三段，含20複選與4題組13小題，11原圖頁先核讀補記Markdown。12組核驗含Banker120序、修正Pthread callback後MinGW25runs、65536 signed8 overflow、Omega64routes、unroll memory、SRTF、gate arrival及Hamming128單錯/448雙錯。Original callback未執行；overall power／vector-WSC／8cycle schedule／swap語意保留條件，source physical/virtual與31碼位逐圖核。</p>
+<p>每題依序提供「題目圖片、題目原文、題目翻譯、詳解」。圖片可展開放大。已分出的原文可獨立開啟，文字轉寫請對照題目圖片校對。</p>
+<h2>答案速查</h2>
+<div class="tablewrap"><table><thead><tr><th>題號</th><th>結論</th><th>狀態</th><th>詳解</th></tr></thead><tbody><tr><td>Q1</td><td>abc；sharedmem setup非每次reads</td><td>已詳解</td><td><a href="#q01">閱讀解析</a></td></tr><tr><td>Q2</td><td>abd</td><td>已詳解</td><td><a href="#q02">閱讀解析</a></td></tr><tr><td>Q3</td><td>c，標準SPSC ring／empty5</td><td>已詳解</td><td><a href="#q03">閱讀解析</a></td></tr><tr><td>Q4</td><td>b；依表五process，need詳列</td><td>已詳解</td><td><a href="#q04">閱讀解析</a></td></tr><tr><td>Q5</td><td>原callback型別待修；修正後ad，sum9/2兩次</td><td>疑義待確認</td><td><a href="#q05">閱讀解析</a></td></tr><tr><td>Q6</td><td>bc</td><td>已詳解</td><td><a href="#q06">閱讀解析</a></td></tr><tr><td>Q7</td><td>bcd</td><td>已詳解</td><td><a href="#q07">閱讀解析</a></td></tr><tr><td>Q8</td><td>ad</td><td>已詳解</td><td><a href="#q08">閱讀解析</a></td></tr><tr><td>Q9</td><td>abcd；classic inode/new file</td><td>已詳解</td><td><a href="#q09">閱讀解析</a></td></tr><tr><td>Q10</td><td>b；transport不保endpoint memory</td><td>已詳解</td><td><a href="#q10">閱讀解析</a></td></tr><tr><td>Q11</td><td>ac；8bit65536組carry驗證</td><td>已詳解</td><td><a href="#q11">閱讀解析</a></td></tr><tr><td>Q12</td><td>bc，byte palindrome</td><td>已詳解</td><td><a href="#q12">閱讀解析</a></td></tr><tr><td>Q13</td><td>d確定／dynamic-power模型cd</td><td>疑義待確認</td><td><a href="#q13">閱讀解析</a></td></tr><tr><td>Q14</td><td>ab；addi/bne I-type</td><td>已詳解</td><td><a href="#q14">閱讀解析</a></td></tr><tr><td>Q15</td><td>none；binary32 overflow，finite float→double exact</td><td>已詳解</td><td><a href="#q15">閱讀解析</a></td></tr><tr><td>Q16</td><td>bc；BInv=op0 OR op1F1</td><td>已詳解</td><td><a href="#q16">閱讀解析</a></td></tr><tr><td>Q17</td><td>a真/d錯；bc需chaining與WSC背景</td><td>疑義待確認</td><td><a href="#q17">閱讀解析</a></td></tr><tr><td>Q18</td><td>錯acd，第三and在IF hold</td><td>已詳解</td><td><a href="#q18">閱讀解析</a></td></tr><tr><td>Q19</td><td>abcd；index26/CPI2.44</td><td>已詳解</td><td><a href="#q19">閱讀解析</a></td></tr><tr><td>Q20</td><td>offsets cd；alias語意／load6-use7需stall</td><td>疑義待確認</td><td><a href="#q20">閱讀解析</a></td></tr><tr><td>Q21</td><td>d：W3=0；totalwaiting22</td><td>已詳解</td><td><a href="#q21">閱讀解析</a></td></tr><tr><td>Q22</td><td>c：W2=1</td><td>已詳解</td><td><a href="#q22">閱讀解析</a></td></tr><tr><td>Q23</td><td>c：W1=1</td><td>已詳解</td><td><a href="#q23">閱讀解析</a></td></tr><tr><td>Q24</td><td>b：W0=2；0112 base4</td><td>已詳解</td><td><a href="#q24">閱讀解析</a></td></tr><tr><td>Q25</td><td>a：00400000–0040b000 virtualcode</td><td>已詳解</td><td><a href="#q25">閱讀解析</a></td></tr><tr><td>Q26</td><td>d：physical不能由maps推知</td><td>已詳解</td><td><a href="#q26">閱讀解析</a></td></tr><tr><td>Q27</td><td>d確定；a需clean／swap語意</td><td>疑義待確認</td><td><a href="#q27">閱讀解析</a></td></tr><tr><td>Q28</td><td>b：8</td><td>已詳解</td><td><a href="#q28">閱讀解析</a></td></tr><tr><td>Q29</td><td>d：102</td><td>已詳解</td><td><a href="#q29">閱讀解析</a></td></tr><tr><td>Q30</td><td>d：103，Set直接Less</td><td>已詳解</td><td><a href="#q30">閱讀解析</a></td></tr><tr><td>Q31</td><td>c：syndrome010，c2</td><td>已詳解</td><td><a href="#q31">閱讀解析</a></td></tr><tr><td>Q32</td><td>d：syndrome0／overallodd，c4</td><td>已詳解</td><td><a href="#q32">閱讀解析</a></td></tr><tr><td>Q33</td><td>a：syndrome011／overalleven，double</td><td>已詳解</td><td><a href="#q33">閱讀解析</a></td></tr></tbody></table></div>
+<h2 id="q01">Q1 Microkernel、Shared Memory與DMA</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大109硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.
+(a) Microkernels can suffer from performance decreases due tO overhead Of
+space tO kernel space commumcation
+(b) TO create and use shared memory, several system calls have tO be invoked.
+(c) Direct Memory Access (DMA) can reduce the number Of interrupts for data
+transm1SS10n.
+(d) None of the above statement is correct.
+Which one(s) of the following statements about processes and threads are correct?</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a microkernel可能因user/kernel communication overhead降效能；b建立／使用shared memory需數次system calls；c DMA可減data傳輸interrupt數；d以上皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：abc，採題目的典型OS介面模型。</strong>a真：microkernel將較多services放user space，IPC與user/kernel transitions可能增加overhead；「can suffer」不是說每個microkernel一定較慢。</p>
+<p>b真：建立及附加shared-memory mapping需經kernel setup，例如SysV shmget／shmat或POSIX shm_open／mmap等；完成mapping後的普通reads/writes直接走memory，不需要每讀一byte就syscall。不同API可合併／繼承部分步驟，題意在setup與後續access的區別。</p>
+<p>c真：DMA由controller批次搬資料，CPU常只需setup及completion interrupt，相較每小筆資料都中斷的方式可減interrupt數。DMA不代表完全無interrupt，也不把所有synchronization工作消除。既有正確項，d none錯。</p>
+<h2 id="q02">Q2 Processes與Threads</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大109硬體原卷第1頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ·
+(a) Threads created by a process dO not share their program counters.
+(b) After exec ( ) system call is applied, the process id is not changed.
+(c) When a process issues a blocking Ⅰ / 0 request, it will be moved t0 the ready
+queue.
+(d) A process can be removed forcibly from the CPU (running state), as a result Of
+an interrupt.
+Assume that a system lssues multiple producer and consumer processes for a shared</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a同process的threads不共享PC；b exec後PID不變；c blocking I/O後process進ready queue；d interrupt可能把running process強制移出CPU。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：abd。</strong>a每thread有自己的program counter／register state，雖同process可共享code及address space，不共用同一個PC進度。b成功exec替換目前process image，PID保留；它不是fork一個新process。</p>
+<p>c錯：發出確實須等待的blocking I/O後，process進blocked／waiting state，不是立刻進ready queue；I/O完成、符合條件後才可ready。d真：timer或其他interrupt可使scheduler將running process preempt，移給別的工作；不是每次interrupt都必切換，但「can」成立。</p>
+<h2 id="q03">Q3 Producer–Consumer的三個Semaphores</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=1">PDF第1頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大109硬體原卷第1頁" loading="lazy"></a></p>
+<p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+3 .
+buffer (size n=5) in the following pseudo codes with semaphore empty, 七 ex and
+A producer process:
+do
+/ / p r 0 du c e a n 主 t em 主 n n e x p
+/ / S e 0 t 丄 0 n PA
+wa 主 t ( empty ) ;
+/ / S e c t i 0 n P B
+wait ( 七 ex )
+一 / / S e 0 t 主 0 n P C
+/ / a d d n e x t p 七 0 b u f f e r
+/ / S e ct 土 on P D
+s 主 g a 工 ( mu 七 e x ) ·
+/ / S e 0 七主 0 n ? E
+s -i g n a 1 ( fu1 工 ) ;
+~ wh i 1 e ( T R U E ) ;
+, consumer process:
+do {
+w a 土 t ( fu 11 )
+/ / S e c t 主 on CA
+w a 主七 ( 七 ex ) ;
+/ / S e c t 主 on CB
+/ / r em 0 v e a n 主七 e m f 0 爪 b u f f e r t 0 n e x t c
+/ / S e ct 主 on CC
+s 主 g n a 丄 ( m tex )
+
+〔PDF 第 2 頁〕
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第亠頁 , 共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+/ / S e c t i 0 n C D
+s i g n a 丄 ( emp ty ) •
+/ / S e 0 七主 0 n C E
+/ / c 0 n s um e 七 h e 土七 e m i n n e x t c
+~ w h i 1 e ( ! RU E ) ;
+Which of the following statements are correct?
+(a) The semaphore empty should be initialized tO 0 ·
+(b) Up to one consumer process can enter &quot;Section CA&quot; (between wait (fu11) and
+wait(mutex) ) at atime.
+(c) When there are only one producer process and one consumer process&#x27; the binary
+semaphore IS redundant.
+(d) None of the above statement is correct.
+Consider a system with four processes ~ and three resource type C•
+suppose at time TO, the resource allocation state is:</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Buffer size5，多producer/consumer使用empty/mutex/full。Producer wait(empty)→PB→wait(mutex)→PC→add→PD→signal(mutex)→PE→signal(full)；consumer wait(full)→CA→wait(mutex)→CB→remove→CC→signal(mutex)→CD→signal(empty)→CE→consume。複選a empty初0；b CA最多一consumer；c只有單producer/consumer時mutex redundant；d皆非。跨兩頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，採標準Single-Producer/Single-Consumer Ring Buffer實作。</strong>初始empty5、full0、mutex1；a把empty設0會讓空buffer的producer一開始就卡住，錯。</p>
+<p>b錯：CA在成功wait(full)後、wait(mutex)前，沒有mutex保護；full可能有多個tokens，所以多consumer能同時各自保留一item並停在CA，不只一個。真正互斥區在wait(mutex)成功之後。</p>
+<p>c在一producer／一consumer的標準ring中成立：producer獨管in index、consumer獨管out index，empty/full同步slot容量與資料發布，同一slot不會同時被不合法覆寫／讀取，因此可省額外mutex。若把buffer改成需兩者同時修改同一linked-list metadata的資料結構，不能無證明照省；此處明示採教材ring模型。d none因c成立而錯。</p>
+<h2 id="q04">Q4 Banker&#x27;s Algorithm五列快照</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大109硬體原卷第2頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第亠頁 , 共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+/ / S e c t i 0 n C D
+s i g n a 丄 ( emp ty ) •
+/ / S e 0 七主 0 n C E
+/ / c 0 n s um e 七 h e 土七 e m i n n e x t c
+~ w h i 1 e ( ! RU E ) ;
+Which of the following statements are correct?
+(a) The semaphore empty should be initialized tO 0 ·
+(b) Up to one consumer process can enter &quot;Section CA&quot; (between wait (fu11) and
+wait(mutex) ) at atime.
+(c) When there are only one producer process and one consumer process&#x27; the binary
+semaphore IS redundant.
+(d) None of the above statement is correct.
+Consider a system with four processes ~ and three resource type C•
+suppose at time TO, the resource allocation state is:
+4 ·
+5 ·
+Allocation
+A B C
+2 0 1
+1
+1
+1 0 2
+1 1 0
+A B
+2 0
+2 1
+1 2
+AvailabIe
+A B C
+1 0 2
+3
+2
+0
+Which ofthe 伈 Ⅱ ow g statements are correct?
+(a) &lt;P4, PI, P2, P3, P5&gt; is a safe sequence
+( &lt;PI, P3, P5, P4, P2&gt; is a safe sequence
+(c) Operating systems have tO estimate the 廈 A Ⅹ value when a process enters the
+ready queue.
+(d) None of the above statement is correct.
+Given the following codes with pthread,
+· / / i n 01 d e h e a d e r f 主工 e s
+Ⅴ 0 i d f u n c ( v 0 主 d * p t r ) ;
+S e 爪七 mu e X 冫
+主 nt p 〔 3 〕 ;
+p t h r e a d t 七 h r d [ 3
+p 〔 0 〕
+p 【 1
+p 〔 2
+0 ; / * argument 七 0 threads * /
+/ * 主 n 七 i a 工主 z e m u 七 e x
+S em i ni t ( &amp;mut e X , 0 ,
+f 0 ( 丄 0 ; i &lt; 3 ;
+pthread create (&amp;thrd[i]&#x27; NULL&#x27; ( 0 主 d * )
+t 0 1 * /
+【 Ⅴ 0 主 d * )
+&amp; f u C ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原題文字four processes P1..P4，但表有P1..P5五列。Allocation依序(2,0,1),(0,1,1),(1,1,0),(1,0,2),(1,1,0)；Max(2,0,3),(1,2,1),(1,1,3),(2,1,2),(1,2,0)，Available(1,0,2)。複選a P4,P1,P2,P3,P5安全；b P1,P3,P5,P4,P2安全；c OS在process入ready時估MAX；d皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，依原表格實際的P1..P5五個Processes。</strong>題幹雖寫four processes P1..P4，表格及兩個候選序列都有P5；這裡保留並指出原計數誤植，不刪掉第五row。</p>
+<div class="tablewrap"><table><thead><tr><th>Process</th><th>Need=Max−Allocation</th></tr></thead><tbody><tr><td>P1</td><td>0,0,2</td></tr><tr><td>P2</td><td>1,1,0</td></tr><tr><td>P3</td><td>0,0,3</td></tr><tr><td>P4</td><td>1,1,0</td></tr><tr><td>P5</td><td>0,1,0</td></tr></tbody></table></div>
+<p>初Work=(1,0,2)。a以P4開頭需B1但只有0，不安全。b順序P1→P3→P5→P4→P2可行，完成後Work依次為(3,0,3)→(4,1,3)→(5,2,3)→(6,2,5)→(6,3,6)。各步need≤work，釋放量用原Allocation。</p>
+<p>c錯：banker須有process預先宣告的maximum demand bound，不是OS每次進ready queue就必須猜一次MAX。全部120個permutations已枚舉，有6條safe sequences，候選b在其中。d none錯。</p>
+<h2 id="q05">Q5 Pthreads Callback型別與輸出</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=2">PDF第2頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大109硬體原卷第2頁" loading="lazy"></a></p>
+<p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+5 ·
+Allocation
+A B C
+2 0 1
+1
+1
+1 0 2
+1 1 0
+A B
+2 0
+2 1
+1 2
+AvailabIe
+A B C
+1 0 2
+3
+2
+0
+Which ofthe 伈 Ⅱ ow g statements are correct?
+(a) &lt;P4, PI, P2, P3, P5&gt; is a safe sequence
+( &lt;PI, P3, P5, P4, P2&gt; is a safe sequence
+(c) Operating systems have tO estimate the 廈 A Ⅹ value when a process enters the
+ready queue.
+(d) None of the above statement is correct.
+Given the following codes with pthread,
+· / / i n 01 d e h e a d e r f 主工 e s
+Ⅴ 0 i d f u n c ( v 0 主 d * p t r ) ;
+S e 爪七 mu e X 冫
+主 nt p 〔 3 〕 ;
+p t h r e a d t 七 h r d [ 3
+p 〔 0 〕
+p 【 1
+p 〔 2
+0 ; / * argument 七 0 threads * /
+/ * 主 n 七 i a 工主 z e m u 七 e x
+S em i ni t ( &amp;mut e X , 0 ,
+f 0 ( 丄 0 ; i &lt; 3 ;
+pthread create (&amp;thrd[i]&#x27; NULL&#x27; ( 0 主 d * )
+t 0 1 * /
+【 Ⅴ 0 主 d * )
+&amp; f u C ,
+
+〔PDF 第 3 頁〕
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( n03 )
+第 3 頁 , 共 11 頁
+系所班別 : 資訊聯招
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+pthread jO 丄 n ( 七 hrd 〔 主 〕
+NULL) ;
+destroy semaphore * /
+exit ( 0 ) ;
+Ⅴ 0 i d f un c ( 0 主 d * P t ) {
+土 nt a , n
+S em W a 主 t ( &amp; mu X ) ;
+d \ n &#x27;
+p r 主 n t f ( &quot; m
+sem_post(&amp;mutex)
+printf(&quot;n= %d\n&quot;
+p 七 h r e a d e x i 七 ( 0 ) ·</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原Pthreads程式global int m0，main有local n0、p={0,1,2}、sem mutex1，建立三threads傳各p位址、join後destroy。原callback宣告void func(void*)且傳(void*)&amp;func；func local a,n0，a=*(int*)ptr，鎖內m++及printf m，解鎖後n=a及printf n，最後pthread_exit0。複選a無race；b全部印出數字sum&lt;7；c數字2至多印一次；d所有func共享m。跨兩頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：原<code>void func(void*)</code>與傳入<code>(void*)&amp;func</code>不符合Pthread Start-Routine型別；修正後預期ad。</strong><a href="https://www.man7.org/linux/man-pages/man3/pthread_create.3p.html">POSIX pthread_create</a>要求callback為<code>void *(*)(void *)</code>，不可用object-pointer cast掩蓋錯誤signature。原碼已以strict C編譯拒絕，未執行原版本來硬猜UB結果。</p>
+<p>應改宣告／定義為<code>void *func(void *ptr)</code>，第三參數直接傳<code>func</code>，結尾可<code>return NULL;</code>（或保留pthread_exit(NULL)）。其他原邏輯相同：global m由0起，三個thread在sem_wait／sem_post內做m++及printf；局部n各自設為p[0]/p[1]/p[2]=0/1/2，main等三個join才離開。</p>
+<div class="tablewrap"><table><thead><tr><th>選項</th><th>修正後判定</th></tr></thead><tbody><tr><td>a No race condition</td><td>真：m讀寫及列印均在mutex semaphore內；a/n為thread locals，p在執行前已初始化且存活到join。</td></tr><tr><td>b 全部output numbers和&lt;7</td><td>錯：m印1+2+3=6，n印0+1+2=3，共9。</td></tr><tr><td>c number2至多一次</td><td>錯：m有一個2，n也有一個2，合計兩次。</td></tr><tr><td>d 全部func共享m</td><td>真：m是global，不是各thread獨立copy。</td></tr></tbody></table></div>
+<p>n的列印相對m可交錯，卻不改各自的數值multiset；m列印順序在鎖內固定1,2,3。修正版以<strong>Windows MinGW winpthreads</strong>實編譯執行25次，六數和9及兩個2皆吻合；不冒稱在Linux跑過原未修程式。</p>
+<h2 id="q06">Q6 Stack與Heap的Lifetime</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( n03 )
+第 3 頁 , 共 11 頁
+系所班別 : 資訊聯招
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+pthread jO 丄 n ( 七 hrd 〔 主 〕
+NULL) ;
+destroy semaphore * /
+exit ( 0 ) ;
+Ⅴ 0 i d f un c ( 0 主 d * P t ) {
+土 nt a , n
+S em W a 主 t ( &amp; mu X ) ;
+d \ n &#x27;
+p r 主 n t f ( &quot; m
+sem_post(&amp;mutex)
+printf(&quot;n= %d\n&quot;
+p 七 h r e a d e x i 七 ( 0 ) ·
+6 .
+7 .
+8 .
+Which of the following statements about executing this program are correct?
+(a) Race condition does not
+(b) The sum of all output numbers is less than 7 ,
+(c) The executed program outputs the number “ 2 ” at most once•
+(d) A11 performed &quot;func ” share the content 0f variable &quot;m ”
+Which one(s) of the following statements about stack and heap are correct?
+(a) Memory blocks on the stack can be freed at any time•
+(b) Memory blocks on the heap can be freed at any time•
+(c) Typically, each thread has its own stack•
+(d) Typically, each thread has its ow heap•
+Given 4 hard disks with equal capacity, if we want tO assemble a RAID (Redundant
+Array 0f lnexpensive Disks) t0 tolerate single disk failure&#x27; which 0f the following
+configurations would suffice?
+(a) RAID 0 ·
+(b) RAID 1.
+(c) RAID 1 + 0.
+(d) RAID 5 -
+Which of the following are true about the use Of page table in virtual memory
+management?
+( a)
+(b)
+(c)
+( d)
+Each user process has its own virtual address space bY default•
+The page table Of a Linux process is managed bY the C runtime library in the
+process (e.g., libc-x.xx•so)
+Use of shared memory can reduce the number Of page table entries in a page
+table
+For the unused regions in the virtual address space&#x27; the space overhead of the
+corresponding page table entrres can be negligible•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Stack/heap複選a stack block可隨時free；b heap block可隨時free；c每thread通常自有stack；d每thread通常自有heap。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：bc，依一般C/C++配置與Thread模型。</strong>a錯：stack objects依scope／call frame生命週期釋放，不能對任一stack位址隨時free；不是malloc回傳的heap allocation。</p>
+<p>b指合法heap allocation可在程式選定、且不再使用時free，不必按LIFO順序；須持有效ownership，不能double-free或仍有並行使用就任意釋放。c每thread通常有自己的stack，真；d heap通常屬process address space，可供同process多threads共同存取，不是每thread必有獨立heap，錯。Allocator的thread-local caches不等同彼此隔離的process heaps。</p>
+<h2 id="q07">Q7 四顆Disk的單碟容錯</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( n03 )
+第 3 頁 , 共 11 頁
+系所班別 : 資訊聯招
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+pthread jO 丄 n ( 七 hrd 〔 主 〕
+NULL) ;
+destroy semaphore * /
+exit ( 0 ) ;
+Ⅴ 0 i d f un c ( 0 主 d * P t ) {
+土 nt a , n
+S em W a 主 t ( &amp; mu X ) ;
+d \ n &#x27;
+p r 主 n t f ( &quot; m
+sem_post(&amp;mutex)
+printf(&quot;n= %d\n&quot;
+p 七 h r e a d e x i 七 ( 0 ) ·
+6 .
+7 .
+8 .
+Which of the following statements about executing this program are correct?
+(a) Race condition does not
+(b) The sum of all output numbers is less than 7 ,
+(c) The executed program outputs the number “ 2 ” at most once•
+(d) A11 performed &quot;func ” share the content 0f variable &quot;m ”
+Which one(s) of the following statements about stack and heap are correct?
+(a) Memory blocks on the stack can be freed at any time•
+(b) Memory blocks on the heap can be freed at any time•
+(c) Typically, each thread has its own stack•
+(d) Typically, each thread has its ow heap•
+Given 4 hard disks with equal capacity, if we want tO assemble a RAID (Redundant
+Array 0f lnexpensive Disks) t0 tolerate single disk failure&#x27; which 0f the following
+configurations would suffice?
+(a) RAID 0 ·
+(b) RAID 1.
+(c) RAID 1 + 0.
+(d) RAID 5 -
+Which of the following are true about the use Of page table in virtual memory
+management?
+( a)
+(b)
+(c)
+( d)
+Each user process has its own virtual address space bY default•
+The page table Of a Linux process is managed bY the C runtime library in the
+process (e.g., libc-x.xx•so)
+Use of shared memory can reduce the number Of page table entries in a page
+table
+For the unused regions in the virtual address space&#x27; the space overhead of the
+corresponding page table entrres can be negligible•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>四顆等capacity disks需容任一單disk故障，何種RAID足夠？a RAID0/b RAID1/c RAID1+0/d RAID5。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：bcd。</strong>RAID0只striping無redundancy，任一disk壞可遺失資料，a錯。RAID1以mirroring維持副本，四顆可作多路mirror，能容一顆故障，b真。</p>
+<p>RAID1+0（RAID10）是mirror pairs上再stripe，一顆故障仍有該pair副本，c真；不能因此保證任意兩顆故障皆安全。四碟RAID5用distributed parity，可容任一單碟故障並重建，d真；usable capacity與效能不同不影響本題的single-failure要求。</p>
+<h2 id="q08">Q8 Page Tables與Shared Memory</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=3">PDF第3頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大109硬體原卷第3頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 .
+Which of the following statements about executing this program are correct?
+(a) Race condition does not
+(b) The sum of all output numbers is less than 7 ,
+(c) The executed program outputs the number “ 2 ” at most once•
+(d) A11 performed &quot;func ” share the content 0f variable &quot;m ”
+Which one(s) of the following statements about stack and heap are correct?
+(a) Memory blocks on the stack can be freed at any time•
+(b) Memory blocks on the heap can be freed at any time•
+(c) Typically, each thread has its own stack•
+(d) Typically, each thread has its ow heap•
+Given 4 hard disks with equal capacity, if we want tO assemble a RAID (Redundant
+Array 0f lnexpensive Disks) t0 tolerate single disk failure&#x27; which 0f the following
+configurations would suffice?
+(a) RAID 0 ·
+(b) RAID 1.
+(c) RAID 1 + 0.
+(d) RAID 5 -
+Which of the following are true about the use Of page table in virtual memory
+management?
+( a)
+(b)
+(c)
+( d)
+Each user process has its own virtual address space bY default•
+The page table Of a Linux process is managed bY the C runtime library in the
+process (e.g., libc-x.xx•so)
+Use of shared memory can reduce the number Of page table entries in a page
+table
+For the unused regions in the virtual address space&#x27; the space overhead of the
+corresponding page table entrres can be negligible•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Page tables複選a各process預設自有VA space；b Linux PTE由libc管理；c shared memory會減一張page table的PTE數；d未用VA regions的PTE空間開銷可忽略。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：ad。</strong>a一般process有自己的virtual address space，真；特殊clone/shared-VM機制不推翻「by default」。b page tables由kernel管理並由MMU使用，不是libc直接維護硬體PTE，錯。</p>
+<p>c錯：shared memory讓多個virtual mappings指向同physical frames，省physical data copies，卻不會自動讓每process所需的virtual mapping entries減少。各自仍要表達其VA→同PA映射。d對未用virtual regions，hierarchical／sparse page table可不配置低層table pages，使空洞的增量開銷很小，真；不是說整個process連root table都完全不需要。</p>
+<h2 id="q09">Q9 新建檔案後Write涉及的操作</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 · Assume that a program performs the following system calls tO create flle f under
+directory and write the string &quot;hello ” tO file f :
+= create(&quot;d/f&#x27;, 0666 ) ;
+write(fd, &quot;hello ” , 5 ) ;
+Which of the following file system operations will be involved?
+(a) Get a free i-node for f•
+(b) Update the content Of directory d tO include the i-node mapping Of f•
+(c) Get free data block(s) for f and link the data blocks with the i-node 0f f•
+(d) write &quot;hello ” tO the data block(s)•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原create(&quot;d/f&quot;,0666)後write(fd,&quot;hello&quot;,5)，為新檔。複選a取free inode/b在d建name-inode mapping/c配置data blocks並link inode/d把hello寫data blocks。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：abcd，採Classic Unix Inode／Data-Block File System且原f不存在。</strong>原<code>create</code>按題意為建立f的操作（POSIX常見函式名為creat），先為f配置inode並在directory d建立name→inode mapping；寫入5個bytes需為內容配置data block(s)、把它們連到inode，再寫hello。</p>
+<p>因此a inode、b directory entry、c block allocation/link、d data write都涉及。Buffering／delayed allocation可讓實體磁碟落盤延後，不表示邏輯上永遠不需這些metadata/data操作；若另採inline-data／其他filesystem格式，細節不同，本題給的是傳統inode model，不將特殊格式無聲混入。</p>
+<h2 id="q10">Q10 HTTPS與Endpoint可見內容</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 · Assume that you use Google Chrome tO browse Facebook.com 、 「 ia HTTPS (HyperText
+Transfer ProtocoI Secure) connections• Which Of the following statements are
+correct? (assume there exist 0 security vulnerabilities)
+(a) The ISP (lnternet service provider) cannot tell which website you are browsing
+by looking at the network traffic•
+(b) The ISP cannot know the contents Of the Facebook pages you are browsing by
+looking at the network traffic•
+(c) lt is impossible tO know the contents Of the Facebook pages you are browsing by
+looking at the memory content Of the Google Chrome process•
+(d) lt is impossible tO know the contents Of the Facebook pages you are browsing by
+looking at the disk files (including executables&#x27; data files&#x27; cached web pages&#x27;
+and etc.) Of Google Chrome.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Chrome經HTTPS瀏覽Facebook，假設無安全漏洞。複選a ISP看traffic不能知道網站；b ISP看traffic不能知頁面內容；c看Chrome process memory不可能知頁面內容；d看Chrome disk files/cache不可能知內容。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，採沒有Endpoint／TLS Key被取得的被動網路觀察模型。</strong>HTTPS保護傳輸中HTTP payload，ISP僅看加密traffic不能直接讀Facebook頁面正文，b真。</p>
+<p>a錯：HTTPS本身不保證隱藏所有destination metadata；IP、DNS或可見的握手資訊可揭露／協助推斷網站。即使用額外DNS／handshake隱私機制，也不能由「有HTTPS」單獨推出ISP絕不知網站。c錯：browser解密後必須在memory處理內容，具有讀process memory權限者可能看見，不需TLS漏洞。d錯：browser cache／其他本機資料可能留頁面內容，transport encryption不等同磁碟資料加密。不是說每頁都必cache，而是原句impossible太強。</p>
+<h2 id="q11">Q11 Sign Extension與Signed Overflow</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. Which of the following statements are correct?
+(a) lnstructions addi and lb (load byte) bOth need tO perform sign extension•
+(b) The range of numbers represented by n-bit 2&#x27;s complement is:
+(c) Consider an addition OftWO 32-bit signed integers with a 32-bit ripple-carry
+adder, which consists Of 32 1-bit full adders connected in series: if the carry-in
+and the carry-out 0f the most-significant-bit (MSB) full adder have different
+logic values, then there IS an overflow due tO the addition•
+(d) The operation Of adding one very large positive integer and one very large
+negative integer is likely tO produce an overflow•</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a addi與lb皆需sign extension；b原n-bit 2s-complement範圍為−2^(n−1)+1到2^(n−1)；c MSB carry-in/out不同即signed overflow；d很大正數加很大負數易overflow。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：ac。</strong>MIPS addi把16-bit immediate sign-extend到register width；lb讀signed byte後也sign-extend，a真。b的原範圍把兩端偏移反了，正確n-bit two&#x27;s complement為<strong>−2^(n−1)至2^(n−1)−1</strong>，錯。</p>
+<p>c真：signed addition overflow等價MSB的carry-in XOR carry-out。可由同號相加才可能翻sign推得；已將8-bit所有65,536對signed inputs與ripple carries逐一交叉驗證。d錯：一正一負相加會互相抵消，結果介於兩operand之間，可表示時不可能signed overflow，與兩數絕對值大無關。Unsigned carry-out與signed overflow亦是不同概念。</p>
+<h2 id="q12">Q12 Endianness不改Byte序列的資料</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大109硬體原卷第4頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 , Which of the following 32-bit hexadecimal data will have identical storage sequence
+in the (byte-addressable) memory no matter the machine is big-endian or little-
+endian?
+(a) 56788765hex
+(b) 56787856hex
+(c) 56666656h 。 x
+(d) 56655665hex
+(e) 55665566h 。 x</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Byte-addressable memory下big/little-endian的storage byte sequence相同者：a 56788765/b 56787856/c 56666656/d 56655665/e 55665566（皆hex32bits）。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：bc。</strong>同一32-bit值的大端byte sequence反轉後等於自己，才在little-endian下仍完全相同，即四byte palindrome。</p>
+<div class="tablewrap"><table><thead><tr><th>選項</th><th>Big-endian bytes</th><th>反轉是否相同</th></tr></thead><tbody><tr><td>a 56788765</td><td>56 78 87 65</td><td>否</td></tr><tr><td>b 56787856</td><td>56 78 78 56</td><td>是</td></tr><tr><td>c 56666656</td><td>56 66 66 56</td><td>是</td></tr><tr><td>d 56655665</td><td>56 65 56 65</td><td>否</td></tr><tr><td>e 55665566</td><td>55 66 55 66</td><td>否</td></tr></tbody></table></div>
+<p>判的是byte順序，不是逐hex digit或逐bit反轉。五數已各轉成4bytes的大／小端表示直接比較。</p>
+<h2 id="q13">Q13 Pipeline、Power與Amdahl</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=4">PDF第4頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大109硬體原卷第4頁" loading="lazy"></a></p>
+<p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大109硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+13 · Which of the following statements are correct?
+a The number Of i eline sta es affects latenc
+, not throu h ut; thus i elinin
+
+〔PDF 第 5 頁〕
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( 1103 )
+第頁 , 共 11 頁
+系所班別 : 資訊聯招
+【 不可使用計算機 】 * 作答前請先校對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+improves the performance Of a processor bY decreasing the latency of ajob (i•e•
+an instruction) tO be done•
+(b) For a given program&#x27; its average cycles per instruction (CPI) is mainly affected
+by the instruction set architecture, but Ot affected bY the programming language
+(c) By reducing the clock frequency 0f a processor from ㄥ 5 GHz t0 2 GHZ&#x27; and also
+reducing its supply voltage from 1•2 VOlt tO 0 · 9 VOlt&#x27; the overall power
+consumption Of this processor will be reduced bY 55 % theoretically•
+(d) According tO Amdahl&#x27;s law&#x27; it is theoretically impossible tO achieve a 2 Ⅹ
+speedup on executing a program which is 56 % parallelizable&#x27; by using an 8-core
+multiprocessor.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a pipeline stage數影latency不影throughput，因此pipeline靠降latency加速；b average CPI不受language影響；c clock2.5→2GHz、voltage1.2→.9V，overall power降55%；d可parallel56%的program用8cores理論無法達2倍speedup。a跨兩頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：d確定；c在只計Dynamic Power模型時成立，教材預期cd，原Overall Power措辭缺Static部分。</strong></p>
+<p>a錯：pipeline主要提高吞吐量，單instruction latency未必減少且pipeline-register overhead可增加；不能反說只影latency不影throughput。b錯：language／compiler可改instruction mix，給定microarchitecture下不同mix有不同average CPI。</p>
+<p>c若採P_dynamic∝CV²f且C／activity相同，P_new/P_old=(.9/1.2)²·(2/2.5)=.45，降55%。但原說overall：一般P_total=P_dynamic+P_static，leakage如何隨voltage／temperature改變未給；若static不變，總降幅只.55·P_dynamic/P_total，通常低於55%。因此不能無條件把dynamic式當overall精確值。</p>
+<p>d由Amdahl S=1/[(1−.56)+.56/8]=1/.51=100/51≈1.9608&lt;2，連理想零overhead的8cores也達不到2倍，故真。若core數無限，上限1/.44約2.2727，與本題限定8core不同。</p>
+<h2 id="q14">Q14 哪些MIPS Instructions非R-Type</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大109硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. Which of the following MIPS instructions are not R-type?
+(a) addi $ t 1, $t2,3 # add-immediate
+(b) bne $tl, $t2, 3 # branch on not-equal
+(c) SII $tl, $t2,3 # shift left logical
+(d) jr $ra # jump-return</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>哪些MIPS非R-type？a addi $t1,$t2,3；b bne $t1,$t2,3；c sll $t1,$t2,3；d jr $ra。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：ab。</strong>addi有16-bit immediate，為I-type；bne有branch immediate offset，也為I-type。sll雖有shamt欄位，但仍為R-type格式；jr雖使用單一source register且跳轉，也以R-type opcode/function表示。</p>
+<p>R-type不等於「一定有三個register operands」，I-type也不等於只有算術immediate。應依encoding fields判，不能只看助記名裡有jump或有常數3。</p>
+<h2 id="q15">Q15 Delay Slot、Issue Packet與浮點範圍</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大109硬體原卷第5頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. Which of the following statements are correct?
+(ay A branch delay slot is defined as a sequence of instructions with neither
+embedded branch (except at the end) nor branch target (except at the beginning);
+a compiler identifies branch delay slots for code optimization.
+(b) An issue slot is defined as a group of instructions to be issued together in the
+context of multiple-issue processors.
+(c) 0.3125*2130 can be represented by the IEEE 754 single-precision floating-point
+standard format without any loss of accuracy.
+(d) Although IEEE 754 double-precision floating-point representation (denoted by
+double) is more precise than the single-precision counterpart (denoted by float),
+it is possible that float-to-double casting (conversion) causes loss of precision.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a branch-delay-slot定義為內部無branch/branch target、僅末端branch與開頭target的instruction sequence；b issue slot是一組一起issue的instructions；c .3125×2¹³⁰可binary32無誤差表示；d float轉double可能numeric precision loss。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：none，四項皆不正確。</strong>a所描述「內部無branch、只有末端branch／開頭可為target」是basic block，非branch delay slot；delay slot是branch後依ISA規則仍執行的instruction位置。</p>
+<p>b把<strong>issue packet／bundle</strong>誤稱issue slot；slot是同時可發射的其中一個位置／資源限制，packet才是一起issue的group。c的0.3125·2¹³⁰=(5/16)2¹³⁰=1.25·2¹²⁸，其normalized exponent128超過binary32 normal最大127，而且值大於(2−2⁻²³)2¹²⁷，overflow；可精確寫出少數binary digits不表示exponent範圍也夠。</p>
+<p>d對一般finite IEEE binary32→binary64 conversion不成立：binary32的24-bit significand及exponent範圍都包含在binary64的53-bit／更大exponent範圍內，所以數值可完全精確延伸。反向double→float才常需rounding。NaN payload的實作編碼不是此處所謂有限數值precision loss。</p>
+<h2 id="q16">Q16 BEQ所需元件與BInvert</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=5">PDF第5頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大109硬體原卷第5頁" loading="lazy"></a></p>
+<p>原卷PDF第6頁，請依本節題號Q16及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大109硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+16. Below shows a MIPS datapath design with control and the control signal setting of
+the ALU control unit for R-type, lw/sw and branch-equal instructions. Which
+components in (a) and (b) are required during the operation of Branch-on-Equal
+instruction? The 4 output signals of ALU control unit are the 4 input control signals
+(A Invert, Blnvert and Operation) for ALU cells (Fig. 1-2). Which terms in (c) and (d)
+should be involved in the optimal design of control signal Blnvert?
+
+〔PDF 第 6 頁〕
+1 09
+: 109
+MemtoR
+Control
+Read
+register Read
+120—16] Read C.Gkrc4
+Instruction register 2
+ALU ALU Almi
+[31-01 Write Read AddressRead 65
+register data 2 result data
+Instruction
+memory
+data Registers Write Data
+data me m
+Instruction [15—01
+control
+[5—01
+o, 1. ll(slt)
+Fig. 1-1 Fig. 1-3
+The multiplexer MI.
+(b) -Signed-extend unit.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原MIPS single-cycle datapath，beq需哪些元件？a RegDst的mux M1；b sign-extend。BInvert化簡要包含哪些implicants？c (ALUOp1,ALUOp0,F5,F4,F3,F2,F1,F0)=(1,X,X,X,X,X,1,X)；d (X,0,X,X,0,X,X,X)。圖、ALU cells及control table跨下一頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：bc。</strong>a的M1是RegDst控制的write-register destination mux；beq不寫register，無須由它決定destination，所以不選。b sign-extend須把branch的16-bit signed displacement擴展後shift-left2，加到PC+4，選b；不能因beq比較兩register就忽略其target-address計算。</p>
+<p>在題給lw/sw、beq、R-type有效control cases中，可化簡<strong>BInvert=ALUOp0 OR (ALUOp1 AND F1)</strong>。beq為subtract、BInvert1；R-type sub／slt的F1也是1，add／AND／OR的F1為0。</p>
+<p>c對應ALUOp1=1、F1=1，其餘don&#x27;t-cares，是上述第二個implicant，應包含。d對應ALUOp0=0、F3=0，會包含R-type add（BInvert應0），不能當BInvert1的implicant。只對題表有效control rows化簡，未定義的ALUOp組合不可拿來虛構矛盾或當額外指定運算。</p>
+<h2 id="q17">Q17 Vector、WSC與Omega Routing</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大109硬體原卷第6頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. Consider the parallel processor and computing design, which of the following
+statements are true?
+(a) As compared to conventional processors, vector processors demand less
+bandwidth for accessing instructions since vector instructions replace a series of
+repeated instructions on a set of vectorized data.
+(b) As compared to conventional processors, the execution of two adjacent vector
+instructions with load-use data hazard between them can save much time for
+stalling because vector processors can avoid data hazard however conventional
+processors need to stall for every execution of two instructions with load-use
+data hazard.
+(c) The cost to establish warehouse-scale computers (W SC) is very expensive and
+disks rather than processors are the main maintenance issue for W SC.
+(d) The following figure shows an Omega network for multi-core interconnection
+network topology and the design of a switch box. We can achieve the data
+transfer from Po to P6 and from Pl to P 4 concurrently.
+c
+Consider the control unit and data de endenc issues in MIPS i elined CPU desi n.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a vector instructions取代重複scalar操作、instruction BW需求較少；b vector processors可避免load-use hazard、免除scalar每次stall；c WSC建置昂貴且disks比processors更主要維修問題；d原Omega network可同時P0→P6與P1→P4。完整switch與shuffle圖附回。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：a確定、d錯；b的Chaining解讀與c的WSC維修背景需條件。常見教材預期ac，若b指攤薄每元素停頓則可能加b。</strong></p>
+<p>a真：一個vector instruction描述許多elements的相同操作，可減重複scalar instructions的fetch／decode量，因此instruction bandwidth需求可較低；不代表data bandwidth也一定下降。</p>
+<p>b需分清：vector load與consumer間仍有true RAW，不能因有vector unit就說相依消失。具<strong>chaining／pipelined vector units</strong>時，可在前幾個elements到達後讓consumer逐一接續，攤薄startup等待，相較scalar逐次load/use可能省很多stall；在這種「避免每元素重付startup」語意下可成立。若原avoid data hazard意指任何相鄰vector load/use都無須等，則錯，還受memory／unit可用性限制。題目未給chaining與latency模型，保留條件。</p>
+<p>c對傳統HDD-heavy WSC的硬體維修敘述可作教材預期：大量disks有替換／重建負擔，建置也需大量設備。但「main maintenance」須說是硬體維修頻率、成本還是service downtime，不能當所有年代／fleet的普遍定律。<a href="https://pages.cs.wisc.edu/~shivaram/cs744-readings/dc-computer-v3.pdf">WSC作者教材第7章</a>亦區分component repairs與service disruptions，後者常由software／operations主導；這些不同指標不能混為一個CPU-versus-disk結論。</p>
+<p>d錯：原8-port Omega為self-routing blocking network。P0→P6（110）與P1→P4（100）先共用S1，兩個destination第一個routing bit均1，競爭<strong>S1同一條輸出link到S5</strong>。後續雖分往S12與S9，第一段已無法同時通過，不能只因最後destinations不同就判concurrent可行。依原shuffle拓樸的全部64組source/destination routes已核可到正確出口，這兩路的shared link亦已核對。</p>
+<h2 id="q18">Q18 找出錯誤的Pipeline敘述</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=6">PDF第6頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大109硬體原卷第6頁" loading="lazy"></a></p>
+<p>原卷PDF第7頁，請依本節題號Q18及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大109硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( 1103 )
+第頁 , 共 11 頁
+系所班別 : 資訊聯招
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+Shitt
+CO , 0 丨
+ALUSrc
+Read
+“ 1 Read
+on 【 20-16 亅
+Read
+丨 u 丨 on
+ALUALu
+t31 一 0 |
+M M
+Write Read
+; data2
+lnstruction
+, 1 5- ㄧ x
+da Re
+on 0 |
+〕 丨 t. 11
+Fig. 1-3
+Fig. 1-1
+) The multiplexer MI.
+(b —Signed-extend unit.
+(c) ( 一 4 丆 Op1 乙 rop() , 5 , 4 , 3 , 尹 2 , 1 , 尹 0 ) = ( 1 , Ⅹ , Ⅹ , Ⅹ , Ⅹ , Ⅹ , 1 , Ⅹ ).
+(d) ( UOp1 , 一 4 乙 TOp0 , 尹 5 , 尹 4 , 3 , 2 , 尹 1 , 尹 0 ) = ( Ⅹ , 0 , Ⅹ , Ⅹ , 0 , Ⅹ , Ⅹ , Ⅹ ) ·
+17 - Consider the parallel processor and computing desigm which Of the following
+statements are true?
+(a) AS compared tO conventional processors less
+bandwidth for accessing instructions since instructions a series Of
+repeated instructions on a set Of vectorized data•
+(b) As compared tO com「 entional processors&#x27; the execution Of two adjacent vector
+instructions with load-use data hazard between them can save much time for
+stalling because vector processors can data hazard however
+processors need tO stall for every execution Of two instructions with load-use
+data hazard.
+(c) The cost tO establish warehouse-scale computers (WSC) is very expensive and
+diSkS rather than processors are the main maintenance lssue for WSC•
+(d) The following figure shows an Omega network for multi-core interconnection
+network topology and the design Of a switch box• We can achieve the data
+transfer from 尹 0 tO 6 and from PI tO 4 concurrently•
+i elined CPU desi n.
+issues in MIPS
+1 8 · Consider the control unit and data de
+endenc</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第頁 , 共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+Which of the following statements are wrong?
+(a) The control signals are generated in the register-read stage and then each control
+signal is sent tO the stage that needs the control signal through pipeline registers•
+Since the control signal RegWrite is used by the registers in the register-read
+stage, eg rri can be sent tO the registers dlrectly and does not need to be sent
+tO pipeline registers.
+(b) For double data hazard issue, like the code sequence (add $ 1 , $ 1 , $ 2 ; add
+$ 1 , $ 1 , $ 3 ; add $ 1 , $ 1 , $ 4 ) , the following statement can detect one 0f double hazard
+cases: if (MEM/WB.RegWrite and (MEM/WB•RegisterRd 0 ) and not
+(EX/MEM.RegWrite and (EX/MEM.RegisterRd 0 ) and (EX/MEM•RegisterRd =
+ID/EX.RegisterRs)) and (MEM/WB•RegisterRd = lD/EX•RegisterRs))
+(c) Consider the code sequence (IM&quot; $ 2 , 12 ( $ 1 ) ; or $ 5 , $ 4 , $ 2 ; $ 6 , $ 4 , $ 2 ; an $ 8 ,
+$ 2 , $ 5 ) and assume the first instruction enters the pipeline CPU at the first clock
+cycle. The third instruction (and) enters the pipeline CPU at the third clock
+cycle, and will stay at the second stage (register-read) for two clock cycles since
+the data hazard between the first and the second instructions cannot be resolved
+by forwarding scheme and a bubble is required for this situation•
+(d) Consider the dynamic multiple-issue processor• The reservation station is used tO
+keep the required input data from functional units or commit unit for coming
+instructions. AS the input data for 0 e lnstruction is available in a reservation
+station, the instruetion iS loaded intO the associated reservation station for
+execution.
+19. About the memory design, which Of the following statements are true?
+(a) Temporal locality includes the access tO induction variables•
+(b) A direct-mapped cache has 32 blocksy each 0f which has 32 bytes• The addresses
+0 Ⅹ B50 and 0 Ⅹ B54 are both mapped t0 block 26 in the cache•
+(c) For a fixed-size cache, a design Of a block with t00 large size tends to have a
+side-effect that a cache read loads unnecessary data intO a block&#x27; causing
+degradation in cache performance• This situation usually happens in the matrix
+operations that perform on a subset Of a matrix rather than on the entire matriX&#x27;
+such as on a subset Of256 × 256 elements in a matrix Of 1024 × 1024 elements•
+(d) For a CPU running at 4GHz with a 2-level cache&#x27; the base CPI is 1•0 and the
+average LI -cache miSS rate per instruction is 29 , The access time in
+L2-cache and mam memory are 3 s and 75 s , respectivelY&#x27; and the average cache
+miss rate is 0.4 % , which means the average rate that needs tO access main
+memory is 0 · 4 % , Then the effective CPI is 2.44 ·
+20 - For the schemes tO improve the throughput Of MIPS pipelined CPU&#x27; which Of the
+following statements are true?
+(a) For speculation scheme, it is not necessary tO speculate two instructions with a
+store preceding a load that reference the same memory locati011&#x27; where this kind
+Of speculation allows tO perform a load before a store&#x27; since sometimes we
+cannot determine if tWO locations referenced by a store and a load are the same
+due tO the pointer aliasing problem•
+(b) The next three sub-problems consider a static dual-issue pipelined CPU with one
+issue in ALU/branch instructions and anOther issue in store/load
+The uselatenc ofthe code se uence lw $ 3 20 $ 1 ; add$5&#x27; $ 4 , $ 3 • sw $ 3 ,</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>選WRONG：a RegWrite在ID產生後可直接給RF不用pipeline；b MEM/WB forward條件排除較新EX/MEM match；c lw/or/and/and sequence的第三and在cycle3進pipeline後於ID停2cycles；d operands齊後instruction才載入reservation station。題幹前頁、完整條件及碼次頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：acd；本題問Wrong，b是正確條件所以不選。</strong>a雖可在ID產生control signals，但RegWrite控制的是<strong>同一instruction到WB時</strong>的register寫入，須隨pipeline registers延後；不能因register file畫在ID區就把當下decode的RegWrite直接接寫埠。</p>
+<p>b正確：MEM/WB對source的match只在沒有較新的EX/MEM match時才forward，避免連續多條寫同一destination時拿到過時值；題給<code>not(EX/MEM...)</code>就是這個priority條件。</p>
+<p>c錯在被stall的stage／instruction。標準forwarding五stage下：</p>
+<div class="tablewrap"><table><thead><tr><th>指令</th><th>Stage timing</th></tr></thead><tbody><tr><td>lw</td><td>IF1、ID2、EX3、MEM4、WB5</td></tr><tr><td>or（第二條）</td><td>IF2、ID3/4等待、EX5、MEM6、WB7</td></tr><tr><td>and（第三條）</td><td>IF3/4被hold、ID5、EX6、MEM7、WB8</td></tr><tr><td>and（第四條）</td><td>IF5、ID6、EX7、MEM8、WB9</td></tr></tbody></table></div>
+<p>Load-use在第二條or的ID階段插bubble，第三條仍在IF／PC被hold，不是原說第三條在register-read停兩cycles。d錯：instruction通常先issue到reservation-station entry，保存已到的operands或等待tags；等operands／unit就緒才dispatch執行，不是等inputs全齊才首次放入reservation station。</p>
+<h2 id="q19">Q19 Locality、Index與兩層Cache CPI</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q19及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大109硬體原卷第7頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. About the memory design, which of the following statements are true?
+(a) Temporal locality includes the access to induction variables.
+(b) A direct-mapped cache has 32 blocks, each of which has 32 bytes. The addresses
+OXB50 and OXB54 are both mapped to block 26 in the cache.
+(c) For a fixed-size cache, a design of a block with too large size tends to have a
+side-effect that a cache read loads unnecessary data into a block, causing
+degradation in cache .performance. This situation usually happens in the matrix
+operations that perform on a subset of a matrix rather than on the entire matrix,
+such as on a subset of 256x256 elements in a matrix of elements.
+(d) For a CPU running at 4GHz with a 2-level cache, the base CPI is 1.0 and the
+average LI -cache miss rate per instruction is 2%. The average access time in the
+L2-cache and main memory are 3ns and 75ns, respectively, and the average cache
+miss rate is 0.4%, which means the average rate that needs to access main
+memory is 0.4%. Then the effective CPI is 2.44.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a induction variable有temporal locality；b DM32lines×32B的B50/B54皆index26；c fixed capacity下line過大會讀無用data，subset matrix可能惡化；d4GHz/baseCPI1/L1 miss perinstruction2%/L2 lookup3ns/mainmemory75ns/global mainmemory rate.4%，CPI2.44。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：abcd，依題給典型Cache模型。</strong>a induction variables在loop反覆讀／更新，具有temporal locality；編譯器可把它們留register，不影響這個重用性質。</p>
+<p>b index=(address/32) mod32。0xB50與0xB54皆在block floor(addr/32)=0x5A=90，90 mod32=26，所以都map到index26，offset不同但不是不同cache blocks。</p>
+<p>c固定capacity下line過大會減line數、搬入用不到的bytes，可能降效能。只存取大matrix一小submatrix時，若line跨出常用區域便可浪費流量與容量；不是說每個256×256 submatrix在所有line sizes下都必較差，而是原too-large-line情況可發生。</p>
+<p>d 4GHz的cycle=.25ns，L2 lookup3ns=12cycles，main memory75ns=300cycles；<strong>.4%已是全instructions的global main-memory rate</strong>，所以CPI=1+.02·12+.004·300=<strong>2.44</strong>。不能再乘一次.02把.004錯當conditional L2 local miss rate。採main-memory latency為L2 lookup後的額外等待，與題目常用stall模型一致。</p>
+<h2 id="q20">Q20 Speculation、Dual-Issue與Unrolling</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=7">PDF第7頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大109硬體原卷第7頁" loading="lazy"></a></p>
+<p>原卷PDF第8頁，請依本節題號Q20及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大109硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 7 頁〕
+20. For the schemes to improve the throughput of MIPS pipelined CPU, which of the
+following statements are true?
+(a) For speculation scheme, it is not necessary to speculate two instructions with a
+store preceding a load that reference the same memory location, where this kind
+of speculation allows to perform a load before a store, since sometimes we
+cannot determine if two locations referenced by a store and a load are the same
+due to the pointer aliasing problem.
+(b) The next three sub-problems consider a static dual-issue pipelined CPU with one
+issue in ALU/branch instructions and another issue in store/ load instructions.
+The use latenc of the code se uence lw $3 20 $1 ; add $5, $4, $3 • sw $3,
+
+〔PDF 第 8 頁〕
+109
+: 109 42 h 4 a
+Ffi- :
+12($2)) is 1 and is the same as that of the same code sequence running in a
+single-issue pipelined CPU. There is no performance gain in this code sequence
+using static dual-issue pipelined CPU.
+(c) Loop unrolling technique is applied to make two copies of the code sequence
+(Loop: lw $tO, O($sl); lw $tl, 4($sI); addu $tO, $t0, $tl; sw $t0, O($sl); addi
+$sl, $s1,—4; bne $sl, $zero, Loop) and the unrolling result is shown in the
+followin table. A =0; B=12• C=4•
+Label ALU/branch Load]Store C cle
+Loo: addi$sl, $sl -8 lw $to,A $sl 1
+lw$tl B $sl 2
+3
+addu $tO, $tO, $tl Iw $t2 4 // rename to as t2
+sw $t0 5
+lw$t3 E $sl 6 // rename tl as t3
+addu $to $0, $t3 7
+bne $sl, $zero Loo sw $t0, 8
+(d) Follow previous sub-problem (c), D=8,
+A B 25-27 C @
+, D 31-33
+A. Consider the following set of processes performed on a single-core processor. These
+processes arrive at the following arrival time, with the length of the CPU burst given
+in the following table:
+Process Arrival Time CPU Burst Time
+6
+2 8
+3 5
+5 3
+7 1
+Please calculate the waiting time W under the preemptive shortest-remaining-time
+first scheduling method. Assume W = W3*43 + (O $
+Please choose the correct values of W 3, W 2, WI, and W o.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>複選a原稱store在load前且同址時not necessary speculation，並提alias可能未知；b dual-issue一ALU+一memory slot跑lw $3;add $5,$4,$3;sw $3時load-use1且與single-issue無gain；c兩次unroll table第一packet addi s1−8與lw t0,A(s1)，其後lw t1,B、空、addu t0+t1配lw t2,C、sw t0,D、lw t3,E、addu t2+t3、bne配sw t0,F，A0/B12/C4；d D8/E8/F4。原碼與表跨兩頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：預期Offsets選cd；a的Not Necessary措辭與表中Load-Use Timing需說明，不能把給定8列當無條件合法Schedule。</strong></p>
+<p>a若已知store/load同一address，load必取得較早store應寫的新值，不能無驗證就移到store前讀舊值。若alias未知，可做memory-dependence speculation，並在發現衝突時replay／recover，或以store-to-load forwarding維持正確。保守等待永遠可不speculate，因此原not necessary不能單憑aliasing被解作「一定要speculate」；若它想說不需檢查／處理alias才可提前load，則錯。原句混淆必要性與安全條件，已保留。</p>
+<p>b錯：<code>lw $3; add $5,$4,$3; sw $3,...</code>中add與sw同讀$3，彼此無RAW；只有add需load-use等待。在有通常forwarding與一ALU／一memory slot時，可issue lw於packet1、空packet2、add+sw於packet3；single-issue需把sw再放下一cycle，所以原「no performance gain」不成立。Issue packet內各指令不能互相產生同cycle未到的operand，但此處不需要。</p>
+<p>c/d的address推導：第一row的addi s1−8與lw共packet，lw讀<strong>舊p</strong>；之後s1為p−8。要保留原兩iteration的load/store順序，依次是讀p、讀p+4、讀p−4、寫p、再讀<strong>更新後的p</strong>、寫p−4，因此：</p>
+<div class="tablewrap"><table><thead><tr><th>空格</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead><tbody><tr><td>offset</td><td>0</td><td>12</td><td>4</td><td>8</td><td>8</td><td>4</td></tr></tbody></table></div>
+<p>故原c的A0/B12/C4及d的D8/E8/F4都正確。尤其E讀p而且在第一次store後，保留跨iteration的true memory dependency；不能把第二次input預先當原p的舊值。20組memory資料已逐步對照原兩iteration，結果相同。</p>
+<p>但表row6 <code>lw t3</code>緊接row7 <code>addu ...,t3</code>，在前述load-use latency1的模型仍須額外bubble；第一次row2 load到row4 add則已有row3空槽。若有hardware interlock，會把row7及後面延後，功能仍正確，卻不再是標示的8cycles；若另採更強forwarding／不同phase時序，須明示。Unroll也須保證trip count可兩兩處理，剩一輪時要epilogue。Offsets正確與完整schedule合法是兩個檢查，不能互相代替。</p>
+<h2 id="q21">Q21 SRTF總等待時間的W3</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q21及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大109硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+lw $ t0 , $sl
+lw $tl $sl
+lw $t2 C $sl
+sw $t0 D $sl
+Iw$t3 $ sl
+考試日期 : 109 年 2 月 4 日第 3 節
+第 8 頁 , 共 1 1 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否符 ! !
+12 ( $ 2 ) ) is 1 and is the same as that Ofthe same COde sequence running in a
+single-issue pipelined CPU• There is no performance gain in this code sequence
+using static dual-issue pipelined CPU•
+(c) LOOP unrolling technique is applied tO make tWO copies Ofthe code sequence
+(Loop.lw $t0, 0 ( $ sl ) ; lw $tl, 4 ( $ sl ) ; addu $tO&#x27; $tO&#x27; $tl; sw $t()&#x27; 0 ( $ sl ) ; addi
+$sl, $ sl , 一 4 ; bne $sl, $zero, LOOP) and the unrolling result is shown in the
+followin table. 」 亻 = 0 ; = 12 · C=4•
+Label
+ALU/%ranch
+Load]Store
+$sl
+C cle
+L00 : addi$sl,$sl 一 8
+a $tO, $tO, $tl
+$t0 $t2, $t3
+1
+2
+3
+4 / / rename t0 as t2
+5
+6 / / rename tl as t3
+7
+8
+sw $t0,
+$sl, $zero L00
+(d) FolIow previous sub-problem (c), D=8; = 8 ; = 4 ;
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 , 題組 B 包含題號 25 ~ 27 , 題組 C 包
+含題號 28 ~ 3 0 , 題組 D 包含題號 3 1 ~ 3 3 。
+A ·
+B ·
+Consider the following set Of processes performed on a single-core processor• These
+processes arrrve at the following arrival time&#x27; with the length Of the CPU burst given
+in the following table:
+Process
+Arrival Time CPU Burst Time
+0
+2
+3
+5
+7
+6
+8
+5
+3
+1
+Please calculate the waiting time under the preemptive shortest-remaining-time
+first scheduling method. Assume W3 * 43 十 ㄣ * 42 + WI * 41 + W0
+Wo WI , ㄣ , 丆 3V4 ) · Please choose the correct values OfW3&#x27; W2&#x27; and WO•
+21. W3=? (a) 3 , (b) 2 , (c) 1 , (d) 0
+22 · W2=? (a) 3 , (b) 2 , (c) 1 , (d) 0
+23 · WI=? (a) 3 , (b)2, (c) 1 , (d) 0
+2 生 Wo=? (a) 3 , ( b ) 」 2 , (c) 1 , (d) 0
+Consider the following memory maps Of a cat process running on a Linux system in
+the NCTU CS com utin center.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>SRTF共用表P1 arrival0/burst6、P2 2/8、P3 3/5、P4 5/3、P5 7/1。計waiting W並寫W=W3·4³+W2·4²+W1·4+W0，各位0..3。Q21求W3，選a3/b2/c1/d0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d，W3=0。</strong>本題W採五個processes的<strong>總waiting time</strong>；CPU bursts及arrivals見原表。SRTF依剩餘時間選，完整trace為P1:0–6、P4:6–7、P5:7–8、P4:8–10、P3:10–15、P2:15–23。</p>
+<p>Completion分別6,23,15,10,8，waiting=completion−arrival−burst，依P1..P5為0,13,7,2,0，總<strong>W22</strong>。以四位base4表示22=0·4³+1·4²+1·4+2，即(0112)₄，所以W3=0。若問average則22/5=4.4，並非此整數base4題的W；此處交代分母避免混淆。</p>
+<h2 id="q22">Q22 SRTF總等待時間的W2</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q22及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大109硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+lw $ t0 , $sl
+lw $tl $sl
+lw $t2 C $sl
+sw $t0 D $sl
+Iw$t3 $ sl
+考試日期 : 109 年 2 月 4 日第 3 節
+第 8 頁 , 共 1 1 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否符 ! !
+12 ( $ 2 ) ) is 1 and is the same as that Ofthe same COde sequence running in a
+single-issue pipelined CPU• There is no performance gain in this code sequence
+using static dual-issue pipelined CPU•
+(c) LOOP unrolling technique is applied tO make tWO copies Ofthe code sequence
+(Loop.lw $t0, 0 ( $ sl ) ; lw $tl, 4 ( $ sl ) ; addu $tO&#x27; $tO&#x27; $tl; sw $t()&#x27; 0 ( $ sl ) ; addi
+$sl, $ sl , 一 4 ; bne $sl, $zero, LOOP) and the unrolling result is shown in the
+followin table. 」 亻 = 0 ; = 12 · C=4•
+Label
+ALU/%ranch
+Load]Store
+$sl
+C cle
+L00 : addi$sl,$sl 一 8
+a $tO, $tO, $tl
+$t0 $t2, $t3
+1
+2
+3
+4 / / rename t0 as t2
+5
+6 / / rename tl as t3
+7
+8
+sw $t0,
+$sl, $zero L00
+(d) FolIow previous sub-problem (c), D=8; = 8 ; = 4 ;
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 , 題組 B 包含題號 25 ~ 27 , 題組 C 包
+含題號 28 ~ 3 0 , 題組 D 包含題號 3 1 ~ 3 3 。
+A ·
+B ·
+Consider the following set Of processes performed on a single-core processor• These
+processes arrrve at the following arrival time&#x27; with the length Of the CPU burst given
+in the following table:
+Process
+Arrival Time CPU Burst Time
+0
+2
+3
+5
+7
+6
+8
+5
+3
+1
+Please calculate the waiting time under the preemptive shortest-remaining-time
+first scheduling method. Assume W3 * 43 十 ㄣ * 42 + WI * 41 + W0
+Wo WI , ㄣ , 丆 3V4 ) · Please choose the correct values OfW3&#x27; W2&#x27; and WO•
+21. W3=? (a) 3 , (b) 2 , (c) 1 , (d) 0
+22 · W2=? (a) 3 , (b) 2 , (c) 1 , (d) 0
+23 · WI=? (a) 3 , (b)2, (c) 1 , (d) 0
+2 生 Wo=? (a) 3 , ( b ) 」 2 , (c) 1 , (d) 0
+Consider the following memory maps Of a cat process running on a Linux system in
+the NCTU CS com utin center.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承同一SRTF process table及base4 waiting W，求W2，選a3/b2/c1/d0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，W2=1。</strong>依共用SRTF trace，P2等13、P3等7、P4等2、P1/P5不等，總22。22除16得1、餘6，故4²位為1；W=(0112)₄。</p>
+<p>這個1不是P2個別waiting time，也不是priority。所有arrival／preemption已逐時間單位模擬核finish times。</p>
+<h2 id="q23">Q23 SRTF總等待時間的W1</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q23及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大109硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+lw $ t0 , $sl
+lw $tl $sl
+lw $t2 C $sl
+sw $t0 D $sl
+Iw$t3 $ sl
+考試日期 : 109 年 2 月 4 日第 3 節
+第 8 頁 , 共 1 1 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否符 ! !
+12 ( $ 2 ) ) is 1 and is the same as that Ofthe same COde sequence running in a
+single-issue pipelined CPU• There is no performance gain in this code sequence
+using static dual-issue pipelined CPU•
+(c) LOOP unrolling technique is applied tO make tWO copies Ofthe code sequence
+(Loop.lw $t0, 0 ( $ sl ) ; lw $tl, 4 ( $ sl ) ; addu $tO&#x27; $tO&#x27; $tl; sw $t()&#x27; 0 ( $ sl ) ; addi
+$sl, $ sl , 一 4 ; bne $sl, $zero, LOOP) and the unrolling result is shown in the
+followin table. 」 亻 = 0 ; = 12 · C=4•
+Label
+ALU/%ranch
+Load]Store
+$sl
+C cle
+L00 : addi$sl,$sl 一 8
+a $tO, $tO, $tl
+$t0 $t2, $t3
+1
+2
+3
+4 / / rename t0 as t2
+5
+6 / / rename tl as t3
+7
+8
+sw $t0,
+$sl, $zero L00
+(d) FolIow previous sub-problem (c), D=8; = 8 ; = 4 ;
+、 題組 ( 20 % ) , 共四個題組 , 每一題組內所有小題完全答對得 5 分 , 答錯任一小題
+或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 , 題組 B 包含題號 25 ~ 27 , 題組 C 包
+含題號 28 ~ 3 0 , 題組 D 包含題號 3 1 ~ 3 3 。
+A ·
+B ·
+Consider the following set Of processes performed on a single-core processor• These
+processes arrrve at the following arrival time&#x27; with the length Of the CPU burst given
+in the following table:
+Process
+Arrival Time CPU Burst Time
+0
+2
+3
+5
+7
+6
+8
+5
+3
+1
+Please calculate the waiting time under the preemptive shortest-remaining-time
+first scheduling method. Assume W3 * 43 十 ㄣ * 42 + WI * 41 + W0
+Wo WI , ㄣ , 丆 3V4 ) · Please choose the correct values OfW3&#x27; W2&#x27; and WO•
+21. W3=? (a) 3 , (b) 2 , (c) 1 , (d) 0
+22 · W2=? (a) 3 , (b) 2 , (c) 1 , (d) 0
+23 · WI=? (a) 3 , (b)2, (c) 1 , (d) 0
+2 生 Wo=? (a) 3 , ( b ) 」 2 , (c) 1 , (d) 0
+Consider the following memory maps Of a cat process running on a Linux system in
+the NCTU CS com utin center.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承同一SRTF process table及base4 waiting W，求W1，選a3/b2/c1/d0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，W1=1。</strong>22的4²位取1後餘6，6=1·4+2，所以4¹位1。P5在time7到、burst1，比當時P4剩2短，會先執行到8再回P4；若漏掉這次preemption，會把等待總和算錯。</p>
+<p>其餘trace及每個waiting值均附在原題組／Q21，這裡也保留求位數的具體步驟，不把四小題合成一個無法直連的答案。</p>
+<h2 id="q24">Q24 SRTF總等待時間的W0</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=8">PDF第8頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q24及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大109硬體原卷第8頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">24. wo=? (a) 3, (bY2, (c) 1, (d) O
+B. Consider the following memory maps of a cat process running on a Linux system in
+the NC TU CS com utin center:</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承同一SRTF process table及base4 waiting W，求W0，選a3/b2/c1/d0。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，W0=2。</strong>W22，22 mod4=2，所以最低位2，四題依序答案<strong>d,c,c,b</strong>。驗0·64+1·16+1·4+2=22。</p>
+<p>原輸入burst共23，CPU全程無idle；SRTF trace亦恰到23結束，可作基本一致性檢查。Context-switch成本按題目未給時取0。</p>
+<h2 id="q25">Q25 cat的Executable Mapping</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q25及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大109硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第 7 瓦共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+[wclin@linuxl ~ 〕 $ cat /PI 、 oc/self/maps
+Ge499999 一 G949b999 r-xp e09 fd : 99 33634378
+ee6Øbø -e06øceee 一 -p fd: 33634378
+ee6øcoøø-øø6Ødøøe 叩 99a9c099 fd: m3634378
+øød87aoø-eøda8øøø rw-p 99 : 99
+7f11d3b8c999 一 7f11daeb 99 r- -P 9 9e9e9 fd : 99 19a737152
+7f11daøb6øøe 一 7f11da279ag r-xp fd : 672 〕 -6364
+一 -p 9a1 30a9 fd : eø 67216364
+7f11da279a99 一 7f 1da47900Ø
+7f11da47999e 一 7f11dd47da99 「 - -P 9a1 3999 fd 67216364
+7f11da47deøø-7f11da47feee rw-p 99 c7e99 fd: 67216364
+99 99e0 øø : 9
+7f11da47f90a -7f11da484e9a rw-p
+r-xp eeeoøeøe fd : 67778326
+7f11da4849e9 一 7f11da4a699e
+7f11da699999 一 7f11da693999 rw-p : øe
+7f11da6a4a99 一 7f11dd6a599a rw-p : e
+7f11da6a59e9-7f11da6a69 r- -P 99a21999 fd : eø 67778326
+999229e9 fd: 99 67778326
+7f11da6a69e9-7f11da6a79e9 rw-p
+99a99ee9 99 : 99 9
+7f11da6a7øøø 一 7f11da6a8 9
+一 p
+rw-p eeøoøeoø 99 : øø
+7ffed373aøøe-7ffed375cøee
+øøeaaøøe 99 : eø
+7ffed37b1øee-7ffed37b3øee
+r-XP
+ffffffffff6øøeøø-ffffffffff6e1øøø r-xp 99e 99e : 99
+/usr/bin/cat
+/usr/bin/cat
+/usr/bin/cat
+heap]
+/usr/lib/locale/locale-archive
+/ usr / 1ib64 / libc -2.1 SO
+/usr/1ib64/1ibc-2 · 17 0
+/usr/lib64/1ibc-2 · 17 •SO
+/usr/1ib64/1ibc-2 · 17 · SO
+/usr/1ib64/1d-2.
+17 , SO
+/usr/1ib64/1d-2.1 sO
+/ us Ⅳ 1ib64 / ld 一 2 · 17 , SO
+[stack]
+[vdso]
+[vsyscall]
+25 ·
+26.
+27 ,
+C.
+Which is the memory region that contains the executable code Of the cat program?
+(a) 00400000-0040b000
+(b) 0060b000 一 0060c000
+(c) 0060c000 一 0060d000
+(d) None of the above
+Which is the physidal address range containing the executable code Of the C library?
+(a) 7f11da0b6000 一 7f11da279000
+(b) 7f11da479000-7f11da47d000
+(c) 7f11da47d000-7f11da47f000
+(d) None Of the above
+When memory space becomes tight, we may need tO swap out memory pages to the
+disk. Which Of the following statement about swapping out memory pages is correct?
+(a) We can skip swapping out memory pages that are backed by a memory-mapped
+file.
+(b) We can skip swapping out memory pages that are dirty•
+(c) We can skip swapping out anonymous pages (pages that are not backed by
+memory-mapped file)•
+(d) The number Of anonymous pages that can be swapped out is bounded by the size
+of the swap file ()r the swap partition) on the disk•
+Consider a 32-bit ALU, conslsting Of32 1-bit ALUS connected in series (shown in
+the following) where:
+NOT gate (inverter) has a propagation delay 0f 1 unit&#x27;
+AND gate has a propagation delay Of 1 unit&#x27;
+OR gate has a propagation delay Of 1 unit&#x27;
+2- tO -1 mux has a propagation delay Of 2 unit&#x27;
+4 0 一 1 mux has a propagation delay Of 4 unit&#x27;
+full adder (square) has a propagation delay Of 3 unitS&#x27;
+overflow detection rectan le has a ro a ation
+Of 3 units.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原Linux cat /proc/self/maps完整附圖。cat executable code是哪region？a00400000–0040b000/b0060b000–0060c000/c0060c000–0060d000/d皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，00400000–0040b000。</strong>原<code>/proc/self/maps</code>中這段標r-xp且pathname <code>/usr/bin/cat</code>，x代表可執行，因此是cat code所在mapping。</p>
+<p>b的0060b000–0060c000是r--p、c的0060c000–0060d000是rw-p，不是題目所指executable code段。這是process virtual-address interval，<a href="https://www.man7.org/linux/man-pages/man5/proc_pid_maps.5.html">start,end)終點不包含。[Linux proc maps格式</a></p>
+<h2 id="q26">Q26 C Library的Physical Address</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q26及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大109硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第 7 瓦共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+[wclin@linuxl ~ 〕 $ cat /PI 、 oc/self/maps
+Ge499999 一 G949b999 r-xp e09 fd : 99 33634378
+ee6Øbø -e06øceee 一 -p fd: 33634378
+ee6øcoøø-øø6Ødøøe 叩 99a9c099 fd: m3634378
+øød87aoø-eøda8øøø rw-p 99 : 99
+7f11d3b8c999 一 7f11daeb 99 r- -P 9 9e9e9 fd : 99 19a737152
+7f11daøb6øøe 一 7f11da279ag r-xp fd : 672 〕 -6364
+一 -p 9a1 30a9 fd : eø 67216364
+7f11da279a99 一 7f 1da47900Ø
+7f11da47999e 一 7f11dd47da99 「 - -P 9a1 3999 fd 67216364
+7f11da47deøø-7f11da47feee rw-p 99 c7e99 fd: 67216364
+99 99e0 øø : 9
+7f11da47f90a -7f11da484e9a rw-p
+r-xp eeeoøeøe fd : 67778326
+7f11da4849e9 一 7f11da4a699e
+7f11da699999 一 7f11da693999 rw-p : øe
+7f11da6a4a99 一 7f11dd6a599a rw-p : e
+7f11da6a59e9-7f11da6a69 r- -P 99a21999 fd : eø 67778326
+999229e9 fd: 99 67778326
+7f11da6a69e9-7f11da6a79e9 rw-p
+99a99ee9 99 : 99 9
+7f11da6a7øøø 一 7f11da6a8 9
+一 p
+rw-p eeøoøeoø 99 : øø
+7ffed373aøøe-7ffed375cøee
+øøeaaøøe 99 : eø
+7ffed37b1øee-7ffed37b3øee
+r-XP
+ffffffffff6øøeøø-ffffffffff6e1øøø r-xp 99e 99e : 99
+/usr/bin/cat
+/usr/bin/cat
+/usr/bin/cat
+heap]
+/usr/lib/locale/locale-archive
+/ usr / 1ib64 / libc -2.1 SO
+/usr/1ib64/1ibc-2 · 17 0
+/usr/lib64/1ibc-2 · 17 •SO
+/usr/1ib64/1ibc-2 · 17 · SO
+/usr/1ib64/1d-2.
+17 , SO
+/usr/1ib64/1d-2.1 sO
+/ us Ⅳ 1ib64 / ld 一 2 · 17 , SO
+[stack]
+[vdso]
+[vsyscall]
+25 ·
+26.
+27 ,
+C.
+Which is the memory region that contains the executable code Of the cat program?
+(a) 00400000-0040b000
+(b) 0060b000 一 0060c000
+(c) 0060c000 一 0060d000
+(d) None of the above
+Which is the physidal address range containing the executable code Of the C library?
+(a) 7f11da0b6000 一 7f11da279000
+(b) 7f11da479000-7f11da47d000
+(c) 7f11da47d000-7f11da47f000
+(d) None Of the above
+When memory space becomes tight, we may need tO swap out memory pages to the
+disk. Which Of the following statement about swapping out memory pages is correct?
+(a) We can skip swapping out memory pages that are backed by a memory-mapped
+file.
+(b) We can skip swapping out memory pages that are dirty•
+(c) We can skip swapping out anonymous pages (pages that are not backed by
+memory-mapped file)•
+(d) The number Of anonymous pages that can be swapped out is bounded by the size
+of the swap file ()r the swap partition) on the disk•
+Consider a 32-bit ALU, conslsting Of32 1-bit ALUS connected in series (shown in
+the following) where:
+NOT gate (inverter) has a propagation delay 0f 1 unit&#x27;
+AND gate has a propagation delay Of 1 unit&#x27;
+OR gate has a propagation delay Of 1 unit&#x27;
+2- tO -1 mux has a propagation delay Of 2 unit&#x27;
+4 0 一 1 mux has a propagation delay Of 4 unit&#x27;
+full adder (square) has a propagation delay Of 3 unitS&#x27;
+overflow detection rectan le has a ro a ation
+Of 3 units.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承maps，問C library executable code的PHYSICAL address range？a7f11da0b6000–7f11da279000/b7f11da479000–7f11da47d000/c7f11da47d000–7f11da47f000/d皆非。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d，None of the above。</strong>題目特別問<strong>physical</strong> address range，但<code>/proc/self/maps</code>列的是virtual mapped regions；只有這份輸出不能推定對應physical frames，更不能保證它們實體連續。</p>
+<p>a的7f11da0b6000–7f11da279000確是libc r-xp <strong>virtual</strong> code mapping；b/c是該library其他permissions的virtual mappings。若原題問virtual executable region才可選a；不能看到libc／x permission就漏讀physical。<a href="https://www.man7.org/linux/man-pages/man5/proc_pid_maps.5.html">Linux proc maps說明</a></p>
+<h2 id="q27">Q27 File-Backed／Anonymous Pages的回收</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>。狀態：疑義待確認。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q27及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大109硬體原卷第9頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第 7 瓦共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+[wclin@linuxl ~ 〕 $ cat /PI 、 oc/self/maps
+Ge499999 一 G949b999 r-xp e09 fd : 99 33634378
+ee6Øbø -e06øceee 一 -p fd: 33634378
+ee6øcoøø-øø6Ødøøe 叩 99a9c099 fd: m3634378
+øød87aoø-eøda8øøø rw-p 99 : 99
+7f11d3b8c999 一 7f11daeb 99 r- -P 9 9e9e9 fd : 99 19a737152
+7f11daøb6øøe 一 7f11da279ag r-xp fd : 672 〕 -6364
+一 -p 9a1 30a9 fd : eø 67216364
+7f11da279a99 一 7f 1da47900Ø
+7f11da47999e 一 7f11dd47da99 「 - -P 9a1 3999 fd 67216364
+7f11da47deøø-7f11da47feee rw-p 99 c7e99 fd: 67216364
+99 99e0 øø : 9
+7f11da47f90a -7f11da484e9a rw-p
+r-xp eeeoøeøe fd : 67778326
+7f11da4849e9 一 7f11da4a699e
+7f11da699999 一 7f11da693999 rw-p : øe
+7f11da6a4a99 一 7f11dd6a599a rw-p : e
+7f11da6a59e9-7f11da6a69 r- -P 99a21999 fd : eø 67778326
+999229e9 fd: 99 67778326
+7f11da6a69e9-7f11da6a79e9 rw-p
+99a99ee9 99 : 99 9
+7f11da6a7øøø 一 7f11da6a8 9
+一 p
+rw-p eeøoøeoø 99 : øø
+7ffed373aøøe-7ffed375cøee
+øøeaaøøe 99 : eø
+7ffed37b1øee-7ffed37b3øee
+r-XP
+ffffffffff6øøeøø-ffffffffff6e1øøø r-xp 99e 99e : 99
+/usr/bin/cat
+/usr/bin/cat
+/usr/bin/cat
+heap]
+/usr/lib/locale/locale-archive
+/ usr / 1ib64 / libc -2.1 SO
+/usr/1ib64/1ibc-2 · 17 0
+/usr/lib64/1ibc-2 · 17 •SO
+/usr/1ib64/1ibc-2 · 17 · SO
+/usr/1ib64/1d-2.
+17 , SO
+/usr/1ib64/1d-2.1 sO
+/ us Ⅳ 1ib64 / ld 一 2 · 17 , SO
+[stack]
+[vdso]
+[vsyscall]
+25 ·
+26.
+27 ,
+C.
+Which is the memory region that contains the executable code Of the cat program?
+(a) 00400000-0040b000
+(b) 0060b000 一 0060c000
+(c) 0060c000 一 0060d000
+(d) None of the above
+Which is the physidal address range containing the executable code Of the C library?
+(a) 7f11da0b6000 一 7f11da279000
+(b) 7f11da479000-7f11da47d000
+(c) 7f11da47d000-7f11da47f000
+(d) None Of the above
+When memory space becomes tight, we may need tO swap out memory pages to the
+disk. Which Of the following statement about swapping out memory pages is correct?
+(a) We can skip swapping out memory pages that are backed by a memory-mapped
+file.
+(b) We can skip swapping out memory pages that are dirty•
+(c) We can skip swapping out anonymous pages (pages that are not backed by
+memory-mapped file)•
+(d) The number Of anonymous pages that can be swapped out is bounded by the size
+of the swap file ()r the swap partition) on the disk•
+Consider a 32-bit ALU, conslsting Of32 1-bit ALUS connected in series (shown in
+the following) where:
+NOT gate (inverter) has a propagation delay 0f 1 unit&#x27;
+AND gate has a propagation delay Of 1 unit&#x27;
+OR gate has a propagation delay Of 1 unit&#x27;
+2- tO -1 mux has a propagation delay Of 2 unit&#x27;
+4 0 一 1 mux has a propagation delay Of 4 unit&#x27;
+full adder (square) has a propagation delay Of 3 unitS&#x27;
+overflow detection rectan le has a ro a ation
+Of 3 units.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Memory tight時swap-out敘述何者正確？a可跳過由memory-mapped file backing的pages；b可跳過dirty pages；c可跳過anonymous pages；d可swap出的anonymous page數受swap file/partition size限制。a未寫clean，swap用詞範圍原未細分。</p>
+<h3>4. 詳解</h3>
+<p><strong>狀態：d在傳統未壓縮Swap模型確定；a是否也成立取決於Clean條件及Swap一詞範圍，原文不夠精確。</strong></p>
+<p>d：要保留的anonymous pages沒有一般file可重新讀回，換出所能存的page數受可用swap file／partition容量限制，常用上界floor(swap bytes/page size)。忽略compression、共享／去重及其他後端，符合題目傳統模型。</p>
+<p>a若指<strong>clean file-backed pages</strong>可直接discard、之後由原file reload，不必寫swap，成立；但原沒有clean限定。Dirty shared-file pages須先write back，private mapping修改後的COW內容也不能靠原file重建。若swap專指寫swap area，真正file-backed dirty shared data通常走原file writeback；若swap-out泛指回收resident頁，仍需處理dirty資料。這兩種用詞不能混成「所有file-backed page都可無成本丟掉」，故原a保留條件。</p>
+<p>b不能把dirty pages未保存就略過而回收；c也不能把所有anonymous pages直接丟掉。若本題單選，通常預期d；若授課以a專指clean file cache、且允許複選，可能ad。這裡沒有暗補clean後把原a當無條件真。</p>
+<h2 id="q28">Q28 32-bit NOR的Propagation Delay</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q28及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大109硬體原卷第9頁" loading="lazy"></a></p>
+<p>原卷PDF第10頁，請依本節題號Q28及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大109硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第 7 瓦共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+[wclin@linuxl ~ 〕 $ cat /PI 、 oc/self/maps
+Ge499999 一 G949b999 r-xp e09 fd : 99 33634378
+ee6Øbø -e06øceee 一 -p fd: 33634378
+ee6øcoøø-øø6Ødøøe 叩 99a9c099 fd: m3634378
+øød87aoø-eøda8øøø rw-p 99 : 99
+7f11d3b8c999 一 7f11daeb 99 r- -P 9 9e9e9 fd : 99 19a737152
+7f11daøb6øøe 一 7f11da279ag r-xp fd : 672 〕 -6364
+一 -p 9a1 30a9 fd : eø 67216364
+7f11da279a99 一 7f 1da47900Ø
+7f11da47999e 一 7f11dd47da99 「 - -P 9a1 3999 fd 67216364
+7f11da47deøø-7f11da47feee rw-p 99 c7e99 fd: 67216364
+99 99e0 øø : 9
+7f11da47f90a -7f11da484e9a rw-p
+r-xp eeeoøeøe fd : 67778326
+7f11da4849e9 一 7f11da4a699e
+7f11da699999 一 7f11da693999 rw-p : øe
+7f11da6a4a99 一 7f11dd6a599a rw-p : e
+7f11da6a59e9-7f11da6a69 r- -P 99a21999 fd : eø 67778326
+999229e9 fd: 99 67778326
+7f11da6a69e9-7f11da6a79e9 rw-p
+99a99ee9 99 : 99 9
+7f11da6a7øøø 一 7f11da6a8 9
+一 p
+rw-p eeøoøeoø 99 : øø
+7ffed373aøøe-7ffed375cøee
+øøeaaøøe 99 : eø
+7ffed37b1øee-7ffed37b3øee
+r-XP
+ffffffffff6øøeøø-ffffffffff6e1øøø r-xp 99e 99e : 99
+/usr/bin/cat
+/usr/bin/cat
+/usr/bin/cat
+heap]
+/usr/lib/locale/locale-archive
+/ usr / 1ib64 / libc -2.1 SO
+/usr/1ib64/1ibc-2 · 17 0
+/usr/lib64/1ibc-2 · 17 •SO
+/usr/1ib64/1ibc-2 · 17 · SO
+/usr/1ib64/1d-2.
+17 , SO
+/usr/1ib64/1d-2.1 sO
+/ us Ⅳ 1ib64 / ld 一 2 · 17 , SO
+[stack]
+[vdso]
+[vsyscall]
+25 ·
+26.
+27 ,
+C.
+Which is the memory region that contains the executable code Of the cat program?
+(a) 00400000-0040b000
+(b) 0060b000 一 0060c000
+(c) 0060c000 一 0060d000
+(d) None of the above
+Which is the physidal address range containing the executable code Of the C library?
+(a) 7f11da0b6000 一 7f11da279000
+(b) 7f11da479000-7f11da47d000
+(c) 7f11da47d000-7f11da47f000
+(d) None Of the above
+When memory space becomes tight, we may need tO swap out memory pages to the
+disk. Which Of the following statement about swapping out memory pages is correct?
+(a) We can skip swapping out memory pages that are backed by a memory-mapped
+file.
+(b) We can skip swapping out memory pages that are dirty•
+(c) We can skip swapping out anonymous pages (pages that are not backed by
+memory-mapped file)•
+(d) The number Of anonymous pages that can be swapped out is bounded by the size
+of the swap file ()r the swap partition) on the disk•
+Consider a 32-bit ALU, conslsting Of32 1-bit ALUS connected in series (shown in
+the following) where:
+NOT gate (inverter) has a propagation delay 0f 1 unit&#x27;
+AND gate has a propagation delay Of 1 unit&#x27;
+OR gate has a propagation delay Of 1 unit&#x27;
+2- tO -1 mux has a propagation delay Of 2 unit&#x27;
+4 0 一 1 mux has a propagation delay Of 4 unit&#x27;
+full adder (square) has a propagation delay Of 3 unitS&#x27;
+overflow detection rectan le has a ro a ation
+Of 3 units.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-10">PDF 第 10 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+第 (O 頁 , 共 1 1 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+Resuttt
+0
+C 0
+1-bitALUe
+ALU2
+s ce ofALUO ~ , 一 U30 on theright)p
+RéSdt31
+U31
+32-bitALUe
+1-bitALU (most significantbit)+l
+(lnstance ofALU31 ontheright)+&#x27;
+28 -
+What is the worst-case (i.e., maximum) cumulative propagation delay for a 32-bit
+bitwise NOR operation/instruction?
+(a) 7 units
+(b) 8 units
+(c) 32 units
+(d) 96 units
+29.
+What is the worst-case (i.e., maximum) cumulative propagation delay for a 32-bit
+ADD operation/instruction??
+(a) 9 units
+(b) 10 units
+(c) 100 units
+(d) 102 units
+ro a ation dela
+for an SLT set
+, maXimum cumulative
+3 0 .
+What is the worst-case l.e.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>原32-bit ripple ALU：NOT1/AND1/OR1、2-to-1mux2、4-to-1mux4、FA3、overflow detection3 units。求NOR worst cumulative propagation delay，a7/b8/c32/d96；gate定義與cell圖分兩頁。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：b，8units。</strong>依題給ALU diagram，以De Morgan做NOR：兩inputs各經NOT1再2-to-1 mux2，進AND1，再經output 4-to-1 mux4。</p>
+<p>最長selected data path為<strong>1+2+1+4=8</strong>。32bits的NOR是各bit平行計算，不需要經32個full adders；未被operation mux選中的carry chain也不應加進NOR result latency。假設control signals在起點已穩定、忽略wire delay，與題給gate-delay模型一致。</p>
+<h2 id="q29">Q29 32-bit ADD的Propagation Delay</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大109硬體原卷第9頁" loading="lazy"></a></p>
+<p>原卷PDF第10頁，請依本節題號Q29及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大109硬體原卷第10頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第 7 瓦共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+[wclin@linuxl ~ 〕 $ cat /PI 、 oc/self/maps
+Ge499999 一 G949b999 r-xp e09 fd : 99 33634378
+ee6Øbø -e06øceee 一 -p fd: 33634378
+ee6øcoøø-øø6Ødøøe 叩 99a9c099 fd: m3634378
+øød87aoø-eøda8øøø rw-p 99 : 99
+7f11d3b8c999 一 7f11daeb 99 r- -P 9 9e9e9 fd : 99 19a737152
+7f11daøb6øøe 一 7f11da279ag r-xp fd : 672 〕 -6364
+一 -p 9a1 30a9 fd : eø 67216364
+7f11da279a99 一 7f 1da47900Ø
+7f11da47999e 一 7f11dd47da99 「 - -P 9a1 3999 fd 67216364
+7f11da47deøø-7f11da47feee rw-p 99 c7e99 fd: 67216364
+99 99e0 øø : 9
+7f11da47f90a -7f11da484e9a rw-p
+r-xp eeeoøeøe fd : 67778326
+7f11da4849e9 一 7f11da4a699e
+7f11da699999 一 7f11da693999 rw-p : øe
+7f11da6a4a99 一 7f11dd6a599a rw-p : e
+7f11da6a59e9-7f11da6a69 r- -P 99a21999 fd : eø 67778326
+999229e9 fd: 99 67778326
+7f11da6a69e9-7f11da6a79e9 rw-p
+99a99ee9 99 : 99 9
+7f11da6a7øøø 一 7f11da6a8 9
+一 p
+rw-p eeøoøeoø 99 : øø
+7ffed373aøøe-7ffed375cøee
+øøeaaøøe 99 : eø
+7ffed37b1øee-7ffed37b3øee
+r-XP
+ffffffffff6øøeøø-ffffffffff6e1øøø r-xp 99e 99e : 99
+/usr/bin/cat
+/usr/bin/cat
+/usr/bin/cat
+heap]
+/usr/lib/locale/locale-archive
+/ usr / 1ib64 / libc -2.1 SO
+/usr/1ib64/1ibc-2 · 17 0
+/usr/lib64/1ibc-2 · 17 •SO
+/usr/1ib64/1ibc-2 · 17 · SO
+/usr/1ib64/1d-2.
+17 , SO
+/usr/1ib64/1d-2.1 sO
+/ us Ⅳ 1ib64 / ld 一 2 · 17 , SO
+[stack]
+[vdso]
+[vsyscall]
+25 ·
+26.
+27 ,
+C.
+Which is the memory region that contains the executable code Of the cat program?
+(a) 00400000-0040b000
+(b) 0060b000 一 0060c000
+(c) 0060c000 一 0060d000
+(d) None of the above
+Which is the physidal address range containing the executable code Of the C library?
+(a) 7f11da0b6000 一 7f11da279000
+(b) 7f11da479000-7f11da47d000
+(c) 7f11da47d000-7f11da47f000
+(d) None Of the above
+When memory space becomes tight, we may need tO swap out memory pages to the
+disk. Which Of the following statement about swapping out memory pages is correct?
+(a) We can skip swapping out memory pages that are backed by a memory-mapped
+file.
+(b) We can skip swapping out memory pages that are dirty•
+(c) We can skip swapping out anonymous pages (pages that are not backed by
+memory-mapped file)•
+(d) The number Of anonymous pages that can be swapped out is bounded by the size
+of the swap file ()r the swap partition) on the disk•
+Consider a 32-bit ALU, conslsting Of32 1-bit ALUS connected in series (shown in
+the following) where:
+NOT gate (inverter) has a propagation delay 0f 1 unit&#x27;
+AND gate has a propagation delay Of 1 unit&#x27;
+OR gate has a propagation delay Of 1 unit&#x27;
+2- tO -1 mux has a propagation delay Of 2 unit&#x27;
+4 0 一 1 mux has a propagation delay Of 4 unit&#x27;
+full adder (square) has a propagation delay Of 3 unitS&#x27;
+overflow detection rectan le has a ro a ation
+Of 3 units.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-10">PDF 第 10 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+第 (O 頁 , 共 1 1 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+Resuttt
+0
+C 0
+1-bitALUe
+ALU2
+s ce ofALUO ~ , 一 U30 on theright)p
+RéSdt31
+U31
+32-bitALUe
+1-bitALU (most significantbit)+l
+(lnstance ofALU31 ontheright)+&#x27;
+28 -
+What is the worst-case (i.e., maximum) cumulative propagation delay for a 32-bit
+bitwise NOR operation/instruction?
+(a) 7 units
+(b) 8 units
+(c) 32 units
+(d) 96 units
+29.
+What is the worst-case (i.e., maximum) cumulative propagation delay for a 32-bit
+ADD operation/instruction??
+(a) 9 units
+(b) 10 units
+(c) 100 units
+(d) 102 units
+ro a ation dela
+for an SLT set
+, maXimum cumulative
+3 0 .
+What is the worst-case l.e.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承同一gate delays與32-bit ALU，求ADD worst propagation，a9/b10/c100/d102。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d，102units。</strong>ADD不反相inputs，但仍經input 2-to-1 mux2。Carry自LSB向MSB，題目把每full adder視為3units，32級共96；最後sum走output mux4。</p>
+<p>所以最長result delay=<strong>2+32·3+4=102</strong>。Overflow detection旁路若等最後carry再花3，延遲2+96+3=101，小於result102；它不是在sum output路徑上再串3。不要只算96漏掉前後mux，亦不能把input NOT1加到選擇non-inverted operand的ADD data path。</p>
+<h2 id="q30">Q30 32-bit SLT的Propagation Delay</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=9">PDF第9頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=10">PDF第10頁</a>、<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大109硬體原卷第9頁" loading="lazy"></a></p>
+<p>原卷PDF第10頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大109硬體原卷第10頁" loading="lazy"></a></p>
+<p>原卷PDF第11頁，請依本節題號Q30及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大109硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-9">PDF 第 9 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第 7 瓦共 11 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+[wclin@linuxl ~ 〕 $ cat /PI 、 oc/self/maps
+Ge499999 一 G949b999 r-xp e09 fd : 99 33634378
+ee6Øbø -e06øceee 一 -p fd: 33634378
+ee6øcoøø-øø6Ødøøe 叩 99a9c099 fd: m3634378
+øød87aoø-eøda8øøø rw-p 99 : 99
+7f11d3b8c999 一 7f11daeb 99 r- -P 9 9e9e9 fd : 99 19a737152
+7f11daøb6øøe 一 7f11da279ag r-xp fd : 672 〕 -6364
+一 -p 9a1 30a9 fd : eø 67216364
+7f11da279a99 一 7f 1da47900Ø
+7f11da47999e 一 7f11dd47da99 「 - -P 9a1 3999 fd 67216364
+7f11da47deøø-7f11da47feee rw-p 99 c7e99 fd: 67216364
+99 99e0 øø : 9
+7f11da47f90a -7f11da484e9a rw-p
+r-xp eeeoøeøe fd : 67778326
+7f11da4849e9 一 7f11da4a699e
+7f11da699999 一 7f11da693999 rw-p : øe
+7f11da6a4a99 一 7f11dd6a599a rw-p : e
+7f11da6a59e9-7f11da6a69 r- -P 99a21999 fd : eø 67778326
+999229e9 fd: 99 67778326
+7f11da6a69e9-7f11da6a79e9 rw-p
+99a99ee9 99 : 99 9
+7f11da6a7øøø 一 7f11da6a8 9
+一 p
+rw-p eeøoøeoø 99 : øø
+7ffed373aøøe-7ffed375cøee
+øøeaaøøe 99 : eø
+7ffed37b1øee-7ffed37b3øee
+r-XP
+ffffffffff6øøeøø-ffffffffff6e1øøø r-xp 99e 99e : 99
+/usr/bin/cat
+/usr/bin/cat
+/usr/bin/cat
+heap]
+/usr/lib/locale/locale-archive
+/ usr / 1ib64 / libc -2.1 SO
+/usr/1ib64/1ibc-2 · 17 0
+/usr/lib64/1ibc-2 · 17 •SO
+/usr/1ib64/1ibc-2 · 17 · SO
+/usr/1ib64/1d-2.
+17 , SO
+/usr/1ib64/1d-2.1 sO
+/ us Ⅳ 1ib64 / ld 一 2 · 17 , SO
+[stack]
+[vdso]
+[vsyscall]
+25 ·
+26.
+27 ,
+C.
+Which is the memory region that contains the executable code Of the cat program?
+(a) 00400000-0040b000
+(b) 0060b000 一 0060c000
+(c) 0060c000 一 0060d000
+(d) None of the above
+Which is the physidal address range containing the executable code Of the C library?
+(a) 7f11da0b6000 一 7f11da279000
+(b) 7f11da479000-7f11da47d000
+(c) 7f11da47d000-7f11da47f000
+(d) None Of the above
+When memory space becomes tight, we may need tO swap out memory pages to the
+disk. Which Of the following statement about swapping out memory pages is correct?
+(a) We can skip swapping out memory pages that are backed by a memory-mapped
+file.
+(b) We can skip swapping out memory pages that are dirty•
+(c) We can skip swapping out anonymous pages (pages that are not backed by
+memory-mapped file)•
+(d) The number Of anonymous pages that can be swapped out is bounded by the size
+of the swap file ()r the swap partition) on the disk•
+Consider a 32-bit ALU, conslsting Of32 1-bit ALUS connected in series (shown in
+the following) where:
+NOT gate (inverter) has a propagation delay 0f 1 unit&#x27;
+AND gate has a propagation delay Of 1 unit&#x27;
+OR gate has a propagation delay Of 1 unit&#x27;
+2- tO -1 mux has a propagation delay Of 2 unit&#x27;
+4 0 一 1 mux has a propagation delay Of 4 unit&#x27;
+full adder (square) has a propagation delay Of 3 unitS&#x27;
+overflow detection rectan le has a ro a ation
+Of 3 units.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-10">PDF 第 10 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+考試日期 : 109 年 2 月 4 日第 3 節
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+第 (O 頁 , 共 1 1 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+Resuttt
+0
+C 0
+1-bitALUe
+ALU2
+s ce ofALUO ~ , 一 U30 on theright)p
+RéSdt31
+U31
+32-bitALUe
+1-bitALU (most significantbit)+l
+(lnstance ofALU31 ontheright)+&#x27;
+28 -
+What is the worst-case (i.e., maximum) cumulative propagation delay for a 32-bit
+bitwise NOR operation/instruction?
+(a) 7 units
+(b) 8 units
+(c) 32 units
+(d) 96 units
+29.
+What is the worst-case (i.e., maximum) cumulative propagation delay for a 32-bit
+ADD operation/instruction??
+(a) 9 units
+(b) 10 units
+(c) 100 units
+(d) 102 units
+ro a ation dela
+for an SLT set
+, maXimum cumulative
+3 0 .
+What is the worst-case l.e.</code></pre>
+<p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.html#page-11">PDF 第 11 頁的文字</a></p>
+<pre><code data-language="text">國立交通大學 1 0 9 學年度碩士班考試入學招生試題
+科目 : 計算機系統 ( 1103 )
+系所班別 : 資訊聯招
+考試日期 : 109 年 2 月 4 日第 3 節
+第頁 , 共 Ⅱ 頁
+【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
+on less-than) operation/instruction??
+(a) 99 units
+(b) 100 units
+(c) 1 02 units
+(d) 103 units
+D. Consider the ( 7 , 4 ) Hamming code. Each code word contains seven bits, C2, dl, 3 ,
+d2, , d4, with satisfying the following three equations:
+O 磕 ○ d2 = 0 ; C2 C d3 = 0 ; O 3 0 = 0 ·
+Answer the first sub-problemfor this ( 7 , 4 ) Hammi_ng code.
+As we add additional parity bit, C4, in the end, the code can detecttwo errors. 0ne additional equation
+holds forthisneed: CI C C2 C3 ○ 2 d3 = Answerthesecond andthelastsub-problems
+withthenew code.
+31. As receiving a 7-bit data ( 1 1 0 1 1 0 0 ) ,
+~ ) The received data is correct.
+( ) The received data has one bit error in
+(c)&#x27; The received data has one bit error in C2.
+(d) The received data has one bit error in 2 ·
+32 · As receiving a 8-bit data ( 1 0 1 1 0 1 0 1 )
+(a) The received data is correct.
+(b) The received data has an error in bit dl.
+(c) The received data has an error in bit C2.
+(d) The received data has an error in bit C4.
+3 As receiving a8-bitdata(1 0 0 0 1 0 1 1 )
+(a)/ The received data has double errors.
+(b) The received data is correct.
+(c) The received data has an error in 3 ,
+(d) The received data has an error ln C4.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承同一gate delays及ALU，求SLT worst propagation，a99/b100/c102/d103。選項跨下一頁；原圖Set直接取FA sum、overflow block另路。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d，103units，依原圖直接Set→Less路徑。</strong>SLT先subtract，B需NOT1＋input mux2，32級FA3後MSB的Set接回LSB的Less，再走output mux4。</p>
+<p>總為<strong>1+2+32·3+4=103</strong>。原MSB圖的Set直接取自FA結果，Overflow detection另有輸出，沒有畫在Set線上，因此不能把它的3units無聲串入成106；若另設overflow-corrected signed-less電路，那已是新增硬體，須補相應delay。</p>
+<p>同一arrival-time模型已逐級核NOR8／ADD102／SLT103；三題全部附gate定義頁及ALU原圖，Q30選項跨到下一頁亦附回。原題以這個抽象gate模型計算，不外推真實CPU的GHz。</p>
+<h2 id="q31">Q31 Hamming(7,4)的單錯定位</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q31及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大109硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q31.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">31. As receiving a 7-bit data ( 1 1 0 1 1 0 0 ) ,
+~ ) The received data is correct.
+( ) The received data has one bit error in
+(c)&#x27; The received data has one bit error in C2.
+(d) The received data has one bit error in 2 ·</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>Hamming(7,4) positions c1,c2,d1,c3,d2,d3,d4，checks c1⊕d1⊕d2⊕d4=0/c2⊕d1⊕d3⊕d4=0/c3⊕d2⊕d3⊕d4=0。Received1101100，選a正確/b c1錯/c c2錯/d d2錯。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：c，c2出錯，採至多一Bit Error的標準SEC前提。</strong>Received bits為(c1,c2,d1,c3,d2,d3,d4)=(1,1,0,1,1,0,0)。</p>
+<p>三個parity checks：s1=c1⊕d1⊕d2⊕d4=0；s2=c2⊕d1⊕d3⊕d4=1；s3=c3⊕d2⊕d3⊕d4=0。Syndrome按(s3s2s1)₂為010=2，對應position2即c2；flip後1001100的三checks全0。</p>
+<p>原7-bit Hamming沒有額外overall parity，不能在任意多bit錯誤下保證此為唯一真實error location；本解明列一般單錯假設。不能把syndrome位元次序倒過來，或把position2誤當第二個data bit。</p>
+<h2 id="q32">Q32 Extended Hamming的Overall Parity Error</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q32及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大109硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q32.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">32. As receiving a 8-bit data (1 01 1 0 1 0 1)
+(a) The received data is correct.
+(b) The received data has an error in bit dl.
+(c) The received data has an error in bit c2.
+(d) The received data has an error in bit c4.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>承Hamming加最後overall even-parity bit c4成extended8bits，received10110101，選a正確/b d1錯/c c2錯/d c4錯。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：d，c4出錯，採至多兩Bit Errors的SECDED模型。</strong>Received 10110101的前三checks皆0，syndrome000；全部8bits XOR為1（odd parity）。</p>
+<p>Extended code的overall parity bit c4在最後position8。Syndrome0但overall odd表示原7bits的checks無誤而overall parity本身翻轉，所以改最後1為0，得到10110100。不能因syndrome0就直接選correct，必一起檢overall parity。</p>
+<p>已從16個合法data words產生全部extended codewords，枚舉每個8個single-bit flips，共128例，皆可正確定位，包含本題的parity-only case。</p>
+<h2 id="q33">Q33 Extended Hamming的Double Error偵測</h2>
+<p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/109/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94.pdf#page=11">PDF第11頁</a>。狀態：已詳解。</p>
+<h3>1. 題目圖片</h3>
+<details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第11頁，請依本節題號Q33及共用題幹閱讀。</p>
+<p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94_p11.webp" alt="陽明交大109硬體原卷第11頁" loading="lazy"></a></p></details>
+<h3>2. 題目原文</h3>
+<p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_109_%E7%A1%AC%E9%AB%94/q33.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
+<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">33. As receiving a 8-bit data (1 000 1 0 1 1)
+(a) The received data has double errors.
+(b) The received data is correct.
+(c) The received data has an error in d3.
+(d) The received data has an error in c4.</code></pre></details>
+<h3>3. 題目翻譯</h3>
+<p>同extended Hamming received10001011，選a double errors/b正確/c d3錯/d c4錯。</p>
+<h3>4. 詳解</h3>
+<p><strong>答案：a，Double Errors，仍採SECDED至多兩Bit Errors前提。</strong>Received10001011的checks為s1=1、s2=1、s3=0，syndrome011=3；overall XOR0，even parity。</p>
+<p>非零syndrome排除合法codeword；若是single error，overall會odd，所以此處是double error。<strong>不能</strong>只看syndrome3就flip data d1，因even overall已否定single-error情況；SECDED能偵測double但無法唯一定位哪兩bits，原b/c/d都不是此模型下的正確答案。</p>
+<p>全部16個extended codewords各枚舉C(8,2)=28種double flips，共448例，均syndrome非零且overall even。若允許更多errors，類型可能混淆，SECDED保證只及標明的error範圍，不能把這個檢查說成任意錯誤數皆可診斷。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

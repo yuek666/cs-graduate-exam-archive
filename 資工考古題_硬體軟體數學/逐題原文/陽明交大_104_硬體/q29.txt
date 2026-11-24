@@ -1,0 +1,20 @@
+C. Consider the following MIPS code in a 5-stage pipelined CPU (see Figure 1)
+
+    # memory address: instruction in the memory
+    36: sub $1, $4, $8
+    40: beq $1, $3, 7
+    44: and $12, $2, $5
+    48: or  $13, $2, $6
+    …
+    72: lw  $4, 50($7)
+    76: add $14, $4, $2
+    80: slt $15, $6, $7
+    …
+
+Figure 2 shows the pipeline state (in clock cycle 3) when the branch instruction (beq $1, $3, 7) is in the ID stage. Assume that (i) this branch will be taken, (ii) branch outcome are to be determined in the ID stage, and (iii) although not shown in the figure, forwarding to the ID stage (from EX/MEM pipeline registers) is available.
+
+Figure 2. A pipeline datapath. Clock 3: IF and $12,$2,$5; ID beq $1,$3,7; EX sub $1,$4,$8; MEM before<1>; WB before<2>.
+
+In the next clock cycle (clock cycle 4), what is the output value of the ALU (for program counter addition) in the IF stage?
+
+(a) 40 (b) 44 (c) 48 (d) 72 (e) 76

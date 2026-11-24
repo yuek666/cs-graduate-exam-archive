@@ -1,0 +1,14 @@
+18. (5%) To analyze the complexity of the following procedure P, We will use the following assumptions: Suppose P and Q are both procedures. Q take Θ(√m) time to compute, where m is the size of input; each statement line in and outside the loop counts 1 step.
+Procedure P(array1[a₁,a₂,...,aₙ])
+1. if n<5 exit.
+2. declare initially new empty array2, array3;
+3. call Q(array1);
+4. for (i=1 to n) {
+5.     if ((i mod 5)=1) { insert aᵢ into array2; }
+6.     if ((i mod 5)=3) { insert aᵢ into array3; }
+   }
+7. call P(array2);
+8. call P(array3);
+9. return();
+Suppose n is a number of power of 5, What can be the time complexity level of the procedure P in the question above?
+(A) Θ(n) (B) Θ(√n log n) (C) Θ(√n) (D) O(n^(log₅2)) (E) O(√n log n)

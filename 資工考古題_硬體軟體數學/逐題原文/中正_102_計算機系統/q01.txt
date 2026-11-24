@@ -1,0 +1,13 @@
+(a) (8 pt) Suppose N processes with IDs 0, 1, 2, …, N−1 need to share some critical region of code, which only one at a time is allowed to execute, and where they are required to repeatedly cycle through this section in the natural order (0, 1, 2, …, N−1). If turn is a shared integer variable initialized to zero, and current_pid is the ID of the currently executing process, and each executes the following pseudo-code, could a race condition occur? Why or why not? Be precise.
+ 
+```c
+while(TRUE)
+{
+    while(turn != current_pid); /* wait */
+    critical_region();
+    turn = (turn + 1) % N;
+    noncritical_region();
+}
+```
+ 
+(b) (8 pt) How many semaphores would be required if a semaphore solution to this problem was used instead? Write some pseudo-code for this.

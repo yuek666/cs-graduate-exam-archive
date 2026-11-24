@@ -1,0 +1,43 @@
+﻿〔PDF 第 7 頁〕
+9 , ( 25p0 ts ) Thef0110wingfigure depicts afully-connectedneuralnetworkforrecognizing
+, 9),which contains 1 inputlayer, 3 hiddenlayers, and 1 ou
+handwritten digits (i.e. 0 , 1 , 2 ,
+layer.
+
+〔PDF 第 8 頁〕
+系所組別 : 資訊工程學系一甲組
+本科目共
+頁
+第
+頁
+Xij:j-th neuron Ofi-th layer
+output layer
+( 10 nodes)
+hidden layers
+(16neurons/Iayer)
+input layer
+( 256 nodes)
+Theinputlayerhas256nodes, each ofwhichrepresentsan 8-bitpixelofa 16*16grayscale
+rmage•
+Eachofthe 3 hiddenlayerscontains 16neurons, whichcomputes aweightedsumofallnodesin
+itsprecedentlayer, adds abias value, andperformsReLU activation(i.e. theresultremainsthe
+sameifithasapositive value; otherwisetheresultbecomes ()).lnotherwords,thej-thneuron Of
+the i-th layer.xijcomputesmax(EGåXi-1,k × Wi,j,k 十 bi,j 0 ) , whereN=256 for 1 andN=16
+for 2 &
+Theoutputlayerhas 10 nodes, eachofwhichrepresents adigit(i.e. 0 , 1 , 2 , 、
+, 9 ). Thej-th
+15
+outputnodex4jcomputes 04k × W4J,k +b4,J withoutReLU.Theoutputwiththemaximum
+valuewillbetheinferenceresult.
+(a) Howmanyweights andbiases areneededrespectlvelyto computetheoutputs oftheneural
+networkshownabove forone 16X16 image?Whatisthestoragesizeneedediftheweights and
+biasesareboth representedaslEEE754single-precisionfloating-pointnumbers?
+(b) DuetO costissues, onlya lKByte SRAMmacrois allowedtostoretheweights onchip(assume
+biasesare handledindependently), andthe designteamdecidestoimplementadirect-mapped
+cachemechamsmtosimpIifythemanagementofon-chip(i.e.lKbyte SRAM) andoff-chlp (i.e.
+contmmng weights)storages.Assume onecachebIockstores32-bytedata. Whataretheon-
+chipstoragerequirements inaddltiontothe 1Kbyte SRAM macroforweights?(Hint: cache
+(c) Whatisthermssrate of ewei t cachein(b)?Whatisthetypeofcachemiss (i e. compulsory,
+conflict, orcapacity)?
+(d) Describe aneffectivemethodtoimprovetheweightmemoryorganizationin(b)underthe same
+costconstraint.

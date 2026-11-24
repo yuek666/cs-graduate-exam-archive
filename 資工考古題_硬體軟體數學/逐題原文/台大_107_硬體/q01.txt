@@ -1,0 +1,42 @@
+﻿1. ( 13 points) RecentIy, security experts revealedtwo critical hardware vulnerabilities ( 漏洞 ) in modern
+processors, MeItdown and Spectre. These hardware vulnerabilities allow programs tO steal data which
+is cur 「 ently processed on the computer. These tWO vulnerabilities have raised se 「 ious security
+concerns because they may affect many modern processors.
+Let us discuss Meltdown. Thefollowing is the abstractfrom the paper published bythe experts whO
+revealed Meltdown :
+Thesecurityofcomputersystemsfundamentallyrelies on memory:solatlon, e.g., kerneladdress
+ranges aremarkedasnon-accessible andareprotectedfrom useraccess• t 5 wepresent
+Meltdown. Meltdown exploitsside effects ofout-of-orderexecution on modern processors tO read
+ra rne / 一 memo Ⅳ / 0c0 0 includingpersona/data andpasswords. Out-of-orderexecution is
+an spensab / epe brma ce e andpresentin widerange 0 0 érn processors• ea 比 ack
+is independent Ofthe operatingsystem, anditdoesnotrelyon 0 50 are vulnerabilities. MeItdown
+breaks allsecurityassumptions given byaddressspace j50 / n we / / aspa 「 ua ed
+environments and, u everysecuritymechanism building upon thisfoundation. On affected
+systems, e dO n enables an adversary tO readmemoryofotherprocesses orvirtualmachines
+the cloudwithoutanypermissions orprivileges, gm 0 ofcustomers and vi ua every
+userofapersonalcomputer.
+TO understand this paper, the reader needsto be familiarwith modern computer architecture. Please
+answerthefollowing questions:
+(a) 丨 2 points] On a modern system, programs can run concurrently, but programs aretypically not
+perm•tted tO read the memory data from Other p 「 ograms. Please explain what architecture
+SU-P.2QÜ is needed forthis.
+(b) [2 points] AS mentioned in the abstract, Meltdown exploitsside effects ofout-of-order execution
+on modern processors. Please explain why out-of-orderexecution is an indispensable
+performance feature on modern processors.
+(c) [3 points]ln practice, CPUssupporting out-of-orderexecution support running operations
+speculativelvto the extent that the processor's out-of-order logic processes instructions before
+the CPU is certain whetherthe instruction. Forexample, when the CPU encounters a branch
+nstruction, it may execute instructions speculatively before the outcome ofthe branch
+nstruction is decided. Please explain the benefits and disadvantages ofspeculative execution.
+(d) [3 points]lfan executed instruction causes an exception, divertingthe control flow to an
+exception handler, the subsequent instruction must not be executed anymore. Due tO out-of-
+orderexecution, the subsequent instructions may alreadv have been partially executed. Please
+explain what cause an exception and hOW a modern processor handles the exception correctlyfor
+out-of-orderexecution.
+(e) 卩 points] AIthough the instructions executed out oforder do not have any visible arch•tectural
+effecton registers or memory, they have microarchitectural side effects. During the out-of-order
+execution, the referenced memory is fetched intO a registerand is also stored in the cache. An
+attacker can leverage a microarchitectural side-channel attack such as Flush+Reload, which
+detectswhether a specific memory location is cached, tO make this microarchitectural state
+visible. Please explain the importance Of caches in modern processors and whycached data may
+differences,

@@ -1,0 +1,10 @@
+﻿(I) Access latency is faster than DRAM but slower than LI.
+(J) L2 speed is ideniical to LI, zero latency difference.
+(K) Triggers Write-Through to HDD directly.
+: (30 h ' GEM 2 B)
+(2%) If a few bits in an HDD sector or NVM page are corrupted, the controller can recover the correct values using
+ECC only if
+(a). the bit corruption is limited to the data portion of the sector/page.
+(b). the bit conuption hasn't occulTed in the ECC of the sector/page.
+(c). the bit corruption hasn't occurred in the ECC or the header of the sector/page.
+(d). number of bits corrupted is low irrespective of where the corruption occurs in the sector/page.
