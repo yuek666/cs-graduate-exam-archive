@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大113｜硬體逐題詳解</h1>
 <p>本卷共12題，已逐題分析全部題號。 其中10題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,9 +21,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大113硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. [5 points] Power management is important to the design of computer systems. Which of the following statements is/are
+<div class="transcript"><div class="original-text">I. [5 points] Power management is important to the design of computer systems. Which of the following statements is/are
 true?
 (A) To achieve the maximum performance, the clock frequency should be increased, but the supply voltage should be reduced
 at the same time, so that the processor would not be overheated.
@@ -32,9 +34,11 @@ performance significantly, assuming the memory bus frequency remains the same.
 (D) As technology continues to shrink, leakage power will become a dominant factor. Dynamic voltage and frequency scaling
 (DVFS) is often used to reduce the leakage power.
 (E) The processor caches can be turned off immediately at any time to save the power consumption as much as possible
-because the data can always be found in the memory.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+because the data can always be found in the memory.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>電源管理對電腦設計很重要，複選正確敘述：A 為最大效能應提高clock frequency，同時降低supply voltage避免過熱。B 供電1.3V時active power為10W，降到1.1V後變7.2W。C 執行memory-bound程式、memory bus frequency不變時，降低processor clock不會顯著影響效能。D 製程縮小使leakage成為主要因素，DVFS常用來降低leakage power。E 因資料總在memory中，可隨時立刻關閉processor caches以節省功耗。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B、C；B依其他動態功耗因素不變的通常假設。</strong>動態功耗P=αCV²f，因此降低供電1.3V→1.1V時，P&#x27;=10(1.1/1.3)²≈7.16W，四捨五入7.2W，B對。C的memory-bound程式若記憶體／bus時脈不變、CPU仍可餵滿記憶體，適度降CPU時脈通常不大影響效能。</p>
 <p>A錯，頻率提高通常需要足夠供電才能滿足critical path timing，不能把降壓又升頻當作保證最大效能的方法。D把DVFS主要處理的dynamic power寫成leakage；降壓也可能改變leakage，但不能因此把DVFS的標準主要目的改為抑制leakage，靜態功耗還常用power gating等方法處理。E錯，write-back cache可能保有主記憶體尚無的dirty data，關閉前需要write-back及相關一致性處理，不能任何時刻直接斷電。</p>
@@ -43,9 +47,9 @@ because the data can always be found in the memory.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大113硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 · 阝 pointsl ln this question, we examine howthe pipeline affectsthe clock cycle time Ofthe processor. Assumethat
+<div class="transcript"><div class="original-text">2 · 阝 pointsl ln this question, we examine howthe pipeline affectsthe clock cycle time Ofthe processor. Assumethat
 individual stages Ofthe datapath have the following latencies:
 500 ps
 EX
@@ -69,9 +73,11 @@ Which of the following statements is/are true?
 (C) Assumingthere are no a or hazards,the utilization Ofthe data memory is below 50 %.
 (D) Assumingthere are nostalis or hazards, forthe given instruction mix, it is possiblefora pipelined datapath tO provide 3 ×
 throughput overa non-pipeline datapath.
-(E) Pipelining does not only improvethroughput, but it alSO helps save the powerconsumption forembedded processors.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Pipelining does not only improvethroughput, but it alSO helps save the powerconsumption forembedded processors.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Datapath五段延遲：IF500ps、ID700ps、EX300ps、MEM600ps、WB400ps。Instruction mix為ALU/logic40%、jump/branch15%、load25%、store20%。複選正確敘述：A 非管線datapath的store需2500ps。B load在pipeline的總latency為non-pipeline的1.4倍。C 無stall/hazard時，data memory利用率低於50%。D 無stall/hazard時，這種mix可能由pipeline得到non-pipeline的3倍throughput。E Pipeline不只提高throughput，也幫助embedded processors節省功耗。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：B、C、D可由標準模型算出；A依non-pipeline是否指固定單周期，E也需要設計條件。</strong></p>
 <p>忽略pipeline register overhead，五段latency總和500+700+300+600+400=2500ps，pipeline clock取最慢段700ps。Load經5個stage需3500ps，為2500的1.4倍，B對。理想穩態每cycle一指令，load25%加store20%使data memory忙45%，C對。相對固定單周期的2500ps，每700ps一指令的throughput提升2500/700=25/7≈3.57倍，D說「可能提供3倍」成立。</p>
@@ -84,10 +90,10 @@ throughput overa non-pipeline datapath.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大113硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
-<pre><code data-language="text">國立臺灣大學 113 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<div class="original-text">國立臺灣大學 113 學年度碩士班招生考試試題
 題號 ·
 311
 科目 : 計算機結構與作業系統
@@ -142,9 +148,9 @@ Which of the following statements is/are true?
 throughput overa non-pipeline datapath.
 (E) Pipelining does not only improvethroughput, but it alSO helps save the powerconsumption forembedded processors.
 3 · 阝 pointslAtthe age OfAl and bigdata, memoryhierarchy has become more and more important. Which Ofthe following
-見背面</code></pre>
+見背面</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="original-text">題號 ·
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -190,9 +196,11 @@ used in certain layersofthe network, white more precise 16-bit or 32-bit numbers
 layers are which isthe key. Both H100 and Gaudi2 were built with mixed-precision hardware, but it&#x27;s taken time for each
 companVs engineersto discoverthe right layers and enablethem. Nvidia&#x27;s system in the H100 is called thetransformer
 engine, and itwasfully engaged forthe GPT-3 results.
-接次頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+接次頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>AI與big data使memory hierarchy更重要，複選正確敘述：A 現代compiler能最佳化資料存取、減少cache misses，故程式設計者可忽略memory hierarchy。B 3C模型將所有cache misses分compulsory、capacity、coherence三類。C Write-through只在modified block被取代時才寫回下層。D 支援virtual memory的cache可virtually indexed且virtually tagged，在TLB完成VA→PA之前查找資料。E Cache-coherent multiprocessor採write-invalidate時，寫入會使其他cache副本失效，因此shared-memory multithread程式在multiprocessor上可能有更多cache misses。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D、E。</strong>A錯，compiler不能保證消除所有不良locality，資料配置、存取順序仍影響cache。B錯，傳統3C是compulsory、capacity、conflict，最後不是coherence。C說dirty block只在換出時寫回，是write-back，不是write-through；write-through會把每次寫入送往下層。</p>
 <p>D對，VIVT cache以virtual index及virtual tag比對，可在TLB完成前找到資料，但要額外處理同名異址、同址異名與process隔離。E對，write-invalidate讓其他cache副本失效，後續讀取可能多出coherence misses；即使不同thread寫同一cache line的不同字，也會有false sharing，增加miss。</p>
@@ -207,10 +215,10 @@ engine, and itwasfully engaged forthe GPT-3 results.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大113硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大113硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">題號 ·
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -256,9 +264,9 @@ used in certain layersofthe network, white more precise 16-bit or 32-bit numbers
 layers are which isthe key. Both H100 and Gaudi2 were built with mixed-precision hardware, but it&#x27;s taken time for each
 companVs engineersto discoverthe right layers and enablethem. Nvidia&#x27;s system in the H100 is called thetransformer
 engine, and itwasfully engaged forthe GPT-3 results.
-接次頁</code></pre>
+接次頁</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">題號 :
+<div class="original-text">題號 :
 節次 :
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
@@ -291,9 +299,9 @@ trainingworking group.
 On Twitter, Abhi Venigalla, a research scientist at MosaicML, estimated that Nvidia and CoreWeave&#x27;s ll-minute record would
 scale up tO abouttwo days offull-scale training.
 H100 training records
-見背面</code></pre>
+見背面</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">題號 :
+<div class="original-text">題號 :
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -336,9 +344,9 @@ You can see all the results in https://mIcommons.org/en/training-normal-30/.
 mentions FP8, butthere aretwo FP8 formatsthat are in use today. One is called E4M3, as itcontains4 exponent bits and 3
 mantissa bits, andthe Other iscalted E5M2, which contains 5 exponent bits and 2 mantissa bits. Which ofthefollowing
 statements is/are true?
-接次頁</code></pre>
+接次頁</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="original-text">題號 ·
 國立臺灣大學 113 學年度碩士班招生考試試題
 311
 科目 : 計算機結構與作業系統
@@ -396,8 +404,9 @@ weak, power-constrained edge devices (https://hanlab.mit.edu/.blog/tinvchat). Fi
 TinyChat in thetargetapplication scenario to understand the workload. The LLM workload was broken down intotwo stages,
 Context stage and Generation Stage, and the profile revealed that the Generation Stage dominated the execution time, as
 Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they used arithmetic intenslty and roofline
-見背面</code></pre></details>
-<h3>3. 題目翻譯</h3>
+見背面</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p><strong>第4至6題共用文章翻譯（刊於2023年6月28日，依原卷歷史內容）：</strong>大型語言模型能執行多種自然語言理解與生成工作；廠商因此為LLM最佳化架構，也需要benchmark比較效能。MLPerf加入以GPT-3為基礎的LLM訓練測試，首批比較NVIDIA H100及Intel Habana Gaudi2。</p>
 <p>NVIDIA與CoreWeave的3584顆GPU系統在不到11分鐘完成測試，最小的256顆Gaudi2系統需略超過7小時。按每chip比較，H100約快3.6倍；但當時Gaudi2尚未啟用mixed precision。Transformer某些layer可以FP8加速，其他layer仍需FP16或FP32；選對layer很重要。兩種晶片都有mixed-precision硬體，H100的Transformer Engine在該次結果已完全啟用。</p>
 <p>Habana預期9月備妥GPT-3的FP8支援，屆時Gaudi2將可與H100競爭，並希望price/performance更好。Gaudi2採7nm，與H100前代A100的製程相同。原圖以訓練時間（越短越好）比較256、384顆Gaudi2以及512、768、3584顆H100；精確點位與曲線依原圖。</p>
@@ -405,6 +414,7 @@ Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they us
 <p>該輪除GPT-3外還有7項測試：影像辨識、醫學影像分割、兩種物件偵測、語音辨識、自然語言處理與推薦系統。各系統比較在指定資料集訓練到特定accuracy所需的時間，分cloud、可取得的on-premises及預計6個月內上市的preview三類。另一張結果圖以時間為橫軸，bubble大小代表CPU/GPU總數、顏色代表GPU類型。</p>
 <p>其他多數測試幾乎都是NVIDIA和自己競爭：88個entry中80個用NVIDIA GPU，約半數使用H100；原文稱其由TSMC 5nm製造、2022年第4季開始交貨。NVIDIA或CoreWeave在8類測試皆創紀錄。推薦系統測試更新為DLRM DCN-V2，為貼近實務需要更多運算；但資料涉及可識別個人的資訊，使代表性benchmark難以建立。新版需5倍memory operations，網路計算也相應更複雜，資料集約為前代1TB的4倍。</p>
 <p><strong>第4題：</strong>低精度對Transformer Engine很重要。目前有E4M3（4 exponent bits、3 mantissa bits）與E5M2（5 exponent、2 mantissa）兩種FP8。複選：A E4M3最大可表示值比E5M2大。B E4M3最小數的絕對值比E5M2小。C E4M3最大值比unsigned8-bit integer大。D E5M2最大值比unsigned16-bit integer大。E 整個transformer network均可用FP8計算，節省memory並加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，依題幹Transformer Engine採用的E4M3FN／E5M2格式。</strong>這裡不能只數exponent bits就忽略特殊值編碼。NVIDIA所列E4M3最大有限值448、E5M2最大有限值57344；前者保留較多fraction bits，後者保留較大dynamic range。<a href="https://docs.nvidia.com/deeplearning/transformer-engine-releases/release-1.6/user-guide/examples/fp8_primer.html">NVIDIA Transformer Engine FP8說明</a></p>
 <div class="tablewrap"><table><thead><tr><th>選項</th><th>分析</th></tr></thead><tbody><tr><td>A</td><td>錯，448&lt;57344。</td></tr><tr><td>B</td><td>錯。若指最小正非零值，E4M3為2⁻⁹，E5M2為2⁻¹⁶，前者較大；兩者若包含0則最小絕對值都0，也非嚴格小於。</td></tr><tr><td>C</td><td>對，448&gt;unsigned 8-bit的255。</td></tr><tr><td>D</td><td>錯，57344&lt;unsigned 16-bit的65535。</td></tr><tr><td>E</td><td>錯，原文特別說有些layer仍需FP16或FP32，不能把全部運算都改FP8而保證同樣訓練效果。</td></tr></tbody></table></div>
@@ -420,10 +430,10 @@ Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they us
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大113硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大113硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">題號 ·
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -469,9 +479,9 @@ used in certain layersofthe network, white more precise 16-bit or 32-bit numbers
 layers are which isthe key. Both H100 and Gaudi2 were built with mixed-precision hardware, but it&#x27;s taken time for each
 companVs engineersto discoverthe right layers and enablethem. Nvidia&#x27;s system in the H100 is called thetransformer
 engine, and itwasfully engaged forthe GPT-3 results.
-接次頁</code></pre>
+接次頁</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">題號 :
+<div class="original-text">題號 :
 節次 :
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
@@ -504,9 +514,9 @@ trainingworking group.
 On Twitter, Abhi Venigalla, a research scientist at MosaicML, estimated that Nvidia and CoreWeave&#x27;s ll-minute record would
 scale up tO abouttwo days offull-scale training.
 H100 training records
-見背面</code></pre>
+見背面</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">題號 :
+<div class="original-text">題號 :
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -549,9 +559,9 @@ You can see all the results in https://mIcommons.org/en/training-normal-30/.
 mentions FP8, butthere aretwo FP8 formatsthat are in use today. One is called E4M3, as itcontains4 exponent bits and 3
 mantissa bits, andthe Other iscalted E5M2, which contains 5 exponent bits and 2 mantissa bits. Which ofthefollowing
 statements is/are true?
-接次頁</code></pre>
+接次頁</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="original-text">題號 ·
 國立臺灣大學 113 學年度碩士班招生考試試題
 311
 科目 : 計算機結構與作業系統
@@ -609,8 +619,9 @@ weak, power-constrained edge devices (https://hanlab.mit.edu/.blog/tinvchat). Fi
 TinyChat in thetargetapplication scenario to understand the workload. The LLM workload was broken down intotwo stages,
 Context stage and Generation Stage, and the profile revealed that the Generation Stage dominated the execution time, as
 Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they used arithmetic intenslty and roofline
-見背面</code></pre></details>
-<h3>3. 題目翻譯</h3>
+見背面</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p><strong>第4至6題共用文章翻譯（刊於2023年6月28日，依原卷歷史內容）：</strong>大型語言模型能執行多種自然語言理解與生成工作；廠商因此為LLM最佳化架構，也需要benchmark比較效能。MLPerf加入以GPT-3為基礎的LLM訓練測試，首批比較NVIDIA H100及Intel Habana Gaudi2。</p>
 <p>NVIDIA與CoreWeave的3584顆GPU系統在不到11分鐘完成測試，最小的256顆Gaudi2系統需略超過7小時。按每chip比較，H100約快3.6倍；但當時Gaudi2尚未啟用mixed precision。Transformer某些layer可以FP8加速，其他layer仍需FP16或FP32；選對layer很重要。兩種晶片都有mixed-precision硬體，H100的Transformer Engine在該次結果已完全啟用。</p>
 <p>Habana預期9月備妥GPT-3的FP8支援，屆時Gaudi2將可與H100競爭，並希望price/performance更好。Gaudi2採7nm，與H100前代A100的製程相同。原圖以訓練時間（越短越好）比較256、384顆Gaudi2以及512、768、3584顆H100；精確點位與曲線依原圖。</p>
@@ -618,6 +629,7 @@ Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they us
 <p>該輪除GPT-3外還有7項測試：影像辨識、醫學影像分割、兩種物件偵測、語音辨識、自然語言處理與推薦系統。各系統比較在指定資料集訓練到特定accuracy所需的時間，分cloud、可取得的on-premises及預計6個月內上市的preview三類。另一張結果圖以時間為橫軸，bubble大小代表CPU/GPU總數、顏色代表GPU類型。</p>
 <p>其他多數測試幾乎都是NVIDIA和自己競爭：88個entry中80個用NVIDIA GPU，約半數使用H100；原文稱其由TSMC 5nm製造、2022年第4季開始交貨。NVIDIA或CoreWeave在8類測試皆創紀錄。推薦系統測試更新為DLRM DCN-V2，為貼近實務需要更多運算；但資料涉及可識別個人的資訊，使代表性benchmark難以建立。新版需5倍memory operations，網路計算也相應更複雜，資料集約為前代1TB的4倍。</p>
 <p><strong>第5題：</strong>完整1750億參數GPT-3訓練可能數週且耗數百萬美元。依文章複選：A 多數參數用FP8時，所有GPT-3參數能放在H100 GPU的memory上。B 可用LLM benchmark估完整訓練時間，判斷哪個方案較快。C Benchmark用來評估哪個平台accuracy較好。D 已報告結果顯示parallel computing對縮短training time很重要。E 加速器數由256增至512時，training efficiency提高。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：B、D有根據；E必須區分觀察到的每顆效率與相同硬體的scaling效率。</strong></p>
 <p>A錯，1750億參數即使<strong>全部</strong>FP8也需約175GB權重，還沒含activation、gradient、optimizer state；題文時期H100 SXM為80GB HBM3，單顆放不下。多卡sharding是另一回事。<a href="https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/">NVIDIA Hopper架構規格</a></p>
@@ -634,10 +646,10 @@ Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they us
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大113硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大113硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">題號 ·
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -683,9 +695,9 @@ used in certain layersofthe network, white more precise 16-bit or 32-bit numbers
 layers are which isthe key. Both H100 and Gaudi2 were built with mixed-precision hardware, but it&#x27;s taken time for each
 companVs engineersto discoverthe right layers and enablethem. Nvidia&#x27;s system in the H100 is called thetransformer
 engine, and itwasfully engaged forthe GPT-3 results.
-接次頁</code></pre>
+接次頁</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">題號 :
+<div class="original-text">題號 :
 節次 :
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
@@ -718,9 +730,9 @@ trainingworking group.
 On Twitter, Abhi Venigalla, a research scientist at MosaicML, estimated that Nvidia and CoreWeave&#x27;s ll-minute record would
 scale up tO abouttwo days offull-scale training.
 H100 training records
-見背面</code></pre>
+見背面</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">題號 :
+<div class="original-text">題號 :
 311
 國立臺灣大學 113 學年度碩士班招生考試試題
 科目 : 計算機結構與作業系統
@@ -763,9 +775,9 @@ You can see all the results in https://mIcommons.org/en/training-normal-30/.
 mentions FP8, butthere aretwo FP8 formatsthat are in use today. One is called E4M3, as itcontains4 exponent bits and 3
 mantissa bits, andthe Other iscalted E5M2, which contains 5 exponent bits and 2 mantissa bits. Which ofthefollowing
 statements is/are true?
-接次頁</code></pre>
+接次頁</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/113/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="original-text">題號 ·
 國立臺灣大學 113 學年度碩士班招生考試試題
 311
 科目 : 計算機結構與作業系統
@@ -823,8 +835,9 @@ weak, power-constrained edge devices (https://hanlab.mit.edu/.blog/tinvchat). Fi
 TinyChat in thetargetapplication scenario to understand the workload. The LLM workload was broken down intotwo stages,
 Context stage and Generation Stage, and the profile revealed that the Generation Stage dominated the execution time, as
 Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they used arithmetic intenslty and roofline
-見背面</code></pre></details>
-<h3>3. 題目翻譯</h3>
+見背面</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p><strong>第4至6題共用文章翻譯（刊於2023年6月28日，依原卷歷史內容）：</strong>大型語言模型能執行多種自然語言理解與生成工作；廠商因此為LLM最佳化架構，也需要benchmark比較效能。MLPerf加入以GPT-3為基礎的LLM訓練測試，首批比較NVIDIA H100及Intel Habana Gaudi2。</p>
 <p>NVIDIA與CoreWeave的3584顆GPU系統在不到11分鐘完成測試，最小的256顆Gaudi2系統需略超過7小時。按每chip比較，H100約快3.6倍；但當時Gaudi2尚未啟用mixed precision。Transformer某些layer可以FP8加速，其他layer仍需FP16或FP32；選對layer很重要。兩種晶片都有mixed-precision硬體，H100的Transformer Engine在該次結果已完全啟用。</p>
 <p>Habana預期9月備妥GPT-3的FP8支援，屆時Gaudi2將可與H100競爭，並希望price/performance更好。Gaudi2採7nm，與H100前代A100的製程相同。原圖以訓練時間（越短越好）比較256、384顆Gaudi2以及512、768、3584顆H100；精確點位與曲線依原圖。</p>
@@ -832,6 +845,7 @@ Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they us
 <p>該輪除GPT-3外還有7項測試：影像辨識、醫學影像分割、兩種物件偵測、語音辨識、自然語言處理與推薦系統。各系統比較在指定資料集訓練到特定accuracy所需的時間，分cloud、可取得的on-premises及預計6個月內上市的preview三類。另一張結果圖以時間為橫軸，bubble大小代表CPU/GPU總數、顏色代表GPU類型。</p>
 <p>其他多數測試幾乎都是NVIDIA和自己競爭：88個entry中80個用NVIDIA GPU，約半數使用H100；原文稱其由TSMC 5nm製造、2022年第4季開始交貨。NVIDIA或CoreWeave在8類測試皆創紀錄。推薦系統測試更新為DLRM DCN-V2，為貼近實務需要更多運算；但資料涉及可識別個人的資訊，使代表性benchmark難以建立。新版需5倍memory operations，網路計算也相應更複雜，資料集約為前代1TB的4倍。</p>
 <p><strong>第6題：</strong>MLPerf有8個ML benchmarks，圖的橫軸為execution time。原結果H100每chip遠快於未啟用mixed precision的Gaudi2；2023年11月新結果顯示Gaudi2加FP8後GPT-3訓練效能提高2倍。依文章及新結果複選：A GPU跑MLPerf永遠比CPU及其他accelerators快。B 啟用mixed precision後Gaudi2每chip比H100快。C 大多數結果是在GPU測得。D 許多結果使用TSMC 5nm製造的晶片。E Dataset很重要，但隱私風險使代表性benchmark難建立。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C、D、E，D依原卷刊載文章的製程稱呼作答。</strong>文章說原結果H100每chip為Gaudi2的3.6倍，即使Gaudi2啟用FP8再快2倍，H100仍約為其1.8倍，故B不成立。A的「always」也不能由特定benchmark或GPU架構推出，CPU／其他加速器仍可能在其他工作負載較適合。</p>
 <p>C對，文章列88個entry中80個使用NVIDIA GPU。D是閱讀理解：原卷文章說約半數使用H100，且文中稱其TSMC 5nm；本題照提供的文章判斷，沒有把這段歷史轉述擴充為所有製程命名的規格結論。E對，推薦模型資料需要代表實際使用者，但隱私限制使蒐集、分享與建立代表性benchmark更困難。</p>
@@ -842,9 +856,9 @@ Generation occupies 310m5 ofthetotal execution time ( 340ms Furthermore, they us
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大113硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大113硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 5 頁〕
 7 · 【 10 points] A group ofresearchersat Massachusetts lnstitute ofTechnologydeveloped a LLM called TinyChatto run on
 weak, power-constrained edge devices (https://hanlab.mit.edu/.blog/tinvchat). First, they profiled the execution time of
 TinyChat in thetargetapplication scenario to understand the workload. The LLM workload was broken down intotwo stages,
@@ -893,10 +907,12 @@ lncreasingthe clock rateforthe processorshould improvethe powerefficiency in ter
 lmprovingthe branch predictorshould greatly increase the performance because better branch prediction can reduce the
 control hazards.
 Supposethe original LLM uses FP16to storethe parameters, compressingthe model to use FP8 parametersshoutd
-accelerate the LLM by approximately2 times.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+accelerate the LLM by approximately2 times.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>設計LLM加速器須選代表性workload、分析瓶頸並反覆評估。MIT的TinyChat用於算力弱、受功耗限制的edge devices；分析分Context及Generation兩stage，文字說總340ms中Generation占310ms。原圖pie標Context10ms、Generation310ms；roofline顯示Generation在W16A16時AI=1、約1TFLOP/s，W4A16時AI=4、約4TFLOP/s，Context AI&gt;165。這些圖文數值原樣保留。</p>
 <p>設計相似應用的processor並fine-tune LLM，複選：A 加更多arithmetic units可提高peak throughput並有效加速LLM。B 主要memory-bound，增加memory bandwidth應可提高效能。C 升clock應可提高throughput/W的power efficiency。D 改善branch predictor減control hazard，可大幅提高效能。E 原參數用FP16，壓成FP8應可約加速2倍。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B、E；E是memory-bound、可壓縮主要流量下的近似。</strong>圖中generation arithmetic intensity約1 FLOP/Byte，context大於165。Generation占主要時間且落在memory bandwidth roof，增加運算unit的peak算力不能直接突破斜線頻寬界，A錯；增加記憶體頻寬有機會提高generation吞吐，B對。</p>
 <p>C錯，升clock可能同時升功耗，不能保證throughput/W變好；尤其memory-bound時算力增加也未必有用。D錯，主要瓶頸不是branch control hazard，不能保證改善predictor會大幅加速。</p>
@@ -910,9 +926,9 @@ accelerate the LLM by approximately2 times.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大113硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p08.webp" alt="台大113硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 8 · 【 10 points] Suppose we are designinga computingsystemthat aimsto train LLMswith multi-trillion ofparameters. FO 「
 that, let us reviewthe latest system architecture design. NVIDIA recently announced DGXGH200AISupercomputer.
 Accordingto its specifications (shown below), it is capable 0f128 petaFLOPS ofFP8 AI performance with 32 GH200
@@ -1005,11 +1021,13 @@ software tO minimize the performance degradation.
 (E) Speakingofsoftware optimization, cache blockingis importantto accelerate large-scale matrix-vector multiplications, and
 the same concept can be used here.The principle behind cache blocking is to increase the cache block sizeto reducethe
 nu mber Of cache misses
-接次頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+接次頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>要訓練multi-trillion parameter的LLM，考慮原卷列的DGX GH200：32顆Grace Hopper Superchips、2304 CPU cores、19.5TB shared memory、128PFLOP/s FP8；另有400Gb/s ConnectX-7、200Gb/s BlueField-3及NVLink switches，完整軟硬體清單見原表。</p>
 <p>每顆GH200有最多480GB CPU LPDDR5X（500GB/s）、144GB GPU HBM3e（4900GB/s），合計624GB，透過cache-coherent NVLink-C2C統一address space。圖列C2C900GB/s、18條NVLink4對外900GB/s、16條PCIe5及高速I/O；network/I/O頻寬均為雙向合計。相較之下standalone H100與CPU以PCIe5相連，雙向128GB/s。</p>
 <p>簡化假設每參數用FP8，大多為FP8 matrix-vector multiplication，AI=1FLOP/Byte。複選：A 32×144GB=4.6TB GPU memory能跑1兆參數模型，頻寬上限32×4900GB/s×1FLOP/Byte=5PFLOP/s，即peak20%。B 用兩套DGX GH200可加速，但依前文章scalability應很差。C CPU memory是GPU的3至4倍，運用unified memory即可同速度訓練更大LLM。D 買不起整套時可用單顆GH200加高效能SSD array做較便宜替代，以單向256GB/s I/O及軟體最佳化減少效能下降。E Cache blocking可加速大矩陣向量乘法，其原理是增加cache block size以減少misses。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，依題目允許以高效能SSD及軟體最佳化作較慢的替代方案。</strong>全部計算沿用原卷假設AI=1 FLOP/Byte及32顆、128PFLOP/s規格，不把當代其他產品規格代入。</p>
 <p>A的容量算式32×144GB=4.608TB，可容納1兆個FP8權重約1TB（完整訓練額外狀態另計），但效能算錯：</p>
@@ -1024,9 +1042,9 @@ nu mber Of cache misses
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" alt="台大113硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 · ( 20 points) Foreach ofthe following statements, answeryes ifit isTRUE or briefwhy it iswrong.
+<div class="transcript"><div class="original-text">9 · ( 20 points) Foreach ofthe following statements, answeryes ifit isTRUE or briefwhy it iswrong.
 G.
 王
 ( 2 points) The lessthreading, the less performance.
@@ -1038,10 +1056,12 @@ G.
 ( 2 points) Context switch is usually supported in hardware instruction for performance.
 ( 2 points) Section Semantics: Once the file is closed, the changes are visible on ly to new sessions.
 ( 2 points) A real-time scheduler sch edules tasks according to their rea l-time priorities.
-( 2 points) The two-phase locking protocol guarantees serializability and prevents deadlock.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 2 points) The two-phase locking protocol guarantees serializability and prevents deadlock.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>作業系統部分共同說明：題目刻意可能含多餘或省略假設，必要時請說明自己的假設，可用中英文作答。各項正確答yes，錯誤須簡述原因：</p>
 <p>A thread越少效能越低。B frames越少page-fault rate越高。C scheduling quantum越小average turnaround越長。D firmware在ROM比RAM執行更快。E working-set model必須MMU支援。F safe state不會走到deadlocked state。G context switch通常由hardware instruction支援以提升效能。H Section Semantics：file close後，changes只對new sessions可見。I real-time scheduler依real-time priorities排程。J 2PL同時保證serializability並避免deadlock。H保留原文Section用字。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案依各項假設如下。</strong>本部分原卷明說可能省略假設，允許自行明列；因此必須交代判斷適用的scheduler、replacement或語意。</p>
 <div class="tablewrap"><table><thead><tr><th>項目</th><th>答案及理由</th></tr></thead><tbody><tr><td>A</td><td>否。更多thread可能增加lock contention、context-switch成本與cache干擾；單核心CPU-bound工作也不必因thread較少就較慢。</td></tr><tr><td>B</td><td>否，不能對所有replacement algorithm保證。FIFO可有Belady anomaly，標準reference string在3 frames為9 faults、4 frames反而10。LRU的stack property只保證加frames不增加faults，未必嚴格改善。</td></tr><tr><td>C</td><td>否。較小quantum改善反應但增加switch overhead；平均turnaround還依burst分布，沒有一概單調的結論。</td></tr><tr><td>D</td><td>否。ROM並不因唯讀就保證比RAM快；常見flash/ROM較慢，firmware可shadow到RAM以加速，仍需看具體元件。</td></tr><tr><td>E</td><td>否，若「has to」指邏輯上的必要條件。可由software instrumentation追蹤reference；MMU accessed bits與fault機制能有效支援working-set approximation，但不是所有實現唯一可能方式。</td></tr><tr><td>F</td><td>否，僅處於safe state還不夠；safe意指存在某個完成序列，錯誤的後續分配仍可進入deadlock。例如2個同類resource、兩process各最大需2，初始都未拿且available2為safe，後來各拿1再各等1就deadlock。若每次都用Banker維持safe，才可保證避免。</td></tr><tr><td>G</td><td>若指「通常用專門的硬體task-switch指令做完整切換」，否。一般OS由software保存／恢復register與stack，trap/interrupt/return等硬體機制提供必要支援，並不等於整個context switch由單一專用instruction完成。</td></tr><tr><td>H</td><td>原印Section Semantics應為Session Semantics。採session semantics時可答是：close後的修改對後續新開session可見，其他已開session仍看自己的版本。若逐字維持Section一詞，則並非標準檔案一致性名稱。</td></tr><tr><td>I</td><td>採priority-based real-time scheduler時是，例如RM的靜態優先序、EDF依deadline的動態優先序；若把real-time擴及time-triggered table等所有模型，則不必皆以顯式priority queue實現。</td></tr><tr><td>J</td><td>否。2PL確保conflict serializability，但仍可deadlock；P先鎖a等b、Q先鎖b等a就是例子，需另加lock ordering、偵測或避免。</td></tr></tbody></table></div>
@@ -1050,13 +1070,15 @@ G.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" alt="台大113硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 5 points) When a mouse device is moved, a momtor reflects by redrawingthe mouse icon in windows manager. What
+<div class="transcript"><div class="original-text">10. ( 5 points) When a mouse device is moved, a momtor reflects by redrawingthe mouse icon in windows manager. What
 doesthe mouse driver (not ISR) do inthis event? How isthe drivercalled? How doesthe windows managerknowto a
-redrawing?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+redrawing?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>滑鼠移動時，monitor由window manager重繪mouse icon。Mouse driver（不是ISR）在此事件做什麼？Driver如何被呼叫？Window manager如何得知要redraw？必要假設可依本部分說明自行明列。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：driver把裝置資料轉成可供讀取的輸入事件、排入queue並喚醒等待者；視窗管理程式透過輸入介面收到事件後安排重繪。</strong>以下以一般有driver read/poll與interrupt/deferred-work分工的OS為假設。</p>
 <ol>
@@ -1071,9 +1093,9 @@ redrawing?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" alt="台大113硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 10 points) lntrusive linked lists are a variation oflinked lists, where the links are embedded in the item structure that&#x27;s
+<div class="transcript"><div class="original-text">11. ( 10 points) lntrusive linked lists are a variation oflinked lists, where the links are embedded in the item structure that&#x27;s
 being linked as follows.lt is used in Linux kernel forbetter performancethan traditionallinked lists. Why? Hint: consider
 memory related advantages.
 typedef struct 1ist (
@@ -1083,9 +1105,11 @@ typedef struct item {
 / / data
 int val;
 list links;
-~ item;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+~ item;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Intrusive linked list將link嵌在要串接的item結構內。原C碼list含struct list *next；item含資料int val及list links。Linux kernel使用此結構，為何比傳統linked list有較佳效能？提示：考慮memory相關優點。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：link直接嵌在item中，可省獨立node配置及一次payload間接存取，並改善配置與快取成本。</strong>傳統包裝式list常有「list node含next及item pointer、item另配置」兩個物件。Intrusive版從item本身的links串接，不必為每次掛入／移除再malloc/free獨立node，減少allocator metadata、碎片與配置同步成本。</p>
 <p>走到links後可用固定offset的container_of找回item，不用再讀另一個payload pointer；links與val可能在同一或相鄰cache line，較可能一起進cache，減少額外cache/TLB misses及記憶體佔用。這是locality改善的機會，不保證全部item實體連續，也不能把pointer traversal變成array式順序存取。</p>
@@ -1095,15 +1119,17 @@ list links;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94_p09.webp" alt="台大113硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_113_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 · ( 15 points) How is a Round Robin schedulerimplemented so that each task is preempted accurately every 1 millisecond
+<div class="transcript"><div class="original-text">12 · ( 15 points) How is a Round Robin schedulerimplemented so that each task is preempted accurately every 1 millisecond
 and resume after indefinitely? ( 5 points)ln the same RR scheduling, please write (pseudo) codesfor a daemon (looping) task
 Twith comments as succinct as possiblesothatTrunsfor 1 second, then blocked for another 1 second. ( 10 points) Hint:
 Asynchronous 丨 / 0 might be needed.
-試題隨卷回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題隨卷回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>如何實作Round Robin scheduler，使各task準確每1ms被preempt，並在之後繼續恢復執行？同一RR環境下，為daemon looping task T寫精簡、有註解的pseudocode，使T執行1秒、再blocked1秒，持續重複。提示：可能需要asynchronous I/O；缺少的假設可自行明列。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：用timer interrupt驅動RR輪轉；daemon以CPU-time判斷執行量，再用可阻塞的非同步timer完成1秒休眠。</strong></p>
 <p>Scheduler維持FIFO ready queue。task dispatch時設定1ms quantum timer；到期interrupt保存目前task的context，若它仍runnable就放到queue尾，挑queue頭的下一task並恢復context。若只有一個runnable task可繼續它；blocked task不放ready queue，I/O完成後再排入。有限runnable tasks、同一RR優先級且沒有更高優先級永久占用，才保證每個task之後都能再獲CPU。</p>

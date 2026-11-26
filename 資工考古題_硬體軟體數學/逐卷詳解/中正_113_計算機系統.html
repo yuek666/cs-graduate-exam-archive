@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正113｜計算機系統逐題詳解</h1>
 <p>本卷共20題，已逐題分析全部題號。 其中19題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/113/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,17 +22,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正113計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(1) ln OSs for modem machines, what is the immediate result ifa process generates an address that IS
+<div class="transcript"><div class="original-text">(1) ln OSs for modem machines, what is the immediate result ifa process generates an address that IS
 outside its legal address range?
 A. Blue Screen ofDeath.
 B. Ahardware interrupt (trap) will occur.
 0 The progtzm will probably not work right.
 D. The O/S call will return anerror.
-E. None of the above is the immediate result Of generating an illegal address.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. None of the above is the immediate result Of generating an illegal address.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Process產生超出合法範圍的address，立即結果為何？A BSOD；B hardware interrupt/trap；C程式可能算錯；D OS call回error；E皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B。</strong>地址超出允許範圍時，硬體存取保護檢查觸發同步exception/trap，把控制交OS；後續OS可能送signal或終止process。BSOD、程式算錯或某syscall回錯誤都不是一般的第一個硬體動作。</p>
 <h2 id="qmc2">QMC2 Interrupt vector的作用</h2>
@@ -38,16 +42,18 @@ E. None of the above is the immediate result Of generating an illegal address.</
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正113計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 2 ) When a contT011er generates an interrupt, what happens?
+<div class="transcript"><div class="original-text">( 2 ) When a contT011er generates an interrupt, what happens?
 A. The OS checks between each instruction to see ifan interrupt occurred.
 B. The OS checks to see which controller caused the interrupt.
 0 The hardwarejumpsto the handler through the interruptvector.
 D. The running application calls the OS to handle the interrupt.
-E. None ofthe above happens after acontroller generates an interrupt.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. None ofthe above happens after acontroller generates an interrupt.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Controller產生interrupt後會如何？A OS每指令間檢查；B OS查哪個controller；C hardware透過interrupt vector跳handler；D application呼叫OS處理；E皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，硬體經interrupt vector轉到handler。</strong>OS不會在每兩個指令間用軟體主動poll是否有interrupt，也不需application呼叫OS。Handler進入後可能再檢查共用中斷線上的controller（B可屬後續步驟），但直接的標準轉移機制是C。</p>
 <h2 id="qmc3">QMC3 Linux核心架構</h2>
@@ -55,17 +61,19 @@ E. None ofthe above happens after acontroller generates an interrupt.</code></pr
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正113計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 3 ) Which best describes the architecture of Linux?
+<div class="transcript"><div class="original-text">( 3 ) Which best describes the architecture of Linux?
 A. Microkernel
 B. Microkemel with Dynamically Loadable Drivers
 C. Monolithic
 D. MonoIithic with DynamicaIly Loadable Drivers
 Macrokemel
-E.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>何者最貼切描述Linux architecture？A microkernel；B microkernel加動態drivers；C monolithic；D monolithic加動態drivers；E macrokernel。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，monolithic with dynamically loadable drivers。</strong>Linux的主要kernel services在kernel space共同工作，可透過loadable modules動態加入drivers等功能。單寫C的monolithic較不完整；可載module也不把它變成以message-passing分離servers的microkernel。</p>
 <h2 id="qmc4">QMC4 SMP利用平行性的程式技術</h2>
@@ -73,18 +81,20 @@ E.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QMC4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="中正113計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 4 ) What common techmque used in uniprocessor systems allows a programmer tO exploit parallelism
+<div class="transcript"><div class="original-text">( 4 ) What common techmque used in uniprocessor systems allows a programmer tO exploit parallelism
 on SMP systems?
 A. Memory mapped files
 B. MuItithreading
 Critical sections
 C.
 D. Semaphores
-Data sharing</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Data sharing</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Uniprocessor常見的哪種技術可讓programmer在SMP利用parallelism？A memory-mapped files；B multithreading；C critical sections；D semaphores；E data sharing。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，multithreading。</strong>在uniprocessor多threads以交錯執行提供concurrency，在SMP可把不同runnable threads放到不同cores同時跑。Critical sections與semaphores用於同步，不會單獨把串行工作變成多個可排程執行流。</p>
 <h2 id="qmc5">QMC5 FCFS的Convoy effect</h2>
@@ -92,16 +102,18 @@ Data sharing</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正113計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 5 ) What is the biggest problem with the FCFS CPU scheduling algorithm?
+<div class="transcript"><div class="original-text">( 5 ) What is the biggest problem with the FCFS CPU scheduling algorithm?
 A. lt is hard tO implement.
 B. lt is not fair.
 C. A1011gj0b can delay shorter ones.
 D. lt is not intuitive tO understand.
-E. None ofthe above is true about the FCFS algorithm</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. None ofthe above is true about the FCFS algorithm</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>FCFS CPU scheduling最大問題？A難實作；B不公平；C長job延遲短jobs；D不直觀；E皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，長job會延後後方短jobs。</strong>FCFS按到達順序非搶占執行，前方長CPU burst會使許多短jobs等待，拉高平均waiting／response time。它本身容易實作、直觀，而且到達順序的公平性不等於低平均等待。</p>
 <h2 id="qmc6">QMC6 SRTF的兩個真實問題</h2>
@@ -109,16 +121,18 @@ E. None ofthe above is true about the FCFS algorithm</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正113計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 6 ) What is the problem with the Shortest Run Time First process scheduling algorithm?
+<div class="transcript"><div class="original-text">( 6 ) What is the problem with the Shortest Run Time First process scheduling algorithm?
 A. We don&#x27;t knowthe next CPU burst length.
 B. lt may lead to starvation.
 C. lt can make sh01ter J0bs wait behind longer jobs.
 D. lt uses t00 much CPU timeto run.
-E. None ofthe above is a problem with SRTFj0b scheduling.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. None ofthe above is a problem with SRTFj0b scheduling.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>SRTF process scheduling的問題是？A不知下一CPU burst長度；B可能starvation；C讓短jobs排在長jobs後面；D自身耗太多CPU；E皆非。原卷此區只標選擇題，未另說可否複選。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：A、B皆為正確問題；若這區僅允單選，原卷未給唯一可排除另一項的條件。</strong>SRTF需要估計下一段CPU burst，實際不能預先精確知道（A）；若短jobs持續到達，長job可無限被延後而starvation（B）。兩者互不排斥。</p>
 <p>SRTF依剩餘時間選最短，不會在有可搶占條件下刻意讓較短剩餘工作排在較長者後面，C不是其典型問題。D「用太多CPU時間」沒有給成本模型，不能當普遍缺點；E錯。若課堂假設burst已知仍要選一個，則B；若問實作前提，A亦必須保留。</p>
@@ -127,18 +141,20 @@ E. None ofthe above is a problem with SRTFj0b scheduling.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正113計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 7 ) When an OS is using a MultiIeveI Feedback Queuing system for scheduling, how is the CPU time
+<div class="transcript"><div class="original-text">( 7 ) When an OS is using a MultiIeveI Feedback Queuing system for scheduling, how is the CPU time
 divided between the queues?
 A. Each level gets a predefined percentage Of the CPU time.
 B. The top level is exhausted and then the next level gets a turn, etc.
 C. Each level gets the same percentage ofthe CPU time.
 D. The percentageoftime allocated toaqueue varies withthe performance ofthejobsinthatqueue.
 If they run t00 long the percentage is decreased.
-E. Each OS is designed differently.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. Each OS is designed differently.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>MLFQ的CPU time如何分配queues？A每層預定百分比；B最高層跑完再下一層；C每層同比例；D依各queue jobs表現改百分比、跑太久則降；E每OS設計不同。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：E，各OS可採不同設計。</strong>MLFQ核心是依行為在不同priority queues間調整jobs；queues之間可以strict priority，也可分配不同時間比例，還可配合periodic boosts。A、B、C各可描述某特定配置，D把queue百分比自動下降當成普遍規則也不成立；題目沒指定政策，只有E涵蓋這種可變設計。</p>
 <h2 id="qmc8">QMC8 大型連續頁表的分配問題</h2>
@@ -146,16 +162,18 @@ E. Each OS is designed differently.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正113計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 8 ) Why were multi-level page tables developed?
+<div class="transcript"><div class="original-text">( 8 ) Why were multi-level page tables developed?
 A. Ⅱ made lookup faster.
 B. SO they did 110t have to include the pocess identifier.
 C. Page tables were so large that they caused external fragmentation.
 D. SO a system call was not necessarlly.
-E. None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為何發展multi-level page tables？A查詢更快；B免process identifier；C頁表太大導致external fragmentation；D免syscall；E皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，依選項所指「大型頁表本身需連續配置」的問題。</strong>單層頁表可能非常大，若要求一整段連續physical memory，雖總空間足夠，也可能找不到足夠大的連續區。把page table再分頁並分層，就能把各子表放在不連續frames，還能省去未使用virtual range的子表。</p>
 <p>這不是說普通paged data會產external fragmentation；問題在大型連續table的配置。多次table walk通常更慢，A不對；B、D非設計原因。<a href="https://www.cs.brandeis.edu/~mfc/cs31a/notes113.html">Brandeis原課程筆記</a>亦把大而連續的頁表造成的分配碎片列為multi-level paging的動機。</p>
@@ -164,9 +182,9 @@ E. None of the above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QMC9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正113計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc9.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 9 ) We could spend lots of CPU cycles to avoid making a disk access in the VM system when we try to
+<div class="transcript"><div class="original-text">( 9 ) We could spend lots of CPU cycles to avoid making a disk access in the VM system when we try to
 a free frame. Wh1Ch would be an example oftime well spent in such aputsuit?
 Swap out processes that are in a walt state.
 A.
@@ -174,9 +192,11 @@ B. DO garbage collection on the memoty hOles.
 0 Sort the page table in order by reference count.
 D. CIean dinypages.
 Predict the next page reference.
-E.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>VM找free frame時，可花很多CPU cycles避免disk access，何者是值得花時間的例子？A swap出waiting processes；B對memory holes做garbage collection；C把page table依reference count排序；D清dirty pages；E預測下次page reference。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：E，預測下一個page reference以改善victim選擇。</strong>Disk延遲遠大於CPU運算，花CPU估計即將使用哪些pages，避免把快要再用的page換出，可以省下日後disk I/O。實際是近似預測，不能聲稱未來可被完美知道。</p>
 <p>A直接swap-out、D清dirty page都需要disk寫入，不是此句「用CPU避免disk」的直接例子；B的holes整理不是fixed-frame paging找free frame的必要工作；C若真的把按VPN索引的page table任意依reference count排序會破壞索引，雖可另外維護replacement候選資料結構，原選項沒有說明此修正。依題意最佳例為E。</p>
@@ -185,16 +205,18 @@ E.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正113計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10) What is the buddy system?
+<div class="transcript"><div class="original-text">(10) What is the buddy system?
 A. A method of sharing user IDs
 B. A distributed election protocol
 C. Running two CPUs in tandem so that they share the workload
 D. Keeping track of free memory blocks in lists of like size
-E. Keeping track of shared files</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. Keeping track of shared files</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Buddy system為何？A共享user IDs；B分散式選舉protocol；C兩CPU共同負荷；D依相同size的lists追蹤free memory blocks；E追蹤shared files。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D。</strong>Buddy allocator依2的冪次大小分類空閒blocks，各大小有list；需求不足時拆較大block，釋放時與同階空閒buddy合併。不是user IDs共享或distributed election。</p>
 <h2 id="qmc11">QMC11 三種認證因素</h2>
@@ -202,18 +224,20 @@ E. Keeping track of shared files</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正113計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(11) Authentication makes use of some special mechanism to verify the identity of an entity. Most often
+<div class="transcript"><div class="original-text">(11) Authentication makes use of some special mechanism to verify the identity of an entity. Most often
 we are concerned with verifying the identity of a user. Which of the following did we NOT say was
 something that could be used to verify the identity of a user?
 A. Something you have
 B. Something you see
 C. Something you know
 D. Something you are
-E. All of the above can be used to verify a user&#x27;s identity.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. All of the above can be used to verify a user&#x27;s identity.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>何者不是課堂列舉的authentication因素？A something you have；B something you see；C something you know；D something you are；E全部皆可。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，something you see不是此處標準因素。</strong>三類為something you know（password/PIN）、have（token/card）、are（biometrics）。看到畫面本身不構成一個可靠且獨立的身份因素；辨識圖片可作knowledge-based流程，但並非題目標準三分類的「see」。</p>
 <h2 id="qmc12">QMC12 Sandbox的受控環境</h2>
@@ -221,16 +245,18 @@ E. All of the above can be used to verify a user&#x27;s identity.</code></pre></
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正113計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 12 ) What is the &quot;sandbox model&quot; about?
+<div class="transcript"><div class="original-text">( 12 ) What is the &quot;sandbox model&quot; about?
 A. Execut1ng untrusted code on a separate computer
 B. Executing untrusted code on a separate CPU
 C. Executing untrusted code using a separate network
 D. Executing untrusted code in aviflual OS environment
-E. Executing untrusted code in a controlled environment like a virtual machine</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. Executing untrusted code in a controlled environment like a virtual machine</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Sandbox model為何？A在另一computer執行untrusted code；B另一CPU；C另一network；D virtual OS environment；E如VM般的controlled environment。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：E。</strong>Sandbox在受控且限制權限／資源的環境執行untrusted code，VM是可用方式之一。未必需要另一台computer、CPU或network，也未必是完整virtual OS；所以E比D更完整。</p>
 <h2 id="qmc13">QMC13 檔案配置的Internal fragmentation</h2>
@@ -238,17 +264,19 @@ E. Executing untrusted code in a controlled environment like a virtual machine</
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QMC13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正113計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 13 ) What is mternal fragmentation in a file system?
+<div class="transcript"><div class="original-text">( 13 ) What is mternal fragmentation in a file system?
 A. The blocks ofa file are scattered all overthe disk.
 B. The available space IS in pieces that are too small to be useful.
 C. The allocation granularity does not exactly match a requested allocation.
 D. A hard drive is divided intO multiple paflitions.
 None Of the describes internal fragmentation.
-E.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>File system的internal fragmentation為何？A檔案blocks分散全disk；B空間碎成太小pieces；C allocation granularity不恰等於requested allocation；D disk分多partitions；E皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C。</strong>配置單位與實際需求不完全相合，例如1KiB檔案占4KiB block，block內剩3KiB無法由其他檔案使用，屬internal fragmentation。B的外部小holes是external，A的file blocks分散描述布局，不是block內空間浪費。</p>
 <h2 id="qmc14">QMC14 Disk排程的公平性</h2>
@@ -256,18 +284,20 @@ E.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正113計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(14) The disk scheduling algorithm that produced the minimum seek delay was the LOOK algorithm. But
+<div class="transcript"><div class="original-text">(14) The disk scheduling algorithm that produced the minimum seek delay was the LOOK algorithm. But
 we kept tinkering with the algorithm and showed several other algorithms that had a longer seek
 time. What were we trying to accomplish with these algorithms?
 A. We wanted the scheduler to be fairer.
 B. We wanted the scheduler to be faster.
 C. We wanted to increase the reliability of the scheduler.
 D. We were trying to make the scheduling algorithm take less CPU time.
-E. We were searching for a better average seek time, but were not having any luck.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. We were searching for a better average seek time, but were not having any luck.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題幹說課堂比較LOOK的seek delay最小，後來仍展示更長seek time的其他algorithms，目的為何？A較公平；B較快；C較可靠；D排程本身較少CPU時間；E想改善平均seek但未成功。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A。</strong>在題幹課堂比較所用的workload中，即使某變體增加總seek，也可能換得更平均的等待時間，避免某些區域長期優先。這是在seek efficiency與fairness間取捨。題幹的LOOK最小敘述只用於其既有比較情境，不能外推成LOOK對所有arrival streams都保證全域最小seek。</p>
 <h2 id="qmc15">QMC15 Internet的Application protocols</h2>
@@ -275,16 +305,18 @@ E. We were searching for a better average seek time, but were not having any luc
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QMC15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正113計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/qmc15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(15) What application layer protocol is used in the Internet?
+<div class="transcript"><div class="original-text">(15) What application layer protocol is used in the Internet?
 A. Hypertext Transfer Protocol - HTTP
 B. File Transfer Protocol - FTP
 C. Simple Mail Transfer Protocol - SMTP
 D. Post Office Protocol - POP3
-E. All of the above are application layer protocols used in the Internet.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. All of the above are application layer protocols used in the Internet.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪個是Internet application-layer protocol？A HTTP；B FTP；C SMTP；D POP3；E以上皆是。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：E。</strong>HTTP、FTP、SMTP、POP3皆屬application-layer protocols，分別對應網頁、檔案傳輸、郵件傳送、郵件擷取。它們可以搭配不同安全／transport部署，並不因此改成IP或data-link層協定。</p>
 <h2 id="q02">Q2 Fork與Thread的計數基準</h2>
@@ -292,9 +324,9 @@ E. All of the above are application layer protocols used in the Internet.</code>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正113計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Consider the following code segment:
+<div class="transcript"><div class="original-text">2. (10%) Consider the following code segment:
 pid_t pid;
 pid = fork();
 if (pid =
@@ -302,9 +334,11 @@ fork();
 thread create (
 fork() ;
 (a) How many unique processes are created?
-(b) How many unique threads are created?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) How many unique threads are created?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>程式pid=fork(); if(pid==0){fork(); thread_create(...);} fork(); (a)建立多少unique processes？(b)多少unique threads？原題未展示thread_create的routine或區分新增與含起始總數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：依一般POSIX fork語義與教科書題目慣例，最後共6個processes、8個threads；不含起始者則新建5個processes、7個threads；其中thread_create明確建立的額外threads為2。</strong>假設thread_create的新thread執行其獨立routine、不再自行走這段fork程式，且所建threads尚未結束。</p>
 <p>第一次fork後parent P與child C。只有C的pid=0進if；C再fork得C2，所以目前3個processes。C與C2各thread_create一次，各有main+worker，共5threads（P1、C2、C2的2）。最後3個main各fork一次，新增3個processes；POSIX child只複製呼叫fork的thread，不把其他worker也複製。故processes3+3=6，threads5+3=8。</p>
@@ -314,9 +348,9 @@ fork() ;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正113計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3.
+<div class="transcript"><div class="original-text">3.
 ( 14 ) The diskschedulingalgorithmthatproducedtheminimum seekdelaywas theLOOKalgorithm. But
 we kept tinkering with the algotithm and showed several other algorithms that had a longer seek
 time. What were we trying tO accomplish with these algorithms?
@@ -345,9 +379,11 @@ fork() ;
 mrlliseconds tO servrce a page fault ifan empty page is available or the rep aced page is notmodified,
 and 20 milliseconds if the replaced page is modified. Memory access time is 100 nanoseconds. Assume
 that the page tO be replaced is modified 70 percent Of the time. What is the maximum acceptable page-
-fault rate foran effective access time ofno more than 200 nanoseconds?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+fault rate foran effective access time ofno more than 200 nanoseconds?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Demand paging，page table在registers。若有empty page或被換頁未modified，fault服務8ms；若modified則20ms，被換頁70%時間為modified。Memory access100ns。要求EAT≤200ns，最大可接受page-fault rate為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：p≤1/163999≈6.09760×10⁻⁶，約0.000609760%。</strong>Page table在register中，不另加一次memory lookup。Fault service平均0.3·8ms+0.7·20ms=16.4ms=16400000ns。</p>
 <p>以service time含該faulted access的模型，EAT=(1−p)100+p·16400000≤200，所以16399900p≤100，p≤1/163999。即平均約164000次存取最多1次fault。若把16.4ms視為額外penalty，界為1/164000，差異很小但不能在式中混用；題目問no more than，故≤而非&lt;。</p>
@@ -356,16 +392,18 @@ fault rate foran effective access time ofno more than 200 nanoseconds?</code></p
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正113計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4, (20%) The following are IO sequential &quot;word addresses&quot; in decimal:
+<div class="transcript"><div class="original-text">4, (20%) The following are IO sequential &quot;word addresses&quot; in decimal:
 18, 121, 26, 123, 168, 169, 126, 68, 85, 89.
 (a) Determine each access has a cache &quot;hit&quot;, a &quot;compulsory&quot; miss, a &quot;conflict&quot; miss, or a &quot;capacity&quot;
 miss, if there exists a direct-mapped cache with 10 blocks and each block contains only I word. (i.e.,
 Choose one of the 4 access types for each of the IO word addresses given above.)
-(b) Repeat (a) if each cache block contains IO words.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Repeat (a) if each cache block contains IO words.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>十個decimal word addresses依序18,121,26,123,168,169,126,68,85,89。(a)Direct-mapped cache10blocks、每block1word，每次分類hit、compulsory、conflict或capacity miss；(b)每block改10words重做。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)10筆全部compulsory miss；(b)依序compulsory、compulsory、compulsory、conflict、compulsory、hit、hit、compulsory、compulsory、hit。</strong>假設初始cache空，固定10blocks。</p>
 <p>(a)block只有1word，十個word地址互異，每個第一次觸及其block，依3C分類優先算compulsory；即使index碰撞導致eviction，也不把第一次觸及新block誤標conflict。</p>
@@ -376,18 +414,20 @@ Choose one of the 4 access types for each of the IO word addresses given above.)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正113計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (15%) The CPU performance equation is defined as
+<div class="transcript"><div class="original-text">5. (15%) The CPU performance equation is defined as
 CPU execution time = IC x CPI x clock cycle time.
 An N-stage pipelined CPU has an ideal speedup of N over a non-pipelined CPU. However, it is obvious
 that we cannot have an infinite speedup with N = n.
 (a) Describe how pipelining affects the CPU performance by &quot;CPI&quot; and &quot;clock cycle time&quot; respectively.
 (Note that pipelining does not change &quot;IC&quot;).
 (b) List two &quot;CPI&quot;-related issues that prevent the infinite speedup with N = 00.
-(c) List two &quot;clock cycle time&quot;-related issues that prevent the infinite speedup with N =</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) List two &quot;clock cycle time&quot;-related issues that prevent the infinite speedup with N =</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU time=IC×CPI×clock cycle time。N-stage pipeline理想speedup為N，但N→∞無法無限加速，且pipeline不改IC。(a)分別從CPI、clock cycle time解釋pipeline影響；(b)列2個CPI相關限制；(c)列2個clock-cycle相關限制。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)理想CPI約1、clock由總邏輯延遲縮到最慢stage；(b)data／structural stalls與branch misprediction／填排空提高CPI；(c)pipeline-register成本與stage不平衡／不可細分邏輯限制clock。</strong></p>
 <p>與single-cycle非管線相比，兩者理想CPI都可為1，管線主要降低clock time；若與多cycle非管線相比，pipeline又能把平均CPI降向1。不能不說比較基準就宣稱管線必減CPI。有限IC時還有N−1填充成本：總cycles≈IC+N−1+stalls，平均CPI=1+(N−1+stalls)/IC。</p>
@@ -397,9 +437,9 @@ that we cannot have an infinite speedup with N = n.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="中正113計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_113_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+<div class="transcript"><div class="original-text">6.
 ( 20 % ) The following are 川 sequential &quot;word addresses ” in decimal :
 18 , 121 , 26 , 123 , 168 , 169 , 126 , 68 , 85 , 89 ·
 (a) l)etermine each access has a cache &quot;hit&quot;, a &quot;compulsory&#x27; m1SS, a “ co 产 miss, or a &quot;capacity ”
@@ -426,9 +466,11 @@ IF/ID/EXE/MEM/WB).
 (b) lfthere is no hardware for hazards (i.e., 加 interlock, no branch predictor, no forwarding … ) , rewrite
 the code with mmnnally-insetted NOP(s) to pre 、 &#x27;enthazards. DO NOTchange the instruction order,
 and assume branches (i.e., bne) are resolved at EXE.
-(c) How many cycles needed for executing the code in (b)? (i.e., till t rap completes WB)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) How many cycles needed for executing the code in (b)? (i.e., till t rap completes WB)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>$s0初值400，LOOP: lw $t0,-4($s0); sw $t0,996($s0); addi $s0,$s0,-4; bne $s0,$zero,LOOP; trap。(a)找經典IF/ID/EXE/MEM/WB五階MIPS全部pipeline hazards；(b)無interlock、branch predictor、forwarding等hazard硬體，保持原指令順序，最少插NOP避免hazards，bne在EXE決定；(c)此修改程式執行到trap完成WB需幾cycles？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)lw→sw的$t0 RAW、addi→bne的$s0 RAW及branch control hazard；(b)每輪最少6個NOP；(c)1005cycles。</strong>採經典分離instruction/data memory、register先WB寫後ID讀可在同cycle完成、branch於EX末確定且下一cycle可取target；trap按題意走至WB。</p>
 <p>lw的$t0在WB才可讀，sw在ID就要讀store data，兩者IF至少差3cycles，故中間2NOP。addi更新$s0到WB，bne在ID讀，亦需2NOP。Branch在EX決定時，後面兩筆已在ID、IF，沒有預測／interlock時用2NOP使這些槽無害。保留原四指令順序：</p>

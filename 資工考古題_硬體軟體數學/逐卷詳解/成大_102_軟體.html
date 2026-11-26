@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大102｜軟體逐題詳解</h1>
 <p>本卷共11題，已逐題分析全部題號。 其中9題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/102/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,13 +22,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QA1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qa1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Part I. 演算法 (50%)
+<div class="transcript"><div class="original-text">Part I. 演算法 (50%)
 一、是非題 (15 points) For each of the following statements, determine whether it is correct (T) or not (F).
-1. Let T be a minimum spanning tree of G. Then, for any pair of vertices s and t, the shortest path from s to t in G is the path from s to t in T.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1. Let T be a minimum spanning tree of G. Then, for any pair of vertices s and t, the shortest path from s to t in G is the path from s to t in T.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷最小生成樹上的任兩點路徑是否一定也是原圖的最短路。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> F。。</p>
 <p>三角形的邊權 st=3、su=2、ut=2。MST 選兩條 2，樹上 s→u→t 長 4，而原圖直接 st 長 3。MST 最小化樹的總權重，無須保留所有兩點最短路。</p>
@@ -35,11 +39,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QA2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qa2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. The function ⌈lg n⌉! is polynomially bounded.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. The function ⌈lg n⌉! is polynomially bounded.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 ⌈log₂ n⌉! 是否有多項式上界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> F。。</p>
 <p>令 k=⌈lg n⌉。階乘後半因子給 k!≥(k/2)^⌊k/2⌋，所以 ln(k!)≥Ω(k ln k)=Ω(ln n·ln ln n)。對任何固定常數 c，最後都超過 c ln n，故 k! 不是 O(nᶜ)。</p>
@@ -48,11 +54,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QA3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qa3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. If the depth-first search of a graph G yields no back edges, then the graph G is acyclic.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. If the depth-first search of a graph G yields no back edges, then the graph G is acyclic.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>若圖的 DFS 沒有回邊，圖是否無環？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> T。。</p>
 <p>在有向圖，若存在環，取環上最早被發現的點 u。該環其餘節點在 u 的 DFS 尚未結束時可達；沿環回到 u 的邊是指向灰色祖先的回邊。無向圖則忽略通往 DFS 父節點的同一條樹邊反向，任何環仍會產生非樹回邊。應對整張圖做完整 DFS 森林。</p>
@@ -61,11 +69,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QA4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qa4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. Suppose P1 and P2 are problems and P1 ≤ₚ P2. If P2 can be solved by an algorithm with time complexity ⌈lg lg n⌉!, then P1∈P.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. Suppose P1 and P2 are problems and P1 ≤ₚ P2. If P2 can be solved by an algorithm with time complexity ⌈lg lg n⌉!, then P1∈P.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>P1 多項式歸約到 P2。若 P2 時間為 ⌈log₂log₂ n⌉!，P1 是否屬 P？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> T。。</p>
 <p>令 k=⌈lg lg n⌉，ln(k!)≤k ln k=O(log log n·log log log n)=o(log n)，所以 k!=n^o(1)，尤其有多項式上界。多項式歸約本身用多項式時間且輸出長度有多項式界，再跑 P2 仍為多項式。</p>
@@ -74,11 +84,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QA5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qa5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. Sorting 8 elements with a comparison sort requires 24 comparisons in the worst case.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5. Sorting 8 elements with a comparison sort requires 24 comparisons in the worst case.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷比較排序 8 個元素在最壞時是否必需 24 次比較。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> F。。</p>
 <p>平衡合併排序在第一層 4 次，第二層兩組 2+2 合併各最多 3 次，最後 4+4 合併最多 7 次，共至多 17 次，已反駁必需 24。資訊下界是 ⌈log₂(8!)⌉=16。</p>
@@ -87,12 +99,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QB1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qb1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">二、計算題
-1. (10 points) Use the recursion-tree method to solve the recurrence T(n)=2T(n/2)+n/lg n.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">二、計算題
+1. (10 points) Use the recursion-tree method to solve the recurrence T(n)=2T(n/2)+n/lg n.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以遞迴樹求 T(n)=2T(n/2)+n/log₂n 的緊界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> Θ(n log log n)。。</p>
 <p>取 n=2ᵐ，底層大小 1 時成本為常數。內部第 j 層的工作是 2ʲ·(n/2ʲ)/(m−j)=n/(m−j)，相加得 n∑ₖ₌₁ᵐ1/k=Θ(n log m)。加上 n 葉的 Θ(n)，仍為 Θ(n log log n)。</p>
@@ -101,11 +115,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QB2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qb2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10 points) For COIN-CHANGE problem defined below, please calculate (a) how many different subproblems overall and (b) how many choices we have in determining which subproblem(s) to use in an optimal solution. [COIN-CHANGE Problem: An amount of money M, and an array of d denominations c=(c₁,c₂,…,c_d), in a decreasing order of value (c₁&gt;c₂&gt;…&gt;c_d). Please find a list of d integers i₁,i₂,…,i_d such that c₁*i₁+c₂*i₂+…+c_d*i_d=M and i₁+i₂+…+i_d is minimal.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. (10 points) For COIN-CHANGE problem defined below, please calculate (a) how many different subproblems overall and (b) how many choices we have in determining which subproblem(s) to use in an optimal solution. [COIN-CHANGE Problem: An amount of money M, and an array of d denominations c=(c₁,c₂,…,c_d), in a decreasing order of value (c₁&gt;c₂&gt;…&gt;c_d). Please find a list of d integers i₁,i₂,…,i_d such that c₁*i₁+c₂*i₂+…+c_d*i_d=M and i₁+i₂+…+i_d is minimal.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有 d 種可重複使用的面額，要湊總額 M 並最少硬幣。求 DP 有多少子問題、每狀態有多少決策。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目未指定 DP 狀態定義，列一維與二維模型。</p>
 <p><strong>答案：</strong> 一維模型 M+1 個金額狀態，每個至多 d 種選擇。。</p>
@@ -115,11 +131,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號QB3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="成大102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qb3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (15 points) Please analysis the running time of Dijkstra’s algorithm under the following data structure implementation (1) array, (2) binary heap, and (3) Fibonacci heap [where Extract-Min O(lgV), Decrease-Key O(1)]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. (15 points) Please analysis the running time of Dijkstra’s algorithm under the following data structure implementation (1) array, (2) binary heap, and (3) Fibonacci heap [where Extract-Min O(lgV), Decrease-Key O(1)]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Dijkstra 的優先佇列分別採陣列、二元堆、Fibonacci 堆時，分析時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) O(V²+E)；(2) O((V+E)log V)；(3) O(V log V+E) 攤銷。。</p>
 <p>至多 V 次 Extract-Min、E 次鬆弛及降鍵。無序陣列取最小 O(V)、降鍵 O(1)；二元堆以位置表支援兩者 O(log V)；Fibonacci 堆取最小攤銷 O(log V)，降鍵攤銷 O(1)。再計入線性初始化。對簡單圖 E=O(V²)，陣列可簡寫 O(V²)。</p>
@@ -128,9 +146,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QC1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大102軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qc1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Part II. 資料結構 (50%)
+<div class="transcript"><div class="original-text">Part II. 資料結構 (50%)
 1. (15 points) Consider the following graph:
  
 [Original undirected weighted edges: d–b 7, e–b 9, f–d 12, d–e 13, c–a 15, f–e 18, b–c 21, b–a 24, e–c 29.]
@@ -138,9 +156,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 Compute minimum cost and construct minimum spanning tree step by step by using:
 (1) Kruskal’s algorithm,
 (2) Prim’s algorithm,
-(3) Sollin’s algorithm.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Sollin’s algorithm.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對題圖用 Kruskal、Prim 及 Sollin 各逐步建最小生成樹並求總成本。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> MST 為 db、eb、fd、ca、bc，成本 64。。</p>
 <p>Kruskal 依序收 7(db)、9(eb)、12(fd)，略 13(de)，收 15(ca)，略 18(fe)，收 21(bc) 合成一棵樹。Prim 從 a 出發，選 ac(15)、cb(21)、bd(7)、be(9)、df(12)。Sollin/Borůvka 讓每個分量同時選最輕外連邊，第一輪所有單點的選擇去重是 ac、bd、eb、fd，形成 {a,c} 和 {b,d,e,f}；第二輪兩分量都選 bc，完成。總和 7+9+12+15+21=64。</p>
@@ -149,11 +169,13 @@ Compute minimum cost and construct minimum spanning tree step by step by using:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QC2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大102軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qc2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (15 points) Jeremy is a waiter working in a restaurant. The chef there is sloppy; when he prepares a stack of pancakes, they come out all different sizes. When Jeremy delivers the pancakes to the customer, he wants to rearrange them by grabbing several from the top and flipping them over on the way. After repeating this for several times, the smallest pancake is on top, and so on, down to the largest at the bottom. If there are n pancakes, how many flips are required? Design an algorithm to help Jeremy, and analyze its time complexity.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. (15 points) Jeremy is a waiter working in a restaurant. The chef there is sloppy; when he prepares a stack of pancakes, they come out all different sizes. When Jeremy delivers the pancakes to the customer, he wants to rearrange them by grabbing several from the top and flipping them over on the way. After repeating this for several times, the smallest pancake is on top, and so on, down to the largest at the bottom. If there are n pancakes, how many flips are required? Design an algorithm to help Jeremy, and analyze its time complexity.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>只能翻轉煎餅堆最上面一段。設計排序演算法使最小在頂、最大在底，求翻轉上界與時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> n≥2 時至多 2n−3 次，O(n²) 時間，O(1) 額外空間。。</p>
 <p>令 k 從 n 遞減到 2。找前 k 片中最大的。若它已在第 k 片，直接縮短範圍；否則先翻它的位置長度，使最大到頂（已在頂可省略），再翻前 k 片使最大到第 k。每輪至多 2 翻，k=2 至多 1，合計上界 2(n−2)+1。每輪線性找最大與原地翻轉，總 O(n²)。這是該算法的保證界，個別輸入可少翻，n≤1 為 0。</p>
@@ -162,13 +184,15 @@ Compute minimum cost and construct minimum spanning tree step by step by using:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QC3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大102軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_102_%E8%BB%9F%E9%AB%94/qc3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (20 points) A Bloom Filter is a space-efficient probabilistic data structure used to test whether a key is in a large data set. Instead of answering “yes” or “no,” a Bloom Filter answers “maybe” or “no.” A Bloom Filter consists of m bits of memory and h uniform and independent hash functions f₁,f₂,…,fₕ. Each fᵢ hashes a key k to an integer in the range [1,m]. Initially all m filter bits are zero, and the data set is empty. When key k is added to the data set, bits f₁(k),f₂(k),…,fₕ(k) of the filter are set to 1. When a query “Is key k is in the data set?” is made, bits f₁(k),f₂(k),…,fₕ(k) are examined. The query answer is “maybe” if all these bits are 1. Otherwise, the answer is “no.”
+<div class="transcript"><div class="original-text">3. (20 points) A Bloom Filter is a space-efficient probabilistic data structure used to test whether a key is in a large data set. Instead of answering “yes” or “no,” a Bloom Filter answers “maybe” or “no.” A Bloom Filter consists of m bits of memory and h uniform and independent hash functions f₁,f₂,…,fₕ. Each fᵢ hashes a key k to an integer in the range [1,m]. Initially all m filter bits are zero, and the data set is empty. When key k is added to the data set, bits f₁(k),f₂(k),…,fₕ(k) of the filter are set to 1. When a query “Is key k is in the data set?” is made, bits f₁(k),f₂(k),…,fₕ(k) are examined. The query answer is “maybe” if all these bits are 1. Otherwise, the answer is “no.”
 (1) When the answer is “no,” the key is not in the data set; when the answer is “maybe,” the key may or may not be in the data set. Explain why.
-(2) A filter error occurs whenever the answer is “maybe” and the key is not in the data set. Assume that key k is an integer in the range [1,n] and u updates are made. Compute the probability of filter error for an arbitrary query after the u-th update.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(2) A filter error occurs whenever the answer is “maybe” and the key is not in the data set. Assume that key k is an integer in the range [1,n] and u updates are made. Compute the probability of filter error for an arbitrary query after the u-th update.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Bloom filter 有 m 位元及 h 個均勻獨立雜湊。說明沒有偽陰性但有偽陽性，並求 u 次更新後任意查詢的出錯機率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 未給重複更新規則與查詢分布；條件偽陽性及均勻查詢下的整體錯誤分列。</p>
 <p><strong>答案：</strong> 給定查詢鍵未插入，常用近似 [1−(1−1/m)^(hs)]ʰ，其中 s 是已插入的相異鍵數。。</p>

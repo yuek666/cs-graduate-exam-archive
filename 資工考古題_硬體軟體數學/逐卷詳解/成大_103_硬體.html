@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大103｜硬體逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中2題提供答案與詳解，7題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. [10%] Explain the following term in English. For each term, please use less than 100 words.
+<div class="transcript"><div class="original-text">1. [10%] Explain the following term in English. For each term, please use less than 100 words.
 (a) [2%] Power Wall
 (b) [2%] GPGPU
 (c) [2%] Restartable instruction
 (d) [2%] Write-allocate policy
-(e) [2%] NUMA</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) [2%] NUMA</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>每項用少於 100 個英文字說明 Power Wall、GPGPU、可重新啟動指令、write-allocate 及 NUMA。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 依序為功耗上限、GPU 通用運算、可安全重試指令、寫失誤時配置快取行，以及非均勻記憶體存取。。</p>
 <p>(a) Power Wall. Power density and cooling limits constrain further increases in frequency or hardware activity. Dynamic power grows approximately with switching activity, capacitance, the square of supply voltage, and clock frequency.</p>
@@ -42,16 +46,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. [10%] Suppose we have developed new versions of a processor with the following characteristics.
+<div class="transcript"><div class="original-text">2. [10%] Suppose we have developed new versions of a processor with the following characteristics.
 Version   | Voltage | Clock rate
 Version 1 | 1.2 V   | 810 MHz
 Version 2 | 1 V     | 1 GHz
 (a) [5%] How much has the dynamic power been reduced if the capacitive load does not change?
-(b) [5%] Assuming that the capacitive load of version 2 is 80% the capacitive load of version 1, find the voltage for version 2 if the dynamic power of version 2 is reduced by 20% from version 1.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) [5%] Assuming that the capacitive load of version 2 is 80% the capacitive load of version 1, find the voltage for version 2 if the dynamic power of version 2 is reduced by 20% from version 1.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>版本 1 為 1.2 V、810 MHz，版本 2 為 1 V、1 GHz。求電容相同時的功率降幅，以及電容為舊版 80%、功率也要舊版 80% 時所需新電壓。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 假定兩版本切換活動因子相同。第 (b) 重新把版本 2 的電壓當未知數。</p>
 <p><strong>答案：</strong> (a) 降約 14.27%。(b) 1.08 V。。</p>
@@ -61,12 +67,14 @@ Version 2 | 1 V     | 1 GHz
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [5%] Translate the following C code to MIPS instructions. Assume that the variables c and d are assigned to registers $s0 and $s1, respectively. Assume that the base address of the arrays A and B are in registers $s6 and $s7, respectively.
-    c = d − A[B[2]];</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. [5%] Translate the following C code to MIPS instructions. Assume that the variables c and d are assigned to registers $s0 and $s1, respectively. Assume that the base address of the arrays A and B are in registers $s6 and $s7, respectively.
+    c = d − A[B[2]];</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 c=d−A[B[2]] 翻成 MIPS。c、d 在 $s0、$s1，A、B 的基址在 $s6、$s7。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷未說元素型別，採 A、B 為 32 位元整數陣列及零起算。</p>
 <p><strong>答案：</strong> 先載入 B[2]，乘 4 形成 A 的位移，讀 A 的元素，再自 d 減去。。</p>
@@ -82,12 +90,14 @@ subu $s0, $s1, $t1</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. [5%] What decimal number does the following bit pattern represent if it is a floating point number? Use the IEEE 754 standard.
-    101011111011010000000000</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. [5%] What decimal number does the following bit pattern represent if it is a floating point number? Use the IEEE 754 standard.
+    101011111011010000000000</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將原印 101011111011010000000000 依 IEEE 754 解讀為十進位浮點數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原印只有 24 位元，非完整 binary32。主解按尾端缺 8 個零，另列前端補零時的不同結果。</p>
 <p><strong>答案：</strong> 原卷缺 8 位，無唯一 binary32 值。若在尾端補八個 0，值為 −3.274180926×10⁻¹⁰。。</p>
@@ -99,9 +109,9 @@ subu $s0, $s1, $t1</code></pre>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大103硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. [20%] Assume an instruction pipeline for a high-speed, load/store processor with the following instruction classes
+<div class="transcript"><div class="original-text">5. [20%] Assume an instruction pipeline for a high-speed, load/store processor with the following instruction classes
 ALU                 ALUop   Rdst, Rsrc1, Rsrc2
 ALUimmediate        ALUiop  Rdst, Rsrc1, imm
 Load                MEMop   Rdst, n(Rsrc)
@@ -124,9 +134,11 @@ Answer the following questions about your pipeline.
 (a) [7%] Draw the shortest possible instruction pipeline (i.e. the pipeline with the fewest stages) while ensuring that there are no structural hazards. For your pipeline, give a name for each stage along with a short description of what activities occur during that stage.
 (b) [3%] What is its clock rate?
 (c) [5%] Give a MIPS instruction example of two different data hazards that can be solved by forwarding (both data hazards should be different in that the forwarding is handled from different pipeline register stages). For each, explain which data are forwarded.
-(d) [5%] Give a MIPS instruction example of two different data hazards that cannot be solved by forwarding. For each, indicate how many stalls are incurred before the hazard is resolved.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) [5%] Give a MIPS instruction example of two different data hazards that cannot be solved by forwarding. For each, indicate how many stalls are incurred before the hazard is resolved.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>使用題給 I/D TLB、實體快取、ALU 及暫存器延遲，畫一個無結構冒險的短管線，求時脈，並各舉兩個只靠轉送可解與仍要停頓的資料冒險。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題面缺少最少級數和最快時脈間的優先順序，且 RF 2 ns 的半拍口徑不清。列一個常見五級配置及時間解讀。</p>
 <p><strong>答案：</strong> 常用五級 IF→ID→EX1→EX2/MEM→WB。若 RF 的 2 ns 是合併讀寫預算，時脈約 333 MHz；若每半拍各需 2 ns，約 250 MHz。。</p>
@@ -145,16 +157,18 @@ WB      寫回通用暫存器</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. [10%] Consider the following page reference string:
+<div class="transcript"><div class="original-text">6. [10%] Consider the following page reference string:
 {1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6}.
 (a) [5%] In the LRU page-replacement algorithm, how many page faults would occur when we have ‘one’, ‘two’, ‘three’ page frames? Please indicate the number of page faults individually.
 Assume that all frames are initially empty, and therefore your first access to each unique page will cause one fault.
 (b) [5%] In the optimal page-replacement algorithm, how many page faults would occur when we have ‘one’, ‘two’, ‘three’ page frames? Please indicate the number of page faults individually.
-Assume that all frames are initially empty, and therefore your first access to each unique page will cause one fault.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Assume that all frames are initially empty, and therefore your first access to each unique page will cause one fault.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對指定的 20 筆頁參考，從空頁框開始，分別在 1、2、3 框下求 LRU 及 OPT 的缺頁數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> LRU：20、18、15。OPT：20、15、11。。</p>
 <p>LRU 每次淘汰最久未使用頁，命中也更新新舊順序。OPT 在缺頁時看參考串未來位置，淘汰下一次使用最遠（未再使用視為無限遠）的頁。下面以 1 起算列出缺頁步驟，可和原序列逐次對照。</p>
@@ -168,9 +182,9 @@ Assume that all frames are initially empty, and therefore your first access to e
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大103硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. [10%] Choose the correct answers for each of the following 5 questions.
+<div class="transcript"><div class="original-text">7. [10%] Choose the correct answers for each of the following 5 questions.
 (a) [2%] The Banker&#x27;s Algorithm is proposed to support the technique of:
 (1) deadlock detection
 (2) deadlock recovery
@@ -196,9 +210,11 @@ Assume that all frames are initially empty, and therefore your first access to e
 (1) Multithreading
 (2) CPU scheduling
 (3) Swapping
-(4) Multiprogramming</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4) Multiprogramming</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五小題選出銀行家演算法用途、Peterson 臨界區條件、可能無限等待的號誌佇列順序、CPU-bound 的特徵及提高 CPU 利用率的作業組織法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (b) 依臨界區的三個標準條件，(c) 的 first-in/last-out 和 last-in/first-out 在堆疊模型同義。</p>
 <p><strong>答案：</strong> (a) 3。(b) 2、4、5。(c) 3，選項 2 與其同義。(d) 1。(e) 4。。</p>
@@ -208,9 +224,9 @@ Assume that all frames are initially empty, and therefore your first access to e
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大103硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. [15%] To create a new process from processes, the multitasking operating systems such as Unix-like systems provide a “fork” system call. The fork function will create a copy of itself to a child process, and then other programs are executed in the child process.
+<div class="transcript"><div class="original-text">8. [15%] To create a new process from processes, the multitasking operating systems such as Unix-like systems provide a “fork” system call. The fork function will create a copy of itself to a child process, and then other programs are executed in the child process.
 (a) [5%] In the following example with the fork function, how many lines of “NCKU” will be shown in the console?
 int main(int agrc, char **argv)
 {
@@ -246,9 +262,11 @@ int main(int agrc, char **argv)
     }
     printf(&quot;x = %d\n&quot;, x);
     return 0;
-}</code></pre></details>
-<h3>3. 題目翻譯</h3>
+}</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對三個程式，分別求先 fork 五輪再印、每輪先印再 fork 十輪，以及 fork 三輪且每輪令 x 加 5 的輸出。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採所有 fork 成功，console 換行立即送出。(b) 若 stdout 全緩衝則可能重複刷出繼承的內容。</p>
 <p><strong>答案：</strong> (a) 32 行 NCKU。(b) 1023 行 NCKU。(c) 8 行 x = 15。。</p>
@@ -260,9 +278,9 @@ int main(int agrc, char **argv)
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大103硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. [15%] The following implementation in Java is created for a specific system utility.
+<div class="transcript"><div class="original-text">9. [15%] The following implementation in Java is created for a specific system utility.
 (a) [7%] Could you figure out what is the system utility that can be provided from ‘Manager’ class? Please also simply discuss its corresponding methodology.
 (b) [8%] Consider ‘Manager’ is used in the multi-threading mode. Is the implementation logically risky? If it is risky, please clearly point out those incorrect methods or lines, and also revise the code (written in Java). If it is not risky, please clarify your answer.
 
@@ -331,9 +349,11 @@ public interface ObjA
 54             return obj;
 55         }
 56     }
-57 }</code></pre></details>
-<h3>3. 題目翻譯</h3>
+57 }</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 Manager 的系統用途及維護方式，再指出多執行緒競態所在的原卷行號，提供 Java 修正。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採 getIdentifier 固定、isExpired 為快速且執行緒安全的查詢。快取鎖只保護映射及在鎖內的檢查。</p>
 <p><strong>答案：</strong> 它是依識別字查詢的過期快取。第 13–21、38、45–51 行須使用同一同步策略，清掃時改用迭代器刪除。。</p>

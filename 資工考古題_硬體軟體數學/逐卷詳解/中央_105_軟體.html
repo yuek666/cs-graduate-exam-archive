@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央105｜軟體逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中6題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/105/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given the following binary search tree.
+<div class="transcript"><div class="original-text">Given the following binary search tree.
 
     6
     ├─ L: 2
@@ -35,9 +37,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
        └─ R: 10
 
 A. Give inorder, preorder, and postorder traversal of the above tree. (6 points)
-B. Please draw the resulting tree after inserting node 3 and to the BST above. (3 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+B. Please draw the resulting tree after inserting node 3 and to the BST above. (3 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對題圖的二元搜尋樹列出中序、前序、後序，並畫出插入 3 之後的樹。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 中序 1,2,4,5,6,7,8,9,10；3 加為 4 的左子。</p>
 <p>前序（根、左、右）為 6,2,1,4,5,9,8,7,10。中序（左、根、右）為 1,2,4,5,6,7,8,9,10。後序（左、右、根）為 1,5,4,2,7,8,10,9,6。插入 3 從 6 向左，到 2 向右，到 4 向左填空。以下記號 x(L,R) 表示節點與左右子樹，· 表空，結果為 6(2(1,4(3,5)),9(8(7,·),10))。</p>
@@ -46,12 +50,14 @@ B. Please draw the resulting tree after inserting node 3 and to the BST above. (
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Sequentially insert 1, 2, 3, 4, and 5 into an empty AVL tree. Draw the resulting AVL tree after each insertion. Notice some insertions may trigger AVL tree rotations. (10 points)
-PS: You are supposed to draw 5 AVL trees here.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">Sequentially insert 1, 2, 3, 4, and 5 into an empty AVL tree. Draw the resulting AVL tree after each insertion. Notice some insertions may trigger AVL tree rotations. (10 points)
+PS: You are supposed to draw 5 AVL trees here.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把 1、2、3、4、5 依序插入空 AVL 樹。畫出每次插入後的五棵樹，並考慮旋轉。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 1；1(·,2)；2(1,3)；2(1,3(·,4))；2(1,4(3,5))。</p>
 <p>以 x(L,R) 表左右子樹，· 表空。插 2 時根的高度差仍為 1。插 3 後 1 出現右右失衡，對 1 左旋得到 2(1,3)。插 4 後仍平衡。插 5 後從插入點往上第一個失衡節點是 3，為右右型，對 3 左旋，得到 4(3,5) 作為 2 的右子樹。</p>
@@ -60,15 +66,17 @@ PS: You are supposed to draw 5 AVL trees here.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given the sequence of numbers: 5, 4, 3, 2, 1, we intend to sort them into ascending order.
+<div class="transcript"><div class="original-text">Given the sequence of numbers: 5, 4, 3, 2, 1, we intend to sort them into ascending order.
 
 A. How many swaps does it take to sort this sequence via Insertion sort? (4 points)
 B. How many recursive calls does it take by the Merge sort to get the job done? (4 points)
-C. How many times the partition procedure will be called by the Quicksort to do the same job? (4 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+C. How many times the partition procedure will be called by the Quicksort to do the same job? (4 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 5,4,3,2,1 由小到大排序。分別求 insertion sort 的交換次數、merge sort 的遞迴呼叫數、quicksort 的 partition 呼叫數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依相鄰交換及標準遞迴計算；Quicksort 未指定 pivot，答案隨實作變動。</p>
 <p><strong>答案：</strong> (A) 相鄰交換 10；(B) 遞迴子呼叫 8（含初次共 9）；(C) 首／尾 pivot 時 4。</p>
@@ -78,15 +86,17 @@ C. How many times the partition procedure will be called by the Quicksort to do 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given the sequence of numbers: 15, 24, 33, 42, 51, we intend to sort them into ascending order.
+<div class="transcript"><div class="original-text">Given the sequence of numbers: 15, 24, 33, 42, 51, we intend to sort them into ascending order.
 
 A. What is the required storage space for the counting sort? (4 points)
 B. What is the result of the first pass if the radix sort is used? (4 points)
-C. Why does the radix sort need to use a stable sort inside the loop? (4 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+C. Why does the radix sort need to use a stable sort inside the loop? (4 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對 15,24,33,42,51 排序。求 counting sort 所需空間、radix sort 第一趟結果，以及各趟必須穩定的原因。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 計數槽依鍵範圍的索引方式為 37 或 52，另列標準穩定版輸出空間。</p>
 <p><strong>答案：</strong> (A) 37 個偏移計數槽或 52 個零起點槽，穩定輸出另 5 格；(B) 51,42,33,24,15；(C) 保留低位次序。</p>
@@ -96,14 +106,16 @@ C. Why does the radix sort need to use a stable sort inside the loop? (4 points)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央105軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given the sequence of numbers: 5, 4, 3, 2, 1.
+<div class="transcript"><div class="original-text">Given the sequence of numbers: 5, 4, 3, 2, 1.
 
 A. Insert them into an empty B-tree of degree 3. Draw the resulting B-tree. (4 points)
-B. In which kind of applications is B-tree frequently used? (3 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+B. In which kind of applications is B-tree frequently used? (3 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把 5,4,3,2,1 插入空的 degree 3 B-tree 並畫結果。說明其常見應用。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 同時列出 degree 表最大子女數與最小度數的兩種結果。</p>
 <p><strong>答案：</strong> 最大 3 子女時根為 [2,4]，葉為 [1]、[3]、[5]；常用於資料庫與檔案系統索引。</p>
@@ -113,14 +125,16 @@ B. In which kind of applications is B-tree frequently used? (3 points)</code></p
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央105軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Assume it is a known fact that problem X is NP-hard.
+<div class="transcript"><div class="original-text">Assume it is a known fact that problem X is NP-hard.
 
 A. How can we prove that problem Y is also NP-hard by taking advantage of polynomial-time reduction and the fact? (6 points)
-B. How can we further prove that Y is NP-complete? (6 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+B. How can we further prove that Y is NP-complete? (6 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>已知 X 是 NP-hard，說明如何用多項式時間歸約證明 Y 是 NP-hard，再證明 Y 是 NP-complete。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 證明 X≤ₚY，再證明 Y∈NP。</p>
 <p>構造可在多項式時間計算的 f，使任意 X 實例 x 都滿足 x∈X 當且僅當 f(x)∈Y。對任意 L∈NP，因 X 為 NP-hard 有 L≤ₚX，與 f 合成即 L≤ₚY。若 Y 是決策問題，再證明每個 yes 實例具有多項式長的憑證，且可用多項式時間驗證其有效性，便有 Y∈NP，結合前一步得 NP-complete。</p>
@@ -129,9 +143,9 @@ B. How can we further prove that Y is NP-complete? (6 points)</code></pre></deta
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央105軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Below is the description of the Minimum Edit Cost (MEC) problem, described as follows. Assuming string A=a₁a₂…aₘ and string B=b₁b₂…bₙ, the MEC problem is to find a sequence of edit operations such that the total cost of the operations in the sequence is minimized. There are three types of operations of costs 1, 2 and 3, as shown below.
+<div class="transcript"><div class="original-text">Below is the description of the Minimum Edit Cost (MEC) problem, described as follows. Assuming string A=a₁a₂…aₘ and string B=b₁b₂…bₙ, the MEC problem is to find a sequence of edit operations such that the total cost of the operations in the sequence is minimized. There are three types of operations of costs 1, 2 and 3, as shown below.
 
 Operation 1: Deletion of a character from A (cost 1)
 Operation 2: Insertion of a character into A (cost 2)
@@ -140,9 +154,11 @@ Operation 3: Substitution of a character in A with another character (cost 3)
 The MEC problem can be solved by a dynamic programming algorithm, which stores in the array element c[i,j] the minimum cost of operations to transform substring a₁a₂…aᵢ of A to substring b₁b₂…bⱼ of B, where 0 ≤ i ≤ m and 0 ≤ j ≤ n. The recursive relations and the boundary conditions of c[i,j] are the core of the dynamic programming algorithm. Write down:
 
 A. The recursive relation of c[i,j] (8 points)
-B. The boundary conditions of c[i,j] (6 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+B. The boundary conditions of c[i,j] (6 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>刪除、插入、替換的成本分別為 1、2、3。令 c[i,j] 為把 A 的長度 i 前綴轉為 B 的長度 j 前綴的最小成本。寫出遞迴與邊界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> c[i,j]=min(c[i−1,j]+1,c[i,j−1]+2,c[i−1,j−1]+δ)；c[i,0]=i，c[0,j]=2j。</p>
 <p>i,j&gt;0 時考察編輯對齊的最後一步。若刪除 aᵢ，剩下 c[i−1,j] 加 1；若插入 bⱼ，剩下 c[i,j−1] 加 2；若將 aᵢ 對齊 bⱼ，兩字元相同時 δ=0，否則 δ=3，剩下 c[i−1,j−1]。三種方案涵蓋所有結尾，且各可由較短前綴的最佳解延伸。當目標為空必刪光 i 字元，當來源為空必插入 j 字元，故 c[0,0]=0。依兩索引遞增填表，時間 Θ(mn)。</p>
@@ -153,9 +169,9 @@ B. The boundary conditions of c[i,j] (6 points)</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央105軟體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央105軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Below is the Bellman-Ford Shortest Path Algorithm (BFSPA). The input of the BFSPA is a weighted directed graph G=(V,E) and a specific source node s, where V is the node set and E is the edge set and every edge in E has a negative or positive weight. For every node x in V−{s}, the BFSPA can derive the shortest path from s to x and output the sum of weights of all edges on the path. Modify the algorithm to determine if the given graph has a negative-weighted cycle. The output of your modified algorithm is “YES” if the graph has a negative-weighted cycle; “NO”, otherwise. You should write down the whole modified algorithm including the input, the output and all steps. Note that the BFSPA uses indentation to represent the block structure. So please use the indentation properly when writing the modified BFSPA algorithm. (12 points)
+<div class="transcript"><div class="original-text">Below is the Bellman-Ford Shortest Path Algorithm (BFSPA). The input of the BFSPA is a weighted directed graph G=(V,E) and a specific source node s, where V is the node set and E is the edge set and every edge in E has a negative or positive weight. For every node x in V−{s}, the BFSPA can derive the shortest path from s to x and output the sum of weights of all edges on the path. Modify the algorithm to determine if the given graph has a negative-weighted cycle. The output of your modified algorithm is “YES” if the graph has a negative-weighted cycle; “NO”, otherwise. You should write down the whole modified algorithm including the input, the output and all steps. Note that the BFSPA uses indentation to represent the block structure. So please use the indentation properly when writing the modified BFSPA algorithm. (12 points)
 
     Algorithm BFSPA
     Input: A weighted digraph G=(V,E), a source node s and a two
@@ -170,9 +186,11 @@ B. The boundary conditions of c[i,j] (6 points)</code></pre></details>
     5.     for every edge (x,y) in E do
     6.         If d[y] &gt; d[x]+w[x][y] then
     7.             d[y]←d[x]+w[x][y]
-    8. return d</code></pre></details>
-<h3>3. 題目翻譯</h3>
+    8. return d</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>改寫題給 Bellman–Ford，偵測有向帶權圖任一處是否含負權環。完整寫出輸入、輸出和縮排步驟。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 將所有點的 d 設為 0，掃 |V|−1 輪，若有邊仍可鬆弛則 YES。</p>
 <pre><code data-language="text">HasNegativeCycle(G=(V,E), w):
@@ -193,11 +211,13 @@ B. The boundary conditions of c[i,j] (6 points)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央105軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given a knapsack with capacity C, and n objects o₁,…,oₙ with weights w₁,…,wₙ and profits p₁,…,pₙ, the fractional knapsack problem is to determine xᵢ (0 ≤ xᵢ ≤ 1, 1 ≤ i ≤ n) such that Σ_(1≤i≤n) xᵢwᵢ ≤ C and P=Σ_(1≤i≤n) xᵢpᵢ is maximized. Write a greedy algorithm to solve the fractional knapsack problem to output x₁,…,xₙ and P. You should write down the complete algorithm including the input, the output and all steps. (12 points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">Given a knapsack with capacity C, and n objects o₁,…,oₙ with weights w₁,…,wₙ and profits p₁,…,pₙ, the fractional knapsack problem is to determine xᵢ (0 ≤ xᵢ ≤ 1, 1 ≤ i ≤ n) such that Σ_(1≤i≤n) xᵢwᵢ ≤ C and P=Σ_(1≤i≤n) xᵢpᵢ is maximized. Write a greedy algorithm to solve the fractional knapsack problem to output x₁,…,xₙ and P. You should write down the complete algorithm including the input, the output and all steps. (12 points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>背包容量 C，物品 i 的重量 wᵢ、利潤 pᵢ。寫出最大化總利潤的完整貪婪演算法，輸出各取用比例 xᵢ 與總利潤 P。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 依 pᵢ/wᵢ 由高到低填裝，容量不足時只取可放入的比例。</p>
 <pre><code data-language="text">FractionalKnapsack(C, w[1..n], p[1..n]):

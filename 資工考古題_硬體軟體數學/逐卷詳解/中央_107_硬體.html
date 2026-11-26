@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央107｜硬體逐題詳解</h1>
 <p>本卷共20題，已逐題分析全部題號。 其中14題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/107/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. Choose the correct statements from the multiple choices regarding the fork()
+<div class="transcript"><div class="original-text">1. Choose the correct statements from the multiple choices regarding the fork()
 system call.
 (A) The new process created by the fork() system call consists of a copy of the
 address space of the original process.
@@ -30,9 +32,11 @@ address space of the original process.
 in fork().
 (C) The retum code for the fork() is zero for the original process.
 (D) The exec() system call loads a binary file into memory and starts its execution.
-(E) None of the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 fork 的位址空間、COW、父行程返回值及 exec 的效果。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、B、D。</p>
 <p>fork 後子行程有父行程位址空間的邏輯副本，仍可共享明確標成共享的映射。私有映射可先共享實體頁，寫入才觸發 COW。成功時父行程收到子 PID，子行程收到 0，失敗回 −1。exec 家族以新程式映像替換當前行程，開始新程式執行，映像的實體頁可按需載入。</p>
@@ -41,9 +45,9 @@ in fork().
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ,
+<div class="transcript"><div class="original-text">2 ,
 Choose the conect statements om themultiple choices regarding atomic
 transactions.
 (A) An un-interruptlble unit is known as atomic.
@@ -52,9 +56,11 @@ transactions.
 (D) The mutual exclusion of critical sections ensures that the critical sections are
 executed atomcally.
 (E) None of the above.
-Choose the correct statements fromthe multiple choices regarding networkmg.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Choose the correct statements fromthe multiple choices regarding networkmg.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷原子操作定義、一般整數遞增、TestAndSet、臨界區互斥。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 互斥提供相對於合作執行緒的原子效果，未必禁止搶佔或提供交易回滾。</p>
 <p><strong>答案：</strong> A、C。D 若指同鎖使用者觀察到的原子效果，也成立。</p>
@@ -64,9 +70,9 @@ Choose the correct statements fromthe multiple choices regarding networkmg.</cod
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3.
+<div class="transcript"><div class="original-text">3.
 (A)Because ofthe 32-bit IPv4 address space, it is impossible formore than232
 computers tO communicate over the intemet.
 (B)You can use a socket tO communicatebetween two processes onthe same
@@ -75,9 +81,11 @@ machlne
 (D)Ifthe senderis ahost and it wants tO send apacketto anotherhost on another
 network, the logical address that mustbe mapped tO aphysical address is the
 destination Ⅳ address inthe header.
-(E) None ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 IPv4 位址數是否限制可通訊主機、同機 socket、ICMP 查 MAC、跨網段的位址解析。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B。</p>
 <p>A 多個私有 IPv4 主機可透過 NAPT 共用一個公用位址，也可使用 IPv6。B 同機可經 Unix domain socket 或 loopback TCP/IP socket 溝通。C IPv4 在乙太網路解析鄰居 MAC 使用 ARP。D 跨網段發送時，IP 標頭仍放最終目的 IP，而本鏈路的 MAC 由 next-hop 路由器地址解析取得。<a href="https://www.rfc-editor.org/rfc/rfc826.html">RFC 826 ARP</a> · <a href="https://www.rfc-editor.org/rfc/rfc3022.html">RFC 3022 NAT/NAPT</a></p>
@@ -88,9 +96,9 @@ destination Ⅳ address inthe header.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央107硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 1 頁〕
 4 ,
 Choose the correct statements om the multiple choices.
 (A) Difly bit is used tO indicate that the associated page has been modified.
@@ -106,9 +114,11 @@ Choose the correct statements om the multiple choices.
 disallowaccessto thepage.
 (D)When the valid-rnvalid bit is set to valid, the associatedpage is the system&#x27;s
 physical address space.
-(E) None ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 dirty、modify、valid-invalid 位元的意義及對缺頁處理的影響。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> （D）原文缺介系詞，且 valid 的用法視教材定義。</p>
 <p><strong>答案：</strong> A、B、C。若 D 補上 in 且 valid 指 present，D 亦成立。</p>
@@ -118,17 +128,19 @@ physical address space.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. Choose the correct statements fromthemultiple choices.
+<div class="transcript"><div class="original-text">5. Choose the correct statements fromthemultiple choices.
 (A)A process cannot be run by anoperating system ifsome ofits pages are
 swappedout.
 (B) Dynamic loading does not reqmre special support om the operating system.
 (C)SpinIocks are wasteful iflocks are held for only short times.
 (D)SpinIocks avoid the overhead from context switches
-(E)None ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E)None ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷部分頁換出、動態載入需否特殊 OS 支援、spinlock 等待的優缺點。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B、D。</p>
 <p>只要需要的頁可用，部分頁換出仍可跑，等到存取未駐留頁才 fault。應用可用一般檔案與映射等機制，於第一次呼叫前由 loader 載入程式片段，無須特殊的 OS 語義。spinlock 會消耗等待週期，但若鎖持有短且其他核心可繼續執行持鎖者，可省睡眠與喚醒導致的切換，故 C 將適用條件說反。</p>
@@ -137,18 +149,20 @@ swappedout.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. Most systems allowprograms to allocate more memory to its address space during
+<div class="transcript"><div class="original-text">6. Most systems allowprograms to allocate more memory to its address space during
 execution. Data allocated intheheap segments ofprograrns is anexample ofsuch
 allocated memory. What is required to support dynamic memory allocation in the
 following schemes:
 (A) contiguous-memory allocation.
 (B)pure segmentatlon.
 (C) pure paging.
-(D)paged segmentation.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D)paged segmentation.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明連續配置、純分段、純分頁、分頁式分段各如何支援執行中增配記憶體。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> A–D 是要求說明的配置方法，原題未列各方法的具體作法。</p>
 <p><strong>答案：</strong> A–D 逐項說明：擴展連續區、擴展 heap segment、增頁、在段內增頁。</p>
@@ -158,9 +172,9 @@ following schemes:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Consider a demand-paging system with the following frme-measured utilizations:
+<div class="transcript"><div class="original-text">7. Consider a demand-paging system with the following frme-measured utilizations:
 CPU utilization 20 % , paging disk 97.7 % , other 1/0 devices 5 %
 Which (ifany) ofthe following will (probably) improve cptJ utilization?
 (A)InstaII a faster CPU.
@@ -169,9 +183,11 @@ Which (ifany) ofthe following will (probably) improve cptJ utilization?
 考用
 (D) Decrease the degree of multiprogrammmg.
 (E) lnstall more main memory.
-意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU 20%、換頁磁碟 97.7%、其他 I/O 5%，哪些改動有望改善 CPU 利用率？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> D、E。</p>
 <p>換頁設備近飽和且 CPU 閒置，符合工作集合計過大。降低多程式度，或增加 RAM，可讓活躍行程擁有足夠頁框並減少換頁。更快 CPU 或更大但速度不變的磁碟未解決瓶頸，增加多程式度通常使競爭惡化。</p>
@@ -180,17 +196,19 @@ Which (ifany) ofthe following will (probably) improve cptJ utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , Which ofthe following programming techniques and structures are goodfor a
+<div class="transcript"><div class="original-text">8 , Which ofthe following programming techniques and structures are goodfor a
 demand-paged environment ?
 (A)Stack
 (B) Hashed symble table
 (C)Sequential search
 (D) Binary search
-(E) pure code</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) pure code</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷堆疊、雜湊符號表、順序搜尋、二分搜尋、pure code 哪些適合 demand paging。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依教材的局部性判斷，實際缺頁還受資料規模與存取模式影響。</p>
 <p><strong>答案：</strong> 依局部性的教材分類選 A、C、E。</p>
@@ -200,10 +218,10 @@ demand-paged environment ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/107/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中央大學 107 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/107/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中央大學 107 學年度碩士班考試入學試題
 共頁第@頁
 資工類
 所別 :
@@ -241,9 +259,11 @@ E2(), B,C)=AB&#x27;+A&#x27; B+ABC
 E2(A,B,C,D)=C+B&#x27;D&#x27;
 (D) EI ( A , B , C,D ) = ( 0 , 1 , 4 , 5 , 6 , 7 , 8 , 9 , 12 , 13 , 14 , 15 )
 (Note.
-• Sum ofminterms.)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+• Sum ofminterms.)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選擇 mechanism/policy separation 的目的。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B、C。</p>
 <p>將選擇規則與實際執行功能拆開。例如可替換 scheduler policy，同一套 dispatcher 繼續切換行程。主要好處是可修改、可按工作負載選策略。程式實作更容易、利用率更高或回應更快都不是必然結果。</p>
@@ -252,10 +272,10 @@ E2(A,B,C,D)=C+B&#x27;D&#x27;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/107/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中央大學 107 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/107/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中央大學 107 學年度碩士班考試入學試題
 共頁第@頁
 資工類
 所別 :
@@ -293,9 +313,11 @@ E2(), B,C)=AB&#x27;+A&#x27; B+ABC
 E2(A,B,C,D)=C+B&#x27;D&#x27;
 (D) EI ( A , B , C,D ) = ( 0 , 1 , 4 , 5 , 6 , 7 , 8 , 9 , 12 , 13 , 14 , 15 )
 (Note.
-• Sum ofminterms.)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+• Sum ofminterms.)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷無 privileged mode 時，哪些方法能讓 OS 保持對使用者程式的控制。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 編譯或檢查的方法須保證程式無法繞過軟體隔離。</p>
 <p><strong>答案：</strong> C、E，在可信編譯／驗證或解譯器完整介入的前提下。</p>
@@ -307,9 +329,9 @@ E2(A,B,C,D)=C+B&#x27;D&#x27;
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央107硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央107硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 11. Which ofthe fo Ⅱ 0 、 、 而 g expressions, EI and E2, are equwalent?
 (A) EI (A,B,C)=A&#x27; BC+AB&#x27;C+ABC+ABC
 (B) EI(A,B,C)=BC+AB&#x27;C+AB&#x27;C+A&#x27;BC&#x27;
@@ -327,9 +349,11 @@ E2(A,B,C,D)=C+B&#x27;D&#x27;
 * 請在笭案 ( 卡 ) 內作答
 E2(A,B,C,D)=C&#x27;+ BD
 (E) EI ( A , B , C,D ) = Ⅱ ( 3 , 4 , 6 , 7 , 11 , 12 , 14 , 15 ) (Note: Ⅱ : product of maxterms.)
-E2(A,B,C,D)=B&#x27;D&#x27;+C&#x27;D</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E2(A,B,C,D)=B&#x27;D&#x27;+C&#x27;D</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>逐對判斷 A–E 的 E1、E2 是否表示同一個布林函數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、B、C、E。</p>
 <p>A 兩式皆為至少兩個輸入為 1，E2 以最大項排除 000、001、010、100。B 兩式皆在編號 2,3,4,5,7 為 1。C 前三項合成 C，再用 C+B′C′D′=C+B′D′。D 取 ABCD=0110，E1 因 minterm 6 為 1，E2 的 C′、BD 均 0。E 對 maxterms 取補得 minterms 0,1,2,5,8,9,10,13，正是 B′D′ 產生 0,2,8,10 與 C′D 產生 1,5,9,13 的聯集。</p>
@@ -338,9 +362,9 @@ E2(A,B,C,D)=B&#x27;D&#x27;+C&#x27;D</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央107硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. Assume the indlvidual stages ofthe datapath have the followmg latencies:
+<div class="transcript"><div class="original-text">12. Assume the indlvidual stages ofthe datapath have the followmg latencies:
 · IF: 300 ps
 · ID: 150 ps
 EX: 250 ps
@@ -352,9 +376,11 @@ Whichofthe following statements are true?
 (C)Ifthe processoris non-pipelined, the total latency of LW instructionis 1250
 PS
 (D)Ifthe processor ispipelined, thetotal latency of LW instruction is 1750 ps
-(E)None ofabove</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E)None ofabove</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依 IF/ID/EX/MEM/WB 300/150/250/350/200 ps，比較兩種處理器時脈與 lw 延遲。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C、D。</p>
 <p>非流水線的單週期模型把 lw 的五階段串起，300+150+250+350+200=1250 ps。流水線共同週期由最慢的 MEM 決定，為 350 ps，未計級間暫存器開銷。lw 要走五拍，單條延遲 1750 ps。A、B 把週期互換。</p>
@@ -363,9 +389,9 @@ PS
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央107硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. Consider the following MIPS instrucåon sequence with a pipelined processor
+<div class="transcript"><div class="original-text">13. Consider the following MIPS instrucåon sequence with a pipelined processor
 withoutforwarding:
 OR RI, R2, R3 # Ⅰ 1
 AND R2, RI, R4 # Ⅰ 2
@@ -376,9 +402,11 @@ Assumethe cycle time is 300 ps. Which ofthe following statements aretrue?
 (C) We needto addtwo NOP instrucuoris to eliminate the hazards
 (D)Thetotal execution time is 2700 ps
 (E) None ofabove
-考用</code></pre></details>
-<h3>3. 題目翻譯</h3>
+考用</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>列三條 MIPS 指令的 RAW，判斷 NOP 數及 300 ps/cycle 時總時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 區分未插停頓前的 RAW 與插入 NOP 後是否仍需等待。</p>
 <p><strong>答案：</strong> A 在原始未停頓排程成立。需要 4 個 NOP、11 cycles、3300 ps（同週期先寫後讀）。</p>
@@ -390,9 +418,9 @@ Assumethe cycle time is 300 ps. Which ofthe following statements aretrue?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央107硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央107硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 14. Why canthepipeline enhance thethroughput?
 (A)Because pipeline reduces the clockrate
 (B) BecausepipeIine enables all stages are used inparallel
@@ -407,9 +435,11 @@ Assumethe cycle time is 300 ps. Which ofthe following statements aretrue?
 共頁第頁
 * 請在答案卷 ( 卡 ) 內作答
 (D) Because pipeline reduces the response time of an instruction
-(E) None ofabove</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofabove</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為什麼流水線能提高吞吐量？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B。</p>
 <p>不同指令可以同時佔用不同流水級，穩態理想為每拍完成一條。細分階段常縮短時脈週期、提高時脈率。架構指令數不因流水線減少，且單指令端到端延遲未必縮短。</p>
@@ -418,18 +448,20 @@ Assumethe cycle time is 300 ps. Which ofthe following statements aretrue?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央107硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15 , What is correct about branchpredlcüon?
+<div class="transcript"><div class="original-text">15 , What is correct about branchpredlcüon?
 (A)Branchpredictionhelpsprevent datahazard
 (B) Static branchpredictionpredlcts the branches at runtime usingruntime
 information
 (C) le compiler mainly decides dynamic branch predlction
 (D)Static branchpredictionusually outperforms dynamic branchpredlction
 (E) None ofabove
-單選題 ( 每題五分 , 答錯倒扣 2 分 )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+單選題 ( 每題五分 , 答錯倒扣 2 分 )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷分支預測和資料冒險、運行期資訊、編譯器及正確率的關係。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> E。</p>
 <p>分支預測主要減輕控制冒險。靜態預測採固定規則或編譯資訊。動態預測由硬體依過去分支結果等運行時狀態更新，並通常比簡單靜態規則準。故 A–D 均不符合一般模型。</p>
@@ -438,9 +470,9 @@ information
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央107硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16 , A2-way set-associative 128KB cache addressed by a 32-bitvirtual address has
+<div class="transcript"><div class="original-text">16 , A2-way set-associative 128KB cache addressed by a 32-bitvirtual address has
 the block size equalto 64 bytes. The tag field ofaddress has &quot;A ” bits. The CPU
 accesses the followmgmemory sequence afterthe system is reset.
 0x1 D34B2BE
@@ -453,9 +485,11 @@ accesses the followmgmemory sequence afterthe system is reset.
 0x 1 D34B2E6
 Assume thatthe strategy ofLRU is adopted. The number ofcache misses is &quot;B
 What is mod()A + B),5)? (Note: mod(.) is the modulo operation.)
-(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對 128 KiB、2-way、64 B line 的 32-bit 位址快取求 tag bits A、LRU miss 數 B 及 mod(A+B,5)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C，A=16、B=6，餘數 2。</p>
 <p>快取有 128 KiB/(2×64)=1024 組，index 10 bits、offset 6 bits，所以 tag 16 bits。八次依序 M,M,H,H,M,M,M,M。組索引依序 0x2CA、0x2CB、0x2CA、0x2CB、0x2CB、0x30B、0x2CB、0x2CB。第 5 次填滿 0x2CB 的另一 way，第 7 次淘汰該組先前較久未使用的 0x1D34 tag，所以第 8 次重訪仍 miss。</p>
@@ -466,9 +500,9 @@ What is mod()A + B),5)? (Note: mod(.) is the modulo operation.)
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央107硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央107硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 5 頁〕
 17. Two computers, Pineapple(P) and Watermelon(W), adoptthe same ISA. The
 clockrate ofCPU in P is 2.4GHz and the clock rate ofCPU in W is 2GHz. A
 program is compiled tO run onthese tWO machines. The compiler LP is used for
@@ -512,9 +546,11 @@ IB
 Calculatethe executiontime, TP, forusing LP on p, ld e execution time, TW,
 forusing LW on W. Then, what is mod(round(— × 110 ) , 5 ) ?
 (NOte: round(X) is to findthe closest integer ofX.)
-(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用原表求 TP、TW，再求 mod(round(110 TW/TP),5)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> E，TP=22 ms、TW=1.8 ms，餘數 4。</p>
 <p>P 加權 CPI=0.3×2+0.4×3+0.3×4=3。W 加權 CPI=0.4×3+0.4×2+0.2×5=3。代入 IC×CPI/f，分別得到 17.6×10⁶×3/(2.4×10⁹)=0.022 秒、1.2×10⁶×3/(2×10⁹)=0.0018 秒。110×1.8/22=9，模 5 餘 4。</p>
@@ -523,17 +559,19 @@ forusing LW on W. Then, what is mod(round(— × 110 ) , 5 ) ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央107硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18 , Suppose there are 1000 memory references. 100 misses happen in LI cache, 20
+<div class="transcript"><div class="original-text">18 , Suppose there are 1000 memory references. 100 misses happen in LI cache, 20
 misses happen 1nL2 cache, and 5 misses happen in L3 cache. Assumethat the
 miss penalty OfL3 cache ()o themain memory) is 100 clock cycles, the hittlme of
 L3 cache is 10 clock cycles, the hittime ofL2 cache is 5 clock cycles, and the hit
 time OfL1 cache is 1 clock cycle. The average memory access time is &quot;T ” clock
 cycles. Whatis mod(round(T × 13 ) , 5 ) ?
-(A)O(B) 1 (C)2(D)3 (E)4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A)O(B) 1 (C)2(D)3 (E)4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>1000 次參考中三級各 100、20、5 次 miss，依延遲求 T 與 mod(round(13T),5)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> E，T=2.2 cycles，餘數 4。</p>
 <p>總週期為每次查 L1 的 1000×1，外加 L1 未命中才查 L2 的 100×5，查 L3 的 20×10，以及到 RAM 的 5×100。總 2200，平均 2.2。13×2.2=28.6，四捨五入 29，再取模 5。</p>
@@ -542,17 +580,19 @@ cycles. Whatis mod(round(T × 13 ) , 5 ) ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央107硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19 , ln 32-bit single-precision IEEE754 floating-point numbers, the largest normalized
+<div class="transcript"><div class="original-text">19 , ln 32-bit single-precision IEEE754 floating-point numbers, the largest normalized
 參考
 number is &quot;K ” andthe largest denormalized number is &quot;J ” .lfthenumber of “ 0 ”
 bits in &quot;K ” is &quot;ZK ” andthe number of “ 0 ” bits III&quot;J ” is &quot;ZJ ” . Then, what is
 mod(ZK+ZJ,5)?
 (A) 0 (B) 1 (C) 2 (D) 3 (E) 4
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求最大正規 K 和最大次正規 J 的 0 bits 數總和模 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B，ZK=2、ZJ=9，餘數 1。</p>
 <p>K 的 sign=0、exp=11111110、fraction 23 個 1，因此有 2 個 0。J 的 sign=0、exp 8 個 0、fraction 23 個 1，因此有 9 個 0。合計 11。</p>
@@ -561,9 +601,9 @@ mod(ZK+ZJ,5)?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94_p07.webp" alt="中央107硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_107_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">共頁第頁
+<div class="transcript"><div class="original-text">共頁第頁
 所別 : 資工類
 作業系統與計算機組織
 科目 :
@@ -573,9 +613,11 @@ mod(ZK+ZJ,5)?
 pipelinedCPUwith4 stages and clock rate 2 GHz, what is the approximated
 executiontime (assuming thaton average each instructioncauses 1.2 stall cycles)?
 (A) 2 seconds (B) 24 seconds (C) 4.4 seconds (D) 4.8 seconds (E) 5.2 seconds
-參考用</code></pre></details>
-<h3>3. 題目翻譯</h3>
+參考用</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四級 2 GHz 流水線執行 40 億指令，每指令平均 1.2 個 stall cycles，求近似時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C，4.4 秒。</p>
 <p>穩態基準 CPI 是 1，平均 stall 再加 1.2，所以 CPI≈2.2。所需週期為 4×10⁹×2.2，加上約 3 拍流水線填充，除以 2×10⁹ 得約 4.4 秒。四級影響單指令延遲和填充時間，沒有把穩態 CPI 乘 4。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

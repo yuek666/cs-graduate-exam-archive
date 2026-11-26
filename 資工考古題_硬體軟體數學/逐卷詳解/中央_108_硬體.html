@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央108｜硬體逐題詳解</h1>
 <p>本卷共20題，已逐題分析全部題號。 其中12題提供答案與詳解，8題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/108/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央108硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.
+<div class="transcript"><div class="original-text">1.
 Consider a multi-programmed system with degree Of 6 , that is, six programs in
 memory at the same time. Assume that each process spends 40 % Of its time waiting
 for 丨 / 0. What will be the CPU utilization?
@@ -30,9 +32,11 @@ for 丨 / 0. What will be the CPU utilization?
 ( 8 ) 0 86176
 (C) 0.953344
 (D) 0.995904
-(E) None Ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None Ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>記憶體同時有 6 個程式，每行程有 40% 時間等 I/O，CPU 利用率為何？A 0.6；B 0.986176；C 0.953344；D 0.995904；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 利用率算式假定各行程的 I/O 等待狀態獨立；僅知各為 40% 時無唯一值。</p>
 <p><strong>答案：</strong> 標準獨立等待模型選 D，0.995904。</p>
@@ -42,18 +46,20 @@ for 丨 / 0. What will be the CPU utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央108硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2.
+<div class="transcript"><div class="original-text">2.
 A computer system has the following properties: instruction miss rate = 2 % , data
 miss rate : 4 % , the percentage ofinstructions executing data memory access : 20 %
 and miss penalty = 50 clock cycles. Assume that there is no penalty for a memory hit
 (CPI=I). Calculate the number ofclock cycles, H, required to execute a program with
 1111 instructions. What is the value of &quot;Round(H) mod 5 &#x27; &#x27; ? (&quot;mod&quot; is the modulo
 operator.)
-(A) O(B) I(C) 2 (D) 3 (E)4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) O(B) I(C) 2 (D) 3 (E)4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>I-miss 2%、D-miss 4%，20% 指令做資料記憶體存取，miss penalty 50 拍，hit 時 CPI=1。1111 條指令需要 H 拍，求 Round(H) mod 5。選項 A–E 為 0–4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B，1。</p>
 <p>每指令取指一次，平均增加 0.02×50=1 拍；平均 0.2 次資料存取，每次 miss 率 0.04，增加 0.2×0.04×50=0.4 拍。CPI=2.4，H=1111×2.4=2666.4，四捨五入 2666，除以 5 餘 1。</p>
@@ -62,16 +68,18 @@ operator.)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央108硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3.
+<div class="transcript"><div class="original-text">3.
 A, B, C and D are four lEEE754 single-precision floating-pointvalues. A is the largest
 denormalized number. B is the smallest positive normalized number. C = -2 , 25. D
 represents positive infinity. NOW E=A XOR B XOR C XOR D. The number Of &quot; 1 &quot; in E is
 &quot;K&quot;. What is &quot;K mod 5 &quot; ?
-(A) 0 (B) 1 (C) 2 (D) 3 旧 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 (B) 1 (C) 2 (D) 3 旧 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A 為最大次正規數、B 最小正規正數、C=−2.25、D=+∞，皆 IEEE 754 單精度。E=A XOR B XOR C XOR D；K 是 E 中 1 的數目，求 K mod 5。選項 A–E 為 0–4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> E，4（K=29）。</p>
 <p>binary32 依序是 1 sign、8 exponent、23 fraction。A 指數全 0、fraction 全 1，0x007FFFFF。B 指數欄 1，0x00800000。−2.25=−1.001₂×2¹，biased exponent 128、fraction=0x100000，得 0xC0100000。D 是指數全 1 且 fraction 0，0x7F800000。依序 XOR 得 0xBF6FFFFF，按 hex digits 計 3+4+2+5×4=29。</p>
@@ -80,15 +88,17 @@ represents positive infinity. NOW E=A XOR B XOR C XOR D. The number Of &quot; 1 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央108硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.
+<div class="transcript"><div class="original-text">4.
 Given a 16-word two-way set associative cache with two-word blOCkS, forthe
 followingword address memory access: 12 , 17 , 18 , 16 , 5 , 29 , 19 , 12 , 4 , 22 , 23 , 24 , 17 ,
 25 , 26 , 27 , assume that LRU is used and the number of hit is &quot;K&quot;. What is &quot;K mod 5 &quot; ?
-(A) 0 ( 8 ) 1 (C) 2 (D) 3 (E)4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 ( 8 ) 1 (C) 2 (D) 3 (E)4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>容量 16 words、每塊 2 words、兩路組相聯 LRU。依序存取字址 12,17,18,16,5,29,19,12,4,22,23,24,17,25,26,27。命中數 K，求 K mod 5。選項 A–E 為 0–4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按此類題的空快取初始條件。若事先已有資料，命中數可能不同。</p>
 <p><strong>答案：</strong> B，1（空快取有 6 hit）。</p>
@@ -98,18 +108,20 @@ followingword address memory access: 12 , 17 , 18 , 16 , 5 , 29 , 19 , 12 , 4 , 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央108硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.
+<div class="transcript"><div class="original-text">5.
 FO 「 a pipelined implementation, assume that 1 / 4 Ofthe load instructions are
 immediatelyfollowed by an instruction that usesthe result, halfofthe branches are
 miss-predicted with 1 clock cycle delay, and jumps always cause 1 clock cycle Of
 delay.lfthe instruction mix is 24 % loads, 20 % stores, 30%ALU instructions, 20 %
 branches, and 6%jumps. The average CPI is &#x27;IK&quot; What is &quot;Round(K*234) mod 5 &quot; ?
 (A) 0 (B) 1 (C)2 (D) 3 ( E ) 4
-注意</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>1/4 load 緊接使用結果，半數 branches 猜錯各延遲 1 拍，jump 一律 1 拍。指令比例 load 24%、store 20%、ALU 30%、branch 20%、jump 6%。平均 CPI 為 K，求 Round(K×234) mod 5。選項 A–E 為 0–4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採典型五級有 forwarding 流水線，load-use 延遲一拍且忽略起訖填排。</p>
 <p><strong>答案：</strong> A，0（K=1.22）。</p>
@@ -119,18 +131,20 @@ branches, and 6%jumps. The average CPI is &#x27;IK&quot; What is &quot;Round(K*2
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+<div class="transcript"><div class="original-text">6.
 Which ofthe following statements are true.
 (A) Superscalar machines main rely on hardware tO achieve instruction-level
 parallelism.
 (B) Page table is a cache.
 (C) TLB is a cache.
 (D) The major advantage ofmicroprogramming control is its speed.
-(E) The casethat &quot;TLB hit but cache miss&quot; is possible.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) The casethat &quot;TLB hit but cache miss&quot; is possible.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A superscalar 主要靠硬體達成 ILP；B 頁表是快取；C TLB 是快取；D 微程式控制主要優點是速度；E 可發生 TLB hit 但 cache miss。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、C、E。</p>
 <p>A 在典型 superscalar 中由多發射、相依檢查和執行單元提供 ILP。頁表記錄映射，TLB 才快取近期轉譯，故 B 錯 C 對。微程式的長處是控制設計、修改與擴展，硬接線常更快，D 錯。頁的轉譯在 TLB 而所需資料 line 不在 cache 時 E 成立。</p>
@@ -139,9 +153,9 @@ parallelism.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Which of the following statements are true for the single-cycle CPU design and the
+<div class="transcript"><div class="original-text">7. Which of the following statements are true for the single-cycle CPU design and the
 multi-cycle CPU design?
 (A) The clock rate of the multiple-cycle CPU design is larger than single-cycle CPU
 design.
@@ -149,9 +163,11 @@ design.
 (C) The throughput of the single-cycle CPU is larger than multiple-cycle CPU.
 (D) The cycle time of the multi-cycle CPU is determined by the slowest
 instruction.
-(E) All the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) All the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 A 多週期時脈率高於單週期；B 單週期 CPI=1；C 單週期吞吐較高；D 多週期的週期由最慢指令決定；E 以上皆是。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 典型同技術資料路徑選 A、B。</p>
 <p>單週期的時鐘要塞下整條最慢指令，每條剛好 1 拍。多週期的時鐘取決於最慢微步驟，通常可更短。吞吐比較應用 clock rate/平均 CPI，沒有普遍固定勝負；D 混淆了單週期的最慢指令與多週期的最慢階段。</p>
@@ -160,9 +176,9 @@ instruction.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. Consider the following MIPS instructions.
+<div class="transcript"><div class="original-text">8. Consider the following MIPS instructions.
 add $so, $to, $tl
 sub $t2, $so, $t3
 Which of the following statements are true?
@@ -170,9 +186,11 @@ Which of the following statements are true?
 (B) There is a Write-After-Write hazard.
 (C) We may use data forwarding to solve the above Read-After-Write ha
 (D) We may insert bubbles to solve the above Write-After-Write hazard.
-(E) All the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) All the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>MIPS 依序執行 add $s0,$t0,$t1 及 sub $t2,$s0,$t3。A 有 RAW；B 有 WAW；C 可用 forwarding 解 RAW；D 可用 bubble 解上述 WAW；E 以上皆是。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、C。</p>
 <p>add 產生 $s0，下一條 sub 讀 $s0，因此是真實相依 RAW。用 EX/MEM 到後一條 EX 的 forwarding 可直接交付 ALU 結果。寫入目的不同（$s0 和 $t2），故沒有 WAW，B/D 錯。</p>
@@ -181,9 +199,9 @@ Which of the following statements are true?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 ,
+<div class="transcript"><div class="original-text">9 ,
 Which ofthe following statements are true for branch instructions and branch
 prediction?
 (A) The jump instruction in MIPS is a conditional branch instruction
@@ -191,9 +209,11 @@ prediction?
 (C) Branch prediction is more important when pipelines are longer.
 (D) When branch prediction fails, we need to flush instructions and correct pc.
 (E) AII the above.
-注意</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A MIPS jump 是條件分支；B compiler 用 BTB 預測；C 流水線較長時分支預測更重要；D 猜錯須清除錯路徑指令並修正 PC；E 以上皆是。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C、D。</p>
 <p>j 是無條件跳躍，beq 才看條件。BTB 是硬體取指階段用來快取可能目標的結構，故 B 錯。更深的流水線在分支解析較晚時有更多錯路徑指令和週期代價；典型推測式 CPU 確認猜錯時丟棄更年輕的錯路徑工作並由正確 PC 取指。</p>
@@ -202,9 +222,9 @@ prediction?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. Consider a pipelined CPU with the following five stages like MIPS: lnstruction Fetch
+<div class="transcript"><div class="original-text">10. Consider a pipelined CPU with the following five stages like MIPS: lnstruction Fetch
 (IF), lnstruction Decode (ID), Execution (EXE), Memory Access (MEM), and Register
 Write Back (WB). Which ofthe following statements are true?
 (A) Compared with non-pipelined CPU, the speed up can be up to twice the
@@ -214,9 +234,11 @@ from MEMto IF.
 (C)Instruction work at each stage should be imbalanced to improve pipeline
 performance, because such a design allOWS some stages d0 more work.
 (D) Branch hazard is due to a data cache miss.
-(E) None ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五級 IF/ID/EXE/MEM/WB。A 相對非流水線可加速至階段數的兩倍；B 為解控制冒險，應把分支執行由 MEM 移到 IF；C 應讓各階工作失衡以提高效能；D 分支冒險是資料快取未命中造成；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 在典型資料路徑中 IF 可預測分支，無法只靠移動一個單元便完整解析所有條件分支。</p>
 <p><strong>答案：</strong> 典型五級模型選 E。</p>
@@ -226,9 +248,9 @@ performance, because such a design allOWS some stages d0 more work.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 · The MIPS instructions of a program are composed as follows.
+<div class="transcript"><div class="original-text">11 · The MIPS instructions of a program are composed as follows.
 add
 addi
 beq
@@ -242,9 +264,11 @@ Which ofthe foltowing statements are true?
 (B) The data memory is used by 25 % ofthe cycles.
 (C) The input ofthe sign-extended circuit is used by 70 % ofthe cycles.
 (D) The MemtoReg signat ison for 25 % ofthe cycles.
-(E) None ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>add/addi/beq/lw/sw 佔 30/20/25/15/10%。A 指令記憶體用 50% 拍；B 資料記憶體用 25%；C sign extension 使用 70%；D MemtoReg=1 為 25%；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 以每條一拍的教材資料路徑選 B、C。</p>
 <p>每條都取指，所以指令記憶體 100%。資料記憶體只服務 lw+sw=25%。addi 用 sign-extended immediate，beq 用符號延伸的分支偏移，lw/sw 用符號延伸的地址偏移，共 20+25+15+10=70%。有效選擇記憶體寫回只有 lw 15%；sw/beq 不寫回，該控制值是 don’t care。</p>
@@ -253,9 +277,9 @@ Which ofthe foltowing statements are true?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. Some computer systems dO not provide a privileged mode ofoperation in hardware.
+<div class="transcript"><div class="original-text">12. Some computer systems dO not provide a privileged mode ofoperation in hardware.
 An operating system fora machine OfthiS type would need tO remain in control (or
 monitor mode) at all times. This could be accomplished bythe fotlowing methods
 (A) Software interpretation of a Ⅱ user progra ms.
@@ -263,9 +287,11 @@ monitor mode) at all times. This could be accomplished bythe fotlowing methods
 generate the protection checks that the hardware is missing.
 (C) Program executing in cloud server.
 (D) Open sourced user program.
-(E) ROM-based operating system</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) ROM-based operating system</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>硬體無特權模式，OS 要保持監督。可採哪些方法？A 用軟體解譯全部使用者程式；B 高階語言搭配編譯器插入缺少的保護檢查；C 在雲端跑；D 程式開源；E OS 放 ROM。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、B（B 需驗證程式來源及限制可執行內容）。</p>
 <p>解譯器控制每個指令的效果，可檢查記憶體、I/O 與資源。受信任的編譯器或載入器若能確保所有程式遵守軟體隔離且無法跳過檢查，也可在缺少硬體特權時約束。單純移到雲端、開源、把 OS 放唯讀媒體都無法阻止任意使用者機器碼操作裝置或改寫 RAM。</p>
@@ -276,9 +302,9 @@ generate the protection checks that the hardware is missing.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央108硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 13 , Consider a preemptive priorityscheduling algorithm based on dynamically changing
 priorities. Largerpriority numbers imply higher priority.
 When a process is waiting forthe CPU ()n the ready queue, but not running), its
@@ -299,9 +325,11 @@ What isthe algorithm that results from A&lt; B &lt; 0 ? Or A &gt; B &gt; 0 ?
 (B) FCFS
 (C) SJF
 (D)LIFO
-(E) Random</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Random</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>優先權數字越大越優先，行程等待時以 A 變化，執行時以 B 變化，新入 ready queue 為 0。A&lt;B&lt;0 與 A&gt;B&gt;0 各相當於何排程？A RR；B FCFS；C SJF；D LIFO；E Random。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> A&gt;B&gt;0 的 RR 是教材近似；連續時間可出現同優先權即互相超越，精確排程需時鐘與平手規則。</p>
 <p><strong>答案：</strong> 教材選 A&lt;B&lt;0 → D（搶占 LIFO）；A&gt;B&gt;0 → A（類 RR）。</p>
@@ -311,9 +339,9 @@ What isthe algorithm that results from A&lt; B &lt; 0 ? Or A &gt; B &gt; 0 ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. Consider a multiprocessor system and a multithreaded program written using the
+<div class="transcript"><div class="original-text">14. Consider a multiprocessor system and a multithreaded program written using the
 many-to-many threading model. Let the number of user-level threads in the
 program be more than the number of processors in the system. What are the lower
 performance implications of the following scenarios.
@@ -325,9 +353,11 @@ number of processors.
 number of processors but less than the number of userlevel threads.
 (D) The number of kernel threads allocated to the program is equal to two.
 (E) The number of kernel threads allocated to the program is greater than the
-number of processors and also greater than the number of userlevel threads.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+number of processors and also greater than the number of userlevel threads.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>多處理器 M:N 模型，使用者執行緒 U 多於處理器 P。分析核心執行緒 K 在 A K&lt;P、B K=P、C P&lt;K&lt;U、D K=2、E K&gt;U 且 K&gt;P 時的效能。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷問各情形的效能含意，未指明核心數及負載，不能以 D 或其他選項判定絕對快慢。</p>
 <p><strong>答案：</strong> 同時跑的上界 min(K,P,U)；K&lt;P 時會限制可利用的核心。</p>
@@ -337,9 +367,9 @@ number of processors and also greater than the number of userlevel threads.</cod
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. In a real computer system, neither the resources available nor the demands of
+<div class="transcript"><div class="original-text">15. In a real computer system, neither the resources available nor the demands of
 processes for resources are consistent over long periods (months). Resources break
 or are replaced, new processes come and go, new resources are bought and added
 to the system. If deadlock is controlled by the banker&#x27;s algorithm, which of the
@@ -351,9 +381,11 @@ deadlock), and under what circumstances?
 than allowed).
 (D) Decrease Max for one process (the process decides it does not need tha
 many resources)
-(E) Decrease the number of processes</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Decrease the number of processes</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>銀行家演算法下何時可安全做 A 增 Available；B 降 Available；C 增一行程 Max；D 降一行程 Max；E 減少行程數？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、D、E 在合法釋放模型下保安全；B、C 必須重做安全測試且通過。</p>
 <p>A 提高初始 Work，原安全序列照用。B 只能移除仍可用的資源，且新 Available 須通過安全性測試；C 更新該 Need 後同樣重測。D 須保證 Max≥現持 Allocation，或先合法釋放超出的配置；僅降低 Need 會保留原安全序列。E 移除行程時回收它的配置，原序列中刪掉它即可，因其他行程更早得到那些資源。若刪行程卻永久銷毀其配置，那是額外減少資源，也需再檢查。</p>
@@ -364,9 +396,9 @@ many resources)
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央108硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央108硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 16 · Consider the following page reference string:
 7 , 2 , 3 , 1 , 2 , 5 , 3 , 4 , 6 , 7 , 7 , 1 , 0 , 5 , 4 , 6 , 2 , 3 , 0 , 1.
 Assuming demand paging with three frames, hOW many page faults would occur fO 「
@@ -391,9 +423,11 @@ Select the correct answers.
 (B) 17 fo 「 LRU
 (C) 17 fo 「 F 0
 (D) 13 for LRU
-(E) 13 for optimail replacement</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) 13 for optimail replacement</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>頁序列 7,2,3,1,2,5,3,4,6,7,7,1,0,5,4,6,2,3,0,1，需求分頁與三個初始空頁框。A LRU18；B LRU17；C FIFO17；D LRU13；E OPT13。選正確項。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、C、E。</p>
 <p>序列 20 次。LRU 命中時將頁移到最近端，命中在第 5、11 次，故缺頁 18。FIFO 命中不改插入順序，命中第 5、7、11 次，故缺頁 17。OPT 缺頁要換出未來最晚再用或永不再用者；一個一致的平手處理下命中第 5、7、11、12、14、19、20 次，故缺頁 13。例如第 4 次取 1 時框為 {7,2,3}，下一次分別在第 10、5、7 次，用最晚的 7 作犧牲頁。</p>
@@ -402,16 +436,18 @@ Select the correct answers.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央108硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17 · Two threads from different processes share:
+<div class="transcript"><div class="original-text">17 · Two threads from different processes share:
 (A) Global variables
 (B) Heap
 (C) File descriptors
 (D) Program counter
-(E) None Ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None Ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>兩條分屬不同行程的執行緒共用什麼？A 全域變數；B heap；C file descriptors；D PC；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 預設資源模型選 E。</p>
 <p>不同 process 有各自的虛擬位址空間及檔案描述符表，PC 更是每一條執行緒自己的。主動共享記憶體、傳遞檔案描述符，或 fork 後各表指向同一 open file description，都要另外指定；共用底層開啟物件也不表示預設共用整張描述符表。</p>
@@ -420,16 +456,18 @@ Select the correct answers.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央108硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. CPU scheduling decisions maytake place when a process
+<div class="transcript"><div class="original-text">18. CPU scheduling decisions maytake place when a process
 (A) Switches from the running state to the waitingstate
 (B) Switches from the waiting state to the ready state
 (C) Switches from the ready state to the running state
 (D) Switches from the running state to the decision state
-(E) None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些狀態變更會觸發 CPU 排程決策？A running→waiting；B waiting→ready；C ready→running；D running→decision；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原選項 D 的 decision state 非標準狀態，若出題者本欲寫 ready 或 terminated，D 的判讀會改變。</p>
 <p><strong>答案：</strong> 按原印選 A、B。</p>
@@ -439,16 +477,18 @@ Select the correct answers.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央108硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. Choose the correct statements from the multip&#x27;e choices
+<div class="transcript"><div class="original-text">19. Choose the correct statements from the multip&#x27;e choices
 (A) A smaller page size leads to smaller page tables.
 (B) A smaller page size leadsto moreTLB misses.
 (C) The Round robin (RR) scheduling algorithm optimizes CPU throughput.
 (D) The Round robin (RR) scheduling algorithm is preemptive.
-(E) None ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A 較小頁讓頁表變小；B 較小頁導致更多 TLB misses；C RR 最佳化 CPU throughput；D RR 是搶占式；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> B 採同 TLB 大小、同工作集的教科書趨勢。較小頁不必然使每一條存取 trace 都增加 misses。</p>
 <p><strong>答案：</strong> 教材趨勢選 B、D；嚴格必然的選項為 D。</p>
@@ -458,17 +498,19 @@ Select the correct answers.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央108硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_108_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20. Choose the correct statements from the multiple choices regarding networking.
+<div class="transcript"><div class="original-text">20. Choose the correct statements from the multiple choices regarding networking.
 (A) ARP protocol is used to discover a MAC address, associated with a given IP
 address.
 (B) DNS translates domain names to IP addresses.
 (C)lPSec can be used in VPNs.
 (D) ICMP messages can be used for diagnose errors in 坦 operations.
-(E) None Ofthe above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None Ofthe above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 A ARP 用已知 IP 查 MAC；B DNS 將網域名轉為 IP；C IPsec 可用於 VPN；D ICMP 可協助診斷 IP 作業錯誤；E 以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、B、C、D。</p>
 <p>A 在 IPv4 的乙太網路上，用 ARP 解析同一鏈路上目標或下一跳 IPv4 位址的 MAC。<a href="https://www.rfc-editor.org/rfc/rfc826">RFC 826</a></p>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大102｜硬體逐題詳解</h1>
 <p>本卷共25題，已逐題分析全部題號。 其中13題提供答案與詳解，12題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/102/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,10 +22,10 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大102硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">According to the following program with fork() system call, explain what the output will be at Line A. Suppose all fork() system calls succeed.
- </code></pre>
+<div class="transcript"><div class="original-text">According to the following program with fork() system call, explain what the output will be at Line A. Suppose all fork() system calls succeed.
+ </div>
 <p>#include &lt;sys/types.h&gt;</p>
 <p>#include &lt;stdio.h&gt;</p>
 <p>#include &lt;unistd.h&gt;</p>
@@ -34,9 +36,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 (b) 15.
 (c) 25.
 (d) 40.
-(e) 45.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) 45.</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>兩次 fork 均成功，追蹤每個程序的 value 並問第 A 行印出哪個值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c) 25，整段有兩行 25。。</p>
 <p>初始程序第一次 fork 變兩個，各把 5 加到 15。這兩個程序都再 fork，每一對又各加 10 成 25。第二次 fork 的兩個子程序走 pid==0 分支，把自己的值改到 40 後退出，不印。另兩程序進 wait 後各印自己的 25，子程序的寫入不改父值。依題意視 wait 已正確宣告。</p>
@@ -47,10 +51,10 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大102硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大102硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">The following program uses the Pthreads API. What would be the output from the program at LINE C. Suppose the system program executes in a Linux system (kernel 3.2.0, x86_64) and with a very light load.
- </code></pre>
+<div class="transcript"><div class="original-text">The following program uses the Pthreads API. What would be the output from the program at LINE C. Suppose the system program executes in a Linux system (kernel 3.2.0, x86_64) and with a very light load.
+ </div>
 <p>#include &lt;pthread.h&gt;</p>
 <p>#include &lt;stdio.h&gt;</p>
 <p>int value=0; void *runner(void *param); int main(int argc, char *argv[]) { int pid; pthread_t tid, tid2; pthread_attr_t attr;</p>
@@ -61,9 +65,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 (b) 5.
 (c) 11.
 (d) 6.
-(e) 10.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) 10.</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在輕負載的 Linux，子程序開兩個 Pthread。每個讀 value 到 temp、加 5、睡兩秒、回寫。問兩個 join 後 C 行的輸出。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷括號不完整且程式本身有資料競爭；6 是常見時序的預期。</p>
 <p><strong>答案：</strong> 按題意通常 (d) 6；不能保證固定輸出。。</p>
@@ -73,16 +79,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大102硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements is incorrect?
+<div class="transcript"><div class="original-text">Which of the following statements is incorrect?
 (a) The Mac OS X kernel is based on the Mach microkernel.
 (b) Windows XP’s architecture is more monolithic than microkernel.
 (c) Linux kernel is based on the microkernel approach.
 (d) The guest OS must be modified to run on the paravirtualized hardware.
-(e) If a guest OS can be booted from an image file in the host operating system, we can simply copy the image file to another location and boot another guest OS.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) If a guest OS can be booted from an image file in the host operating system, we can simply copy the image file to another location and boot another guest OS.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選出核心架構及虛擬化的錯誤敘述。選項涉及 Mac OS X、Windows XP、Linux、半虛擬化的客體 OS，以及複製可開機映像。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)。。</p>
 <p>Linux 的教材分類是可載入模組的單體核心，許多核心服務同在核心位址空間。(a) XNU 有 Mach 基礎並結合 BSD 等元件，(b) XP 採混合設計，不把主要執行服務隔離成純微核心的使用者態伺服器。(d) 傳統半虛擬化客體會配合 hypercall 介面。(e) 就具備相容虛擬硬體、完整而一致的磁碟映像而言可複製來開機，實務上還要處理機器識別、設定與執行中的快照。</p>
@@ -91,16 +99,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大102硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements is incorrect regarding disks?
+<div class="transcript"><div class="original-text">Which of the following statements is incorrect regarding disks?
 (a) Performing a logical formatting on a disk means that we create a file system on it.
 (b) A soft error of disk means that some data bits in a sector have been corrupted but can be corrected.
 (c) The operation system can treat each partition of a disk as though it were a separate disk.
 (d) A network-attached storage is a private network connecting servers and storage units.
-(e) Compared with SCAN scheduling algorithm, C-SCAN provides a more uniform wait time.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Compared with SCAN scheduling algorithm, C-SCAN provides a more uniform wait time.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>找出磁碟敘述的錯誤項。比較邏輯格式化、可修正軟錯誤、磁碟分割、NAS 和 C-SCAN。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)。。</p>
 <p>(d) 把 NAS 與 SAN 混淆。NAS 一般透過網路提供檔案服務；連結主機與儲存裝置的專用儲存網路是 SAN 的典型描述。邏輯格式化建立檔案系統，軟錯誤可由 ECC 等修正，OS 可分別處理分割區。C-SCAN 固定一方向服務並回到起點，等待分布通常比兩方向服務的 SCAN 均勻。</p>
@@ -109,16 +119,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大102硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements is correct regarding allocating space to files?
+<div class="transcript"><div class="original-text">Which of the following statements is correct regarding allocating space to files?
 (a) Indexed allocation supports direct access but suffers from external fragmentation.
 (b) Linked allocation allows the blocks of a file to be scattered anywhere on the disk and is very efficient in performing random access in a file.
 (c) Contiguous allocation suffers from internal fragmentation but is very efficient in performing random access in a file.
 (d) The file-allocation table (FAT) can result in a significant number of disk head seeks, unless the FAT is cached.
-(e) Regarding pointer overhead, linked allocation suffers from wasted space more severely than indexed allocation.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Regarding pointer overhead, linked allocation suffers from wasted space more severely than indexed allocation.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在索引、鏈結、連續配置、FAT 磁頭尋道和指標開銷的選項中選正確敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (c) 若納入檔尾區塊的空間浪費也可成立；(d) 是原題單選的典型預期。</p>
 <p><strong>答案：</strong> 按教材區分，預期 (d)。。</p>
@@ -130,16 +142,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大102硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大102硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">The ideal one way hash function is collision free. Given y=h(x). Suppose x is of infinite length and y is of 8 bits. What is the probability that two different inputs, x and x′, of the hash function collide?
+<div class="transcript"><div class="original-text">The ideal one way hash function is collision free. Given y=h(x). Suppose x is of infinite length and y is of 8 bits. What is the probability that two different inputs, x and x′, of the hash function collide?
 (a) 0
 (b) 1
 (c) 1/8
 (d) 1/128
-(e) 1/256</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) 1/256</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>8 位元輸出的理想單向雜湊，兩個相異輸入發生碰撞的機率？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採均勻獨立輸出模型；原卷的 collision free 不是有限輸出的字面性質。</p>
 <p><strong>答案：</strong> (e) 1/256。。</p>
@@ -149,10 +163,10 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大102硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Consider the following program:
- </code></pre>
+<div class="transcript"><div class="original-text">Consider the following program:
+ </div>
 <p>#include &lt;stdio.h&gt;</p>
 <p>#define BUFFER_SIZE 256 int main(int argc, char *argv[]) { char buffer[BUFFER_SIZE]; if (argc &lt; 2) return -1; else { __________________; /*fill in the right instruction herein*/ return 0; } }</p>
 <pre><code data-language=""> 
@@ -161,9 +175,11 @@ To avoid the security problem, what will be the best choice of instruction to fi
 (b) strcopy(buffer, argv[2]);
 (c) strncpy(buffer, argv[1], sizeof(buffer));
 (d) strncpy(buffer, argv[1], sizeof(buffer)-1);
-(e) strncpy(buffer, argv[1], sizeof(buffer)+1);</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) strncpy(buffer, argv[1], sizeof(buffer)+1);</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把命令列第一個引數複製到 256 位元組的 buffer。哪個選項較能避免安全問題？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷 (a)(b) 寫 strcopy；(d) 仍需額外寫終止位元才保證可用。</p>
 <p><strong>答案：</strong> 預期 (d)，若要安全地當 C 字串用還須補最後的 NUL。。</p>
@@ -173,16 +189,18 @@ To avoid the security problem, what will be the best choice of instruction to fi
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大102硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which one of the following statements is TRUE?
+<div class="transcript"><div class="original-text">Which one of the following statements is TRUE?
 (a) From the point of view of a network service provider, latency is a suitable metric to measure the performance of the network service server.
 (b) Mini-computer has disappeared from the computer market since main-frame computers have been well designed to have much more computing power than mini-computers.
 (c) The CPU operating clock rate has not been continuously and significantly improved these years because Moor’s law has been invalidate since several years ago.
 (d) CPU and RF/analog designs are generally regarded as two main streams/representatives that can represent the semiconductor technology level of a nation.
-(e) With the fixed number of defects per area, a small die-area IC design has better manufacture yield than the big die-area one.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) With the fixed number of defects per area, a small die-area IC design has better manufacture yield than the big die-area one.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選出效能衡量、電腦市場、CPU 時脈、半導體能力、晶粒面積與良率的正確敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (a) 的「suitable」過寬；按傳統教材單選重點取 (e)。</p>
 <p><strong>答案：</strong> 單選預期 (e)。。</p>
@@ -194,16 +212,18 @@ To avoid the security problem, what will be the best choice of instruction to fi
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大102硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大102硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which one of the following statements is incorrect?
+<div class="transcript"><div class="original-text">Which one of the following statements is incorrect?
 (a) With the same ISA and circuit design, the CPU with higher clock rate does not necessarily run through a program in shorter runtime than the CPU with lower clock rate.
 (b) Million Instructions Per Second (MIPS) is not a unfair metric to compare the performances of two computers because MIPS metric only counts the number of executed instructions but does not consider the CPU idle time for stalling CPU requested by cache miss.
 (c) Programming languages and compilers heavily influence the number of executed machine instructions per operation.
 (d) Algorithms determine the number of executed operations.
-(e) Computer A runs through program B with 50 seconds, where 20 and 30 seconds are for integer and floating computations respectively. Computer A is promoted by replacing a new CPU running faster by two times and three times in integer and floating point operations respectively. New computer A can run through program B faster than the old one by 2.5 times.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Computer A runs through program B with 50 seconds, where 20 and 30 seconds are for integer and floating computations respectively. Computer A is promoted by replacing a new CPU running faster by two times and three times in integer and floating point operations respectively. New computer A can run through program B faster than the old one by 2.5 times.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在時脈、MIPS 指標、編譯與演算法、整數及浮點部分加速的敘述中找錯。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)。。</p>
 <p>MIPS 是實際指令數除以實際執行時間（再除 10⁶），快取停頓會進入分母；而較高 MIPS 可只是執行了更多較簡單的指令，因此不能一般性比較不同 ISA/程式。(a) 即使電路與 ISA 相同，外部記憶體等條件可使 CPI 不同；若連總週期數都固定才必然更快。(c)、(d) 分別影響實際機器指令與演算法運算量。(e) 新時間 20/2+30/3=20 秒，加速 2.5 倍。</p>
@@ -212,14 +232,14 @@ To avoid the security problem, what will be the best choice of instruction to fi
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大102硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given the values of registers $t0 and $t1 in the table below, which of following statements is correct.
+<div class="transcript"><div class="original-text">Given the values of registers $t0 and $t1 in the table below, which of following statements is correct.
  
 $t0 = 0xAAAAAAAA
 $t1 = 0x22222222
  
-(a) For the initial values of registers in the table above, the value of $t2 will become 0x55555552 after the execution of code sequence below.</code></pre>
+(a) For the initial values of registers in the table above, the value of $t2 will become 0x55555552 after the execution of code sequence below.</div>
 <p>sll $t2, $t0, 3 or  $t2, $t2, $t1</p>
 <pre><code data-language="">(b) For the initial values of registers in the table above, the value of $t2 will become 0x37777777 after the execution of code sequence below.</code></pre>
 <p>srl $t2, $t0, 3 or  $t2, $t2, $t1</p>
@@ -229,9 +249,11 @@ $t1 = 0x22222222
 <p>slt $t2, $t0, $t1</p>
 <pre><code data-language="">(e) For the initial values of registers in the table above, the value of $t2 will become 1 after the execution of instruction below.</code></pre>
 <p>sltu $t2, $t0, $t1</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 t0=0xAAAAAAAA、t1=0x22222222 下，比較左移、邏輯右移後 OR，以及帶符號與無符號小於指令的結果。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b) 0x37777777。。</p>
 <p>(a) 左移 3 截斷得 0x55555550，再 OR 得 0x77777772。(b)、(c) 邏輯右移補 0，得 0x15555555，再 OR 是 0x37777777。(d) signed 下 t0 的最高位為 1，為負數，小於正的 t1，slt 輸出 1。(e) unsigned 下 t0 較大，sltu 輸出 0。</p>
@@ -240,16 +262,18 @@ $t1 = 0x22222222
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大102硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Suppose the program counter (PC) is at address 0x80000000, which of following statements is incorrect.
+<div class="transcript"><div class="original-text">Suppose the program counter (PC) is at address 0x80000000, which of following statements is incorrect.
 (a) It is possible to use one branch instruction to get to address 0x7fffff00
 (b) It is possible to use one jump instruction to get to address 0x7fffff00
 (c) It is possible to use one branch instruction to get to address 0x80000040
 (d) It is possible to use one branch instruction to get to address 0x80010000
-(e) It is possible to use one jump instruction to get to address 0x8fff0000</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) It is possible to use one jump instruction to get to address 0x8fff0000</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>PC=0x80000000，判斷用一條 branch 或 jump 到題列目標位址，哪個不可行？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 把 jump 解為偽直接 j，而非已備地址的 jr。</p>
 <p><strong>答案：</strong> 按立即跳躍 j，(b) 不可行。。</p>
@@ -259,17 +283,19 @@ $t1 = 0x22222222
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大102硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Consider the following sequence of actual outcomes for a branch, where T means the branch is taken, N means not taken, which of following statements is incorrect?
+<div class="transcript"><div class="original-text">Consider the following sequence of actual outcomes for a branch, where T means the branch is taken, N means not taken, which of following statements is incorrect?
 T-T-N-T-N-N-N-T-N
 (a) It will be mispredicted five times if we always predict the branch outcomes as taken.
 (b) It will be mispredicted four times if we always predict the branch outcomes as NOT taken.
 (c) It will be mispredicted four times if a 1-bit predictor is used and this predictor is initialized as taken.
 (d) It will be mispredicted five times if 1-bit predictor is used and this predictor is initialized as taken.
-(e) It will be mispredicted four times if a 2-bit predictor is used and this predictor is initialized as taken.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) It will be mispredicted four times if a 2-bit predictor is used and this predictor is initialized as taken.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>實際分支是 T,T,N,T,N,N,N,T,N。比較固定、1 位元與 2 位元預測的錯誤次數，找錯。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)。。</p>
 <p>總共有 4 T、5 N，固定 T 錯 5，固定 N 錯 4。1 位元初始 T，之後預測前一次結果，錯在第 3、4、5、8、9 次，共 5。2 位元飽和計數器初始任一 taken 狀態，前兩個 T 後都在強 T；錯在第 3、5、6、8 次，共 4。</p>
@@ -280,16 +306,18 @@ T-T-N-T-N-N-N-T-N
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大102硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大102硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements are correct?
+<div class="transcript"><div class="original-text">Which of the following statements are correct?
 (a) Java interpreter interprets the java bytecode operations one at a time.
 (b) The CLR is the implementation of the .NET virtual machine. It interprets the Microsoft intermediate language instructions one at a time.
 (c) You can use printf() function in the Linux system call implementation.
 (d) Normal instructions for the virtual machine can execute directly on the hardware and only the privileged instructions must be simulated.
-(e) Named pipes are referred to as FIFOs in UNIX systems. Once created, they appear as typical files in the file system.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Named pipes are referred to as FIFOs in UNIX systems. Once created, they appear as typical files in the file system.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選出關於 Java 直譯、CLR、Linux 系統呼叫實作、虛擬機指令、具名管線的正確敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (d) 採典型直接執行虛擬化；(e) 的 typical files 解為可見路徑而非 regular file。</p>
 <p><strong>答案：</strong> 教材預期 (a)、(d)、(e)。。</p>
@@ -299,11 +327,11 @@ T-T-N-T-N-N-N-T-N
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大102硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">When implementing the monitor with the signal and wait execution method, which of the following statements are correct? Assume for each monitor, a semaphore mutex (initialized to 1) is provided. Two semaphore variables next and x_sem are initialized to 0 and two integers next_count and x_count are initialized to 0.
+<div class="transcript"><div class="original-text">When implementing the monitor with the signal and wait execution method, which of the following statements are correct? Assume for each monitor, a semaphore mutex (initialized to 1) is provided. Two semaphore variables next and x_sem are initialized to 0 and two integers next_count and x_count are initialized to 0.
  
-Each external procedure F is replaced by:</code></pre>
+Each external procedure F is replaced by:</div>
 <p>wait(mutex); ... Body of F ... if (next_count&gt;0) signal(next); else signal(mutex);</p>
 <pre><code data-language="">x.wait() is implemented as:</code></pre>
 <p>x_count++; if (next_count&gt;0) /* Line A*/ else /* Line B*/ wait(x_sem); x.count--;</p>
@@ -314,9 +342,11 @@ Each external procedure F is replaced by:</code></pre>
 (b) The statement of Line B is signal(next);
 (c) The statement of Line B is signal(mutex);
 (d) The statement of Line C is signal(x_sem);
-(e) The statement of Line A is wait(mutex);</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The statement of Line A is wait(mutex);</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以信號量實作 signal-and-wait monitor，填 A、B、C 並選正確的選項。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)、(d)。A=signal(next)，B=signal(mutex)，C=signal(x_sem)。。</p>
 <p>在 x.wait，呼叫者先增加條件等待人數，再讓出 monitor。若有被掛起的 signaler 就喚醒 next，否則釋放 mutex 給外部；自己再等 x_sem。在 x.signal 且有等待者時，喚醒一名條件等待者，signaler 進 next 等到對方釋出 monitor，保持同時一方執行。原版 x.count-- 按前面變數名應為 x_count--。</p>
@@ -325,16 +355,18 @@ Each external procedure F is replaced by:</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大102硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements are correct?
+<div class="transcript"><div class="original-text">Which of the following statements are correct?
 (a) Absolute code can be generated if we know where the process will reside in memory at compile time.
 (b) A logical address is generated by CPU while a physical address is an address seen by the memory unit.
 (c) Inverted page table is very efficient in searching for a match but inefficient in space used for storing page tables.
 (d) Paging may suffer from external fragmentation while segmentation may suffer from internal fragmentation.
-(e) Paging is a memory-management scheme that allows the physical address space of a process to be noncontiguous.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Paging is a memory-management scheme that allows the physical address space of a process to be noncontiguous.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選出絕對碼、邏輯/實體位址、反向頁表、分頁及分段破碎的正確敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(b)、(e)。。</p>
 <p>編譯時已知放置處可生成絕對碼。CPU 產生邏輯位址，MMU 轉換為記憶體端使用的實體位址。反向頁表按實體框存一筆可省空間，反查虛擬頁需雜湊或 TLB 等輔助。標準分頁避免實體連續需求，可能有頁末內部破碎；可變長分段主要面臨外部破碎。</p>
@@ -345,16 +377,18 @@ Each external procedure F is replaced by:</code></pre>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大102硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大102硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which of the following statements are incorrect?
+<div class="transcript"><div class="original-text">Which of the following statements are incorrect?
 (a) CPU utilization is low when thrashing happens. Therefore, when thrashing happens, we should increase the degree of multiprogramming.
 (b) The Optimal page-replacement algorithm results in the lowest page-fault rate of all algorithms but is difficult to implement because it requires future knowledge.
 (c) The copy-on-write mechanism decreases the used physical memory shared between two processes, of which one is parent and the other is child.
 (d) For a memory-mapped file, we can use the memory read/write instructions to access its content.
-(e) The page fault rate of a running process has nothing to do with the program structure of the running process.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The page fault rate of a running process has nothing to do with the program structure of the running process.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>找錯。涉及 thrashing、OPT、寫入時複製、記憶體映射檔及程式結構與缺頁率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (c) 的 shared 可修飾用量或解為手段；兩種讀法已分列。</p>
 <p><strong>答案：</strong> (a)、(e) 明確錯；(c) 依句子解讀。。</p>
@@ -364,16 +398,18 @@ Each external procedure F is replaced by:</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大102硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Consider a group of n users and each user shares a secret key with every other user using a symmetric cryptosystem. In other words, each pair of users will share a unique key. Choose the correct ones in the following statements:
+<div class="transcript"><div class="original-text">Consider a group of n users and each user shares a secret key with every other user using a symmetric cryptosystem. In other words, each pair of users will share a unique key. Choose the correct ones in the following statements:
 (a) Each user need to keep n-1 keys.
 (b) Each user need to keep n keys.
 (c) The total number of different keys kept in the group is n(n-1)/2.
 (d) The total number of different keys kept in the group is n(n-1).
-(e) The total number of keys kept in the group is n(n-1).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The total number of keys kept in the group is n(n-1).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>n 個使用者，每對共用一把不重複的對稱金鑰。問單人保存量、全體相異金鑰數和所有保存副本數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(c)、(e)。。</p>
 <p>每人和其餘 n−1 人各一把，單人保存 n−1。不同金鑰對應無序人對，共 C(n,2)。每把兩端各存一份，若將保存副本加總得到 2C(n,2)=n(n−1)，這是 (e) 與 (d) 的區別。</p>
@@ -382,9 +418,9 @@ Each external procedure F is replaced by:</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大102硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">In the RSA asymmetric cryptosystem,
+<div class="transcript"><div class="original-text">In the RSA asymmetric cryptosystem,
 n = pq;
 ed mod (p-1)(q-1) = 1, where e is the public key, and d is the private key.
 Encrypting plaintext: C = Mᵉ mod n;
@@ -394,9 +430,11 @@ Choose the correct statements:
 (b) p is public information
 (c) q must be a prime number
 (d) M must be relatively prime to n
-(e) (p-1)(q-1) is public information</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) (p-1)(q-1) is public information</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>RSA 題。依題示選出模數、質因數、明文互質條件與 φ(n) 的正確敘述。原卷解密式把指數也印為 e。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷解密指數印成 e；依標準 RSA 的 d 解題。</p>
 <p><strong>答案：</strong> 按標準 RSA 選 (a)、(c)。。</p>
@@ -406,16 +444,18 @@ Choose the correct statements:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大102硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Each bit’s carry out of a carry lookahead adder (CLA) is a function of each bit’s generate, propagate, and carry in signals. Consider a two-level 9-bit CLA that is composed of several 3-bit CLA units with c₀ as the carry in and c₁ to c₉ as the carry outs. Each CLA unit realizes 3-bit group generate and group propagate functions based on 3-bit inputs. A signal is regarded validate if its value is correct; or, it is regarded as invalidate. Signals gᵢ and pᵢ are the generate and propagate signals at bit i while Gᵢ₋ⱼ and Pᵢ₋ⱼ are the group generate and group propagate signals associated with bits i to j. Assume all input signals have been available, which ones of the following statements are correct?
+<div class="transcript"><div class="original-text">Each bit’s carry out of a carry lookahead adder (CLA) is a function of each bit’s generate, propagate, and carry in signals. Consider a two-level 9-bit CLA that is composed of several 3-bit CLA units with c₀ as the carry in and c₁ to c₉ as the carry outs. Each CLA unit realizes 3-bit group generate and group propagate functions based on 3-bit inputs. A signal is regarded validate if its value is correct; or, it is regarded as invalidate. Signals gᵢ and pᵢ are the generate and propagate signals at bit i while Gᵢ₋ⱼ and Pᵢ₋ⱼ are the group generate and group propagate signals associated with bits i to j. Assume all input signals have been available, which ones of the following statements are correct?
 (a) A number of 4 CLA units in total are required to assemble the two-level 9-bit CLA.
 (b) Carry outs c₁, c₂ and c₃ become validate earlier than other carry out signals.
 (c) G₀₋₂=g₂+p₂g₁+p₂p₁g₀ and P₀₋₂=p₂p₁p₀.
 (d) Carry outs c₄ and c₅ become validate earlier than c₆.
-(e) Assume the delays of each NOT, isolated AND, XOR, AND-OR structure gates are 1, 2, 2, and 3 time units respectively, and the sum is realized by 2 XOR gates while the propagate is realized by a XOR gate. Then the longest delay of the 2-level 9-bit CLA is the 12 time units.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Assume the delays of each NOT, isolated AND, XOR, AND-OR structure gates are 1, 2, 2, and 3 time units respectively, and the sum is realized by 2 XOR gates while the propagate is realized by a XOR gate. Then the longest delay of the 2-level 9-bit CLA is the 12 time units.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>9 位元兩級超前進位以 3 位元 CLA 群組構成。判斷單元數、進位就緒順序、組生成/傳播公式，以及給定閘延遲時的最長延遲。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (b)、(d) 的嚴格先後取決於群組進位有無直接旁路；主答明定典型配置。</p>
 <p><strong>答案：</strong> 採最低組直接形成 c₃ 的典型路線，(a)、(b)、(c)；(e) 按題給閘延遲是 13 而非 12。。</p>
@@ -427,18 +467,20 @@ Choose the correct statements:
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大102硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大102硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which ones of the following statements are correct?
+<div class="transcript"><div class="original-text">Which ones of the following statements are correct?
 (a) The biased exponents in IEEE standard 754 demand signed number exponent comparison.
 (b) The number with all bits in exponent and fraction fields being 1 is referred to as infinity in IEEE standard 754.
 (c) The fraction and exponent parts of the smallest positive single precision denormalized number in IEEE standard 754 are both 0.
 (d) The right figure shows partial design for the first three steps of a floating-point adder. Assume N1=3.63×10¹⁰ and N2=2.28×10⁷. (m1,m2,m3,m4)=(0,1,0,3).
 (e) Floating-point unit (FPU) was called co-processor before because CPU and FPU were manufactured into two independently chips. Currently modern CPU and FPU have been designed and integrated together in a single chip.
  
-[Figure connections: m1 selects exponent N1 (0) or N2 (1); m2 selects fraction N1 (0) or N2 (1) for shifting; m3 selects fraction N1 (0) or N2 (1) for the direct ALU input; m4 is the shift amount.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Figure connections: m1 selects exponent N1 (0) or N2 (1); m2 selects fraction N1 (0) or N2 (1) for shifting; m3 selects fraction N1 (0) or N2 (1) for the direct ALU input; m4 is the shift amount.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 IEEE 754 偏移指數、無窮/NaN、最小次正規數、浮點加法器對齊控制和 FPU 整合。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (d) 未明定對齊用的底數，十進位及二進位答案不同。</p>
 <p><strong>答案：</strong> 按題示十進位科學記號直接對齊，(d)、(e)；若假設二進位 IEEE 對齊，(d) 錯。。</p>
@@ -448,18 +490,20 @@ Choose the correct statements:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q21及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大102硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Which ones of the following statements are correct?
+<div class="transcript"><div class="original-text">Which ones of the following statements are correct?
 (a) Consider the code sequence {k=10; while (k &gt;= 1) {Dat[k] = Dat[k] + 2; k-- ;}}; spatial locality occurs on accessing variable k.
 (b) Consider the above code sequence; spatial locality occurs on accessing array Dat.
 (c) Assume a compiler does not have any optimization technique; Consider two sequential code sequences: Code 1: for (i=0; i&lt;maxX;i++) for (j=0; j&lt;maxY;j++) Dat[i][j]++;
 Code 2: for (j=0; j&lt;maxY;j++) for (i=0; i&lt;maxX;i++) Dat[i][j]++;
 The performances of two sequential codes are the same since modern cache design has very high cache hit rate (almost near 100%) and thus memory access time can be reduced significantly.
 (d) Consider 32-bit word-addressing and a 32-word (only data) direct-mapped cache with 4-word blocks. The address sequence for data accessing is (0, 40, 80, 340, 56, 68, 172, 348, 48, 80). A conflict miss occurs for the last access (address 80).
-(e) Continue statement (d). If the cache size is increased by 4 words (36 words in total), a cache hit occurs for the last access (address 80). As compared to the accessing result of 36-word cache, the miss for the last access to the 32-word cache (in statement (d)) can be regarded as a capacity miss.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Continue statement (d). If the cache size is increased by 4 words (36 words in total), a cache hit occurs for the last access (address 80). As compared to the accessing result of 36-word cache, the miss for the last access to the 32-word cache (in statement (d)) can be regarded as a capacity miss.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 k 與陣列 Dat 的區域性、二維走訪順序，以及題給 10 筆位址在 32 與 36 字直接映射快取的未命中類型。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)、(d)。。</p>
 <p>重用同一個 k 是時間區域性；Dat[k] 鄰接位址為空間區域性。列優先配置時，Code 1 的內圈連續，Code 2 跨列，命中率與性能可能不同。位址除以 4 得區塊 0,10,20,85,14,17,43,87,12,20。八列直接映射時，20 與 12 都映到索引 4，故最後 20 miss。兩次 20 之間只有 6 個不同區塊，八列全相連 LRU 仍可命中，故是 conflict。若允許九列以區塊 mod 9 映射，最後 20 確會命中，但那不能改變八列 miss 的 3C 分類。</p>
@@ -470,9 +514,9 @@ The performances of two sequential codes are the same since modern cache design 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大102硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q22及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大102硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">A system has a 16-bit virtual address size with 256B pages and a 16-bit byte addressing physical memory with physically index 2-way set associative data cache (LRU replacement policy) of 512B cache size and 16B blocks. The first six accesses to the page table are: 0x1332, 0xad58, 0x0162, 0x2ea9, 0x813d, 0x9f5a. The system uses a single level page table. Assume the TLB and data cache are initially empty and their contents have been updated accordingly by the first six accesses (page table is shown below; VPN: virtual page number, PPN: physical page number). The CPU includes a fully associative TLB with 2 entries and an LRU replacement policy. Data reads from the following virtual addresses are performed (in the order listed): 0x813f, 0x136f, 0x2e5f, 0x9f50, 0x1370. Which ones of following statements are correct?
+<div class="transcript"><div class="original-text">A system has a 16-bit virtual address size with 256B pages and a 16-bit byte addressing physical memory with physically index 2-way set associative data cache (LRU replacement policy) of 512B cache size and 16B blocks. The first six accesses to the page table are: 0x1332, 0xad58, 0x0162, 0x2ea9, 0x813d, 0x9f5a. The system uses a single level page table. Assume the TLB and data cache are initially empty and their contents have been updated accordingly by the first six accesses (page table is shown below; VPN: virtual page number, PPN: physical page number). The CPU includes a fully associative TLB with 2 entries and an LRU replacement policy. Data reads from the following virtual addresses are performed (in the order listed): 0x813f, 0x136f, 0x2e5f, 0x9f50, 0x1370. Which ones of following statements are correct?
  
 | VPN | PPN | VPN | PPN |
 | --- | --- | --- | --- |
@@ -484,9 +528,11 @@ The performances of two sequential codes are the same since modern cache design 
 (b) The required number of bits for index and tag in physical address are 4 and 8 bits respectively.
 (c) Data access to 0x813f has access hit in TLB and cache.
 (d) Data access to 0X9f50 has access miss in TLB and access hit in cache.
-(e) Data access to 0X1370 has access miss in TLB and cache.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Data access to 0X1370 has access miss in TLB and cache.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>16 位虛擬與實體位址，頁 256 B；兩項 LRU TLB，資料快取 512 B、16 B 區塊、二路 LRU、實體索引。用題表先跑六筆暖機，再追蹤五次讀取與欄位位數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)–(e) 全對。。</p>
 <p>256 B 頁使 VPN/offset 各 8。512/(16·2)=16 組，cache offset/index/tag=4/4/8。暖機後 TLB 從舊至新是 [81,9f]；組 3 的標籤 [45,8a]，組 5 的標籤 [7e,cd]，組 6 有 27，組 A 有 e8。後續如下（十六進位）：</p>
@@ -497,9 +543,9 @@ The performances of two sequential codes are the same since modern cache design 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q23及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大102硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">For the Single-Cycle MIPS CPU shown below, which of following statements are correct?
+<div class="transcript"><div class="original-text">For the Single-Cycle MIPS CPU shown below, which of following statements are correct?
  
 [Original datapath. Cut A marks the line from register Read data 2 to Data memory Write data. Cut B marks the sign-extension output on its way to ALUSrc input 1 and Shift left 2. RegDst input 0 is instruction [20:16], and MemtoReg input 1 is data memory Read data.]
  
@@ -507,9 +553,11 @@ The performances of two sequential codes are the same since modern cache design 
 (b) If the path labeled B has been cut, the instructions lw, sw and beq may fail.
 (c) If the control signal ALUsrc is stuck on 0, the instructions lw, sw, and beq may fail to run correctly.
 (d) If the control signal RegDst is stuck on 0, the instructions lw and sw still can run correctly.
-(e) If the control signal MemToReg is stuck on 1, the instructions add, sub, lw, and slt may fail to run correctly.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) If the control signal MemToReg is stuck on 1, the instructions add, sub, lw, and slt may fail to run correctly.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依單週期 MIPS 原圖，判斷切斷 A/B 或控制線 ALUSrc、RegDst、MemToReg 固定時，各指令是否可能失常。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)、(d)。。</p>
 <p>A 是寫入資料記憶體的 Read data 2 路線，切斷會壞 sw，故 (a) 錯。B 切掉符號延伸的值，lw/sw 的位移與 beq 的目標位移都可能錯。(c) ALUSrc=0 讓 ALU 比較兩暫存器，正是 beq 所需；目標位移另一路，故只有 lw/sw 受影響。(d) lw 正是寫 rt（RegDst=0），sw 不寫暫存器。(e) MemToReg=1 是 lw 所需的記憶體資料，故 lw 不在會壞的那一組。</p>
@@ -520,13 +568,13 @@ The performances of two sequential codes are the same since modern cache design 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大102硬體原卷第8頁" loading="lazy"></a></p>
 <p>原卷PDF第9頁，請依本節題號Q24及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大102硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Given the pipelined MIPS CPU below where assume both forwarding and stall mechanisms have been designed, which of following statements are correct?
+<div class="transcript"><div class="original-text">Given the pipelined MIPS CPU below where assume both forwarding and stall mechanisms have been designed, which of following statements are correct?
  
 [Original pipeline drawing, p. 9: cut A is on the MEM/WB write-back value route from the final mux to the ALU operand muxes; cut B is on the EX/MEM ALU-result route back to the operand muxes.]
  
-(a) Assume the path labeled A has been cut, the following code snippet will fail.</code></pre>
+(a) Assume the path labeled A has been cut, the following code snippet will fail.</div>
 <p>add $s2, $s0, $s1 add $s3, $s0, $s2</p>
 <pre><code data-language="">(b) Assume the path labeled A has been cut, the following code snippet will fail.</code></pre>
 <p>add $t1, $t1, $s2 add $t1, $t0, $t2 add $s2, $s1, $t1</p>
@@ -536,9 +584,11 @@ The performances of two sequential codes are the same since modern cache design 
 <p>lw  $s0, 4($t1) add $s2, $s0, $s1</p>
 <pre><code data-language="">(e) Assume the path labeled B has been cut, the following code snippet will fail.</code></pre>
 <p>lw  $s0, 4($t1) add $s2, $s0, $s1</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題圖有轉送與停頓。判斷切 A 或 B 後，哪些題列 MIPS 指令序列會失效。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)、(d)。。</p>
 <p>沿圖確認 A 從最右寫回 mux 回 ALU，B 從 EX/MEM 的 ALU 結果回 ALU。(a) 相鄰 add 的結果走 B，A 斷仍可。(b)、(c) 最後 add 要用中間 add 寫的最新 $t1，即使較舊 $t1 也在 MEM/WB，應選 B，故 B 斷才會壞。lw 後一條 add 停一拍後，需要由 MEM/WB 取得 load 結果，切 A 會壞，切 B 不會。按題意既有控制不會在路徑故障後自行加停頓。</p>
@@ -549,19 +599,21 @@ The performances of two sequential codes are the same since modern cache design 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大102硬體原卷第9頁" loading="lazy"></a></p>
 <p>原卷PDF第10頁，請依本節題號Q25及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大102硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_102_%E7%A1%AC%E9%AB%94/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Consider the code sequence below, where we predict beq as taken, but actually it is NOT taken, which of following statements are correct?
- </code></pre>
+<div class="transcript"><div class="original-text">Consider the code sequence below, where we predict beq as taken, but actually it is NOT taken, which of following statements are correct?
+ </div>
 <p>lw  $s0, 0($t0) lw  $s1, 0($t0) beq $s0, $s1, L1 add $s2, $s0, $s1</p>
 <pre><code data-language=""> 
 (a) For the pipelined MIPS CPU which has data forwarding mechanism and the branch outcome is determined in MEM stage, it takes 8 cycles to complete the execution of the above code sequence.
 (b) For the pipelined MIPS CPU which has data forwarding mechanism and the branch outcome is determined in MEM stage, it takes 12 cycles to complete the execution of the above code sequence.
 (c) For the pipelined MIPS CPU which has data forwarding mechanism and the branch outcome is determined in ID stage, it takes 7 cycles to complete the execution of the code sequence.
 (d) For the pipelined MIPS CPU which has data forwarding mechanism and the branch outcome is determined in ID stage, it takes 11 cycles to complete the execution of the above code sequence.
-(e) For the pipelined MIPS CPU which has data forwarding mechanism and the branch outcome is determined in ID stage, it takes 10 cycles to complete the execution of the above code sequence.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) For the pipelined MIPS CPU which has data forwarding mechanism and the branch outcome is determined in ID stage, it takes 10 cycles to complete the execution of the above code sequence.</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五級 MIPS、有轉送，beq 預測跳轉但實際不跳。分別求在 MEM 或 ID 決定結果時，四條指令完成需幾拍。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷兩次讀相同位址；按明訂的分支結果計算，或理解成兩次讀值之間可改變。</p>
 <p><strong>答案：</strong> (b)、(d)，MEM 決定 12 拍，ID 決定 11 拍。。</p>

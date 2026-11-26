@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大115｜數學逐題詳解</h1>
 <p>本卷共10題，已逐題分析全部題號。 其中8題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E5%8F%B0%E5%A4%A7/115/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,14 +21,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大115數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Consider a 2-dimensional random walk. The starting state is (0,0). In
+<div class="transcript"><div class="original-text">(10%) Consider a 2-dimensional random walk. The starting state is (0,0). In
 general, if the current state is (i, j), it can move to state (i + I,j + 1) ,
 (i + I, j — 1), (i — I, j -F I), (i — 1, j — 1), or (i, j). What is the number of
-possible states after n steps?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+possible states after n steps?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>二維random walk由(0,0)開始。目前為(i,j)時，可移到(i+1,j+1)、(i+1,j−1)、(i−1,j+1)、(i−1,j−1)，或原地(i,j)。經n步後共有多少種可能狀態？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：n²+(n+1)²=2n²+2n+1。</strong></p>
 <p>每次可往四個對角方向移動，或原地不動。若真正移動k次，兩座標都在−k到k之間，且皆與k同奇偶；各有k+1種可能，兩座標方向可獨立選，因此有(k+1)²個位置。相同奇偶的較小k集合包含在較大k集合中。對n步，只需合併k=n與k=n−1兩個不同奇偶的最大集合，兩者不交，因此總數(n+1)²+n²。n=0亦得到1。不要把5ⁿ條路徑當作不同終點，許多路徑會抵達同一位置。</p>
@@ -35,12 +39,14 @@ possible states after n steps?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大115數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Let there be N functions from A to {I, 2,3,4,5,6,7,8,9), where A isa set of
-functions from {1, 2,3,4,5) to {1, 2,3,4,5,6). Calculate Nmod 11:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. (10%) Let there be N functions from A to {I, 2,3,4,5,6,7,8,9), where A isa set of
+functions from {1, 2,3,4,5) to {1, 2,3,4,5,6). Calculate Nmod 11:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A是所有由{1,2,3,4,5}映至{1,2,3,4,5,6}的函數所成集合。若從A映至{1,2,3,4,5,6,7,8,9}的函數共有N個，求N mod11。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：9。</strong></p>
 <p>A是從5元素集合到6元素集合的所有函數，因此|A|=6⁵=7776。再從A到9元素集合的函數數N=9^7776。模11時，9、9²、9³、9⁴、9⁵的餘數依序9、4、3、5、1，週期5。7776≡1 mod5，故N≡9 mod11。</p>
@@ -49,12 +55,14 @@ functions from {1, 2,3,4,5) to {1, 2,3,4,5,6). Calculate Nmod 11:</code></pre></
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大115數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Derive the solution for an that satisfies the recurrence equation an =
-6an_1 — II an—2 + 6 an—3 with ao = I, al = 2, and al = 2:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. (10%) Derive the solution for an that satisfies the recurrence equation an =
+6an_1 — II an—2 + 6 an—3 with ao = I, al = 2, and al = 2:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求aₙ=6aₙ₋₁−11aₙ₋₂+6aₙ₋₃的解。原卷給a₀=1、a₁=2、a₁=2；最後初值下標重複，依原文保留。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>題幹待確認。</strong>目前PDF的初值重複a₁、缺a₂。</p>
 <p>原式aₙ=6aₙ₋₁−11aₙ₋₂+6aₙ₋₃，但第三個初值在目前影像讀為再一次a₁=2，與前面的a₁重複；缺a₂就不能唯一決定三階遞迴。</p>
@@ -68,12 +76,14 @@ G(x) = c/(1−x) + (1−2c)/(1−2x) + c/(1−3x)</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大115數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) The generating function in partial fraction. decomposition for the above
-recurrence equation is</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. (10%) The generating function in partial fraction. decomposition for the above
+recurrence equation is</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將Q3遞迴數列的generating function寫成partial fraction decomposition（部分分式）形式。初值沿用Q3原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>題幹待確認。</strong>目前PDF的初值重複a₁、缺a₂。</p>
 <p>原式aₙ=6aₙ₋₁−11aₙ₋₂+6aₙ₋₃，但第三個初值在目前影像讀為再一次a₁=2，與前面的a₁重複；缺a₂就不能唯一決定三階遞迴。</p>
@@ -87,9 +97,9 @@ G(x) = c/(1−x) + (1−2c)/(1−2x) + c/(1−3x)</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大115數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.
+<div class="transcript"><div class="original-text">5.
 ( 10 % ) Consider a 2-dimensional random walk. The starting state is ( 0 , 0 ) , ln
 general, if the cunent state is 力 , it can move to state 十 l,j 十 1 ) ,
 (i+l,j— 1 ) , 一 1 , 十 1 ) , 一 l,j 一 1 ) , or (i,j). What is the number of
@@ -101,9 +111,11 @@ functions from 1 , 2 , 3 , 4 , 5 ( 1 , 2 , 3 , 4 , 5 , 6 〕 . CaIcuIate Nmod 11
 00 % ) The generating functionin p r ac 0 eco pos 0 for the above
 recurrence equation iS
 ( 10 % ) Let Ⅳ be he number of non-negative integer solutions of 十 X2 十 … 十
-x12 6 · CaIculate Nmod 11 :</code></pre></details>
-<h3>3. 題目翻譯</h3>
+x12 6 · CaIculate Nmod 11 :</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>非負整數x₁至x₁₂滿足x₁+x₂+…+x₁₂≤6的解共有N組，求N mod11。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：7。</strong></p>
 <p>原條件是x₁+…+x₁₂≤6、各xᵢ非負。加slack variable x₁₃=6−Σxᵢ後，得到13個非負整數和為6，N=C(18,12)=C(18,6)=18564。18564=11×1687+7，因此餘數7。若漏掉≤而當=6，就會算成C(17,11)，是不同題目。</p>
@@ -112,9 +124,9 @@ x12 6 · CaIculate Nmod 11 :</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大115數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+<div class="transcript"><div class="original-text">6.
 9 ·
 國立臺灣大學 115 學年度碩士班招生考試試題
 ( 10 % ) The following linear system ofthree unknowns has a no zero solution if
@@ -124,9 +136,11 @@ x12 6 · CaIculate Nmod 11 :</code></pre></details>
 and only if =
 XI 十 2x2 一 2x3 = 0 ,
 2x1 一 X2 十 2x3 = 0 ,
-3x1 +X2 +X3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3x1 +X2 +X3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求λ，使齊次線性系統有非零解：x₁+2x₂−2x₃=0、2x₁−x₂+λx₃=0、3x₁+x₂+x₃=0。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：λ=3。</strong></p>
 <p>原式為x₁+2x₂−2x₃=0、2x₁−x₂+λx₃=0、3x₁+x₂+x₃=0。</p>
@@ -136,16 +150,18 @@ XI 十 2x2 一 2x3 = 0 ,
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大115數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 · ( % ) Let
+<div class="transcript"><div class="original-text">7 · ( % ) Let
 and suppose that
 2004 一 a b
 a+b+c+d
 Then,
-5z004</code></pre></details>
-<h3>3. 題目翻譯</h3>
+5z004</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A=[[4,3],[1,2]]，若A²⁰⁰⁴=[[a,b],[c,d]]，求(a+b+c+d)/5²⁰⁰⁴。</p>
+</div>
 <h3>4. 詳解</h3>
 <p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E5%8F%B0%E5%A4%A7/115/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
 <p><strong>答案：2。</strong>原矩陣A=[[4,3],[1,2]]，A²⁰⁰⁴=[[a,b],[c,d]]，求(a+b+c+d)/5²⁰⁰⁴。</p>
@@ -156,17 +172,19 @@ Then,
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大115數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( % ) Let
+<div class="transcript"><div class="original-text">8. ( % ) Let
 A= 1 1
 1
 0
 1
 n , the minimum-norrn least-squares solution of the linear system Ax
-= b is</code></pre></details>
-<h3>3. 題目翻譯</h3>
+= b is</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A=[[1,1],[1,1],[0,0]]，b=(1,0,1)ᵀ。求Ax=b的minimum-norm least-squares solution（範數最小的最小平方解）。</p>
+</div>
 <h3>4. 詳解</h3>
 <p>原題：<a href="../03_%E6%95%B8%E5%AD%B8/%E5%8F%B0%E5%A4%A7/115/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8.pdf#page=2">PDF第2頁</a>。</p>
 <p><strong>答案：x=[1/4,1/4]ᵀ。</strong>A的兩欄均為[1,1,0]ᵀ，b=[1,0,1]ᵀ。</p>
@@ -178,18 +196,20 @@ n , the minimum-norrn least-squares solution of the linear system Ax
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大115數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 10 % ) Let A be an × positlve semi-definite matrix with eigenvalues
+<div class="transcript"><div class="original-text">( 10 % ) Let A be an × positlve semi-definite matrix with eigenvalues
 , “ , and corresponding eigenvectors , … , , Suppose that &gt; 2 &gt;
 • &gt; and that the eigenvectors have unit 2-norms. Let C be a strictly positive
 r 1 number. Then, the minimum value Ofthe function f(X) = trace(AX) over
 all × Hermitian matrices X satisWing llXll* c is attained at
 Here, denotes the nuclear norm Of the matrix X, i.e., the
 sum Ofthe singular values Of X. Express your answer in tems Of , , C,
-andnumbers, where denotesthe conJugate transpose Of ·</code></pre></details>
-<h3>3. 題目翻譯</h3>
+andnumbers, where denotesthe conJugate transpose Of ·</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>n×n positive semidefinite矩陣A的特徵值λ₁&gt;λ₂&gt;…&gt;λₙ，對應eigenvectors v₁至vₙ皆有unit 2-norm。c&gt;0，於所有Hermitian X且||X||*≤c中，最小化f(X)=trace(AX)的X為何？||X||*為奇異值總和（nuclear norm），以λᵢ、vᵢ、vᵢ*、c及常數表示；*為conjugate transpose。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：X=−c v₁v₁*；最小值為−cλ₁。</strong>原卷λ₁&gt;λ₂&gt;…&gt;λₙ，A為PSD、v₁為單位特徵向量，*為共軛轉置。</p>
 <p>由operator/nuclear norm對偶不等式，|trace(AX)|≤||A||₂||X||*≤λ₁c，故trace(AX)≥−λ₁c。取X=−cv₁v₁*，它是Hermitian、唯一非零奇異值為c，所以可行；trace(AX)=−c v₁*Av₁=−cλ₁，達到下界。</p>
@@ -199,9 +219,9 @@ andnumbers, where denotesthe conJugate transpose Of ·</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大115數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_115_%E6%95%B8%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 · 00 % ) We say that a function is L-smooth relative toanotherfunction for
+<div class="transcript"><div class="original-text">10 · 00 % ) We say that a function is L-smooth relative toanotherfunction for
 somepositive real number L over a set X ifthematrix V2()g 一 f)(x) is
 positive semidefinite for all x X. NOW,
 f(x) —aln(a{x)
@@ -216,9 +236,11 @@ e | 〕 &gt; 0f 。 ra , 1 〕 + 2 亅 + … + v = 1 )
 is given by =
 , and numbers.
 . Express youranswer in terms Of , ß, al,
-試題隨卷繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題隨卷繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>若所有x∈X均使∇²(Lg−f)(x)為positive semidefinite，稱f相對於g為L-smooth。已知f(x)=−α ln(a₁ᵀx)−β ln(a₂ᵀx)、g(x)=−Σᵢ₌₁ⁿln(x[i])，α,β&gt;0，a₁,a₂每個entry均正。求在所有正座標且Σx[i]=1的集合上成立的最小L，依題目列出的α、β、a₁、a₂及其transposes表示。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：L=α+β。</strong>這個最小全域常數與正向量a₁、a₂的具體數值無關，但其每個分量嚴格為正的條件很重要。</p>
 <pre><code data-language="text">H_f = α a₁a₁ᵀ/(a₁ᵀx)² + β a₂a₂ᵀ/(a₂ᵀx)²

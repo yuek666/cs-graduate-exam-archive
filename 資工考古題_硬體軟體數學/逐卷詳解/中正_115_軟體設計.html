@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正115｜軟體設計逐題詳解</h1>
 <p>本卷共25題，已逐題分析全部題號。 其中23題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,10 +21,10 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正115軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 本科目共 8 頁第 1 頁
@@ -60,9 +62,11 @@ after the current value iS used in the expression.
 (d) The return value of ! ( 1 &lt; 2 ) &amp; &amp; 2 / 1 Ⅱ 0 . 5 / 2 Ⅱ 10 3 is
 (e) The precedence Of the relational operators is higher than that Of the arithmetic operators•
 (f) no Of the above
-) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>要成功存C字串常值&quot;123456&quot;，可用哪些char陣列？(a)長5；(b)長6；(c)長7；(d)長8；(e)長9；(f)皆非。第1至24題可複選，全對才給分。</p>
+</div>
 <h3>4. 詳解</h3>
 <p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=3">PDF第3頁</a>。</p>
 <p><strong>答案：c、d、e。</strong>題目要儲存字串常值<code>&quot;123456&quot;</code>作完整C字串，六個可見字元之外，還要一個<code>&#x27;\0&#x27;</code>終止字元，至少7個char位置。大小5、6不足；7、8、9均可，故選str3[7]、str4[8]、str5[9]。</p>
@@ -72,10 +76,10 @@ after the current value iS used in the expression.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正115軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 本科目共 8 頁第 1 頁
@@ -113,9 +117,11 @@ after the current value iS used in the expression.
 (d) The return value of ! ( 1 &lt; 2 ) &amp; &amp; 2 / 1 Ⅱ 0 . 5 / 2 Ⅱ 10 3 is
 (e) The precedence Of the relational operators is higher than that Of the arithmetic operators•
 (f) no Of the above
-) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原C程式a=10,b=20，欲印The sum is:30，卻以字串加整數呼叫printf。哪些正確解釋main錯誤？(a)a應float；(b)printf呼叫不能用+；(c)格式字串應有格式指定；(d)return應回a+b；(e)字串與a+b應以逗號而非+分隔；(f)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c、e。</strong>題中a=10、b=20，要印出30應使用<code>printf(&quot;The sum is: %d&quot;, a+b);</code>。c指出格式字串需要轉換指定符；e指出格式字串與整數運算式之間應以逗號分隔，而不是用+相加，兩者正確。</p>
 <p>原式<code>printf(&quot;The sum is: &quot;+a+b);</code>把字串常值轉成指標後加上整數，進行的是位址偏移，不會將整數轉成文字。本例總偏移30已超出該literal陣列可用範圍，行為未定義，不能保證印出任何特定內容。a建議改float並不能修正錯誤；b說「+不能用在printf裡」也錯，a+b可正常作為第二參數；d把main的return改成和則與畫面輸出無關。</p>
@@ -124,10 +130,10 @@ after the current value iS used in the expression.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正115軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 本科目共 8 頁第 1 頁
@@ -165,9 +171,11 @@ after the current value iS used in the expression.
 (d) The return value of ! ( 1 &lt; 2 ) &amp; &amp; 2 / 1 Ⅱ 0 . 5 / 2 Ⅱ 10 3 is
 (e) The precedence Of the relational operators is higher than that Of the arithmetic operators•
 (f) no Of the above
-) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>C運算子哪些正確？(a)a初0，a++在目前值被使用後遞增；(b)%可用float/double；(c)(d)原列兩個含比較、邏輯、整數/浮點除法之式的回傳值正確；(e)關係運算優先於算術；(f)皆非。兩運算式逐字保留原碼。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、c、d。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>選項</th><th>推導</th><th>判斷</th></tr></thead><tbody><tr><td>a</td><td>a初值0，後置a++的運算式值為0，而a隨後變1</td><td>真</td></tr><tr><td>b</td><td>C/C++的%適用整數運算元，不能直接對浮點數取餘數</td><td>假</td></tr><tr><td>c</td><td>1&amp;&amp;0\</td><td>\</td><td>!1=0</td><td>真</td></tr><tr><td>d</td><td>!(1&lt;2)&amp;&amp;2/1為0；0.5/2=.25非零，整體邏輯OR為1</td><td>真</td></tr><tr><td>e</td><td>算術運算子的優先序高於關係運算子，而非相反</td><td>假</td></tr></tbody></table></div>
@@ -179,10 +187,10 @@ after the current value iS used in the expression.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正115軟體設計原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正115軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 本科目共 8 頁第 1 頁
@@ -220,9 +228,9 @@ after the current value iS used in the expression.
 (d) The return value of ! ( 1 &lt; 2 ) &amp; &amp; 2 / 1 Ⅱ 0 . 5 / 2 Ⅱ 10 3 is
 (e) The precedence Of the relational operators is higher than that Of the arithmetic operators•
 (f) no Of the above
-) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</code></pre>
+) What are the correct expressions for blanks ( 1 ) , ( 2 ) , and ( 3 ) in the C program below t0 make</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 the array numcontain the value of 6 , 5 , 0 , 3 , 2 ,
@@ -270,9 +278,11 @@ value 5 , the retum value of 土
 information stored in s 1 correctly?
 #include &lt;stdio . h&gt;
 struct item (
-char name 〔 100 〕 ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+char name 〔 100 〕 ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>填原C程式三空，令2×3的num陣列最後為6,5,0,3,2,1。從原文(a)至(d)的指標宣告、迴圈界限、解參照組合選正確者，(e)皆不正確。各程式表達式保留原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>三空為<code>(*p)[3]</code>、<code>p&lt;=num+1</code>、<code>(*p)[2]=0</code>，完整關鍵部分為：</p>
 <pre><code data-language="c">int num[2][3]={6,5,4,3,2,1};
@@ -286,10 +296,10 @@ for (p=num; p&lt;=num+1; p++) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正115軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 the array numcontain the value of 6 , 5 , 0 , 3 , 2 ,
@@ -337,9 +347,11 @@ value 5 , the retum value of 土
 information stored in s 1 correctly?
 #include &lt;stdio . h&gt;
 struct item (
-char name 〔 100 〕 ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+char name 〔 100 〕 ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>16位無號C位元運算哪些正確？(a)i=7時i&lt;&lt;2為56；(b)i=0x0010時i&gt;&gt;3為2；(c)i=3,j=5時i^j為6；(d)同值i|j為9；(e)i=0x0030時原列含OR與左移式為56；(f)皆非。精確括號與運算子依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c、e。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>選項</th><th>實際數值</th><th>判斷</th></tr></thead><tbody><tr><td>a，7&lt;&lt;2</td><td>7×4=28，不是56</td><td>假</td></tr><tr><td>b，0x10&gt;&gt;3</td><td>16/8=2，不是1</td><td>假</td></tr><tr><td>c，3^5</td><td>011 XOR 101=110₂=6</td><td>真</td></tr><tr><td>d，3\</td><td>5</td><td>011 OR 101=111₂=7，不是9</td><td>假</td></tr><tr><td>e，0x30\</td><td>2&lt;&lt;2</td><td>位移優先，48 OR 8=56</td><td>真</td></tr></tbody></table></div>
@@ -351,10 +363,10 @@ char name 〔 100 〕 ;</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正115軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正115軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 the array numcontain the value of 6 , 5 , 0 , 3 , 2 ,
@@ -402,9 +414,9 @@ value 5 , the retum value of 土
 information stored in s 1 correctly?
 #include &lt;stdio . h&gt;
 struct item (
-char name 〔 100 〕 ;</code></pre>
+char name 〔 100 〕 ;</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 char date[10]
@@ -445,9 +457,11 @@ printf ( &quot;date: %s\n&quot;
 (b) NO return on a constructor.
 (d) A string (the name ofthe class)•
 (c) An int (the size Ofthe class in bytes).
-(e) none Ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none Ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原C程式Shelf含item product[2]及row，item有name[100]、date[10]字元陣列，s1_ptr=&amp;s1。選兩個空的正確式以印s1產品名與日期；(a)至(e)結構成員/指標表達式保留原碼，(f)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、d。</strong>s1是struct物件，s1_ptr指向該物件；product[i]本身又是一個struct物件。因此可以寫<code>s1.product[i].name</code>與<code>.date</code>，或<code>(*s1_ptr).product[i].name</code>與<code>.date</code>。</p>
 <p>等價寫法為<code>s1_ptr-&gt;product[i].name</code>。箭頭只用在左側是struct指標時，故不能把已取出的struct元素再寫成<code>product[i]-&gt;name</code>。<code>.</code>與<code>-&gt;</code>的結合優先於前置*，<code>*s1_ptr.product</code>不是<code>(*s1_ptr).product</code>；解參考物件指標時必須保留括號。本題name與date皆為字元陣列，傳給printf的%s時會轉成指向首字元的指標。</p>
@@ -456,10 +470,10 @@ printf ( &quot;date: %s\n&quot;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正115軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 char date[10]
@@ -500,9 +514,11 @@ printf ( &quot;date: %s\n&quot;
 (b) NO return on a constructor.
 (d) A string (the name ofthe class)•
 (c) An int (the size Ofthe class in bytes).
-(e) none Ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none Ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>類別建構函式的回傳型別為何？(a)此類別實例；(b)建構函式沒有回傳型別；(c)表示類別byte大小的int；(d)表示類別名的字串；(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，建構子不宣告回傳型別。</strong>例如<code>vector_2d(double x, double y);</code>前面沒有int、void或類別名稱作為回傳型別。</p>
 <p>建構子負責初始化正在建立的物件，不是回傳該物件的一般函式。<code>new T(...)</code>運算式可產生T*，不等於T的建構子宣告回傳T*；加上void也不是正確的建構子宣告。</p>
@@ -511,10 +527,10 @@ printf ( &quot;date: %s\n&quot;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正115軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 本科目共 8 頁第 4 頁
@@ -549,9 +565,11 @@ Assume.
 pop costs 0 ,
 0 multipop(k) costs the number of elements actually popped.
 The amortized cost of multipop(k) can be described as a function g(k).
-Find the true statements below.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Find the true statements below.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>特殊變數this哪些敘述不真？(a)它是參照值；(b)可在方法中改變它所指；(c)它指向呼叫方法的實例。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：依本卷C++脈絡，NOT true為a、b。</strong>C++的this是指向呼叫物件的指標運算式，在一般非const成員函式中型別為X*，不是C++的X&amp; reference，因此a把它說成reference value並不精確。this亦不能被重新指派去指別的物件，b錯；c說它指向呼叫該成員函式的instance，正確。</p>
 <p>例如可用<code>this-&gt;x=1</code>修改可寫成員，但不可寫<code>this=other</code>來換掉呼叫者。const成員函式中的this指向const X，權限也不同。此處採C++，因原卷包含template與operator overloading；若另採Java用語，this確是reference，答案將只剩b，不能把兩種語言的術語混用。可對照<a href="https://eel.is/c++draft/expr.prim.this">C++標準草案的this條文</a>。</p>
@@ -560,10 +578,10 @@ Find the true statements below.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正115軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 115 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">國立中正大學 115 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系
 本科目共 8 頁第 4 頁
@@ -598,9 +616,11 @@ Assume.
 pop costs 0 ,
 0 multipop(k) costs the number of elements actually popped.
 The amortized cost of multipop(k) can be described as a function g(k).
-Find the true statements below.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Find the true statements below.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>函式模板哪些正確？(a)本身不是函式而是產生函式的方法；(b)含template關鍵字；(c)用模板參數代表呼叫型別；(d)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：按本題通常的型別參數函式模板教學語意，選a、b、c。</strong>例如：</p>
 <pre><code data-language="cpp">template&lt;class T&gt;
@@ -612,14 +632,16 @@ T add(T a,T b) { return a+b; }</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正115軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (4%) ( ) Which of the following describes the term &quot;memory leak?&quot;
+<div class="transcript"><div class="original-text">10. (4%) ( ) Which of the following describes the term &quot;memory leak?&quot;
 (a) An undeclared array. (b) A pointer that points to the value nullptr.
 (c) Memory that was allocated by new but not deleted with delete.
-(d) Memory that is untyped. (e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Memory that is untyped. (e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>何者描述記憶體洩漏？(a)未宣告陣列；(b)指向nullptr的指標；(c)new配置卻沒delete的記憶體；(d)無型別記憶體；(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c最符合。</strong>以new配置的動態記憶體在不再需要後沒有經適當delete釋放，尤其所有可用指標／所有權都已遺失時，形成memory leak。</p>
 <p>未宣告陣列是宣告／編譯問題；指標值為nullptr本身不會占有待釋放物件；「未定型別」亦不是leak定義。仍受管理且稍後會釋放的活躍配置，不能只因目前尚未delete就判為洩漏。實作上可用RAII與unique_ptr等讓生命週期自動管理釋放。</p>
@@ -628,16 +650,18 @@ T add(T a,T b) { return a+b; }</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正115軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (5%) ( ) You are using a dynamic array (table) that doubles when full and halves when it is — full.
+<div class="transcript"><div class="original-text">11. (5%) ( ) You are using a dynamic array (table) that doubles when full and halves when it is — full.
 4
 Which sequence results in the highest amortized cost per operation?
 (a) n insertions into an empty table (b) 2n insertions followed by n deletions
 (c ) Alternate insert/delete: insert, delete, insert, delete... for n times (n insertions, n deletions)
-(d) Insert n times, delete all, insert n times again (e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Insert n times, delete all, insert n times again (e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>動態陣列滿則容量倍增，達原題指定使用比例則減半。哪種序列每操作攤銷成本最高？(a)空表連續n次插入；(b)2n插入再n刪除；(c)插/刪交替共2n次；(d)n次插入、全刪、再n次插入；(e)皆非。縮容比例及n係數依原卷公式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：以漸近攤銷複雜度解讀，a至d皆為Θ(1)，沒有唯一最高者；若必須選選項，e最合適。</strong>滿時double、使用量降至1/4時halve，擴縮門檻之間的空隙能避免連續insert/delete造成每次搬移整個陣列。</p>
 <p>a的n次插入只在容量1,2,4,…時搬移，搬移總和小於2n，故總成本Θ(n)。b有3n次操作，插入擴容、刪除縮容的搬移總數皆為O(n)。c在小使用量附近交替，保留固定最小容量即可每對O(1)，不會大陣列來回擴縮。d經歷三段各n次，三段總成本仍Θ(n)。除以操作數都為Θ(1)。</p>
@@ -649,9 +673,9 @@ Which sequence results in the highest amortized cost per operation?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正115軟體設計原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正115軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 12. (5%) ( ) A stack supports operations push, pop, and multipop(k) (which pops up to k elements).
 Let S be the stack and I S I be the stack size, consider the potential function:
 Assume:
@@ -677,9 +701,11 @@ Flow network G
 vl
 s
 v4
-11/14</code></pre></details>
-<h3>3. 題目翻譯</h3>
+11/14</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>堆疊支援push、pop、multipop(k)，勢能Φ(S)=|S|。push實際成本2、pop成本0、multipop成本為實際彈出數。令multipop攤銷成本g(k)，判斷原文(a)(b)(c)各漸近界，(d)成本另依目前|S|，(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>本題Φ(S)=|S|，multipop(k)真正彈出m=min(k,|S|)個元素，實際成本m，而位能變化ΔΦ=−m。因此攤銷成本g(k)=m−m=0，與k及當前stack size均無關。</p>
 <p>0函數屬於O(k)，故a真；不是Θ(1)，因為缺少正的常數下界，b假。原圖c使用小ω(log k)，要求漸近比log k成長更快，0顯然不滿足。d說還取決於|S|，但兩項已精確相消，亦假。</p>
@@ -689,17 +715,19 @@ v4
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正115軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (5%) ( ) Consider the S, t flow network shown above.
+<div class="transcript"><div class="original-text">13. (5%) ( ) Consider the S, t flow network shown above.
 After three augmenting paths have already been applied, the residual graph contains a backward edge
 with capacity 7.
 Which of the following statements are true?
 (a) The current flow is maximum (b) The flow violates capacity constraints
 (c) The residual graph must contain a cycle (d) A previous augmenting path used that edge forward
-(e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原s-t流網路已增廣三次，殘餘圖有容量7的反向邊。哪些正確？(a)目前流最大；(b)違反容量限制；(c)殘餘圖必有環；(d)先前某增廣路曾正向使用該邊；(e)皆非。網路容量/流量如原圖。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：依整張題圖選a、c、d。</strong>目前由s流出12+11=23，流入t為19+4=23，各中繼點守恆且每邊flow≤capacity，沒有容量違反，b假。</p>
 <p>從s沿正殘餘容量可到S={s,v₁,v₂,v₄}，卻無法到t。從S跨到其餘點的原始容量為v₁→v₃的12、v₄→v₃的7、v₄→t的4，共23。現流量等於此cut容量，因此已為maximum flow，a真。</p>
@@ -712,18 +740,20 @@ Which of the following statements are true?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正115軟體設計原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正115軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 7 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 7 頁〕
 14. (10%) ( ) Given a simple graph G(V,E) with V {A, B, C, D, E, F, J, H, I},
 E B), (A, F), (A,J), (B, C), (B, D), (B, E), (B,J), (C, D), (E, F), (J, 1), (J, H), (1, H)),
 
 〔PDF 第 8 頁〕
 h Éfrtå%JJ :
 What are the biconnected components?
-(e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原圖G頂點集合及邊如原文，哪些集合為雙連通分量？各選項的節點集合保持原文，(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，{B,C,D}。</strong>原頂點集合有J，沒有G。由題圖邊集合AB,AF,AI,BC,BD,BE,BI,CD,EF,IJ,JH,IH，可分成三個極大的雙連通區塊：{A,B,E,F,I}、{B,C,D}、{H,I,J}。</p>
 <p>{B,C,D}是三角形，刪去其中任一點仍連通，而且不能加入其他頂點而保有雙連通。a把A接到BCD會以B為關節點；c的{A,B,E,F}雖本身有cycle，但還能加入I，故不是極大分量；d含不存在的G。component不能只找任意一個無關節點的子圖，還需檢查極大性。</p>
@@ -732,15 +762,17 @@ What are the biconnected components?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正115軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. (2%) ( ) Assume a hash table with 9 slots that uses linear probing and the hash function h(k)=k
+<div class="transcript"><div class="original-text">15. (2%) ( ) Assume a hash table with 9 slots that uses linear probing and the hash function h(k)=k
 mod 9. Insert the keys 8, 17, 26, 35, 44, O, 9 into the table in this order. Show the resulting array
 representation of the hash table (use &quot;—&quot; for empty slots).
 (a) [0, 9, 35, 44, 17, 26, 8] (b) [17, 9, O, 26, 35, 44, 8] (c) [0, 17, 26, 35, 44, 9,-,-, 8]
-(d) [17, 26, 35, 44, O, 8] (e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) [17, 26, 35, 44, O, 8] (e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>9槽線性探測，h(k)=k mod9，依序插8,17,26,35,44,0,9。列最終陣列，空格以—表示；從原文各數值陣列選答案，(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，index0至8依序[17,26,35,44,0,9,_,_,8]。</strong>8,17,26,35,44的hash都為8。8先放index8，其餘依序回繞到0,1,2,3。再插0時，index0到3已滿，放4；插9也從0起探查，放5。</p>
 <p>線性探查每次用(h(k)+j) mod9，不能碰到陣列末端就停止，也不能在已占用的home slot直接覆蓋原key。</p>
@@ -749,9 +781,9 @@ representation of the hash table (use &quot;—&quot; for empty slots).
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正115軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. (2%) ( ) Suppose we are debugging a Quicksort implementation that is intended to sort an array in
+<div class="transcript"><div class="original-text">16. (2%) ( ) Suppose we are debugging a Quicksort implementation that is intended to sort an array in
 ascending order. After the first partition step has been completed, the contents of the array are:
 5, 2, 8, 11, 20, 18, 14, 12
 Which of the following statements are incorrect about the Quicksort?
@@ -761,9 +793,11 @@ relative order during partitioning.
 sorted array, even though its running time becomes O(n2).
 (c) The pivot could have been II, but could not have been 14.
 (d) Quicksort always runs in O(n/ogn) time because each partition step divides the array into two
-nearly equal parts.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+nearly equal parts.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Quicksort升冪第一次partition後為5,2,8,11,20,18,14,12，哪些敘述錯誤？(a)因同pivot元素相對順序不變所以穩定；(b)pivot總為最小/最大仍正確但O(n²)；(c)pivot可11但不可14；(d)每次必近乎等分所以總O(n log n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、d。</strong>一般原地Quicksort的交換可能改變相等key相對次序，並不穩定，a錯。partition也不保證近半分；若反覆取極端值，遞迴為T(n)=T(n−1)+Θ(n)=Θ(n²)，d的always O(nlogn)錯。</p>
 <p>b所述極端pivot仍可正確排序、但成本退化，正確。c也正確：陣列[5,2,8,11,20,18,14,12]以11為已定位pivot時，左邊均≤11、右邊均≥11；若以位置上的14作pivot，其左側20、18比它大，違反此partition性質。8也可能符合，但c沒有宣稱11是唯一可能，故不影響其正確性。</p>
@@ -772,16 +806,18 @@ nearly equal parts.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正115軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. (2%) ( ) For determining the articulation points in the following graph, list the depth-first search
+<div class="transcript"><div class="original-text">17. (2%) ( ) For determining the articulation points in the following graph, list the depth-first search
 numbers (starting from I) for each vertex in the order of A, B, C, D, E, F, G, H, and l. Begin the
 depth-first search at vertex A If multiple unvisited vertices are available during the search, select the
 vertex with the smallest alphabetical label.
 c E H
-(e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原圖由A開始DFS，遇多個未訪點取字母最小，編號從1起。依A,B,C,D,E,F,G,H,I順序列DFS號碼；選項數列保持原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，依A,B,C,D,E,F,G,H,I列為(1,2,4,3,6,5,9,7,8)。</strong>從A開始，未拜訪鄰點先選字母較小者，首次發現順序為A→B→D→C→F→E→H→I，回溯之後才拜訪G。</p>
 <div class="tablewrap"><table><thead><tr><th>頂點</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th><th>I</th></tr></thead><tbody><tr><td>DFS number</td><td>1</td><td>2</td><td>4</td><td>3</td><td>6</td><td>5</td><td>9</td><td>7</td><td>8</td></tr><tr><td>parent</td><td>—</td><td>A</td><td>D</td><td>B</td><td>F</td><td>C</td><td>F</td><td>E</td><td>H</td></tr></tbody></table></div>
@@ -793,18 +829,20 @@ c E H
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正115軟體設計原卷第8頁" loading="lazy"></a></p>
 <p>原卷PDF第9頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" alt="中正115軟體設計原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 8 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 8 頁〕
 18. (2%) ( ) What are the output values of Iow(v) for each vertex v in the given graph, listed in the
 order of A, B, C, D, E, F, G, H, and l, when determining the articulation points in the graph from the
 previous question?
 
 〔PDF 第 9 頁〕
 115
-(e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用前題圖與DFS，求各頂點low(v)，依A至I順序列值；選項數列保持原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，依A至I列為(1,1,4,1,6,4,4,6,6)。</strong>low(v)取v本身DFS number、子樹low值，以及非parent回邊終點的DFS number之最小。</p>
 <div class="tablewrap"><table><thead><tr><th>頂點</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th><th>I</th></tr></thead><tbody><tr><td>DFS number</td><td>1</td><td>2</td><td>4</td><td>3</td><td>6</td><td>5</td><td>9</td><td>7</td><td>8</td></tr><tr><td>low</td><td>1</td><td>1</td><td>4</td><td>1</td><td>6</td><td>4</td><td>4</td><td>6</td><td>6</td></tr></tbody></table></div>
@@ -814,13 +852,15 @@ previous question?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" alt="中正115軟體設計原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. (2%) ( ) Based on the results of the previous two questions and the given graph, identify the
+<div class="transcript"><div class="original-text">19. (2%) ( ) Based on the results of the previous two questions and the given graph, identify the
 articulation points.
-(e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依前兩題的圖與DFS/low結果，指出割點；各集合選項保持原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，{C,D,E,F}。</strong>對非root頂點v，只要存在DFS child u使low(u)≥dfs(v)，該子樹便無法繞過v到達v的祖先，v為關節點。</p>
 <p>沿前兩題DFS，D的child C有low(C)=4≥dfs(D)=3；C的child F有low(F)=4≥4；F的child E有low(E)=6≥5；E的child H有low(H)=6≥6，故四者均成立。A是root，但只有B一個DFS child，不是關節點；root需至少兩個DFS children，不能套用一般非root條件。</p>
@@ -829,14 +869,16 @@ articulation points.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" alt="中正115軟體設計原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20. (3%) ( ) Given the fully parenthesized arithmetic expression provided below, construct the
+<div class="transcript"><div class="original-text">20. (3%) ( ) Given the fully parenthesized arithmetic expression provided below, construct the
 corresponding expression tree and determine its pre-order traversal.
 (b)-+/-GHl-/
-- AB*CD/EFG/H (e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+- AB*CD/EFG/H (e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把原文完全括號算術式建成運算式樹，求前序走訪。算術式與各前序選項逐符號保留於原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，前序為<code>- + - - * A B * C D / E F G / H I</code>。</strong>原式根是最後一次減法，左為加上G的子式，右為H/I：</p>
 <pre><code data-language="text">              −
@@ -856,9 +898,9 @@ A  B C  D</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q21及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" alt="中正115軟體設計原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">21. (3%) ( ) The following directed graph represents a project network, where each node denotes an
+<div class="transcript"><div class="original-text">21. (3%) ( ) The following directed graph represents a project network, where each node denotes an
 event and each directed edge represents an activity with its duration. What is the critical path of the
 project?
 a3=3 a6=4
@@ -869,9 +911,11 @@ all-5 a14=2
 a9=1 a 12=2
 a5=3 a10=4
 (a) 1 10 (b) 1 10 (c) 1 8 10
-(d) I 7 10 (e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) I 7 10 (e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原有向圖是工程網路，節點為事件、邊為有工期的活動。求關鍵路徑；各邊工期及(a)至(d)路徑保持原圖，(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，1→3→4→7→9→10，總工期24。</strong>沿此路徑duration=6+6+5+5+2=24。以拓樸序計算事件最早發生時間ve(v)=max(ve(u)+w(u,v))：</p>
 <div class="tablewrap"><table><thead><tr><th>事件</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr></thead><tbody><tr><td>ve</td><td>0</td><td>5</td><td>6</td><td>12</td><td>15</td><td>16</td><td>17</td><td>19</td><td>22</td><td>24</td></tr></tbody></table></div>
@@ -881,17 +925,19 @@ a5=3 a10=4
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q22及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" alt="中正115軟體設計原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">22. (3%) ( ) Given the following failure function in the KMP string-matching algorithm and a string
+<div class="transcript"><div class="original-text">22. (3%) ( ) Given the following failure function in the KMP string-matching algorithm and a string
 &quot;AAABAAAABAAAB&quot; with 13 characters, what are the values of the failure function for the entire
 string?
 largest k &lt; j, such thatpopt ...Pk = ...pj , if such ak 2 0 exists
 -f
 —1, otherwise
-(e) none of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原文KMP失敗函數定義，對字串AAABAAAABAAAB求全部13個failure值；下標起點、無符合前後綴時的−1，以及各選項數列依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，f=(-1,0,1,-1,0,1,2,2,3,4,5,6,3)。</strong>原定義存的是最長proper border末端索引，不是border長度；無border時−1。</p>
 <div class="tablewrap"><table><thead><tr><th>j</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead><tbody><tr><td>p[j]</td><td>A</td><td>A</td><td>A</td><td>B</td><td>A</td><td>A</td><td>A</td><td>A</td><td>B</td><td>A</td><td>A</td><td>A</td><td>B</td></tr><tr><td>border長度</td><td>0</td><td>1</td><td>2</td><td>0</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>4</td></tr><tr><td>f(j)</td><td>−1</td><td>0</td><td>1</td><td>−1</td><td>0</td><td>1</td><td>2</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>3</td></tr></tbody></table></div>
@@ -903,9 +949,9 @@ largest k &lt; j, such thatpopt ...Pk = ...pj , if such ak 2 0 exists
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p09.webp" alt="中正115軟體設計原卷第9頁" loading="lazy"></a></p>
 <p>原卷PDF第10頁，請依本節題號Q23及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p10.webp" alt="中正115軟體設計原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 9 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 9 頁〕
 23. (3%) ( ) Given the following in-order and post-order traversals of a binary tree, reconstruct the
 binary tree uniquely determined by these traversals, and then delete node D from the tree. What is the
 level-order traversal of the resulting tree after the deletion?
@@ -917,9 +963,11 @@ level-order traversal of the resulting tree after the deletion?
 ln-order : A, B, G, E, D, | 卩 , F, H, C
 Post-order &#x27; G, E,J, H, F, D, C, B, A
 (a) A, B, C, E, F, G,I, H,J (b) A, B, G, E, C, l, 亅 , F, H
-(e) none Of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none Of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原中序A,B,G,E,D,I,J,F,H,C及後序G,E,J,I,H,F,D,C,B,A唯一重建二元樹，再刪D。問結果層序走訪；選項字串依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：中序與後序可唯一重建原樹，但一般binary tree的「delete D」未指定規則；按最深最右節點替換法，答案d。</strong>原樹為：</p>
 <pre><code data-language="text">A
@@ -943,9 +991,9 @@ G I   H
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q24及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p10.webp" alt="中正115軟體設計原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">24 , ( 3 % ) (
+<div class="transcript"><div class="original-text">24 , ( 3 % ) (
 below, starting from source vertex 」 f tWO unvisited vertices have the same tentative distance, select
 the vertex with the smaller alphabeticallabel first.
 6
@@ -953,9 +1001,11 @@ the vertex with the smaller alphabeticallabel first.
 12
 8
 | 8
-(e) none Ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) none Ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對原加權圖從A執行Dijkstra，未訪點若暫定距離相同取字母較小者，列節點被選定的順序；各選項依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，A→B→D→F→C→G→E。</strong>每輪從未選取頂點取最小tentative distance，本圖權重非負。</p>
 <div class="tablewrap"><table><thead><tr><th>選入</th><th>確定距離</th><th>本輪主要更新</th></tr></thead><tbody><tr><td>A</td><td>0</td><td>B=8、D=10</td></tr><tr><td>B</td><td>8</td><td>F=12、C=14</td></tr><tr><td>D</td><td>10</td><td>E=25</td></tr><tr><td>F</td><td>12</td><td>G=20；E候選26，不改善25</td></tr><tr><td>C</td><td>14</td><td>G候選26，不改善20</td></tr><tr><td>G</td><td>20</td><td>E候選38，不改善25</td></tr><tr><td>E</td><td>25</td><td>結束</td></tr></tbody></table></div>
@@ -965,9 +1015,9 @@ the vertex with the smaller alphabeticallabel first.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q25及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p10.webp" alt="中正115軟體設計原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">25. ( 9 % ) [Operator Overloading] vector is widely used in the engineering and science world. Suppose we
+<div class="transcript"><div class="original-text">25. ( 9 % ) [Operator Overloading] vector is widely used in the engineering and science world. Suppose we
 create a class called vector 2d.It can be used tO represent a 2D vector, with ㄨ and y as its values. The
 partial code Of this vector is shown below.
 class vector 2d (
@@ -980,9 +1030,11 @@ double get_x ( ) const return x;}
 double get_y ( ) const {return y;}
 / / Add overloaded operator+= here
 lmplement operator+= for vector 2d, as a memberfunction.lfa = &lt;XI, yl&gt; and b = &lt;X2, y2&gt;&#x27; after a 十 =
-a becomes &lt;XI + x2, yl + y2&gt; whereas b is unchanged. Write no more than 5 lines ofcode</code></pre></details>
-<h3>3. 題目翻譯</h3>
+a becomes &lt;XI + x2, yl + y2&gt; whereas b is unchanged. Write no more than 5 lines ofcode</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>vector_2d類別私有double x,y。以成員函式實作operator+=，最多5行。若a=〈x₁,y₁〉、b=〈x₂,y₂〉，a+=b後a=〈x₁+x₂,y₁+y₂〉，b不變。原類別其餘程式保留。</p>
+</div>
 <h3>4. 詳解</h3>
 <p>原題：<a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf#page=10">PDF第10頁</a>。</p>
 <p><strong>答案：</strong>在原類別public部分加入以下5行，保留原有x、y欄位。</p>

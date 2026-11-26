@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山107｜硬體逐題詳解</h1>
 <p>本卷共8題，已逐題分析全部題號。 其中5題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/107/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 10 % total) You are designing a processor for an IoT embedded system. Based on the analysis ofthe
+<div class="transcript"><div class="original-text">1. ( 10 % total) You are designing a processor for an IoT embedded system. Based on the analysis ofthe
 monitoring software, the instructions listed in Table 1 showthe specified latencies.
 lnstructlons
 load
@@ -48,9 +50,11 @@ Latenc
 but at the cost Of increasing the cycle time by 20 % · ShouId you make this change, and if so, what
 category ofinstntctionshould you speedup? (load, store, branch, add, or diV1de)
 1.3 ( 3 % ) Whatis theCPI ofyournewdesign?
-1.4 ( 3 % ) Whatisthe speedup ofyourrevised design overthe onginal one, rounded to the nearesttenth?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1.4 ( 3 % ) Whatisthe speedup ofyourrevised design overthe onginal one, rounded to the nearesttenth?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求原 CPI。任一類 latency 可減半，但週期增加 20%，應否改及改哪類？求新 CPI 與加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> （1.1）5.25。（1.2）改 add。（1.3）4.15。（1.4）四捨五入到小數一位是 1.1 倍。</p>
 <p>原 CPI=0.10×7+0.15×10+0.15×4+0.55×4+0.05×5=5.25。各類都付相同的 20% 週期代價，故最大化減掉的週期。add 原貢獻 2.2 最大，減半省 1.1，CPI=4.15。以原時脈週期 τ 計，新每指令時間 4.15×1.2τ=4.98τ，小於原 5.25τ。加速 5.25/4.98≈1.0542。</p>
@@ -59,9 +63,9 @@ category ofinstntctionshould you speedup? (load, store, branch, add, or diV1de)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 · ( 15 % total) The standard pipeline has five stages: fetch (F), decode (D), execute ( Ⅹ ) , memory (M), and
+<div class="transcript"><div class="original-text">2 · ( 15 % total) The standard pipeline has five stages: fetch (F), decode (D), execute ( Ⅹ ) , memory (M), and
 writeback (W).-Consider the following four-stage pipelines, formed by combining two stages of the
 classic five-stage pipeline.
 2.1 ( 3 % ) M7hat specific positiveimpact would combiningthe &quot;D ” and &#x27; Ⅸ ” stages have on CPI?
@@ -71,9 +75,11 @@ the pipeline?
 2.4 ( 3 % ) What specific impact would combining 由 0 &quot;F ” and &quot;D ” stages have on the implementation 0
 branchprediction?
 2.5 ( 3 % ) lfa single-cycle datapath with delay of nanoseconds is converted into apipelined datapath with
-p stages, the clockperiod will be longer (slower) nanoseconds. Give two reasons forthis.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+p stages, the clockperiod will be longer (slower) nanoseconds. Give two reasons forthis.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對 D+X、X+M、M+W、F+D 說明 CPI、時脈或分支預測的影響，並解釋週期為何通常大於 n/p。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 合併級數的效果取決於分支解析點、旁路以及合併後的實際關鍵路徑。</p>
 <p><strong>答案：</strong> D+X 可少一次分支確認等待，X+M 可早一級提供載入資料，M+W 可能省級間暫存開銷，F+D 使解碼資訊可更早進入預測流程。</p>
@@ -87,16 +93,18 @@ p stages, the clockperiod will be longer (slower) nanoseconds. Give two reasons 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 , ( 10 % total) Please answerthe following questions:
+<div class="transcript"><div class="original-text">3 , ( 10 % total) Please answerthe following questions:
 3.1 ( 2 % ) What do VLIW, superscalarexecution, and arrayprocessrng concepts have in commo ?
 3.2 ( 4 % ) Provide two reasons why a VLIW microarchitecture is simpler a &quot;same-width ” superscalar
 mlcroarchitecture?
 33 ( 4 % ) Provide two reasons why a superscalar microarchitecture could provide higherperfonnance than
-a&quot;same-width ” VLIWmicroarchitecture?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+a&quot;same-width ” VLIWmicroarchitecture?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較三者共通點、VLIW 較簡單的兩個原因、以及同發射寬度超純量可能更快的兩個原因。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 三者在同拍利用多個運算單元。VLIW 靜態排程，超純量可動態利用就緒工作。</p>
 <p>（3.1）共同點是同時做多項運算。VLIW 與 superscalar 發掘指令層平行，array processor 常把同一操作施到多組資料。（3.2）VLIW 由編譯器決定同包槽位與相關性，硬體少做動態選發及相依檢查；固定槽位與單元的對應也可簡化分派和部分資源仲裁。（3.3）超純量動態排程可視實際快取、分支結果和資料就緒情況繞過停頓。配合重新命名及動態填空位，也能在靜態排程保守或會塞 NOP 的情況找到可並行工作。</p>
@@ -105,9 +113,9 @@ a&quot;same-width ” VLIWmicroarchitecture?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 , ( 15 % total) 玩 Table 2 , we have given yo four different sequences of addresses generated by a
+<div class="transcript"><div class="original-text">4 , ( 15 % total) 玩 Table 2 , we have given yo four different sequences of addresses generated by a
 program running on a processor with a data cache. Cache hit ratiO for each sequence is also shown ln
 TabIe 2 · Assuming that the cache is inltially empty at the beginning of each sequence, find out the
 followingparameters oftheprocessors&#x27; data cache:
@@ -129,9 +137,11 @@ HitRatio
 033
 一 0 : 33 一
 0.33
-0.25</code></pre></details>
-<h3>3. 題目翻譯</h3>
+0.25</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>利用四組冷快取 trace 與 hit ratio，找相連度、block size、容量與替換。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> （4.1）4-way。（4.2）8 B。（4.3）256 B。（4.4）LRU。</p>
 <p>序列 1 無重複位址。8 B 時 0、2、4 共用一線，得 2/6；4 B 只命中一次，16 B 至少命中三次，其餘候選也不符。序列 2 的地址間距 512，256 B 或 512 B 的任何候選都會映同一組，依次訪問五塊再倒序，後段 3 次命中對應 4-way。</p>
@@ -142,17 +152,19 @@ HitRatio
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 · (10%total) Please answerthefollowing questions:
+<div class="transcript"><div class="original-text">5 · (10%total) Please answerthefollowing questions:
 題號 : 434001
 共 2 頁第 2 頁
 5.1 ( 6 % ) Suppose you would like tO connect 625 processors, and you are consideling three different
 topologies: bus, point-to-point network, and mesh. Describe one disadvantage 0f each : (i) A single
 Bus(2%) (ii) Apo 0 叩 oi network(2%) (iii) A25 × 25 Mesh(2%).
-5.2 ( 4 % ) Which one of these three topologies would yo choose to connect 625 processors? Why?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+5.2 ( 4 % ) Which one of these three topologies would yo choose to connect 625 processors? Why?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>各指出單 bus、point-to-point 及 25×25 mesh 的缺點，選 625 顆處理器的互連。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 將題中的 point-to-point 讀作任意兩顆處理器直接連線的完全互連。</p>
 <p><strong>答案：</strong> 選 25×25 mesh，代價是多跳與中央鏈路競爭。</p>
@@ -162,9 +174,9 @@ Bus(2%) (ii) Apo 0 叩 oi network(2%) (iii) A25 × 25 Mesh(2%).
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , ( 15 % total) The Tomasulo&#x27;s algorithm requires tag broadcast and comparrson to enable wake-up 0
+<div class="transcript"><div class="original-text">6 , ( 15 % total) The Tomasulo&#x27;s algorithm requires tag broadcast and comparrson to enable wake-up 0
 dependent instructions. TO implement Tomasu10&#x27;s algorithm in a machine that has the followmg
 propeflies :
 8 functionalunits where each ftmctional unit has a dedicated separate tag and data broadcast bus.
@@ -175,9 +187,11 @@ Eachreservation station entry can havetwo source registers.
 6.2 ( 3 % ) is the to numbercftag comparators the entiremachine?
 63 ( 3 % ) What isthe (minimum possible) size Ofthe tag?
 6.4 ( 3 % ) What is the (minimum possible) size ofthe registeralias table (or, frontend register file) in bits?
-6.5 ( 3 % ) What is the total (minimumpossible) size ofthe tag storage inthe entire machine inbits?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6.5 ( 3 % ) What is the total (minimumpossible) size ofthe tag storage inthe entire machine inbits?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 8 個 FU、128 個 RS entries、每 entry 兩個來源、32 個 64-bit 暫存器下，求比較器、最短標籤、RAT 與總標籤儲存。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 區分 tag-only RAT、值與 tag 共用欄位，以及 RAT 比較器是否列入。</p>
 <p><strong>答案：</strong> 每 RS 16 個比較器，RS 共 2048 個。tag 7 bits。純 RAT 為 224 tag bits，加有效位為 256 bits。常見固定欄位模型共 2016 tag bits。</p>
@@ -190,16 +204,18 @@ Eachreservation station entry can havetwo source registers.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 10 % total) You are requested to parallelize 01d pro 1 so that it could r 1 faster on modern
+<div class="transcript"><div class="original-text">7. ( 10 % total) You are requested to parallelize 01d pro 1 so that it could r 1 faster on modern
 multicore processors. Please answerthe following questions.
 7 · 1 ( 5 % ) If yo program can perform 90 % of its work (measured as processor-seconds) in the p
 port10 and 10 % 0fits work the serial portion. The parallel PO on is perfectly parallelizable. What
 is the maximum speedup Ofthe program ifthe multicoreprocessor had aninfinite number ofcores?
-7 · 2 ( 5 % ) Howmany processors would be required to attam a speedup 0f4 ?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+7 · 2 ( 5 % ) Howmany processors would be required to attam a speedup 0f4 ?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>序列比例 0.1、平行比例 0.9，求無限核心極限與達 4 倍需幾核。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> （7.1）10 倍。（7.2）6 核。</p>
 <p>理想均分且無額外開銷時 S(p)=1/(0.1+0.9/p)。p→∞ 時分母 0.1，極限 10。S(p)≥4 等價 0.1+0.9/p≤0.25，故 p≥6，取 6 恰為 4。</p>
@@ -208,9 +224,9 @@ is the maximum speedup Ofthe program ifthe multicoreprocessor had aninfinite num
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_107_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , ( 15 % total) A memory system is configured as:
+<div class="transcript"><div class="original-text">8 , ( 15 % total) A memory system is configured as:
 There aretwo DRAM channels.
 Each channel has vo ranks ofDRAM chips.
 Each memory channel is controlled by aseparate memory controller•
@@ -231,9 +247,11 @@ memorychannels, the command bus utilization due t0 refreshes is 8.192 % ? (Hint 
 banks, the banks utilizationdueto refreshes is 8.192 % ?
 8.3 ( 3 % ) What databus utilization, across memory channels, is directly caused byDRAMrefreshes?
 8.4 ( 4 % ) How many refreshes are performed by the memory controllers during the L024 second peri0d in
-to across bothmemo channels combined?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+to across bothmemo channels combined?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依每 64 ms 每列一命令、目標 8.192% 利用率，求命令匯流排與 bank 占用時間、資料匯流排利用率及 1.024 s 總次數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> （8.1）10 ns。（8.2）160 ns。（8.3）0%。（8.4）2²⁴=16,777,216 次。</p>
 <p>單 channel 有 2×8×32768=2¹⁹ 列，單 bank 2¹⁵ 列。64 ms=64,000,000 ns。各匯流排獨立，跨 channel 取用量除以兩條總可用時間，等於一條的利用率。於是命令占用時間 0.08192×64,000,000/2¹⁹=10 ns。每個 bank 同理 0.08192×64,000,000/2¹⁵=160 ns。刷新只恢復 DRAM 內部電荷，無資料經外部 data bus，直接利用率 0。總列數為 2×2¹⁹=2²⁰，1.024 s 有 16 個 64 ms 週期，總刷新 2²⁴ 次。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

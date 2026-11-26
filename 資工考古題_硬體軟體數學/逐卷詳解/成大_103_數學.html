@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大103｜數學逐題詳解</h1>
 <p>本卷共6題，已逐題分析全部題號。 其中5題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E6%88%90%E5%A4%A7/103/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,13 +22,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" alt="成大103數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. Matrix calculation.
+<div class="transcript"><div class="original-text">1. Matrix calculation.
 (a) Given A = [1 5 12; 1 5 −2; 1 −4 2]. Find the Gram-Schmidt QR factorization of A. (10%)
-(b) Given A = [10 5; −11 2; −2 14]. Find a singular value decomposition of A. (10%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Given A = [10 5; −11 2; −2 14]. Find a singular value decomposition of A. (10%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對 A=[1 5 12;1 5 −2;1 −4 2] 求 Gram–Schmidt QR。對 A=[10 5;−11 2;−2 14] 求一組 SVD。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) Q 的三欄依序是 (1,1,1)ᵀ/√3、(1,1,−2)ᵀ/√6、(1,−1,0)ᵀ/√2。(b) 兩非零奇異值均為 15，可取 V=I₂。。</p>
 <p>(a) 第一欄直接正規化。第二欄扣除在第一欄的投影 (2,2,2) 後得 (3,3,−6)，正規化即 q₂。第三欄扣前兩個方向的投影，得 (7,−7,0)，再正規化得 q₃。R=QᵀA=[√3,6/√3,12/√3;0,18/√6,6/√6;0,0,14/√2]。(b) 兩欄內積 50−22−28=0，平方長度都為 225。故 AᵀA=225I₂，取 V=I₂、U 前兩欄為 A 的兩欄各除 15。以兩單位欄叉積 (−2,−2,1)ᵀ/3 補 U 第三欄，取 3×2 矩陣 Σ 主對角 15、15，其餘為 0，即 A=UΣVᵀ。</p>
@@ -35,14 +39,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" alt="成大103數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Let A = (aᵢⱼ) be an n×n matrix with eigenvalues λ₁,λ₂,…,λₙ.
+<div class="transcript"><div class="original-text">2. Let A = (aᵢⱼ) be an n×n matrix with eigenvalues λ₁,λ₂,…,λₙ.
 (a) Show Πᵢ₌₁ⁿ λᵢ = det(A). (5%)
 (b) Show Σᵢ₌₁ⁿ λᵢ = Σᵢ₌₁ⁿ aᵢᵢ. (5%)
-(c) Suppose Aᵣ is the matrix formed by deleting the last n−r rows and columns of A. And we also assume A is symmetric and λᵢ&gt;0 for i=1,…,n. Show det(Aᵣ)&gt;0, r=1,…,n. (10%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) Suppose Aᵣ is the matrix formed by deleting the last n−r rows and columns of A. And we also assume A is symmetric and λᵢ&gt;0 for i=1,…,n. Show det(Aᵣ)&gt;0, r=1,…,n. (10%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>證明特徵值的積是 det(A)，和是 trace(A)。若 A 實對稱且所有特徵值為正，證明每個前導主子矩陣 Aᵣ 的行列式為正。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 三項都成立。。</p>
 <p>按代數重數，特徵多項式 det(tI−A)=Πᵢ(t−λᵢ)。代 t=0 得 (−1)ⁿdet A=(−1)ⁿΠᵢλᵢ。比較 tⁿ⁻¹ 係數，只有從 n 個對角因子取一個 −aᵢᵢ 的項能達到 n−1 次，因此 −Σλᵢ=−Σaᵢᵢ。對 (c)，由譜分解，x≠0 時 xᵀAx&gt;0。對非零 z∈ℝʳ，將其尾端補零得到 x，則 zᵀAᵣz=xᵀAx&gt;0。因此 Aᵣ 也是對稱正定，特徵值全正，其行列式為正的乘積。</p>
@@ -51,11 +57,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" alt="成大103數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Find the curve y = C(−1)ˣ + D(2)ˣ, which gives the least squares fit to points (x,y) = (0,0),(1,4),(2,6). (10%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. Find the curve y = C(−1)ˣ + D(2)ˣ, which gives the least squares fit to points (x,y) = (0,0),(1,4),(2,6). (10%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用 y=C(−1)ˣ+D·2ˣ 最小平方擬合 (0,0)、(1,4)、(2,6)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C=−1，D=5/3。。</p>
 <p>設 v=(1,−1,1)ᵀ、w=(1,2,4)ᵀ、b=(0,4,6)ᵀ。殘差須正交於 v、w，正常方程為 3C+3D=2、3C+21D=32。相減得 18D=30，再代回求 C。v、w 獨立，解唯一。</p>
@@ -64,15 +72,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p01.webp" alt="成大103數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (20%) Don’t just write down the answer without explanations.
+<div class="transcript"><div class="original-text">4. (20%) Don’t just write down the answer without explanations.
 (a) Determine the number of paths in the xy-plane from (m,n) to (p,q), m,n,p,q ∈ positive integer or zero, m&lt;p, n&lt;q, where each such path is made up of individual steps going one unit to the right (x,y) → (x+1,y) or one unit upward (x,y) → (x,y+1). (5%)
 (b) If (m,n)=(0,0), (p,q)=(7,4), how many of the paths in part (a) do not use the path from (2,2) to (3,2) to (4,2) to (4,3)? (5%)
 (c) If (m,n)=(0,0), (p,q)=(7,4), how many of the paths in part (a) do not pass through the points (0,1), (1,2), (2,3), (3,4)? (5%)
-(d) If an additional type of move (x,y) → (x+1,y+1) is allowed, how many of the paths in part (a) if (m,n)=(0,0), (p,q)=(7,4)? (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) If an additional type of move (x,y) → (x+1,y+1) is allowed, how many of the paths in part (a) if (m,n)=(0,0), (p,q)=(7,4)? (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>計算只右移、上移的格點路徑。從 (0,0) 到 (7,4)，分別排除指定三步片段、排除 y=x+1 上四點，以及加入右上對角步。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) C(p−m+q−n,q−n)。(b) 306。(c) 165。(d) 2241。。</p>
 <p>(a) 固定有 p−m 個 R、q−n 個 U，選 U 的位置即可。(b) 共 C(11,4)=330。使用整個指定片段者先以 C(4,2)=6 種到 (2,2)，固定走到 (4,3)，再以 C(4,1)=4 種到終點，故排除 24。(c) 所列四點是範圍內 y=x+1 的全部點。首次碰到該線的路徑，把此前的 R/U 互換，得到終點位移為 (8,3) 的路徑。反向取首次 R 比 U 多 1 的前綴可還原，因此不合規的有 C(11,3)=165，剩 165。(d) 若用 k 個對角步，另有 7−k 個 R、4−k 個 U。對 k=0,…,4 加總 (11−k)!/[k!(7−k)!(4−k)!]，得 2241。</p>
@@ -81,17 +91,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大103數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (20%) Don’t just write down the answer without explanations.
+<div class="transcript"><div class="original-text">5. (20%) Don’t just write down the answer without explanations.
 (a) If the cost of each edge is given, determine the cost of the minimum spanning tree in the following figure? (5%)
 [Figure transcription: label the top vertex A, middle-left B, middle-right C, bottom-left D, bottom-right E and outer bottom-right F. Edges: AB 7, AC 8, BC 11, BD 5, BE 3, CE 6, DE 4, DF 9, CF 10.]
 (b) How many different spanning trees in the following figure? (5%)
 [Figure transcription: the four bottom vertices form K₄. A top vertex is adjacent only to the two upper corners of that K₄. Crossings without vertex dots are not vertices.]
 (c) How many different spanning trees in the following figure? (10%)
-[Figure transcription: a central 4-cycle, and a separate K₄ at each of its four vertices. Each vertex of the 4-cycle is adjacent to two distinct vertices of its attached K₄. The four copies share no K₄ vertex with each other.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Figure transcription: a central 4-cycle, and a separate K₄ at each of its four vertices. Each vertex of the 4-cycle is adjacent to two distinct vertices of its attached K₄. The four copies share no K₄ vertex with each other.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求圖 (a) 的最小生成樹權重、圖 (b) 的生成樹數，以及中央四環加四個附接圖的總生成樹數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 29。(b) 40。(c) 4·40⁴=10240000。。</p>
 <p>(a) Kruskal 依序取權重 3、4、6、7、9，權重 5 的邊加入會閉環。選到五邊後六點連通，總 29。(b) 令最上方點為 z。若 z 在樹中的度數為 1，可從兩邊選一，餘 K₄ 的生成樹有 4²=16，得 32。若 z 度數 2，把其兩條必選邊縮成一點，剩三個點，兩組平行邊各 2 條、第三組 1 條，選兩種端點組合的生成樹共有 2·2+2·1+2·1=8。合計 40。(c) 四個附接圖各僅經其對應割點與中央環相交，因此整棵生成樹必各取一棵局部生成樹，可獨立相乘。中央 C₄ 可刪任一邊，四個附接圖均等同 (b)。</p>
@@ -100,14 +112,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大103數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_103_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (10%) Find a formula for the convolution of each of the following pairs of sequences where n belongs to integers.
+<div class="transcript"><div class="original-text">6. (10%) Find a formula for the convolution of each of the following pairs of sequences where n belongs to integers.
 (a) aₙ=1, 0≤n≤5, aₙ=0, for all n≥6;
     bₙ=n, for all n≥1 (5%)
-(b) aₙ=(−1)ⁿ, bₙ=(−1)ⁿ, for all n≥1 (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) aₙ=(−1)ⁿ, bₙ=(−1)ⁿ, for all n≥1 (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>計算兩組離散序列卷積，採原卷未定義的項為 0。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷未定義其餘索引。採未列的項補零，否則整數雙側卷積不由題目唯一決定。</p>
 <p><strong>答案：</strong> (a) n≤0 為 0，1≤n≤5 為 n(n+1)/2，n≥6 為 6n−15。(b) n≤1 為 0，n≥2 為 (n−1)(−1)ⁿ。。</p>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山109｜數學逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中8題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/109/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,13 +22,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. lnhowmany ways can we distributed 10 identical greenballs intO 5 distinct containers SO that
+<div class="transcript"><div class="original-text">1. lnhowmany ways can we distributed 10 identical greenballs intO 5 distinct containers SO that
 (a) 丨 6 % no container is le empty?
-(b)[6%]the third containerhas an evennumber ofballs in it?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b)[6%]the third containerhas an evennumber ofballs in it?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 10 顆相同綠球放入 5 個相異容器。(a) 每個非空。(b) 第三個容器球數為偶數。各有幾種？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 126／581。</p>
 <p>(a) 先每個放 1 球，剩下 5 球自由分到 5 容器，以隔板法得 <code>C(9,4)=126</code>。(b) 按獨立小題，第三容器可取 <code>0,2,4,6,8,10</code>。固定其為 <code>2j</code>，其餘 4 容器分 <code>10−2j</code> 球，有 <code>C(13−2j,3)</code> 種。合計 <code>286+165+84+35+10+1=581</code>。若同時加上 (a) 的非空限制，第三容器可取 2、4、6，其他四個先各放一球，另得 <code>35+10+1=46</code>。</p>
@@ -35,11 +39,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. [10%]Ifa,b e z+, and both are odd, prove that 21( 2 十 (2) but 4 扌 ()2 十 b2).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. [10%]Ifa,b e z+, and both are odd, prove that 21( 2 十 (2) but 4 扌 ()2 十 b2).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>a、b 都是正奇數。證明 2 整除 a²+b²，4 不整除。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> a²+b²≡2 (mod 4)。</p>
 <p>寫 <code>a=2s+1,b=2t+1</code>。<code>a²=4s(s+1)+1</code>，<code>b²=4t(t+1)+1</code>。相加為 4 的倍數加 2，所以可被 2 整除，除以 4 餘 2。</p>
@@ -48,13 +54,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Let = 7.
+<div class="transcript"><div class="original-text">3. Let = 7.
 ( a Ⅱ 6 % 1 How many closed binary operations fixnctions 丆 : × —* are there?
-(b) 丨 6 % 〕 How many of these closed binary operations are commutative?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) 丨 6 % 〕 How many of these closed binary operations are commutative?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給定 |A|=7。(a) 有多少 f:A×A→A？(b) 有多少滿足交換律？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 7⁴⁹／7²⁸。</p>
 <p>(a) 每個有序輸入 <code>(a,b)</code> 可獨立填 7 個輸出之一，表格有 49 格，故 <code>7^49</code>。(b) 交換律使 <code>f(a,b)=f(b,a)</code>，只需填 7 個對角格及 <code>C(7,2)=21</code> 個非對角無序對，再複製至對稱位置，故 <code>7^28</code>。</p>
@@ -63,12 +71,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 , 卩 0 % 1 An auditorium has aseating capacity 0f900. Howmany seats mustbe occupied to guarantee
-that at least twopeople seated inthe auditorium have the same firstand last initials?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4 , 卩 0 % 1 An auditorium has aseating capacity 0f900. Howmany seats mustbe occupied to guarantee
+that at least twopeople seated inthe auditorium have the same firstand last initials?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>禮堂容納 900 人。至少坐滿多少席才能保證兩個人的名字和姓氏首字母都相同？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 677 席（26 英文字母）。</p>
 <p>按英文各有 26 個可能首字母，兩者合起來是有順序的一對，共 <code>26²=676</code> 類。676 人仍可能各占一類，677 人必有至少兩人落同類，且沒有超過 900 席。</p>
@@ -77,12 +87,14 @@ that at least twopeople seated inthe auditorium have the same firstand last init
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. 卩 0 % 1 ln how many ways can 3600 identical envelopes be divided, in package of 25 , among five
-studentgroups SO that eachgroup get at least 150 , butnotmore than 1000 , Ofthe envelopes?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5. 卩 0 % 1 ln how many ways can 3600 identical envelopes be divided, in package of 25 , among five
+studentgroups SO that eachgroup get at least 150 , butnotmore than 1000 , Ofthe envelopes?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>3600 個相同信封，每包 25 個。分給 5 個相異學生組，每組 150 至 1000 個，共幾種？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 424385。</p>
 <p>共 144 包，每組需 <code>6≤xᵢ≤40</code>。令 <code>yᵢ=xᵢ−6</code>，則 <code>Σyᵢ=114,0≤yᵢ≤34</code>。先無視上限得 <code>C(118,4)</code>，再以容斥排除任何 <code>yᵢ≥35</code>。選 j 個違規變數各減 35，計數 <code>C(5,j)C(118−35j,4)</code>，j 最多 3。交替相加為 <code>7673835−9188100+1945800−7150=424385</code>。</p>
@@ -91,14 +103,16 @@ studentgroups SO that eachgroup get at least 150 , butnotmore than 1000 , Ofthe 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. Find the generating function for the number ofpartitions ofthe nonnegativeinteger intO summands
+<div class="transcript"><div class="original-text">6. Find the generating function for the number ofpartitions ofthe nonnegativeinteger intO summands
 where
 (a) [6 % each summand must appear an evennumberoftimes;
-( b 丌 6 % 亅 each summand must be even.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( b 丌 6 % 亅 each summand must be even.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求非負整數 n 的分割生成函數。(a) 每個加數的重複次數為偶數。(b) 各加數值為偶數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 兩者均為 ∏ⱼ≥1 (1−x²ʲ)⁻¹。</p>
 <p>(a) 對大小 j 的部分，可以取 0、2、4、… 份，因子 <code>1+x^(2j)+x^(4j)+…</code>。(b) 允許大小 <code>2j</code> 的部分，取任意非負個，因子也是同一幾何級數。各因子相乘，<code>[xⁿ]</code> 即數量。也可將 (a) 相同的 j 兩兩打包為一個 <code>2j</code>，與 (b) 一一對應。<code>n=0</code> 時空分割貢獻 1。</p>
@@ -107,12 +121,14 @@ where
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. [10%] If an, n 2 0, is the unique solution of the recurrence relation an +1 — dan = 0, and =
-156/77, as = 1628/6336, what is d?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">7. [10%] If an, n 2 0, is the unique solution of the recurrence relation an +1 — dan = 0, and =
+156/77, as = 1628/6336, what is d?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>若 aₙ（n≥0）是 aₙ₊₁−daₙ=0 的唯一解，且 a₃=156/77、a₅=1628/6336，求 d。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 兩個已知索引相差 2，原題未限制公比或數列正負，不能唯一求出 d 的符號。</p>
 <p><strong>答案：</strong> ±√(2849/22464) ≈ ±0.356125。</p>
@@ -122,13 +138,15 @@ where
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (a) [6%] How many vertices and how many edges are there in the complete bipartite graphs Km,n,
+<div class="transcript"><div class="original-text">8. (a) [6%] How many vertices and how many edges are there in the complete bipartite graphs Km,n,
 where m, n e Z +
-(b) [6%] Ifthe graph Km,12 has 72 edges, what is m?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) [6%] Ifthe graph Km,12 has 72 edges, what is m?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>m、n 為正整數。(a) Kₘ,ₙ 有多少頂點和邊？(b) Kₘ,₁₂ 有 72 條邊，m 為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> m+n 頂點、mn 邊；m=6。</p>
 <p>(a) 左右部分別有 m、n 頂點，合計 m+n。每個左點與 n 個右點各連一次，總邊數 mn，沒有同部內的邊。(b) <code>12m=72</code> 得 <code>m=6</code>。</p>
@@ -137,13 +155,15 @@ where m, n e Z +
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="中山109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_109_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 · 卩 2 % 1 For a, b,n G Z+ d &gt; 1 , prove that a 三 b (mod n) gcd(a,n)
+<div class="transcript"><div class="original-text">9 · 卩 2 % 1 For a, b,n G Z+ d &gt; 1 , prove that a 三 b (mod n) gcd(a,n)
 = gcd(b,n).
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>正整數 a、b、n，n&gt;1。證明 a≡b (mod n) 時 gcd(a,n)=gcd(b,n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 共同因數集合完全相同。</p>
 <p><code>a≡b (mod n)</code> 意味 <code>a=b+kn</code>。若正整數 d 同時除盡 b、n，就除盡 <code>b+kn=a</code>。反向由 <code>b=a−kn</code> 同理。因此兩對數的正公因數集合相同，最大者相等。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

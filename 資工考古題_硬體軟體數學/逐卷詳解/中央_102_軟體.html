@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央102｜軟體逐題詳解</h1>
 <p>本卷共6題，已逐題分析全部題號。 其中4題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/102/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">There are N courses in a computer science department. Each course contains two data fields: (1) number (3 digits) as key and (2) name (string). Insert the following 4 courses:
+<div class="transcript"><div class="original-text">There are N courses in a computer science department. Each course contains two data fields: (1) number (3 digits) as key and (2) name (string). Insert the following 4 courses:
  
 123 Data Structure
 234 Software Engineering
@@ -34,9 +36,11 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 (2) doubly-linked list (need a dummy node) (5%)
 (3) red-black tree (need a color field) (5%)
 (4) chained hashing with a hash table of size 11 and a hash function h where h(key)=key mod 11 (5%)
-(5) heap (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(5) heap (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四門課各有三位課號與名稱。按題序插入陣列、帶虛擬節點的雙向串列、紅黑樹、大小 11 的鏈結雜湊表、堆積。列出欄位和空指標。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目未指定 min/max heap、桶內插入方向或串列端點約定，主解明定。</p>
 <p><strong>答案：</strong> 陣列按插入序；紅黑樹根 234；雜湊槽 2 碰撞；最小堆陣列 [123,233,345,234]。。</p>
@@ -51,13 +55,15 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央102軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Insert the integers 4, 2, 6, 1, 3, 5, 7 into an initially empty binary search tree.
+<div class="transcript"><div class="original-text">Insert the integers 4, 2, 6, 1, 3, 5, 7 into an initially empty binary search tree.
 (1) Show the resulting tree. (4%)
-(2) Show the result of deleting 4 and 2 from the tree in (1) above (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(2) Show the result of deleting 4 and 2 from the tree in (1) above (4%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>向空 BST 依序插入 4,2,6,1,3,5,7，再刪 4、2，畫結果。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 初樹 4(2(1,3),6(5,7))；刪後 5(3(1,∅),6(∅,7))。。</p>
 <p>插入時依鍵小左大右。刪有兩孩子的 4，用右子樹的最小鍵 5 取代，再移除 6 原先的左葉 5；刪 2 則用其中序後繼 3 取代並移除舊 3，保留 1 作左子。若依課堂習慣採中序前驅，合法形狀會不同。</p>
@@ -68,9 +74,9 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央102軟體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央102軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">The following array represents a binary tree. The first row is the index, and the second row indicates the content of each node. The concept here is similar to the implementation of (min or max) heap using the array.
+<div class="transcript"><div class="original-text">The following array represents a binary tree. The first row is the index, and the second row indicates the content of each node. The concept here is similar to the implementation of (min or max) heap using the array.
  </code></pre>
 <p>Index  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Value  A B C   D E              F  G</p>
 <pre><code data-language=""> 
@@ -78,9 +84,11 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 (2) Give the result of the inorder traversal of the tree. (2%)
 (3) Give the result of the preorder traversal of the tree. (2%)
 (4) Give the result of the postorder traversal of the tree. (2%)
-(5) Give the result of the level order traversal of the tree. (2%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(5) Give the result of the level order traversal of the tree. (2%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>陣列用一基索引表示樹，已填 1:A、2:B、3:C、5:D、6:E、12:F、13:G。判斷索引 14 可否有值，並列中序、前序、後序和層序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 否；(2) B D A F E G C；(3) A B D C E F G；(4) D B F G E C A；(5) A B C D E F G。。</p>
 <p>14 的父索引是 ⌊14/2⌋=7，而 7 空白，不能有孤立子節點。原樹為 A(B(∅,D),C(E(F,G),∅))。各 DFS 分別依左根右、根左右、左右根；層序按各層由左至右，即非空陣列索引遞增。</p>
@@ -89,14 +97,16 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央102軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Consider the following variation of the Minimum Spanning Tree Problem: Given a graph G of n vertices and m edges AND a minimum spanning tree T of graph G, we wish to add a new edge e with weight wₑ to G forming a new graph G′ and construct the minimum spanning tree of the new graph G′.
+<div class="transcript"><div class="original-text">Consider the following variation of the Minimum Spanning Tree Problem: Given a graph G of n vertices and m edges AND a minimum spanning tree T of graph G, we wish to add a new edge e with weight wₑ to G forming a new graph G′ and construct the minimum spanning tree of the new graph G′.
 (1) Give an algorithm which constructs the minimum spanning tree of G′ in time faster than Prim’s or Kruskal’s algorithm. (Zero credit for giving an algorithm which simply constructs the minimum spanning tree of G′ from scratch. For full credit, your algorithm should run in O(n) time.) (12%)
 (2) Prove (argue convincingly) your algorithm is correct. (8%)
-(3) Analyze the running time of your algorithm. (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Analyze the running time of your algorithm. (4%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>已知 G 的 MST T，插入新邊 e。只用 O(n) 更新最小生成樹、證明正確並分析。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 找 T 中 e 兩端的唯一路徑，若其最重邊 f 比 e 重就用 e 替換 f，否則保留 T。。</p>
 <p>在樹上 DFS 找路徑及 f，O(n)。若新圖的任一生成樹 S 不用 e，其權重≥w(T)。若 S 用 e，刪 e 得分割 e 兩端的割，T 的兩端路徑必有一條跨割邊 g，且 w(g)≤w(f)。S−e+g 是舊圖的樹，故 w(S)≥w(T)+w(e)−w(g)≥w(T)+w(e)−w(f)。所以新最佳權重至少 min(w(T),w(T)+w(e)−w(f))，而 T 或 T−f+e 恰達此界。只處理 T 的 n−1 邊與 e，不重掃整張 G。</p>
@@ -107,14 +117,16 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央102軟體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央102軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">For an undirected graph G=(V,E), a vertex v in V, and an edge (x,y) in E, let G\v denote the subgraph of G obtained by removing v and all the edges incident to v from G; and let G\(x,y) denote the subgraph of G obtained by removing the edge (x,y) from G. If G is connected, then G\v can be disconnected or connected. For example, if G is a tree, G\v is connected for any leaf node v; otherwise, it is disconnected. Note also that if G is a tree, G\(x,y) is disconnected for any edge (x,y).
+<div class="transcript"><div class="original-text">For an undirected graph G=(V,E), a vertex v in V, and an edge (x,y) in E, let G\v denote the subgraph of G obtained by removing v and all the edges incident to v from G; and let G\(x,y) denote the subgraph of G obtained by removing the edge (x,y) from G. If G is connected, then G\v can be disconnected or connected. For example, if G is a tree, G\v is connected for any leaf node v; otherwise, it is disconnected. Note also that if G is a tree, G\(x,y) is disconnected for any edge (x,y).
 (1) Prove that for any connected graph G, we can always find a vertex v in G such that G\v is connected. (5%)
 (2) Given a connected graph G, design an O(|V|) time algorithm to find a vertex v in G such that G\v is connected. (8%)
-(3) Given a connected graph G, design an O(|V|) time algorithm to either find an edge (x,y) in G such that G\(x,y) is connected or report that no such an edge exists. (8%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Given a connected graph G, design an O(|V|) time algorithm to either find an edge (x,y) in G such that G\(x,y) is connected or report that no such an edge exists. (8%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>無向連通圖中，(1) 證明至少可刪一頂點而保持連通，(2) 要求 O(|V|) 找這種點，(3) O(|V|) 找可刪的邊，若無則報告。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (2) 原題未指定圖表示或稀疏性；所給演算法只有在附加條件下達 O(|V|)。|V|=1 還取決於空圖的連通約定。</p>
 <p><strong>答案：</strong> (1) 取生成樹葉；(2) 一般鄰接串列可用 O(|V|+|E|)，若生成樹已給或圖為稀疏則 O(|V|)；(3) 對鄰接串列可在 O(|V|) 偵測第一個環。。</p>
@@ -125,11 +137,13 @@ into each of the 5 data structures below, and draw a sketch for each. Note that 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央102軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_102_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">On the real line, a closed interval [a,b] is said to be unit-length if b−a=1. Given a set {x₁,x₂,…,xₙ} of n points on the real line, we say that a set S of unit-length closed intervals covers {x₁,x₂,…,xₙ} if each point xᵢ is contained in some interval of S. The problem is to find such an S with minimal size |S|. Assume that the given points are sorted as x₁≤x₂≤…≤xₙ. Design an O(n) time algorithm to solve this problem. (12%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">On the real line, a closed interval [a,b] is said to be unit-length if b−a=1. Given a set {x₁,x₂,…,xₙ} of n points on the real line, we say that a set S of unit-length closed intervals covers {x₁,x₂,…,xₙ} if each point xᵢ is contained in some interval of S. The problem is to find such an S with minimal size |S|. Assume that the given points are sorted as x₁≤x₂≤…≤xₙ. Design an O(n) time algorithm to solve this problem. (12%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給已排序實數點，以最少長度 1 的閉區間覆蓋全部點，設計 O(n) 演算法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 每次在最左未覆蓋點 x 放 [x,x+1]。。</p>
 <p>用指標掃描：找到 x 後輸出區間，跳過所有 ≤x+1 的後續點，直到掃完。正確性：任一最優解用某長度 1 區間 [a,a+1] 蓋住最左點 x，所以 a≤x。把那個區間右移到 [x,x+1] 不會丟掉任何仍需覆蓋的點，因沒有點比 x 更左，且新右端不小於舊右端。故有最優解包含此貪婪區間，對未覆蓋後綴重複。每點僅前進一次，時間 O(n)，不含輸出額外 O(1)。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

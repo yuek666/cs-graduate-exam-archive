@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大114｜硬體逐題詳解</h1>
 <p>本卷共34題，已逐題分析全部題號。 其中30題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/114/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,16 +21,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大114硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. In virtual memory management, which of the following are features ofpaging?
+<div class="transcript"><div class="original-text">1. In virtual memory management, which of the following are features ofpaging?
 (a). To increase the size of the physical memory.
 (b). To divide a process&#x27;s address space into fixed-size blocks and load only necessary pages into
 physical memory.
 (c). To reduce the CPU clock speed.
-(d). To prevent processes from accessing each other&#x27;s memory spaces.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). To prevent processes from accessing each other&#x27;s memory spaces.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>分頁特性哪些正確？a增加實體記憶體大小；b把行程位址空間切固定塊，只載必要頁；c降低CPU時脈；d防行程存取彼此記憶體。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、d。</strong>paging將虛擬空間切成固定大小pages，透過page table映到physical frames；demand paging可只載入目前必要的pages。各process的不同映射、權限與user/supervisor保護也可隔離其記憶體存取。</p>
 <p>它不會增加實體RAM晶片容量，a錯；虛擬空間大於RAM不等於physical memory變大。降低CPU clock speed也不是paging功能，c錯。d的隔離須配合page權限與OS管理，不代表系統完全不能建立受授權的shared pages。</p>
@@ -37,9 +41,9 @@ physical memory.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大114硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Which of the following statements on memory management is (are) true?
+<div class="transcript"><div class="original-text">2. Which of the following statements on memory management is (are) true?
 (a). Managing memory via the slab allocator not only minimizes internal and external fragmentations
 but also efficiently handles the frequent allocation and deallocation of kernel objects.
 (b). As page tables are per-process data structures, the page table and the other register values (like the
@@ -47,9 +51,11 @@ instruction pointer) are together stored in the procesS control block of each pr
 (c): The x86 64-bit CPU architecture currently provides a 48-bit virtual address with support for page
 sizes of 4 KB, 2 MB, or I GB. Larger page sizes help reduce the overhead of page table traversal.
 (d). After enabling the memory-management unit (MMU), the user program never accesses the real
-physical addresses. That is, the user program can only work on the virtual address space.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+physical addresses. That is, the user program can only work on the virtual address space.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>記憶體管理哪些正確？a slab減內外碎片且有效配置釋放核心物件；b每行程頁表整體和其他暫存器值一起存PCB；c x86-64目前提供48位VA及4KB/2MB/1GB頁，大頁減走訪成本；d啟MMU後使用者程式只操作VA，從不直接存實體位址。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：a、d成立；c在常見4-level x86-64模型成立，若當作所有x86-64的當代上限則不精確。</strong>slab按物件類型配置並重用kernel objects，可減少fragmentation及反覆初始化／釋放成本，a真，但不是宣稱完全消滅所有碎片。</p>
 <p>b把完整page table當成放在PCB內的資料，錯；通常PCB保存page-table root指標等context，table本身另在記憶體。d的user-mode loads/stores使用virtual addresses，由MMU翻譯；即使某頁映到裝置或特定physical frame，程式仍以虛擬位址存取。</p>
@@ -59,9 +65,9 @@ physical addresses. That is, the user program can only work on the virtual addre
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大114硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Which of the following statements on virtual memory is (are) true?
+<div class="transcript"><div class="original-text">3. Which of the following statements on virtual memory is (are) true?
 (a). Ifthe required page data is not in the memory, the user process raises a page fault and the CPU
 runs the page fault handler to transfer the corresponding data into the memory.
 (b). Adopting copy-on-write during process creation allows the parent and child processes initially to
@@ -69,9 +75,11 @@ share the same pages. If either process writes to a shared page, a copy of the p
 (c). In Linux, the swap space is used for pages not associated with a file (known as anonymous
 memory); these pages include the stack and heap for a process.
 (d). In x86 systems, when a CPU encounters a virtual address that results in a TLB miss, the operating
-system performs page table walking for translating a virtual address to a physical address.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+system performs page table walking for translating a virtual address to a physical address.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>虛擬記憶體哪些正確？a不在RAM的頁引缺頁，處理器執行handler載資料；b fork用COW先共享、任一寫時複製；c Linux swap供非檔案匿名頁如stack/heap；d x86 TLB失誤由OS走訪頁表。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、c。</strong>合法但尚未resident的頁被存取時，CPU觸發page fault，kernel handler找資料來源並安排載入。a描述此正常demand-paging流程，不表示所有page faults都可補頁，非法位址另須拒絕。</p>
 <p>b是COW核心概念：父子先共用頁，在合法private可寫頁首次寫入時才各自取得副本；若frame已無其他使用者也可能免複製。c的anonymous heap/stack沒有一般檔案作backing，可用swap保存其被換出的內容。d錯，x86 TLB miss通常由硬體page walker查table；只有缺頁／保護等需要trap的情況才交OS，不是每次TLB miss都由OS軟體walk。</p>
@@ -82,9 +90,9 @@ system performs page table walking for translating a virtual address to a physic
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大114硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 1 頁〕
 4 ·
 lnvirtual memorymanagement, 、 vhichofthe followingare features ofpagmg?
 (a). TO increasethe size Ofthe physicalmemory.
@@ -128,9 +136,11 @@ the descendants Of the init rocess either directl or indirectl
 第瓦頁
 【 不可使用計算機 】 * 作答前請先核對試題 、 案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
 (d). Auserprogram must use system calls tO access files stored in storagedevices• Butaprogramcan
-directlyaccessthe allocated heap data frommemory withoutthe help 丘 om operating systems</code></pre></details>
-<h3>3. 題目翻譯</h3>
+directlyaccessthe allocated heap data frommemory withoutthe help 丘 om operating systems</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>行程哪些正確？a PCB含所有啟動/恢復資料，包含排程、區域變數、核心結構；b中斷切到核心routine須保存/恢復當前context；c傳統UNIX init是所有子行程直接/間接祖先；d用系統呼叫存檔，但已配置heap可直接存而不需每次OS協助。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、c、d，c採傳統UNIX使用者process tree的脈絡。</strong>interrupt前保存必要執行context，handler完成後才能恢復，b真。傳統UNIX一般使用者程序由init及其後裔fork／exec延伸，c是此教科書模型；不把boot／idle等kernel初始task都硬稱為init子代。</p>
 <p>d對比file I/O與正常heap load/store：檔案介面需經open/read/write或先mmap等OS操作，已配置且resident的heap存取則不必每次system call。mmap後的檔案資料也可直接load/store，並非每個byte都要read syscall。</p>
@@ -140,9 +150,9 @@ directlyaccessthe allocated heap data frommemory withoutthe help 丘 om operatin
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.
+<div class="transcript"><div class="original-text">5.
 Considerasystem 、 晼小th0 f0Ⅱ0 、 vingresourceallocationstate. Thereare fiveprocesses P1¯P5 and
 threeresourcetypes. The resource allocationtuple ( × , Y&#x27;Z) means xinstances ofresourcetype 1 , y
 instances ofresourcetype 2 , and z instances ofresourcetype 3.
@@ -166,9 +176,11 @@ ProcessP2 arequestof(), 0 , 1 ) accordingto the BankeNsAlgorithm?
 (b). lfthe systementers unsafe state, there is still the possibilitythatno deadlockwill actually
 occur.
 (c). There are enough resources availableto granttherequest•
-(d). Thecurrent system state is unsafe.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). Thecurrent system state is unsafe.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五行程P1至P5、三種資源，Allocation/Max及Available=(3,3,2)依原表。依Banker檢查授P2請求(1,0,1)哪些真？a授後仍安全；b不安全仍可能不死結；c可用量足授；d目前不安全。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、c。</strong>原Need=Max−Allocation依P₁至P₅為(7,4,3),(1,2,2),(6,0,0),(0,1,1),(4,3,1)。P₂請求(1,0,1)不超Need，也不超Available=(3,3,2)，可作tentative allocation。</p>
 <p>給予後Available=(2,3,1)，P₂allocation=(3,0,1)、Need=(0,2,1)。一條safe sequence為P₂→P₄→P₁→P₃→P₅，Work逐步為：</p>
@@ -184,18 +196,20 @@ P5完成後 (10,5,7)。</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+<div class="transcript"><div class="original-text">6.
 \•Vhich Ofthe Ⅱ 0 ng statements aretrueregarding interrupthandling inoperating systems?
 (a). lnterrupts are signals thatmfonntheprocessorofan eventthatneeds immediate a en 0
 (b). lnterrupts canonlybe generated by hardwarg not software•
 (c). When interruptoccurs, theprocessor stops executingthe current program andtransfers control
 the interrupt handler.
 (d). lnterrupts are prioritized, meaning the operating system may chooseto delayhandling alower-
-priority interruptinfavorofahigher-priorityone•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+priority interruptinfavorofahigher-priorityone•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>中斷哪些真？a訊號通知處理器需立即注意事件；b只能硬體產生；c中斷時停當前程式改handler；d有優先序，可延低優先處理高優先。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、c、d。</strong>interrupt通知CPU需處理的事件，CPU在適當邊界保存context並轉到handler；不同來源／priority可影響服務順序，較低優先的中斷可暫延或被mask。</p>
 <p>b的「只能hardware、不能software」過強，軟體也可觸發中斷／trap類機制。a的immediate attention指應及時進入處理流程，不代表所有中斷不論mask或priority都零延遲搶占；c同樣須依架構可接收中斷的時機理解。</p>
@@ -206,9 +220,9 @@ priority interruptinfavorofahigher-priorityone•</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大114硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 7 ,
 Fo Ⅱ 0 、 ng is the memory map Ofthe Linuxutilityprogram /usr/bin/cat• Which 0fthe following
 statement(s) is/are true?
@@ -248,9 +262,11 @@ VS 5ca11
 (b). 1 e program contains C librarycode•
 (c). lfwe put shellcode onabufferallocatedbymalloc ( ) , the shellcode willbenon-executable•
 (d). pro has three child processes•
-Whichofthe Ⅱ 0 g statements aboutthe Round RObin (RR) scheduling algorithmis/are correct?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Whichofthe Ⅱ 0 g statements aboutthe Round RObin (RR) scheduling algorithmis/are correct?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原Linux /usr/bin/cat的記憶體映射哪些真？a CPU32位；b程式含C函式庫碼；c malloc緩衝中的shellcode不可執行；d有三子行程。映射位址、權限與路徑依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：c可由圖確定；b的C library用語須區分libgcc runtime與標準libc。</strong>heap與匿名資料映射是rw-p、沒有x permission，因此將shellcode寫入一般malloc buffer，在維持這些mapping權限下不能直接執行，c成立。</p>
 <p>a錯，圖有超過32-bit的位址與x86_64 library路徑，不是32-bit process address map。d的child-process數不能由同一程序的memory mappings推出，library映射幾列也不是幾個子程序。</p>
@@ -260,16 +276,18 @@ Whichofthe Ⅱ 0 g statements aboutthe Round RObin (RR) scheduling algorithmis/a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 ·
+<div class="transcript"><div class="original-text">8 ·
 (a). lt c21 lead tO starvation Of certain processes•
 (b). ltensures qmckerprocess completionforall processes•
 (c). Decreasing the RRtime quantumwill increase theturnaroundtime•
 (d). ltensures thatall processes receive equal CPUtime•
-Which Of the fOllO 、 ving statements on process scheduler and thread is (are) true?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Which Of the fOllO 、 ving statements on process scheduler and thread is (are) true?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>RR哪些正確？a可能使部分行程飢餓；b所有行程皆更早完成；c縮quantum會增加周轉；d確保所有行程得到相等CPU時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，指同優先權、持續runnable工作各得相同quantum機會。</strong>正常RR循環不會永久略過ready queue中的某個程序，因此a的starvation不是標準有限ready-set RR特性。</p>
 <p>b不能保證每個程序都比其他策略更快結束；c亦非必然單調，較短quantum可能讓短job提早完成，也可能增加switch overhead。d是機會與長期CPU share的公平，不是強制已阻塞、提早結束或不同實際CPU需求的程序消耗一樣多CPU時間。</p>
@@ -278,9 +296,9 @@ Which Of the fOllO 、 ving statements on process scheduler and thread is (are) 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9.
+<div class="transcript"><div class="original-text">9.
 (a). context switching is typically fasterbetweenthreads thanbetweenprocesses•Thereason isthat
 threads share resources, including page table and userstack, Ofthe process tO whichthey belong•
 (b). Linux, Completely Fair Scheduler(CFS) allocates alargertime quantumto higher-priority
@@ -289,9 +307,11 @@ processes. Processes With the same prioritywill receivethe sametlme quantum
 andthe next-scheduled userprocesses intheuser mode SO tO minimize 0 dispatching latency.
 (d). ln contrast, duringthread creation, the newthread sharesmany data structures (likememory space
 and file descriptors) withtheparentprocess insteadofcopying them.
-Whichofthe fo Ⅱ 0 、 ng statements on VO system is (are)true?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Whichofthe fo Ⅱ 0 、 ng statements on VO system is (are)true?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>排程/執行緒哪些真？a同process執行緒共享頁表及使用者stack故切換較快；b Linux CFS高優先有較大quantum，同優先同quantum；c dispatcher在user mode切context以縮延遲；d新thread共享記憶體/描述子等，不全複製。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、d，b採同一CFS排程群組、持續runnable的權重公平模型。</strong>thread通常共用address space、page tables與file descriptors，可減少部分switch／creation成本；但每thread有自己的user stack，所以a把stack也列為共用不正確。</p>
 <p>CFS依nice對應的weight分配CPU share，權重較高者有較大的有效slice／share，同權重者在相同競爭條件下目標share相同，b是此教學語意。它不是每次dispatch都固定完全相同時長的硬保證；CFS以virtual runtime追蹤公平性，可參考<a href="https://www.kernel.org/doc/html/latest/scheduler/sched-design-CFS.html">官方CFS設計文件</a>。</p>
@@ -301,9 +321,9 @@ Whichofthe fo Ⅱ 0 、 ng statements on VO system is (are)true?</code></pre></d
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10.
+<div class="transcript"><div class="original-text">10.
 (a). Formostcomputers, the bootstrap is stored inNon-V01atile Memory (NVM) flashmemory
 firrnware the system motherboard and mappedto akno 、 、 nmemory location.
 (b). InLinux, ifthe requested file is not already open, the directory structure is searchedto locate the
@@ -311,9 +331,11 @@ file byits name. The directory structure may reside inthe memory oron 0 storage 
 (c). Linux, page cache usuallycaches file inDRAM because DRAM is fasterthan storage devices
 and data can be retained in DRAM afier the system powers d0 、 Ⅷ .
 (d). To concurrently supportmultiple types offile systems,Virtual FiIe System (VFS) layerseparates
-file-system-generic operations fromtheir implementationby defimng aVFS interface.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+file-system-generic operations fromtheir implementationby defimng aVFS interface.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>I/O哪些真？a開機程式在主板NVM flash韌體並映已知位址；b未開檔先以名查目錄，目錄可在記憶體/儲存；c頁快取用DRAM因較快且斷電保留；d VFS以介面分離通用操作與各檔案系統實作。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、d。</strong>bootstrap firmware通常在主機板nonvolatile flash等位置，開機可由架構指定位置取指。名稱查找需要directory metadata，而metadata可在記憶體cache或需從儲存裝置載入。VFS提供統一操作介面，再派到各檔案系統實作，因此可支援多種file systems。</p>
 <p>c的DRAM較快雖真，斷電仍保留資料卻錯。一般DRAM是volatile，page cache的dirty資料須適當writeback／sync才能在斷電前持久化，不可把快取本身當成非揮發儲存。</p>
@@ -322,9 +344,9 @@ file-system-generic operations fromtheir implementationby defimng aVFS interface
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ln apipelined processor, aprogram has 5 % instructions belongingto load and store instructions. This
+<div class="transcript"><div class="original-text">11. ln apipelined processor, aprogram has 5 % instructions belongingto load and store instructions. This
 program spends 20 % Ofits executiontime for load instructions and 10 % Ofits executiontime for store
 instructions. Since the data cachemiss rate is high sho 、 Ⅶ inthis program, the processor architect
 proposes anew data cache architecture that improves the 4x executiontime Ofload instructions (4x
@@ -332,9 +354,11 @@ faster) and 2x executiontime ofstore instructions ()x faster). Then, thisnewproc
 1.25x speedup. Which statements are correctwhenusing the processor wlththis new cache
 architecture?
 (a) This newcache architecture helps the increase ofprocessor&#x27;s clockfrequency
-(b) Thevalue ofcycle per instruction (CPI) becomes small after using this new cache architecture in</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Thevalue ofcycle per instruction (CPI) becomes small after using this new cache architecture in</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>管線程式5%指令是load/store，時間load20%、store10%。新資料快取使load4倍、store2倍快，題稱總1.25倍。哪些敘述正確？a提高時脈；b降低CPI；c增加IC；d降低快取失誤懲罰。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：在時脈及指令數不變下b成立；d若特指miss penalty降低，不能只由題目給的速度比推出。</strong>執行時間原比例為其他.7、load .2、store .1，新時間=.7+.2/4+.1/2=.8，所以speedup=1/.8=1.25，與只有5%指令為load/store不矛盾：時間比例與指令比例不同。</p>
 <p>若IC與clock不變，T=IC·CPI/f，總時間降至.8倍便使平均CPI降至.8倍，b成立；cache改善本身未要求增加IC，c錯，也未提供clock加快的資料，a不能直接成立。</p>
@@ -346,9 +370,9 @@ architecture?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大114硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大114硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 12 ·
 the processor
 (c) This newcache architecture increases the instructioncounts (ICs)
@@ -393,9 +417,11 @@ Program 1
 0x10 ( $ 0 )
 St0
 3
-done</code></pre></details>
-<h3>3. 題目翻譯</h3>
+done</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原Program1循環存取位址0x4/0x8/0xC/0x10，直接對映資料快取的tag/index/offset欄依原文。若失誤高，何種失誤導致？a強制；b衝突；c容量；d冷啟動。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、d；兩者同指首次觸及的compulsory／cold-start misses。</strong>tag26、index4、offset2表示block4B、16個direct-mapped lines。地址0x4、0x8、0xC、0x10分別落block1,2,3,4，也映到不同index，沒有互相替換。</p>
 <p>迴圈跑3輪，共12次data loads。從空cache開始，trace為MMMM HHHH HHHH，miss rate4/12=1/3；容量夠容納四個blocks，不是capacity，也不是conflict。題目泛稱miss rate高不能改變實際映射的計算結果。</p>
@@ -404,17 +430,19 @@ done</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大114硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13 , Adatacacheusuallyhas mu p108c b | .1 0 set-associative cache includes tag and 0 Set
+<div class="transcript"><div class="original-text">13 , Adatacacheusuallyhas mu p108c b | .1 0 set-associative cache includes tag and 0 Set
 fields tO manage eachcache block. What 0 impacts when increasingthe size ofcache blocks adata
 cache?
 (a) 1 e large cache block facilitates the usage oftemporallocality on eda cache
 Large cache misspenalty
 (c) Reducingthe 0 Ⅶ ead
-(d) Decreasing cache miss rate</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Decreasing cache miss rate</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>組相聯快取增區塊大小有何影響？a利用時間區域性；b失誤懲罰更大；c減管理成本；d失誤率下降。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：固定總容量、ways與傳輸頻寬的通常模型下選b、c；d只有在spatial locality收益勝過污染時成立。</strong>大block把相鄰資料一起帶入，直接運用的是spatial locality，不是a所寫temporal locality。</p>
 <p>同頻寬下多傳bytes通常增加一次miss的處理時間，b成立。固定data容量時block數變少，所需tag entries也少，因此metadata overhead降低，c成立。</p>
@@ -426,9 +454,9 @@ Large cache misspenalty
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大114硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大114硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 14 , Adatacacheinaprocessoremploys 2-waysetassociativecachewheretheword size is 32 bits• The size
 oftag, index, offset fields this set associative cache 0 26 bits, 4 bits, and 2 bits for each• Which
 statements are ect whenthisprocessorexecutes theprogram2?
@@ -464,9 +492,11 @@ Program 2
 第頁 , 共頁
 【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
 andoffset is 27 bits, 3 bits, d2 bits for each.
-(d) The cache miss rate will be increased when using the fully associative cache</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The cache miss rate will be increased when using the fully associative cache</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32位word、2路快取tag26/index4/offset2，原Program2重複載0x6及0x46。哪些正確？a失誤25%；b加容量可減失誤；c改tag27/index3/offset2直接對映會提高失誤；d改全相聯會提高失誤。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、c，按cache trace模型計算。</strong>block4B、16sets、2ways。地址0x6的block號1、地址0x46的block號17；兩者index皆1但tag不同，2way恰好都能放下。四輪八次load只有前兩次cold miss，其後hit，miss rate=2/8=25%。</p>
 <p>b若只增加cache總容量，仍不能消去兩個首次miss，所以本trace不會因此再降低。c改成tag27、index3、offset2的direct mapping，兩地址仍同index，卻只一way，八次交替皆miss。fully associative有足夠容量也只需兩次首次miss，故d說會增加不對。</p>
@@ -476,9 +506,9 @@ andoffset is 27 bits, 3 bits, d2 bits for each.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大114硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15 · Aprocessorruns at4 GHz andhas aCPI of1.4 without including the stall cycles due tO cache misses.
+<div class="transcript"><div class="original-text">15 · Aprocessorruns at4 GHz andhas aCPI of1.4 without including the stall cycles due tO cache misses.
 Load and store instructions count 30 % Of all instructions. The processor has an l-cache and a D-cache•
 Thehittime is 1 clockcycle. l-cache has a 3 % miss rate. The D-cache has a5% miss rate on load
 and store mstructions. The miss penaltyis 50 ns, which is the time tO access andtransferacacheblock
@@ -486,9 +516,11 @@ between marn memory and the cache. Which following statement 0 correct?
 (a) The misspenaltyofthis processoris 200 clockcycles
 一 (b) The average memory access time (AMAT) for instruction access is 6 clock cycles
 (c) The numberofstall cycles perinstruction is 10 clockcycles
-(d) The overall IPC of this processor is 0.096</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The overall IPC of this processor is 0.096</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>4GHz、未含快取停頓CPI1.4，load/store占30%，I/D命中皆1週期，I失誤3%、D5%，失誤懲罰50ns。哪些正確？a懲罰200週期；b指令AMAT6週期；c每指令停10週期；d總IPC0.096。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、d。</strong>4GHz的cycle為.25ns，50ns penalty=200cycles，a真。instruction AMAT=1+.03×200=7cycles，b的6漏掉hit time。</p>
 <p>每instruction的I-cache stall=.03×200=6cycles；D-cache只在30%的load/store發生，stall=.3×.05×200=3cycles，合9，不是10，c假。總CPI=1.4+9=10.4，IPC=1/10.4≈.09615，依題目精度為.096，d真。不能把每條instruction都算一次D-cache access。</p>
@@ -497,16 +529,18 @@ between marn memory and the cache. Which following statement 0 correct?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大114硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16 , Which ofthe follo 、 ving statements aretrue?
+<div class="transcript"><div class="original-text">16 , Which ofthe follo 、 ving statements aretrue?
 (a) 玩 2&#x27;s complement, the value 0 has aunique representation
 (b) ln IEEE754 single-precision format, the value 0 hastwo different representations.
 (c) Overflowwill never occurwhen adding two 2&#x27;s complementnumbers ofdifferentsigns.
 (d) Storing the 32-bit number 0xABCDDCBA memory results 0 same outcome regardless Of
-whether little endian or big endian is used</code></pre></details>
-<h3>3. 題目翻譯</h3>
+whether little endian or big endian is used</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些真？a二補數0唯一；b IEEE754單精度0有兩表示；c異號二補數相加絕不溢位；d 0xABCDDCBA在大小端記憶體相同。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、c。</strong>two&#x27;s complement只有全0一種zero；IEEE binary32另有sign0與sign1的+0、−0。相異sign整數相加，結果介於兩運算元之間，不會超出原signed範圍，c成立。</p>
 <p>d雖hex字串ABCDDCBA看起來回文，byte順序卻是AB CD DC BA，反過來為BA DC CD AB，並不相同。判斷endianness須逐byte反轉，不是逐hex digit反轉。</p>
@@ -515,9 +549,9 @@ whether little endian or big endian is used</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大114硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17 · Given IEEE754 single-precisionrepresentation format inthe table belowand the bias value 2127.
+<div class="transcript"><div class="original-text">17 · Given IEEE754 single-precisionrepresentation format inthe table belowand the bias value 2127.
 Which ofthe following statements are correct?
 (a) The number-l.12x2-l hasthe single precisionrepresentation :
 Sign = -1 , Exponent= 0111 11102 , Fraction= 100 0000 0000 0000 0000 00002
@@ -546,9 +580,11 @@ Meaning
 + / · de-normalized number
 + / · floating-point number
 + / · infinity
-NaB (NOt a number)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+NaB (NOt a number)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>IEEE754單精度偏移127，判各敘述：a原負1.1₂×2^−1的sign/exp/fraction編碼；b原非正規數的編碼；c最小正正規數；d最小正非正規數。全部位元、指數、符號精確保持原文各選項。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、c，依a印刷的Sign=−1逐字判斷。</strong>−1.1₂×2⁻¹=−.75，應為sign bit1、exponent126=01111110、fraction100…0；a把sign field寫成−1，而1bit欄位只能0或1，因此錯。若−1只是排版誤寫、原意為1，則a其餘欄位正確。</p>
 <p>b的101.1₂×2⁻¹³¹=1.011₂×2⁻¹²⁹=.001011₂×2⁻¹²⁶，是subnormal：exponent0、fraction0010110…0，正確，bit pattern為0x00160000。</p>
@@ -560,9 +596,9 @@ NaB (NOt a number)</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大114硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大114硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 5 頁〕
 18.
 Consider the execution Of the following code on the 5-stage pipelined processor. The processor has
 boththe hazard detection unit and 0 forwarding unit for datahazard. Assume thatthe following code
@@ -589,9 +625,11 @@ sd x5, 20 ( x30 )
 sub x5, x5, × 30
 0 「 × 29 , x29 , x30
 no. ist•rRd
-Thepipelinedprocessor</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Thepipelinedprocessor</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五級管線有hazard detection及forwarding，原add/ld/and/sd/sub/or序列第1週期開始。第8週期ALU兩輸入來源？a均ID/EX；b ID/EX與EX/MEM；c ID/EX與MEM/WB；d EX/MEM與MEM/WB。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，一個來自ID/EX，另一個來自MEM/WB。</strong>第二條ld與第三條and之間有一個load-use stall，前幾個EX時刻為：add在3、ld在4、bubble在5、and在6、sd在7、sub在8、or在9。</p>
 <p>cycle8的sub為<code>sub x5,x5,x30</code>。x5尚未被前面的sd改寫，因store不寫register，所以x5用ID/EX已讀入值。x30由第三條and產生，此時and已到WB，需由MEM/WB forward。sd在MEM但沒有寫x30，不能誤用EX/MEM的位址加法結果。</p>
@@ -600,9 +638,9 @@ Thepipelinedprocessor</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大114硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. Consider apipeline CPUwith five stages: IF, ID, EX, MEM, WB. Stall cycles duet0 mis-predicted
+<div class="transcript"><div class="original-text">19. Consider apipeline CPUwith five stages: IF, ID, EX, MEM, WB. Stall cycles duet0 mis-predicted
 branches increasethe CPI ofpipeline. Given acode sequence with instructionmix : R-type: 50 % ,
 beq: 25 % , lw&amp; sw: 25 % · Assume branch prediction accuracy is 20 % andthere are 0 datahazards and
 cachemisses. lt is clearthatthe system suffers om extraCPls due tO mis-predictedbranches• Which
@@ -610,9 +648,11 @@ ofthe following statements aboutthe extraCPl are correct?
 (a) 鳩 extraCPI is 0.4 ifthe mis-predicted branchoutcomes are corrected inMEM stage•
 (b) The extra CPI is 0.6 if the mis-predicted branch outcomes are corrected in MEM stage•
 (c) The extraCPI is 0 , 4 ifthemis-predicted branch outcomes are corrected in lD stage•
-(d) The extraCPI is 0.2 ifthe mis-predictedbranch outcomes are corrected in lD stage•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The extraCPI is 0.2 ifthe mis-predictedbranch outcomes are corrected in lD stage•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五級IF/ID/EX/MEM/WB，R型50%、beq25%、lw/sw25%，預測準20%，無資料危障/快取失誤。額外CPI哪些正確？a MEM修正時0.4；b MEM修正時0.6；c ID修正時0.4；d ID修正時0.2。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、d。</strong>branch比例.25，misprediction率1−.2=.8，故每instruction發生誤判的期望為.25×.8=.2。</p>
 <p>若在MEM stage才更正，標準五階中需flush後面的IF、ID、EX三條，penalty3，額外CPI=.2×3=.6，b成立。若提早在ID更正，只須丟棄IF的一條，penalty1，額外CPI=.2，d成立。題目問extra CPI，沒有再加理想base CPI1。</p>
@@ -623,9 +663,9 @@ ofthe following statements aboutthe extraCPl are correct?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大114硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大114硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 20 , Considerthe 2-bitpredictorsh0 、 Ⅶ in the Figure below, and assumethepredictorstarts atthe top-left
 state (i.e., the&quot;strongly predict taken ” state)• Giventhe branch outcome sequence:
 (where T= taken, N =not-taken), whichofthe following statements are correct?
@@ -643,9 +683,11 @@ state (i.e., the&quot;strongly predict taken ” state)• Giventhe branch outco
 【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
 Nottak•n TüM
 2-bit predictor
-、 題組 ( 20 % ) , 共四個題組 , 各題組下的小題為單選 , 每一題組內所有小題完全答</code></pre></details>
-<h3>3. 題目翻譯</h3>
+、 題組 ( 20 % ) , 共四個題組 , 各題組下的小題為單選 , 每一題組內所有小題完全答</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原圖2位元預測器起強跳轉，結果N,T,N,N,T。哪些正確？a一輪準確1/5；b兩輪2/5；c三輪1/3；d一萬輪約1/3。轉移圖依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、c。</strong>以3=strong T、2=weak T、1=weak N、0=strong N表示原圖，遇T加1、N減1並飽和在0–3；先預測，再依實際結果更新。起點3。</p>
 <div class="tablewrap"><table><thead><tr><th>輪次</th><th>開始state</th><th>本輪預測（實際NTNNT）</th><th>正確數</th><th>結束state</th></tr></thead><tbody><tr><td>1</td><td>3</td><td>TTTTN</td><td>1</td><td>2</td></tr><tr><td>2</td><td>2</td><td>TNTNN</td><td>1</td><td>1</td></tr><tr><td>3與之後</td><td>1</td><td>NNNNN</td><td>3</td><td>1</td></tr></tbody></table></div>
@@ -655,9 +697,9 @@ Nottak•n TüM
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q21及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大114硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 對得 5 分 · 答錯任一小題或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 • 題組 B 包
 含題號 25 ~ 27 • 題組 c 包含題號 28 ~ 30 · 題組 D 包含題號 31 ~ 34
 請使用案卡作
@@ -679,9 +721,11 @@ Disk 3
 (a). ITB
 (b). 2TB
 (c). 3TB
-(d). 4TB</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). 4TB</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共用RAID5四相同磁碟，每碟1TB、讀寫各100MB/s。可存資料容量？a1、b2、c3、d4TB。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，3TB。</strong>四顆各1TB，以一顆等量容量保存distributed parity，可用data容量=(4−1)×1TB=3TB。parity雖分散到四個disk，總成本仍相當於一顆，不是每顆都需再扣一整顆。</p>
 <h2 id="q22">Q22 RAID5的理想最大讀取吞吐量</h2>
@@ -691,9 +735,9 @@ Disk 3
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大114硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q22及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大114硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 對得 5 分 · 答錯任一小題或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 • 題組 B 包
 含題號 25 ~ 27 • 題組 c 包含題號 28 ~ 30 · 題組 D 包含題號 31 ~ 34
 請使用案卡作
@@ -724,9 +768,11 @@ Disk 3
 第瓦共頁
 【 不可使用計算機 】 * 作答前請先核對試題 、 答案卷 ( 試卷 ) 與准考證之所組別與考科是否相符 ! !
 (c). 300 MB/s
-(d). 400 / s</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). 400 / s</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共用RAID5四碟、每碟1TB讀寫100MB/s，應用讀陣列最大吞吐？a100、b200、c300、d400MB/s。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，400MB/s；指無故障、足夠並行跨stripe讀取且忽略seek／controller瓶頸的理想上限。</strong>四顆disk可各讀一個有用data block，因parity位置輪替，可從不同stripes選取資料讓四顆同時工作，總上限4×100=400MB/s。</p>
 <p>單一stripe只有三個data blocks，此單次stripe讀取可同時使用三顆得到300MB/s；但題目問整個array的maximum，沒有把application限制成每次只讀同一stripe。不能把可用容量比例3/4直接當成所有讀取型態的固定吞吐量比例。</p>
@@ -735,9 +781,9 @@ Disk 3
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q23及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大114硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 對得 5 分 · 答錯任一小題或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 • 題組 B 包
 含題號 25 ~ 27 • 題組 c 包含題號 28 ~ 30 · 題組 D 包含題號 31 ~ 34
 請使用案卡作
@@ -755,9 +801,11 @@ DiSk 1
 Disk 3
 
 〔PDF 第 8 頁〕
-23. Whatis the maximumnumber offailed disk(s) that can betolerated?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+23. Whatis the maximumnumber offailed disk(s) that can betolerated?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共用RAID5四碟配置，最多容幾碟故障？數字選項依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，一顆。</strong>每stripe一個parity關係，在一個block遺失時可用其餘data/parity XOR重建。任意兩顆disk同時故障時，同stripe會有兩個未知量而只有一個parity方程，不能保證完整重建。</p>
 <h2 id="q24">Q24 RAID5小寫入涉及的最少磁碟</h2>
@@ -765,9 +813,9 @@ Disk 3
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q24及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大114硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 對得 5 分 · 答錯任一小題或未作答得 0 分 。 題組 A 包含題號 21 ~ 24 • 題組 B 包
 含題號 25 ~ 27 • 題組 c 包含題號 28 ~ 30 · 題組 D 包含題號 31 ~ 34
 請使用案卡作
@@ -792,9 +840,11 @@ thatneedto be involved ina 、 vriteto the disk array?
 題組 B
 Assuming acustom CPUadopting multi-level pagetables, wherethe page size&#x27; virtual address space S1ze and
 thepage table entrysize are settO 32KB 264B 卩 6B , respectively. Thiscustom CPU onlyhas one registerto
-holdthephysical address Ofthe topmostlevel ofthemulti-levelpage tables•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+holdthephysical address Ofthe topmostlevel ofthemulti-levelpage tables•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共用RAID5四碟、記憶體不快取磁碟資料。一次寫入最少涉及幾碟？各數字選項依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，兩顆。</strong>單一data block改寫可用read-modify-write：讀舊data與舊parity，算P_new=P_old XOR D_old XOR D_new，寫回新data及new parity。涉及承載該data與該stripe parity的兩顆disk。</p>
 <p>沒有cache時通常是兩次讀加兩次寫，共4個I/O，但題目問disk數，仍是2，不是4。full-stripe write則可能涉及所有四顆，並非最少的單block更新情況。</p>
@@ -803,14 +853,16 @@ holdthephysical address Ofthe topmostlevel ofthemulti-levelpage tables•</code>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q25及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大114硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">25. What is the minimum level ofthis multi-level page tables?
+<div class="transcript"><div class="original-text">25. What is the minimum level ofthis multi-level page tables?
 (a). 3
 (b). 4
-(c). 5</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c). 5</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>客製CPU多層頁表，頁32KB、VA空間2^64B、PTE16B，只有一個暫存器保存最上層實體基址。最少幾層？選項3/4/5/原列其餘數字。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，5層；按每個page table放在一個page的標準多層設計。</strong>32KiB page有15bits offset，64-bit virtual address剩49bits VPN。每entry16B，單table page可放2¹⁵/2⁴=2¹¹ entries，每層最多取11bits，故ceil(49/11)=5。</p>
 <p>分割可為top5bits加其餘四層各11bits，再加page offset15bits，合64。題目只有一個top-root physical pointer，而不是以多個register直接保存多個root pages。</p>
@@ -819,16 +871,18 @@ holdthephysical address Ofthe topmostlevel ofthemulti-levelpage tables•</code>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q26及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大114硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q26.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">26 · lfthenumberoflevels is sett0 theminimum, 、 vhat is themaximum numberofpages inthebottom
+<div class="transcript"><div class="original-text">26 · lfthenumberoflevels is sett0 theminimum, 、 vhat is themaximum numberofpages inthebottom
 level?
 (a). 239
 (b). 238
 (c). 237
-(d). 236</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). 236</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用頁32KB、VA2^64B、PTE16B且層數最少，最底層最多有幾頁？選2^39/2^38/2^37/2^36。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，2³⁸個table pages。</strong>完整虛擬空間有2⁶⁴/2¹⁵=2⁴⁹個virtual data pages。每個最底層table page有2¹¹個leaf PTE，可各映一個data page，所以底層最多2⁴⁹/2¹¹=2³⁸個table pages。</p>
 <p>題目問底層用來保存PTE的pages，不是2⁴⁹個data pages，也不是單一table內的entries。</p>
@@ -837,14 +891,16 @@ level?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q27及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大114硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q27.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">27 · lfthenumber oflevels is setto theminimum, howmany pages are there thetop level?
+<div class="transcript"><div class="original-text">27 · lfthenumber oflevels is setto theminimum, howmany pages are there thetop level?
 (a). 4
 (c). 2
-掃描全能王創建</code></pre></details>
-<h3>3. 題目翻譯</h3>
+掃描全能王創建</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用頁32KB、VA2^64B、PTE16B且層數最少，最上層共有幾頁？選項依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，一頁。</strong>五層分割中top只需49−4×11=5bits index，即32個entries；32×16B=512B，放得進一個32KiB page。</p>
 <p>由下往上完整table page數依序為2³⁸、2²⁷、2¹⁶、2⁵、1。top page其餘空間可以不用，不必為了湊滿2¹¹ entries另外增加root pages。</p>
@@ -853,15 +909,17 @@ level?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q28及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大114硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q28.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">28 · Howmanycache blocks are havmg inthe 64 KB LI data cache?
+<div class="transcript"><div class="original-text">28 · Howmanycache blocks are havmg inthe 64 KB LI data cache?
 (a) 0.5K cache bloc
 (b) IK cache blocks
 (c) 1.5K cacheblocks
-(d) 2K cache blocks</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) 2K cache blocks</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>L1資料快取64KB、位址32位、區塊64B、4路組相聯、實體4GB。有幾個區塊？a0.5K、b1K、c1.5K、d2K。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，1K=1024個。</strong>65536B/64B=1024。4-way影響每set有幾個blocks，不影響data capacity除block size所得的總block數。</p>
 <h2 id="q29">Q29 4-way cache的tag位元</h2>
@@ -869,15 +927,17 @@ level?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q29及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大114硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q29.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">29 · Howmanybits are used intagofsuchadatacache?
+<div class="transcript"><div class="original-text">29 · Howmanybits are used intagofsuchadatacache?
 (a) 14 bits
 (b) 15 bits
 (c) 17b
-(d) 18 bits</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) 18 bits</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用64KB、64B區塊、4路、32位址快取，tag需幾位？a14、b15、c17、d18。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，18bits。</strong>總1024blocks、4ways，sets=256=2⁸，index8bits；block64B給offset6bits。32-bit physical address剩tag=32−8−6=18bits。</p>
 <p>若錯把總block數1024直接拿來當sets，會少算2bits tag；associativity必須在求index前先除掉。</p>
@@ -886,9 +946,9 @@ level?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q30及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p09.webp" alt="陽明交大114硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q30.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">30. Whichfields inthe datacache will be increasedwhen increasingthe length ofmemory address 0m32
+<div class="transcript"><div class="original-text">30. Whichfields inthe datacache will be increasedwhen increasingthe length ofmemory address 0m32
 bits to 64 bits?
 (a) Tag
 (b) lndex
@@ -899,9 +959,11 @@ Considerthe execution Ofthe following code on a 5-stage pipelined processon shO 
 NotethattheprocessorincIudes bOth ahazard detection unit and aforwarding unit for datahazard, though
 these components e Ot shO 、 Ⅶ inthe figure. Assume the code sequence starts executionat clockcycle l.
 PIease answer the following questions.
-掃描全能王創建</code></pre></details>
-<h3>3. 題目翻譯</h3>
+掃描全能王創建</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用快取配置，位址由32擴64位時哪欄增加？a tag；b index；c offset；d valid。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a，tag。</strong>data cache容量、block size與ways不變時，index仍8bits、offset仍6bits，valid仍只需表示有效／無效。若實際被cache比較的memory address從32擴至64bits，新增32bits加在tag，tag由18增到50。</p>
 <p>這採題目把memory address寬度一併擴大的模型；若只是CPU虛擬位址變寬而physical address仍32bits，physical tag不會因此自動增32。</p>
@@ -910,15 +972,17 @@ PIease answer the following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q31及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大114硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q31.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">31. What instruction is in theEXE stageatclock cycle 5 ?
+<div class="transcript"><div class="original-text">31. What instruction is in theEXE stageatclock cycle 5 ?
 (a) ld
 (b) sub
 (c) add
-(d) bubble</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) bubble</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共用五級管線有偵測/轉送單元，原序列ld x31,32(x5)；sub x30,x31,x5；ld x31,20(x30)；add x29,x29,x30；or x5,x5,x30，自第1週期。第5週期EXE是？a ld、b sub、c add、d bubble。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，sub。</strong>第一條ld在IF1、ID2、EX3、MEM4、WB5；緊接的sub需要x31，偵測出load-use hazard，在ID多停一cycle。因此sub為IF2、ID3、ID-stall4、EX5、MEM6、WB7。</p>
 <p>不能在cycle4就讓sub進EX，因ld資料到cycle4末才從memory取得，無法及時供同cycle的sub EX使用。</p>
@@ -927,15 +991,17 @@ PIease answer the following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q32及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大114硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q32.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">32. What instruction is e MEM stage at clockcycle 5 ?
+<div class="transcript"><div class="original-text">32. What instruction is e MEM stage at clockcycle 5 ?
 (a) ld
 (b) sub
 (c) add
-(d) bubble</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) bubble</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用前題完整五指令與管線，第5週期MEM是？a ld、b sub、c add、d bubble。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，bubble。</strong>cycle4的EX插入bubble，下一cycle它流到MEM。雖然sub在cycle5進EX，第一ld又在同cycleWB，MEM槽仍是先前stall所留下的bubble，不會把後面指令跳過EX直接塞進來。</p>
 <h2 id="q33">Q33 Cycle5的WB指令</h2>
@@ -943,15 +1009,17 @@ PIease answer the following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q33及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大114硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q33.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">33 · Whatinstruction is in the WB stage at clock cycle 5 ?
+<div class="transcript"><div class="original-text">33 · Whatinstruction is in the WB stage at clock cycle 5 ?
 (a) ld
 (b) sub
 (c) add
-(d) bubble</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) bubble</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用前題完整五指令與管線，第5週期WB是？a ld、b sub、c add、d bubble。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a，第一條ld。</strong>load-use stall凍結的是前端及相依指令，已在管線後段的ld仍繼續，依原來五stage在cycle5完成WB。不要把所有stage一起停止而把load也延後。</p>
 <h2 id="q34">Q34 Cycle5的ALUSrc與MemToReg</h2>
@@ -959,16 +1027,18 @@ PIease answer the following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q34及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94_p10.webp" alt="陽明交大114硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_114_%E7%A1%AC%E9%AB%94/q34.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">34. What are the values ofsignalsALUsrc and MemToReg, respectively, at clockcycle 5 ?
+<div class="transcript"><div class="original-text">34. What are the values ofsignalsALUsrc and MemToReg, respectively, at clockcycle 5 ?
 (a) 0 , 0
 (b) 0 , 1
 (c) 1 , 0
 d 1 , 】
-掃描全能王創建</code></pre></details>
-<h3>3. 題目翻譯</h3>
+掃描全能王創建</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用前題完整五指令與管線，第5週期ALUSrc與MemToReg分別為何？a(0,0)、b(0,1)、c(1,0)、d(1,1)。各控制訊號在圖上位置依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，0、1。</strong>圖上的ALUSrc控制EX operand mux；cycle5 EX是register-register的sub，要第二個register operand，故ALUSrc=0。MemToReg控制WB mux；同cycle WB是ld，要memory read data而非ALU result，故MemToReg=1。</p>
 <p>兩個control bits此刻分別服務不同stage中的不同指令。若只拿sub的一整組控制或只拿ld的一整組控制，會誤答成0,0或1,1。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

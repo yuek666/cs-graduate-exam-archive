@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大106｜計算機科學逐題詳解</h1>
 <p>本卷共10題，已逐題分析全部題號。 其中6題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/106/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大106計算機科學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. ( 10 % ) Given an array A ()s shown below), which represents a
+<div class="transcript"><div class="original-text">l. ( 10 % ) Given an array A ()s shown below), which represents a
 complete binary tree, answer the following three questions•
 1
 5
@@ -42,9 +44,11 @@ kind 0f heap structure is it?
 1-3 ( 4 % ) Perform the following heap operations sequentially:
 INSERT(19), INSERT(7), INSERT(60). If we use an array
 t0 represent the tree, show how the array 100ks like after the
-operations.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+operations.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用陣列 [5,15,10,34,29,28] 畫樹、判堆型，依序插入 19、7、60。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 5(15(34,29),10(28,∅))；(2) 最小堆；(3) [5,7,10,15,29,28,19,34,60]。</p>
 <p>用節點(左,右) 表示，索引 i 的孩子是 2i、2i+1。每個父鍵都 ≤ 兩子鍵，因此為 min heap。19 插入索引 7，父 10 較小不動。7 插入索引 8，向上先和 34 換，再和 15 換，到父 5 停止。60 插索引 9，父 15 較小不動。</p>
@@ -55,9 +59,9 @@ operations.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大106計算機科學原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大106計算機科學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 1 頁〕
 2. ( 10 % ) Answer the following questions about AVL trees :
 24 ( 2 % ) Which of the following statement(s) about AVL trees
 are true?
@@ -83,9 +87,11 @@ tree is O(logn)
 2-3 ( 6 % ) Let Nh represent the minimum number 0f nodes that
 can form an AVL tree 0f height NI = 1 , and N2 = 2. Sh0W
 what&#x27;s the height 0fAVL trees with n nodes for h ~ 3 using
-Big-O notation. ShOW hOW tO derive your answer.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Big-O notation. ShOW hOW tO derive your answer.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選 AVL 結構及複雜度的正確敘述，由高度 h 的最少節點數推高。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 搜尋與刪除的 O(n log n)、O(n) 是鬆上界，和問緊階時的選項不同。</p>
 <p><strong>答案：</strong> (2-1) A、C、D；(2-2) 緊階選 A、D，按 Big-O 字面 A、B、C、D 均成立；(2-3) h=Θ(log n)。</p>
@@ -97,9 +103,9 @@ Big-O notation. ShOW hOW tO derive your answer.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大106計算機科學原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大106計算機科學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 3 , ( 10 % ) Consider the undirected graph shown in Figure l.
 3 -1 ( 2 % ) What is the adj acency matrix representation 0f this graph?
 3 -2 ( 3 % ) What is the adj acency list representation 0f this graph?
@@ -118,9 +124,11 @@ spanning tree 0f this graph.
 3
 4
 * 請在 【 答案 、 卡 】 作答
-Figure l. An undirected graph with 6 nodes•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Figure l. An undirected graph with 6 nodes•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對圖1列出鄰接矩陣和鄰接串列，並用邊權 max(u,v) 求最小生成樹。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 一棵 MST 取 01、12、13、04、05，成本 15。</p>
 <p>(3-1) 以 0…5 排列，矩陣每橫列依次為 010011、101100、010100、011010、100101、100010。(3-2) 鄰接串列為 0:{1,4,5}，1:{0,2,3}，2:{1,3}，3:{1,2,4}，4:{0,3,5}，5:{0,4}。(3-3) 依邊權遞增加入 01(1)、12(2)、13(3)，跳過同重的 23（成環），再取 04(4)，跳過 34（成環），取 05(5) 接入最後的 5。權 3、4、5 的部分平手可以得到其他同成本的 MST。</p>
@@ -129,9 +137,9 @@ Figure l. An undirected graph with 6 nodes•</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大106計算機科學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( 10 % ) Consider the hash table ht with b = 26 buckets• Each bucket
+<div class="transcript"><div class="original-text">4. ( 10 % ) Consider the hash table ht with b = 26 buckets• Each bucket
 can hold s=2 slots. We have n= 10 distinct identifiers&#x27; each
 representing a networkmg device or networking entity• The hash
 function must map each Of the possible identifiers onto one Of the
@@ -142,9 +150,11 @@ into buckets 0 , 3 , 5 , 4 , 2 , 0 , 2 , 5 , 2 , and 2 , respectively•
 4 一 2 ( 4 % ) Explain what an overflow is? DO overflows occur in this
 hash table? If so, when does the first overflow occur in this table?
 4 一 3 ( 3 % ) Which one 0f the following is a meth0d 0f solving overflow
-problems? Division, mid-square, folding, and chaining?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+problems? Division, mid-square, folding, and chaining?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>26 桶各 2 槽，把題給 10 鍵雜湊，問載入率、第一次溢位及可採的處理法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以鍵數除以槽數為占用率，另列每桶平均鍵數。</p>
 <p><strong>答案：</strong> (4-1) 10/52=5/26；(4-2) 第 9 鍵 DHCP 在桶 2；(4-3) chaining。</p>
@@ -154,16 +164,18 @@ problems? Division, mid-square, folding, and chaining?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大106計算機科學原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 · ( 10 % ) Which ones 0f the following conjectures are correct? Please
+<div class="transcript"><div class="original-text">5 · ( 10 % ) Which ones 0f the following conjectures are correct? Please
 justify your answers:
 A 3n2-100n + 6 =O(n)
 B lg ( =@(nlg n)
 C n! =O(nn)
-a, b are real constants</code></pre></details>
-<h3>3. 題目翻譯</h3>
+a, b are real constants</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷原題的二次式、階乘對數、階乘上界及 (n+a)ᵇ 的五個漸近敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B、C、D 正確。</p>
 <p>(A) 二次主項使比 n 的比值發散。(B) lg(n!)≤n lg n，最大的約一半因子均 ≥n/2，給 Ω(n lg n)。(C) 每個因子 ≤n，所以 n!≤nⁿ。(D) 對固定實數 a,b，充分大 n 時 n+a&gt;0，(1+a/n)ᵇ→1。(E) 再除 n 得 0，所以沒有 Ω(n^(b+1)) 的下界。</p>
@@ -172,9 +184,9 @@ a, b are real constants</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大106計算機科學原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 · ( 10 % ) Assume Alex and B ella need t0 write some programs t0 deal
+<div class="transcript"><div class="original-text">6 · ( 10 % ) Assume Alex and B ella need t0 write some programs t0 deal
 with certain data sets for their customers. Alex decides tO use Merge
 So for ASuperStar Company. B ella decides t0 use Bucket S01t for
 BriIIiantGenius Company. B0th ASuperStar and BrilliantGenius are
@@ -182,9 +194,11 @@ happy for the delivered product. These ℃ companies believe their
 corresponding programmers ()• e•, Alex and Bella) made the best
 decisions during the development.
 PIease describe the possible data characteristics for ASuperStar and
-BrilliantGenius based on the choices 0f Alex and Bella.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+BrilliantGenius based on the choices 0f Alex and Bella.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Alex 為 ASuperStar 選 merge sort，Bella 為 BrilliantGenius 選 bucket sort。描述各客戶可能有的資料特徵。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題問可能資料特徵，所列是符合兩種排序適用條件的一組情境。</p>
 <p><strong>答案：</strong> ASuperStar 可能重視穩定或外部排序；BrilliantGenius 可能有界且可均勻分桶。</p>
@@ -194,9 +208,9 @@ BrilliantGenius based on the choices 0f Alex and Bella.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p05.webp" alt="清大106計算機科學原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 12 % ) Determine whether the following statements are correct or not
+<div class="transcript"><div class="original-text">7. ( 12 % ) Determine whether the following statements are correct or not
 and alSO justify your reasons. NO points for answers without
 justification.
 7 一 1 ( 3 % ) An NP-compIete problem is also an NP-hard problem.
@@ -206,9 +220,11 @@ cannot be solved by any polynomial-time algorithm•
 need t0 1 ) show that X is in NP, and 2 ) reduce X t0 any known
 NP-complete problem.
 7-4 ( 3 % ) There exists a 3 -approximation algorithm for TSP
-(Travelling Salesman Problem).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(Travelling Salesman Problem).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>逐項判斷 NP-complete 是否 NP-hard、NP 是否無多項式解、證明 NP 完全的歸約方向，以及 TSP 是否有 3-近似。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> TSP 是否有 3-近似須分一般權重與 metric TSP。</p>
 <p><strong>答案：</strong> (7-1) 真；(7-2) 假；(7-3) 假；(7-4) 一般 TSP 若 P≠NP 為假，metric TSP 為真。</p>
@@ -218,9 +234,9 @@ NP-complete problem.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p06.webp" alt="清大106計算機科學原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 · ( 8 % ) Given a graph G = (V,E), a subset ofvertices s v is said t0 be
+<div class="transcript"><div class="original-text">8 · ( 8 % ) Given a graph G = (V,E), a subset ofvertices s v is said t0 be
 a p ifthe minimum degree 0fthe subgraph induced bY s on G is
 at least 阝 | 一 k. For example, S = {a,b,c, d, e) is a 3-Plex with = 5.
 ln contrast, S* = {a,b, c, d,e, is not a 3- p
@@ -235,9 +251,11 @@ polynomial time algorithm t0 solve the k-plex problem or prove
 that this problem is NP-hard.
 8-2 ( 4 % ) Given a k-plex s and any nonempty subset S&#x27; S, is S&#x27;
 also a x ? If yes, please provide the proof• If please
-provide a counterexample.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+provide a counterexample.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>k-plex 的誘導圖最小度至少 |S|−k。(1) 問是否有大小 p 的 k-plex，給演算法或困難性證明。(2) 非空子集是否仍為 k-plex？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (8-1) NP-complete；(8-2) 是。</p>
 <p>(8-1) 令 k=1，大小 p 的解中每個點都須與另外 p−1 個點相鄰，恰是 p-clique，故由 CLIQUE 以原圖和 p 加 k=1 直接歸約。給定 p 個點可在多項式時間驗證，故屬 NP。(8-2) 若移去 |S|−|S′| 個頂點，每個保留頂點最多失去同樣多的鄰居。因此新度數 ≥(|S|−k)−(|S|−|S′|)=|S′|−k。</p>
@@ -246,16 +264,18 @@ provide a counterexample.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" alt="清大106計算機科學原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 10 % ) A computer prints all bit strings 0f length 9.
+<div class="transcript"><div class="original-text">9. ( 10 % ) A computer prints all bit strings 0f length 9.
 9 一 1 ( 3 % ) How many begin with 01 or end with 10 ?
 9-2 ( 3 % ) How many have either five consecutive 1 s or five
 consecutive OS?
 9-3 ( 4 % ) How many have exactly three ls and none 0f these ls are
-adjacent t0 each 0ther? And how many have three 1 s and six 0s?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+adjacent t0 each 0ther? And how many have three 1 s and six 0s?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>長度9，算 (1) 01 起或 10 結，(2) 有連續五個 1 或五個 0，(3) 三個 1 不相鄰，以及三個 1 不限相鄰。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (9-1) 224；(9-2) 96；(9-3) 35 與 84。</p>
 <p>(1) 容斥 2⁷+2⁷−2⁵=224。(2) 有五連 1 時，其最早長連段起點 s 為 1…5。s=1 固定首 5 個 1，另 4 格自由，16 種。s=2…5 要求起點前為 0，固定六格，各 8 種。長度9 裝不下兩段分離的五連 1，故此分組不重覆。合計48，同理五連 0 有48，兩類不交。(3) 六個 0 排好產生七個空隙，取三個放 1，得 C(7,3)=35；不限相鄰則 C(9,3)=84。</p>
@@ -264,9 +284,9 @@ adjacent t0 each 0ther? And how many have three 1 s and six 0s?</code></pre></de
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p07.webp" alt="清大106計算機科學原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_106_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 10 % ) Use generating functions t0 answer the following questions•
+<div class="transcript"><div class="original-text">10. ( 10 % ) Use generating functions t0 answer the following questions•
 10 一 1 ( 3 % ) Fmd the coefficients 0f x9 in the power series Of the
 function:
 1 十 3X
@@ -275,9 +295,11 @@ ak = 5ak—1
 一 6Qk
 explicit formula for the recurrence relation
 = 1 and = 5.
-一 2 With initial conditions ao</code></pre></details>
-<h3>3. 題目翻譯</h3>
+一 2 With initial conditions ao</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用生成函數求 (1) 1/(1+3x) 的 x⁹ 係數，(2) aₖ=5aₖ₋₁−6aₖ₋₂、a₀=1、a₁=5 的閉式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (10-1) −19683；(10-2) aₖ=3·3ᵏ−2·2ᵏ。</p>
 <p>(1) 展開 ∑ₙ≥₀(−3x)ⁿ 得 (−3)⁹。(2) 設 A(x)=∑ₖ≥₀aₖxᵏ，從 k=2 加總得 (1−5x+6x²)A(x)=a₀+(a₁−5a₀)x=1。分解為 A(x)=3/(1−3x)−2/(1−2x)，逐項展開得閉式。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

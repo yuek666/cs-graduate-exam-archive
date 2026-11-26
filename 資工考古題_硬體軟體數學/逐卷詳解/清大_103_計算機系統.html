@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大103｜計算機系統逐題詳解</h1>
 <p>本卷共16題，已逐題分析全部題號。 其中15題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/103/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,11 +22,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大103計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) A process can be in one of the following states: new, ready, waiting, running and terminated and the state transition events include admitted, interrupt, I/O completion, I/O wait, dispatch and exit. Please draw a diagram showing the life cycle of a process using above states and events.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(5%) A process can be in one of the following states: new, ready, waiting, running and terminated and the state transition events include admitted, interrupt, I/O completion, I/O wait, dispatch and exit. Please draw a diagram showing the life cycle of a process using above states and events.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用題給的五種狀態與六種事件畫出程序生命週期。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> New → Ready → Running，可從 Running 轉到 Ready、Waiting 或 Terminated。。</p>
 <p>狀態圖的有向邊如下：</p>
@@ -40,9 +44,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大103計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Consider the following set of processes, with the length of the CPU-burst time given in milliseconds: The processes are assumed to have arrived in the order P1, P2, P3, P4, P5, all at time 0. Please answer the following questions, given 2 scheduling algorithms, Shortest-Job-First (SJF) and Non-Preemptive Priority (a smaller priority number implies a higher priority):
+<div class="transcript"><div class="original-text">(10%) Consider the following set of processes, with the length of the CPU-burst time given in milliseconds: The processes are assumed to have arrived in the order P1, P2, P3, P4, P5, all at time 0. Please answer the following questions, given 2 scheduling algorithms, Shortest-Job-First (SJF) and Non-Preemptive Priority (a smaller priority number implies a higher priority):
  
 | Process | Burst Time | Priority |
 | --- | ---: | ---: |
@@ -53,9 +57,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 | P5 | 6 | 2 |
  
 (a) (5%) Draw Gantt charts illustrating the execution of these processes using the two scheduling algorithms.
-(b) (5%) What is the turnaround time of each process for each of the two scheduling algorithms?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (5%) What is the turnaround time of each process for each of the two scheduling algorithms?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>P1 到 P5 在時間 0 依題定順序抵達。分別按最短工作優先與非搶占優先權排程（優先數字較小較優先），畫執行時序並算每個程序的週轉時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 依 P1、P2、P3、P4、P5 排列，SJF 為 24、2、8、4、14 ms；優先權為 18、2、22、24、8 ms。。</p>
 <p>同值依到達順序。SJF 時序是 0–2 P2、2–4 P4、4–8 P3、8–14 P5、14–24 P1。優先權時序是 0–2 P2、2–8 P5、8–18 P1、18–22 P3、22–24 P4。週轉時間是完成時間減到達時間，此題到達時間全是 0，故直接讀各段右端點。</p>
@@ -64,11 +70,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大103計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Show that, if the wait() and signal() semaphore operations are not executed atomically, then mutual exclusion may be violated.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(5%) Show that, if the wait() and signal() semaphore operations are not executed atomically, then mutual exclusion may be violated.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>舉例說明 wait() 與 signal() 若未以原子方式執行，可能破壞互斥。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 兩程序可能都讀到信號量 S=1，並各自取得同一許可。。</p>
 <p>初值 S=1。若 wait 的「查看 S&gt;0」與「遞減」可分割，P 讀到 S=1 後被搶占；Q 也讀到 1，將它寫成 0 後進臨界區；P 恢復，仍依先前檢查進入並寫入 0。於是兩者同時在臨界區。必須讓檢查、遞減或入等待佇列成為對其他操作不可分割的轉移，signal 對計數與喚醒也須同步。</p>
@@ -77,11 +85,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大103計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Two processes, A and B, each need three records, 1, 2, and 3, in a database. If A asks for them in the order 1, 2, 3, and B asks for them in the same order, deadlock is not possible. However, if B asks for them in the order 3, 2, 1, then the deadlock is possible. With three resources, there are 3! (=6) possible combinations each process can request the resources. What fraction of all combinations is guaranteed to be deadlock free?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(5%) Two processes, A and B, each need three records, 1, 2, and 3, in a database. If A asks for them in the order 1, 2, 3, and B asks for them in the same order, deadlock is not possible. However, if B asks for them in the order 3, 2, 1, then the deadlock is possible. With three resources, there are 3! (=6) possible combinations each process can request the resources. What fraction of all combinations is guaranteed to be deadlock free?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A、B 都要獨占三筆資料記錄，各可用 6 種取得順序。在所有順序對中，求對任何交錯都保證無死結的比例。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 1/3。。</p>
 <p>假設程序要取齊才作業並釋放，無搶奪。若第一把相同，先取得的一方可拿完，另一方卡在第一把且尚未持有任何鎖。若第一把不同，先各給第一把，再讓雙方依序請求。各自的順序一定會遇到對方持有的鎖；若中間競爭第三把，贏的一方下一步仍遇到對方的鎖，最後都不能完成。固定 A 的 6 種之一後，B 第一把相同有 2 種，故安全組合 6×2=12，比例 12/36。</p>
@@ -90,11 +100,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大103計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) What is the purpose of paging the page tables?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(6%) What is the purpose of paging the page tables?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把頁表本身分頁的目的為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 讓大型頁表可拆開配置，只需保存用到的子頁表。。</p>
 <p>單層頁表為每個可能的虛擬頁留欄位，即使大多數地址未用也可能很大。把頁表拆成頁，頂層目錄指向實際使用的子頁表，不用為空洞配置其子頁，實體頁框也無須連續。支援頁表換頁的設計還可將冷頁表放到後備儲存；根表和缺頁處理路徑須保持可用。多級頁表增加走訪成本，可由 TLB 緩解。</p>
@@ -103,13 +115,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大103計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4%) Consider a demand-paging system with the following time-measured utilizations: CPU utilization 25%, Paging disk 97%, Other I/O devices 10%. Which (if any) of the following will (probably) improve CPU utilization? Explain your answer.
+<div class="transcript"><div class="original-text">(4%) Consider a demand-paging system with the following time-measured utilizations: CPU utilization 25%, Paging disk 97%, Other I/O devices 10%. Which (if any) of the following will (probably) improve CPU utilization? Explain your answer.
 (a) (2%) Install a faster CPU.
-(b) (2%) Increase the degree of multiprogramming.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (2%) Increase the degree of multiprogramming.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>需求分頁系統的 CPU、分頁磁碟、其他 I/O 使用率為 25%、97%、10%。(a) 換更快 CPU，或 (b) 增加多程式程度，哪個可能提高 CPU 使用率？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(b) 都不太可能改善。。</p>
 <p>CPU 低而分頁磁碟近飽和，最符合 thrashing。更快 CPU 不會讓缺頁 I/O 變快；增加同時駐留程序會競爭頁框，可能再提高缺頁率。降低多程式程度或增加頁框才可讓更多工作集合留在主記憶體。</p>
@@ -118,13 +132,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大103計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) In an i-node based file system implementation, the i-node typically stores 12 direct block pointers, one 1-indirect (single-indirect) block pointer, one 2-indirect (double-indirect) block pointer, and one 3-indirect (triple-indirect) block pointer. Recall that an indirect block is a disk block storing an array of disk block addresses (i.e. pointers). The pointers in a 1-indirect block point to disk blocks that store file data. The pointers in a 2-indirect (or 3-indirect) block point to other 1-indirect (or 2-indirect) blocks. Suppose the file system is configured to use a block size of 2¹⁰ bytes and each pointer takes up 4-byte.
+<div class="transcript"><div class="original-text">(10%) In an i-node based file system implementation, the i-node typically stores 12 direct block pointers, one 1-indirect (single-indirect) block pointer, one 2-indirect (double-indirect) block pointer, and one 3-indirect (triple-indirect) block pointer. Recall that an indirect block is a disk block storing an array of disk block addresses (i.e. pointers). The pointers in a 1-indirect block point to disk blocks that store file data. The pointers in a 2-indirect (or 3-indirect) block point to other 1-indirect (or 2-indirect) blocks. Suppose the file system is configured to use a block size of 2¹⁰ bytes and each pointer takes up 4-byte.
 (a) (5%) What is the maximum number of pointers stored in a 1-indirect block?
-(b) (5%) What is the maximum file size (in Bytes) that can be supported in the file system? Explain your calculation.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (5%) What is the maximum file size (in Bytes) that can be supported in the file system? Explain your calculation.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>inode 有 12 個直接指標及各一個單、雙、三重間接指標。磁碟區塊 2¹⁰ B、指標 4 B。(a) 一級間接塊可存幾個指標？(b) 最大檔案位元組數？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 256；(b) 17,247,252,480 B。。</p>
 <p>間接區塊可容 1024/4=256 個地址。各級分別覆蓋 256、256²、256³ 個資料區塊，另有 12 個直接區塊。因此 (12+256+256²+256³)×1024=17,247,252,480。間接區塊本身只存索引，不加入檔案內容大小。</p>
@@ -133,11 +149,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大103計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Consider a computer with a processor that operates at 4GHz (4 × 10⁹ cycles/second). When a network packet arrives, the network card interrupts the CPU, which then processes the packet. The cost of the following sum to 10,000 cycles: a context switch to the interrupt handler, handling a packet, and the context switch out of the interrupt handler. A lot of other computers want to talk to this computer, and for a time, it receives 1,000 packets per second. Assume one interrupt per packet. What is the total percentage of the processor’s cycles that are spent in interrupt-related code (meaning the context switching and packet handling)? Explain your answer briefly (for example, by showing your work).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(5%) Consider a computer with a processor that operates at 4GHz (4 × 10⁹ cycles/second). When a network packet arrives, the network card interrupts the CPU, which then processes the packet. The cost of the following sum to 10,000 cycles: a context switch to the interrupt handler, handling a packet, and the context switch out of the interrupt handler. A lot of other computers want to talk to this computer, and for a time, it receives 1,000 packets per second. Assume one interrupt per packet. What is the total percentage of the processor’s cycles that are spent in interrupt-related code (meaning the context switching and packet handling)? Explain your answer briefly (for example, by showing your work).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>4 GHz CPU 每秒收 1000 個網路封包，每個觸發一次中斷，進出處理器常式和處理封包合計 10,000 週期。求這部分耗用總 CPU 週期的百分比。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 0.25%。。</p>
 <p>每秒中斷用 1000×10,000=10⁷ 個週期，CPU 每秒可跑 4×10⁹ 個週期。相除得 0.0025，乘 100% 得 0.25%。</p>
@@ -146,11 +164,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大103計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) A computer has 3 instruction classes. They are A, B and C. The A instruction class is 1 CPI (clock cycles per instruction), the B instruction is 2 CPI and the C instruction is 3 CPI. A program code has 5 millions of the A instruction class, 2 millions of the B instruction class and 3 millions of the C instruction class. Assume that the clock rate of the computer is 100 MHz. What is the execution time of the program code?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(6%) A computer has 3 instruction classes. They are A, B and C. The A instruction class is 1 CPI (clock cycles per instruction), the B instruction is 2 CPI and the C instruction is 3 CPI. A program code has 5 millions of the A instruction class, 2 millions of the B instruction class and 3 millions of the C instruction class. Assume that the clock rate of the computer is 100 MHz. What is the execution time of the program code?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A、B、C 指令各需 1、2、3 週期，分別執行 500 萬、200 萬、300 萬次，CPU 為 100 MHz。求程式執行時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 0.18 秒。。</p>
 <p>總週期為 (5·1+2·2+3·3)×10⁶=18×10⁶。除以 100×10⁶ 週期/秒得到 0.18 秒，對應平均 CPI=1.8。</p>
@@ -159,11 +179,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大103計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(2%) What is the decimal value of the 4-bit two’s complement binary number 1010?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(2%) What is the decimal value of the 4-bit two’s complement binary number 1010?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>4 位元二補數 1010 的十進位值是多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> −6。。</p>
 <p>最高位權重為 −2³，接著是 2²、2¹、2⁰。帶入 1010 得 −8+2=−6。亦可先當無符號 10，再因符號位為 1 減 16。</p>
@@ -172,12 +194,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大103計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(a) (4%) A full adder has two 1-bit numbers xᵢ, yᵢ, a carry-in bit cᵢ, a sum bit zᵢ and a carry-out bit cᵢ₊₁. Write the equations of the sum bit zᵢ in terms of xᵢ, yᵢ, and cᵢ.
-(b) (4%) A 4-bit carry-look-ahead adder has two 4-bit binary numbers x₃x₂x₁x₀ and y₃y₂y₁y₀, a carry-in bit c₀, the sum bits z₃z₂z₁z₀ and a carry-out bit c₄. It can be formed from 4 stages, each of which is a full adder by replacing its output carry line cᵢ by two carry generate signals gᵢ and pᵢ, where 0≤i≤3. Write the equation for the carry-out bit c₄ of the 4-bit carry-look-ahead adder in terms of c₀, gᵢ and pᵢ, where 0≤i≤3.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(a) (4%) A full adder has two 1-bit numbers xᵢ, yᵢ, a carry-in bit cᵢ, a sum bit zᵢ and a carry-out bit cᵢ₊₁. Write the equations of the sum bit zᵢ in terms of xᵢ, yᵢ, and cᵢ.
+(b) (4%) A 4-bit carry-look-ahead adder has two 4-bit binary numbers x₃x₂x₁x₀ and y₃y₂y₁y₀, a carry-in bit c₀, the sum bits z₃z₂z₁z₀ and a carry-out bit c₄. It can be formed from 4 stages, each of which is a full adder by replacing its output carry line cᵢ by two carry generate signals gᵢ and pᵢ, where 0≤i≤3. Write the equation for the carry-out bit c₄ of the 4-bit carry-look-ahead adder in terms of c₀, gᵢ and pᵢ, where 0≤i≤3.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 寫全加器和位 zᵢ 的布林式。(b) 用 c₀ 與各級產生 gᵢ、傳播 pᵢ 表示 4 位元超前進位加法器的 c₄。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> zᵢ=xᵢ⊕yᵢ⊕cᵢ；c₄=g₃+p₃g₂+p₃p₂g₁+p₃p₂p₁g₀+p₃p₂p₁p₀c₀。。</p>
 <p>取 gᵢ=xᵢyᵢ、pᵢ=xᵢ⊕yᵢ；此處乘積是 AND、+ 是 OR。單級 cᵢ₊₁=gᵢ+pᵢcᵢ。由 c₄=g₃+p₃c₃ 開始逐級代入到 c₀，便得展開式，可將各項平行計算。</p>
@@ -186,14 +210,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大103計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(11%) In a data cache, consider what the cache must do on a write miss.
+<div class="transcript"><div class="original-text">(11%) In a data cache, consider what the cache must do on a write miss.
 (a) (4%) Describe two options for a write-through cache in response to a write miss.
 (b) (4%) Describe a scenario that can benefit from each option listed in Part (a) above and briefly explain why.
-(c) (3%) Describe the typical option for write-back cache in response to a write miss. Why are there fewer options than write-through caches?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (3%) Describe the typical option for write-back cache in response to a write miss. Why are there fewer options than write-through caches?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>針對寫入未命中：(a) 直寫快取有哪兩種處理？(b) 各舉適用情境。(c) 回寫快取的典型做法是什麼？為何通常較少搭配其他政策？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 直寫可配置或繞過；回寫通常採 write allocate。。</p>
 <p>(a) Write allocate 將區塊載入快取，更新目標位元組，並按直寫送到下層。No-write-allocate 直接把該寫入交給下層，快取不裝這列。(b) 同一列稍後會再讀或多次寫時，配置能利用時間與空間區域性。單次串流寫大型輸出且近期不再讀時，繞過避免無效填入和排擠舊列。(c) 回寫 miss 通常配置，更新並標髒，逐出時再向下層寫回。若採不配置仍可令 miss 直接寫下層，但無法合併該列後續的冷寫，少了回寫的主要效益；這是常見配對，非邏輯上禁止。</p>
@@ -202,13 +228,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大103計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) If there is no mechanism for cache invalidation or for marking certain memory locations non-cacheable, the data cache and the DMA controller may not work properly together.
+<div class="transcript"><div class="original-text">(6%) If there is no mechanism for cache invalidation or for marking certain memory locations non-cacheable, the data cache and the DMA controller may not work properly together.
 (a) (3%) If the cache is a write-back cache, can something go wrong if the DMA controller performs a read? What about a write?
-(b) (3%) If the cache is a write-through cache, can something go wrong if the DMA controller performs a read? How about a write?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (3%) If the cache is a write-through cache, can something go wrong if the DMA controller performs a read? How about a write?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>若無快取失效機制，也不能標示記憶體不可快取，問 DMA 的讀與寫在 (a) 回寫快取及 (b) 直寫快取時各可能有何一致性問題。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 回寫的 DMA 讀、寫都可能出錯；直寫在已送達主存時 DMA 讀可正確，DMA 寫仍可能出錯。。</p>
 <p>假設 DMA 直接對主存，不會嗅探快取。(a) CPU 髒列未回寫時，DMA 讀到舊主存。DMA 寫主存後 CPU 可能讀到舊快取，且髒列日後回寫甚至會蓋掉 DMA 新資料。(b) 直寫的 CPU 寫入若已到主存，DMA 讀可見正確值；若仍在寫入緩衝要先排空並保證次序。DMA 寫主存不會自動更新 CPU 已快取的副本，所以 CPU 仍可能讀舊資料。</p>
@@ -217,17 +245,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大103計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Given a basic five-stage pipelined MIPS CPU with comparator with the branch address computing done at the ID stage and the following sequence of instructions. We assume that branch predictor always predicts next instruction and for the execution of #40 beq the prediction is not taken.
- </code></pre>
+<div class="transcript"><div class="original-text">(8%) Given a basic five-stage pipelined MIPS CPU with comparator with the branch address computing done at the ID stage and the following sequence of instructions. We assume that branch predictor always predicts next instruction and for the execution of #40 beq the prediction is not taken.
+ </div>
 <p>36: lw  $1, 8($4)       72: lw  $4, 50($7) 40: beq $1, $3, 7       76: add $3, $4, $3 44: and $12, $2, $5     80: or  $3, $2, $6 ...                    84: slt $3, $6, $3</p>
 <pre><code data-language=""> 
 Please answer the following questions for execution from instruction #36 to #84.
 (a) (4%) Assume there is no forwarding in this pipelined processor. How many NOPs are inserted?
-(b) (4%) Assume full forwarding. How many NOPs are inserted?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) Assume full forwarding. How many NOPs are inserted?</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>MIPS 五級管線在 ID 做比較和算分支目標，預測永遠走下一條。對 #36 到 #84 的序列，分別求無轉送和完全轉送下的 NOP。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 預測不跳是明定的，實際分支結果與中間指令未給；總停頓視是否包含清除氣泡。</p>
 <p><strong>答案：</strong> 若 #40 實際跳到 #72，資料 NOP (a) 6、(b) 3。另有 1 個錯路取指被清除。。</p>
@@ -237,15 +267,17 @@ Please answer the following questions for execution from instruction #36 to #84.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大103計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4%) True or False
+<div class="transcript"><div class="original-text">(4%) True or False
 (a) Like SMP, message-passing computers rely on locks for synchronization.
 (b) Both multithreading and multicore rely on parallelism to get more efficiency from a chip.
 (c) GPUs rely on graphics DRAM chips to reduce memory latency and thereby increase performance on graphics applications.
-(d) Shared memory multiprocessors cannot take advantage of job-level parallelism.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Shared memory multiprocessors cannot take advantage of job-level parallelism.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷四個平行架構敘述：(a) 訊息傳遞如 SMP 依靠鎖同步；(b) 多執行緒與多核心都利用平行性改善晶片效率；(c) GPU 倚賴圖形 DRAM 降低延遲；(d) 共享記憶體多處理器不能用工作層級平行性。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 假；(b) 真；(c) 假；(d) 假。。</p>
 <p>(a) 訊息傳遞用 send/receive 或通訊協定同步，無共享位址上的鎖要求。(b) 硬體多執行緒用其他執行緒填空檔，多核心則同時跑多個執行緒或工作。(c) 圖形 DRAM 的主要設計優勢是高頻寬，GPU 可藉大量可執行執行緒隱藏延遲。(d) 不同核心可以執行彼此獨立的工作，正可運用工作層級平行。</p>
@@ -254,17 +286,19 @@ Please answer the following questions for execution from instruction #36 to #84.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大103計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) What are the values (0 or 1) of control signals generated by the control in the following graph?
+<div class="transcript"><div class="original-text">(5%) What are the values (0 or 1) of control signals generated by the control in the following graph?
  
 | instruction | AluSrc | RegWrite | MemRead | MemWrite | Branch |
 | --- | --- | --- | --- | --- | --- |
 | beq Rs, Rt, L | | | | | |
  
-[The original single-cycle MIPS datapath connects the Branch signal and ALU Zero to an AND gate controlling the PC mux. ALUSrc selects register Read data 2 at input 0 and the sign-extended immediate at input 1.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[The original single-cycle MIPS datapath connects the Branch signal and ALU Zero to an AND gate controlling the PC mux. ALUSrc selects register Read data 2 at input 0 and the sign-extended immediate at input 1.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依題圖填 beq Rs,Rt,L 的五條控制線：AluSrc、RegWrite、MemRead、MemWrite、Branch。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 依序 0、0、0、0、1。。</p>
 <p>beq 比較 Rs、Rt，ALU 第二輸入選暫存器（ALUSrc=0），ALU 通常做減法取 Zero。它不改暫存器、不讀寫資料記憶體，對應三條 enable 皆 0。Branch=1 讓 Zero 能決定 PC 選目標；不相等時仍取 PC+4。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

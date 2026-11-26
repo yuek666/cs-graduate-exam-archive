@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山103｜軟體逐題詳解</h1>
 <p>本卷共10題，已逐題分析全部題號。 其中9題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/103/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,11 +22,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) A computer has six tape drives, with n processes competing for them. Each process may need two drives. For which values of n is the system deadlock free?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(10%) A computer has six tape drives, with n processes competing for them. Each process may need two drives. For which values of n is the system deadlock free?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>6 台磁帶機由 n 個程序競用，每個最多需要 2 台。求可保證沒有死結的 n。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> n≤5。。</p>
 <p>若死結，每個牽涉的程序都只持一台，且沒有空閒磁帶機。對 n≤5，若無程序拿到兩台，最多只用 5 台，必能再給一台讓某個程序完成並歸還資源。n≥6 時可先給六個程序各一台，再讓它們各要第二台，構成死結。</p>
@@ -33,10 +37,10 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Consider the two-dimensional array A:
- </code></pre>
+<div class="transcript"><div class="original-text">(10%) Consider the two-dimensional array A:
+ </div>
 <p>double A[][] = new double[200][200];</p>
 <pre><code data-language=""> 
 where each double occupies 8 bytes and A[0][0] is at location 200, in a paged system with pages of size 200 bytes. A small process is in page 0 (locations 0 to 199) for manipulating the matrix; thus, every instruction fetch will be from page 0. For three page frames, how many page faults are generated by the following array initialization loops, using LRU replacement and assuming (1) page frame 0 has the process in it, (2) the other two are initially empty, and (3) the array is stored in memory column-major?
@@ -46,9 +50,11 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <pre><code data-language=""> 
 (b) (5%)</code></pre>
 <p>for (int j = 0; j &lt; 200; j++) for (int i = 0; i &lt; 200; i++) A[i][j] = 0;</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有 200×200 的 double 矩陣，每元素 8 B，從位址 200 起以欄優先連續儲存，頁大小 200 B。指令皆取自已駐留的頁 0，另兩框初始空白。用 LRU 分別求先列後欄、先欄後列兩段迴圈的缺頁次數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 40,000；(b) 1,600。。</p>
 <p>每頁有 25 個元素，每欄 8 頁，元素所在頁號 1+8j+⌊i/25⌋。指令頁反覆取用，資料有效只剩兩頁框。(a) 每個 i 依序訪問 200 個不同資料頁，即使下一個 i 會用相同一批頁也已無法重用，40,000 次存取全缺頁。(b) 每欄連續掃描 8 個頁，總共 200×8=1,600 次缺頁。以題目明定的欄優先連續配置計算。</p>
@@ -57,13 +63,15 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Assume a page reference string for a process with m frames (initially all empty). The page reference string has length n with p distinct page numbers occurring in it. For any page-replacement algorithms,
+<div class="transcript"><div class="original-text">(10%) Assume a page reference string for a process with m frames (initially all empty). The page reference string has length n with p distinct page numbers occurring in it. For any page-replacement algorithms,
 (a) (5%) What is a lower bound on the number of page faults?
-(b) (5%) What is an upper bound on the number of page faults?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (5%) What is an upper bound on the number of page faults?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>m 個初始空框，參考序列長 n 且含 p 個不同頁號。對任意頁置換演算法，給缺頁數的下界與上界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 一般 p≤F≤n。若 m≥p 且採一般按需置換，F=p。。</p>
 <p>每一種頁號首次引用時均未載入，至少 p 次缺頁。每次引用最多觸發一次缺頁，故至多 n 次。以每頁的引用集中為一整段的序列可達下界。m≥p 時有空框容納所有頁，不會再因置換缺頁。當 p&gt;m 時，輪轉 m+1 個頁可讓 LRU 反覆 miss，說明 n 是有效且有時可達的上界。</p>
@@ -72,13 +80,15 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Given a UNIX i-node with ten direct blocks and three levels of indirect blocks (i.e., a single, a double, and a triple) and assuming that the sizes of a pointer and a block are, respectively, 8 bytes and 8 Kbytes, answer the following questions.
+<div class="transcript"><div class="original-text">(10%) Given a UNIX i-node with ten direct blocks and three levels of indirect blocks (i.e., a single, a double, and a triple) and assuming that the sizes of a pointer and a block are, respectively, 8 bytes and 8 Kbytes, answer the following questions.
 (a) (5%) What would be the size of the smallest file allowed in bytes?
-(b) (5%) What would be the size of the largest file allowed in bytes?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (5%) What would be the size of the largest file allowed in bytes?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>UNIX inode 有 10 個直接指標與各一個一重、二重、三重間接指標，指標 8 B，區塊 8 KB。問最小及最大檔案的位元組數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 0 B；(b) 8,804,691,427,328 B（只計題設指標容量）。。</p>
 <p>空檔案不需資料區塊，故長度 0。每個間接區塊放 8192/8=1024 個指標，各級可指向 1024、1024²、1024³ 個資料區塊。再加 10 個直接區塊，乘 8192 B，得 (10+1024+1024²+1024³)×8192=8,804,691,427,328 B。實際檔案系統還會有大小欄位和卷容量限制，題目未給這些參數。</p>
@@ -87,13 +97,15 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) A disk has 10000 cylinders, each with 10 tracks of 512 blocks. A seek takes 1 ms per cylinder moved. If no attempt is made to put the blocks of a file close to each other, two blocks that are logically consecutive (i.e., follow one another in the file) will require an average seek, which takes 6 ms. If, however, the operating system makes an attempt to cluster related blocks, the mean interblock distance can be reduced to 2 cylinders and the seek time reduced to 200 μs. Assuming that the rotational latency is 3 ms and the transfer time is 10 μs per block, answer the following questions.
+<div class="transcript"><div class="original-text">(10%) A disk has 10000 cylinders, each with 10 tracks of 512 blocks. A seek takes 1 ms per cylinder moved. If no attempt is made to put the blocks of a file close to each other, two blocks that are logically consecutive (i.e., follow one another in the file) will require an average seek, which takes 6 ms. If, however, the operating system makes an attempt to cluster related blocks, the mean interblock distance can be reduced to 2 cylinders and the seek time reduced to 200 μs. Assuming that the rotational latency is 3 ms and the transfer time is 10 μs per block, answer the following questions.
 (a) (5%) How long does it take to read a 200 block randomly placed file?
-(b) (5%) How long does it take to read a 200 block clustered file?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (5%) How long does it take to read a 200 block clustered file?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>磁碟有 10,000 個柱面，每柱面 10 個磁軌、每軌 512 個區塊。題目先說移動每柱面耗 1 ms，後給隨機布局平均尋道 6 ms，叢集布局區塊間距 2 柱面、尋道 200 μs。旋轉延遲 3 ms、每區塊傳輸 10 μs。求讀取 200 區塊的兩種布局時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 使用題目直接給定的平均尋道值，並說明與柱面公式衝突的結果。</p>
 <p><strong>答案：</strong> 按題目明列的平均尋道時間，(a) 1,802 ms；(b) 642 ms。。</p>
@@ -103,14 +115,16 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Red-Black Tree (10%):
+<div class="transcript"><div class="original-text">Red-Black Tree (10%):
 (1) (4%) A red-black tree is a binary search tree where every node is either red or black. What are the four properties of a red-black tree?
 (2) (3%) Suppose that a red-black tree contains n internal nodes. What is its maximum height? What is the time to search one value? What is the time to find the maximum value?
-(3) (3%) Do you think whether a red-black tree is balanced or not? Please give your reason.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) (3%) Do you think whether a red-black tree is balanced or not? Please give your reason.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 已知紅黑樹是每個節點塗紅或黑的 BST，再列四條性質。(2) n 個內部節點的高度上界、搜尋與找最大值時間。(3) 說明是否平衡。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> h≤2 log₂(n+1)，搜尋及找最大值最壞均 O(log n)。。</p>
 <p>(1) 根黑；所有 NIL 葉黑；紅節點的子女黑；任一節點到後代 NIL 的各路徑黑節點數相同。(2) 若根的黑高為 b，由每棵子樹至少有 2ᵇ−1 個內部節點的標準歸納得 b≤log₂(n+1)，且路徑不會連續紅，h≤2b。搜尋沿單一路徑，最大值沿右鏈。(3) 屬高度平衡的搜尋樹，因每條路徑黑節點數相同且最長至多約為最短的兩倍；左右子樹的高度差無須滿足 AVL 的限制。</p>
@@ -119,13 +133,15 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Tree Search &amp; Expression Tree (10%):
+<div class="transcript"><div class="original-text">Tree Search &amp; Expression Tree (10%):
 (1) (6%) Suppose that each internal node of a tree has at most three children. Given the BFS sequence “iceodlmfhjbgna” and the DFS sequence “icdbglemnofhaj” of the tree, please draw that tree.
-(2) (4%) Given a postfix expression “8 3 2 + - 4 9 3 / + * 3 * 7 +”, please translate it into an infix expression and give the calculation result.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(2) (4%) Given a postfix expression “8 3 2 + - 4 9 3 / + * 3 * 7 +”, please translate it into an infix expression and give the calculation result.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 每個內部節點最多三個孩子。由給定 BFS 與 DFS 序列畫樹。(2) 將後序運算式轉成中序並計算。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) i(c(d(b,g),l),e(m(n)),o(f,h(a),j))；(2) (8−(3+2))×(4+9÷3)×3+7=70。。</p>
 <p>(1) DFS 採先序、各節點孩子從左到右。若 i 的孩子少於三個，BFS 的 e 或 o 會排在 c 的第一個孩子的位置，但先序指定 c 的第一個孩子為 d，所以 i 的孩子為 c,e,o。先序切出 c 的子樹 d,b,g,l，e 的子樹 m,n，o 的子樹 f,h,a,j。下一層 BFS 是 d,l,m,f,h,j，因此 c→d,l，e→m，o→f,h,j；再下一層依 DFS 分配 d→b,g、m→n、h→a。代回即可逐字驗證兩個走訪序列。(2) 堆疊遇運算子時先彈右運算元、再彈左運算元；兩個子式分別為 8−5=3、4+3=7，故 3×7×3+7=70。</p>
@@ -134,16 +150,18 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Treap (10%):
+<div class="transcript"><div class="original-text">Treap (10%):
 (1) (5%) Given the following treap, please show the final result after inserting a node (D:9).
 (2) (5%) Following (1), please show the final result after inserting a node (F:2).
- </code></pre>
+ </div>
 <p>G:4 /   \ B:7   H:5 / \      \ A:10  E:23   K:65 /      / C:25   I:73</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在題圖的 Treap 先插入 (D:9)，再插入 (F:2)，分別畫出樹。字母是搜尋鍵，數字是最小堆優先值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) G(B(A,D(C,E)),H(∅,K(I,∅)))；(2) F(B(A,D(C,E)),G(∅,H(∅,K(I,∅))))。。</p>
 <p>括號內為左右孩子，省略者為葉。(1) 按鍵值在 C 的右邊插入 D，因 9 小於 25，先左旋 C，再因 9 小於 23 右旋 E，使 D 成為 B 的右孩子，7≤9 即停止。(2) F 插到 E 的右邊，因優先值 2 較小，依次左旋 E、D、B，最後在 G 右旋。F 成根，G 沒有左孩子，右半部原樣。</p>
@@ -152,14 +170,16 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Hash Functions (10%):
+<div class="transcript"><div class="original-text">Hash Functions (10%):
 (1) (4%) What are the two major characteristics of hash functions to make them be widely adopted in authentication applications?
 (2) (4%) What is a hash collision? How can you solve this problem by chaining?
-(3) (2%) What is a perfect hashing?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) (2%) What is a perfect hashing?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 雜湊函式廣用於認證的兩項主要性質？(2) 何謂碰撞，如何用鏈結處理？(3) 何謂完美雜湊？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 單向性與抗碰撞；(2) 同槽多鍵用鏈結儲存；(3) 對指定鍵集沒有碰撞。。</p>
 <p>(1) 單向性指給定摘要難以找出原像。認證也需要對同一摘要難以找到可替換訊息，常細分為第二原像抗性及抗碰撞。摘要可快速重算與比較；需要訊息認證時可把雜湊用在 HMAC 或數位簽章中。(2) x≠y 但 h(x)=h(y) 是碰撞，每個桶保存一串鍵值，搜尋時先算桶號再逐一比對原鍵。(3) 完美雜湊在已知的固定鍵集上為單射，最小完美雜湊再要求恰用 |S| 個槽。</p>
@@ -168,15 +188,17 @@ where each double occupies 8 bytes and A[0][0] is at location 200, in a paged sy
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Heaps (10%):
+<div class="transcript"><div class="original-text">Heaps (10%):
 (1) (2%) What is a binomial heap?
 (2) (4%) Please explain the two binomial-heap properties.
 (3) (2%) Suppose that two binomial heap H₁ and H₂ have n₁ and n₂ nodes, respectively. Then, what is the the worst-case running time to unite H₁ and H₂?
-(4) (2%) What is a Fibonacci heap?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4) (2%) What is a Fibonacci heap?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 何謂二項堆？(2) 說明兩條性質。(3) 將 n₁、n₂ 個節點的二項堆合併的最壞時間？(4) 何謂 Fibonacci 堆？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (3) O(log(n₁+n₂))。。</p>
 <p>(1) 二項堆是二項樹的森林，B₀ 為單節點，Bₖ 由兩棵 Bₖ₋₁ 連接而成。(2) 每棵樹滿足最小堆順序；每個度數最多一棵樹。(3) 根串列按度數合併，遇同度樹時把較大根接到較小根，像二進位進位，每次連接 O(1)，根和進位數皆 O(log(n₁+n₂))。(4) Fibonacci 堆也是堆序樹森林，但延後同度根整併，通常在 extract-min 時才集中做；以標記與串連切割支援 decrease-key，插入、合併與 decrease-key 均可攤銷 O(1)，extract-min 攤銷 O(log n)。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山110｜硬體逐題詳解</h1>
 <p>本卷共11題，已逐題分析全部題號。 其中6題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/110/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,13 +22,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.1 ( 2 % ) A computer has 128MB of memory. Each word in the computer is eight bytes.
+<div class="transcript"><div class="original-text">1.1 ( 2 % ) A computer has 128MB of memory. Each word in the computer is eight bytes.
 HOW many bits at least are needed to address any single word i11 memory?
-(a) 8 bits (b) 16 bits (c) 24 bits (d) 32 bits</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(a) 8 bits (b) 16 bits (c) 24 bits (d) 32 bits</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選擇題均須解釋未選選項。電腦memory128MB、每word8B，至少多少bits可定址任一word？A8、B16、C24、D32bits。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，24bits。</strong>以MB=MiB，128MiB=2²⁷B，每word8B=2³B，共2²⁴words，要唯一指定任一word至少24bits。</p>
 <p>A8bits只分256個，B16bits只分65,536個，都不夠。D32bits當然可涵蓋，但題問at least，並非最小。若問byte address才需27bits，不能把byte count直接當word數。</p>
@@ -35,17 +39,19 @@ HOW many bits at least are needed to address any single word i11 memory?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.2 ( 2 % ) ln modern computer architectures, TLB is usually involved to improve the
+<div class="transcript"><div class="original-text">1.2 ( 2 % ) ln modern computer architectures, TLB is usually involved to improve the
 efficiency of the memory hierarchy. If we meet a situation of TLB miss, what is the
 followlng description true?
 (a) The data requested by the CPU must be not in the cache.
 (b) The data requested by the CPU must be not in the main memory.
 (c) The CPU is failed to get the physical address of the required data.
-(d) The CPU must send a request to access the main memory immediately.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The CPU must send a request to access the main memory immediately.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>TLB miss時何者正確？A所需資料一定不在cache。B一定不在main memory。CCPU這次未取得所需physical address。DCPU必須立刻發出main-memory access。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C；指此次TLB查詢未取得所需實體位址。</strong>這不表示最後一定無法翻譯，後續page-table walk或software handler可能成功。</p>
 <p>A/B都錯：TLB只快取位址轉換，miss時資料仍可在cache或main memory。D「必須立即讀main memory」也過強，PTE查詢可能先命中較低層轉換cache或普通cache，亦有software-managed TLB處理，不一定每次直接到DRAM。TLB miss與cache miss/page fault三者必須分開。</p>
@@ -54,18 +60,20 @@ followlng description true?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q1-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.3 ( 2 % ) To solve the cache coherence problem, Snoopy protocol is the simplest.
+<div class="transcript"><div class="original-text">1.3 ( 2 % ) To solve the cache coherence problem, Snoopy protocol is the simplest.
 Regarding the Snoopy coherence protocol, what is the following description true?
 (a) Any CPU should invalidate the cache block if it receives a write miss signal to the
 data in the 10ca1 cache block from the bus.
 (b) Any CPU should invalidate the cache block if it receives a read miss signal to the
 data in the local cache block from the bus.
 (c) The Snoopy coherence protocol is an atomic operatlon.
-(d) The Snoopy coherence protocol is proper to apply to a single-core system.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The Snoopy coherence protocol is proper to apply to a single-core system.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Snoopy cache-coherence何者正確？A收到bus上對同一local block的write miss時invalidate本地block。B收到read miss也invalidate。C整套Snoopy protocol是一個atomic operation。D適合用於single-core system。原未限定write-invalidate或write-update。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：標準write-invalidate snooping模型選A；原只稱Snoopy，未排除write-update類設計，因此須附協定前提。</strong></p>
 <p>A在其他core發出取得寫權的BusRdX等交易時，持同line的其他cache須invalidate，正確。若採用廣播新資料而更新其他副本的write-update設計，並非每次都invalidate；snooping只說明監聽共享交易的組織方式，不獨自決定這項操作。</p>
@@ -75,16 +83,18 @@ data in the local cache block from the bus.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q1-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.4 ( 2 % ) Regarding the cache miss, what is the following description true?
+<div class="transcript"><div class="original-text">1.4 ( 2 % ) Regarding the cache miss, what is the following description true?
 (a) Compulsory miss indicates that the cache cannot contain all blocks requlred for the
 execution.
 (b) Coherence miss only happens in multi-core systems.
 (c) The miss rate will go down while the block size is made very large.
-(d) lncreasing the associativity decreases miss rate due to lower compulsory nuss.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) lncreasing the associativity decreases miss rate due to lower compulsory nuss.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Cache miss何者正確？ACompulsory表示cache放不下全部所需blocks。BCoherence miss只發生在multicore。CBlock非常大時miss rate會下降。DAssociativity增加因降低compulsory miss而降miss rate。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：只考CPU-core間共享的通常分類下選B；若系統含coherent DMA/加速器，單CPU core也可能有其他coherence agents，原only太強。</strong></p>
 <p>A把compulsory誤寫成容量不夠；compulsory是首次引用block，capacity才是working set超出cache。B的典型多core invalidation例成立，但core數不是所有硬體coherence agents的完整定義。</p>
@@ -94,17 +104,19 @@ execution.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q1-5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I .5 (2%) Regarding the cache design, what is the following description true?
+<div class="transcript"><div class="original-text">I .5 (2%) Regarding the cache design, what is the following description true?
 (a) With the criteria of the identical entries, we need more tag bits in a multi-word
 cache than in set-accusative cache.
 (b) Through interchanging the loops in a code, the cache miss rate cannot be degraded.
 (c) Through the way prediction technique, the miss penalty during the cache access
 can be reduced.
-(d) If we pipeline the cache access, the cache bandwidth can be improved.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) If we pipeline the cache access, the cache bandwidth can be improved.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Cache設計何者正確？A同entries時multi-word cache比set-associative要更多tag bits。BLoop interchange不可能讓miss rate變差。CWay prediction降低miss penalty。DPipelined cache access可提高bandwidth。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D。</strong>Pipelined cache可重疊不同access的階段，提高每單位時間可接受/完成的access數，即bandwidth；單次latency不一定降低。</p>
 <p>A把multi-word block與set associativity兩個不同維度直接對比，且「前者必需更多tag」不成立。例如固定N個blocks，block增大會增加offset、減少tag；增加ways則減少index、增加tag。B錯，loop interchange可改善也可惡化locality，例如row-major連續方向換成stride方向就可能變差。C way prediction主要改善預測命中的hit latency/energy，不會自動縮短往main memory取block的miss penalty，way猜錯還需額外處理。</p>
@@ -113,17 +125,19 @@ can be reduced.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (30%) Suppose we have a processor with a base CPI of 1.0, assuming all reference hit in the primary
 cache, and a clock rate of 5GHz. Assume a main memory access time of 100 ns, including all the
 miss handling. Suppose the miss rate per instruction at the primary cache is 2%.
 
 〔PDF 第 2 頁〕
-2.1 (10%) What is the CPI if this single-core processor only has one level of cache?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+2.1 (10%) What is the CPI if this single-core processor only has one level of cache?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Base CPI1，全部hit primary cache時clock5GHz；main-memory access100ns含miss handling，primary miss率每instruction2%。單core僅一層cache時CPI多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：11。</strong>5GHz的cycle time=0.2ns，100ns miss handling相當500cycles。原miss rate明給<strong>每instruction 2%</strong>，所以每instruction平均額外0.02·500=10cycles，CPI=base1+10=11。</p>
 <p>不再乘一個自行假設的load/store比例，因題目已用misses per instruction作分母；若是每memory access的miss rate才須另給每instruction的引用次數。</p>
@@ -132,13 +146,15 @@ miss handling. Suppose the miss rate per instruction at the primary cache is 2%.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2.2 ( 20 % ) To speed up the process, we increase the CPU cores from 1 -core CPI_J to 2-core CPU and
+<div class="transcript"><div class="original-text">2.2 ( 20 % ) To speed up the process, we increase the CPU cores from 1 -core CPI_J to 2-core CPU and
 retain Other design settings. We assume 60 % of instructions must be executed sequentially.
-Please estimate the speedup ratio by using the new architecture</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Please estimate the speedup ratio by using the new architecture</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續2.1，把單core改雙core，其他設定保留，60% instructions必須循序，估speedup。原只寫指令比例，未給各部分的時間/缺頁分布，解析列出理想假設。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：各部分平均CPI相同、miss分布均勻且無新通訊成本時speedup=1.25；原只給60%指令須循序，未必等於60%執行時間。</strong></p>
 <p>均勻模型下Amdahl=1/[0.6+0.4/2]=<strong>1.25</strong>。兩部分都從CPI11換成相同核心執行，11會在比值中消去，並非因cache stall很大就自動有2倍。</p>
@@ -151,9 +167,9 @@ Please estimate the speedup ratio by using the new architecture</code></pre></de
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山110硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山110硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 3. (20%) Assume a GPU architecture that contains IO SIMD processors. Each SIMD instruction has a
 width of 32 and each SIMD processor contains 8 lanes for single-precision arithmetic and load/store
 instructions, meaning that each non-diverged SIMD instruction can produce 32 results every 4
@@ -165,9 +181,11 @@ tp 110
 active. Assume that 70% of all SIMD instructions executed are single-precision arithmetic and 20%
 are load/store. Since not all memory latencies are covered, assume an average SIMD instruction issue
 rate of 0.85. Assume that the GPU has a clock speed of 1.5 GHz. Please compute the throughput, in
-GFLOP/sec, for this kernel on this GPU.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+GFLOP/sec, for this kernel on this GPU.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>GPU有10個SIMD processors；每SIMD instruction width32、每processor8個single-precision及load/store lanes，因此無divergence時每4cycles產32results。Kernel平均80% threads active，70% instructions為single-precision arithmetic、20%load/store，issue rate0.85，clock1.5GHz。求GFLOP/s。題幹跨兩頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：57.12GFLOP/s；以每個active arithmetic lane-result算1FLOP，0.85為可用issue slots的利用率。</strong></p>
 <p>每SIMD processor只有8個實體lanes，32-wide instruction需4cycles完成，所以每cycle為32/4=8results，不能把32當成每cycle實體lanes而多算4倍。</p>
@@ -179,9 +197,9 @@ GFLOP/sec, for this kernel on this GPU.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山110硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. (40%) You are a system engineer. Today, you need to design a memory hierarchical system,
 including one CPU, one or two-level cache, one main memory, and one hard disk. Currently, you
 have the following design policies for the cache-level design.
@@ -206,9 +224,11 @@ adopted to implement the TLB and page table.
 
 〔PDF 第 3 頁〕
 4.1 (10%) Please determine the number of bits required in the page table, TLB in the LI cache, and
-TLB in the L2 cache.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+TLB in the L2 cache.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組4共用：32-bit machine、baseCPI1/5GHz、single-word cache block、L1 data8KiB/L2 data16KiB、page2¹²B。TLB/page table各entry另需dirty/reference/valid各1bit，L1 TLB10entries、L2 TLB20、page table30，均fully associative且embedded在各cache/main memory。求page table、L1 TLB、L2 TLB所需bits。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：page table1290bits、L1 TLB430bits、L2 TLB860bits；採32-bit byte-address、32-bit PA及原題fully associative tuple設計。</strong>page2¹²B，VPN與PPN均20bits。</p>
 <p>每entry須有VPN tag20、PPN20、dirty/reference/valid各1，共43bits。因此30·43=1290、10·43=430、20·43=860。</p>
@@ -218,9 +238,9 @@ TLB in the L2 cache.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山110硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q4-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. (40%) You are a system engineer. Today, you need to design a memory hierarchical system,
 including one CPU, one or two-level cache, one main memory, and one hard disk. Currently, you
 have the following design policies for the cache-level design.
@@ -246,9 +266,11 @@ adopted to implement the TLB and page table.
 〔PDF 第 3 頁〕
 4.2 (10%) Please determine the number of bits required if
 a. (5%) LI cache is implemented by using 2-way associative mapping strategy.
-b. (5%) L2 cache is implemented by using 2-way associative mapping strategy.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+b. (5%) L2 cache is implemented by using 2-way associative mapping strategy.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用題組4，(a)求2-way L1 cache所需bits；(b)求2-way L2 cache所需bits。兩小問各5分；data/tag/valid/dirty、replacement metadata及embedded TLB計數口徑在解析明示。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：(a)常用模型111,616bits、不含TLB；加L1 TLB為112,046。(b)219,136bits、不含TLB；加L2 TLB為219,996。原未完全定義cache replacement metadata與embedded是否已計入容量，須列口徑。</strong>兩小問完整放在原4.2下。</p>
 <p>取32-bit machine的word=4B，每block1word，offset2bits；cache的8/16KiB依原「data」當純data array。各line存tag、valid1、dirty1，2-way用每set1bit exact LRU；TLB/PTE的reference bit依4.1各entry另計。</p>
@@ -259,9 +281,9 @@ b. (5%) L2 cache is implemented by using 2-way associative mapping strategy.</co
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山110硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_110_%E7%A1%AC%E9%AB%94/q4-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.3 ( 20 % ) Without considering the data transferring time, we assume the access time of L2 cache is 5
+<div class="transcript"><div class="original-text">4.3 ( 20 % ) Without considering the data transferring time, we assume the access time of L2 cache is 5
 ns including a11 the miss handling; the access time of the main memory is 100 ns including all the
 miss handling; the access time of the hard disk is 1 us including allthe miss handling. According
 tO the data transference time between each memory level, we ignore the data transference tme
@@ -278,9 +300,11 @@ handle one bit in each kind of memory. PIease provide a design suggestion, inclu
 cache level you suggest and what kind of mapping strategy for each cache level you suggest, to
 your customer by considering the system performance and the manufacturing simultaneously
 COSt.
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組4比較Policy1僅2-way L1、Policy2 direct L1+2-way L2、Policy3兩層均2-way。L2 access5ns、main100ns、disk1μs；另給層間transfer50ns。Lowest cache的TLB先查，miss exception10ns。Direct時L1 cache/TLB miss各2%、L2各0.5%；2-way時L1各1%、L2各0.1%；main miss0.1%。每儲存bit製造成本0.01USD。兼顧效能與成本提出層數及mapping建議。原未給TLB hit時間、每instruction引用數、完整refill及main/disk容量，解析提供明示模型、參數式與條件建議。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：可給可重現的條件比較，原資料不足以唯一決定完整系統價格與CPI。以下逐項列明模型，並按預算/效能給建議。</strong></p>
 <p>缺少項包括每instruction的memory references、TLB hit時間、TLB miss的10ns是否已含PTE讀取/refill、main/disk容量，以及前文每cache有TLB但末段只查lowest-level TLB的配置關係。原「including all miss handling」與另外加transfer的界線也須一致；不能任意省略某條路徑而把結果稱官方唯一值。</p>

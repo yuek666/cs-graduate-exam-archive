@@ -1,0 +1,455 @@
+﻿類別,術語,別名或搜尋字,白話解釋,考題用法與易混淆,範例題目（另設）,分步推導,答案與提醒,文字命中題數
+計算機組織,CPU／Processor（中央處理器）,CPU；processor；處理器,負責取出、解碼和執行指令的運算核心。,題目常比較指令數、CPI、時脈；不能只憑 GHz 判斷快慢。,同做 10⁶ 條指令，A 每秒完成 2×10⁶ 條，B 完成 10⁶ 條，誰較快？,"1. 先固定兩者完成相同工作，才可直接比較時間。
+2. 時間＝指令數÷每秒完成數；A=10⁶/(2×10⁶)=0.5 秒，B=10⁶/10⁶=1 秒。",A 較快，加速比 1/0.5=2。,422
+計算機組織,Instruction count（指令數）,instruction count；指令數,執行某工作實際跑過的機器指令總數。,同一程式改編譯器或 ISA 後指令數可能改變。,迴圈執行 100 次，每次跑 4 條機器指令，初始化另跑 3 條，總數多少？,"1. 先數重複部分：100×4=400 條。
+2. 再把只執行一次的初始化加回：400+3=403。",共 403 條；數的是實際機器指令，不是原始碼行數。,24
+計算機組織,CPI（每指令平均週期數）,CPI,平均一條指令占用多少 CPU clock cycles。,CPU 時間＝指令數×平均 CPI÷時脈；平均依指令數比例加權。,一半指令 CPI=1、一半 CPI=3，10⁶ 條在 1 GHz 要多久？,"1. 先按指令比例加權：平均 CPI=0.5×1+0.5×3=2。
+2. 總週期=10⁶×2；1 GHz=10⁹ 拍/秒，時間=2×10⁶/10⁹ 秒。",2 ms。不能只平均時脈或直接把 CPI 當秒數。,117
+計算機組織,Clock cycle／Clock rate（時脈週期／頻率）,clock；時脈；cycle time,週期是一拍所需時間，頻率是每秒幾拍，兩者互為倒數。,2 GHz 對應 0.5 ns；指令可能要多拍才能完成。,時脈 2 GHz，某指令要 4 拍，執行多久？,"1. 把頻率換成週期：1/(2×10⁹) 秒=0.5 ns/拍。
+2. 指令時間=4 拍×0.5 ns/拍=2 ns。",2 ns；一拍時間和一條指令時間不同。,176
+計算機組織,Latency／Throughput（延遲／吞吐量）,latency；throughput；吞吐量；延遲,延遲是一件工作花多久，吞吐量是單位時間完成多少工作。,管線或多核心可能主要增加吞吐量，未必降低單件延遲。,設備每件加工 10 秒，每秒可開始一件，且各件能重疊，求延遲與穩態吞吐量。,"1. 追一件工作：開始後仍等 10 秒才完成，這是 latency。
+2. 看長時間連續工作：第一件之後可每秒完成一件，這是 throughput。",延遲 10 秒；穩態吞吐量每秒一件。,152
+計算機組織,Speedup／Amdahl's law（加速比／阿姆達爾定律）,speedup；Amdahl；加速比,加速比為舊時間÷新時間；局部改善受未改善部分限制。,1/[(1−p)+p/s] 中 p 是原時間比例，並非指令比例。,原時間 80% 可加速 4 倍，其餘不變，整體加速多少？,"1. 把原時間設成 1；不能改善部分為 1−0.8=0.2。
+2. 可改善部分變成 0.8/4=0.2，新總時間=0.2+0.2=0.4。",加速比=1/0.4=2.5，並非 4。,63
+計算機組織,Power／Energy（功率／能量）,power；energy；功耗；能耗,功率是每秒耗能，能量是整段工作的總耗能。,功率固定才可直接 E＝Pt；不同執行階段應分別累加。,A 耗 10 W 跑 2 秒，B 耗 6 W 跑 4 秒，誰省能？,"1. 能量等於固定功率×時間：A=10×2=20 J。
+2. 同樣計 B=6×4=24 J，再比較同一工作的總能量。",A 省 4 J；B 功率低但執行較久。,68
+計算機組織,Dynamic power／Leakage（動態功率／漏電）,dynamic power；leakage；漏電,動態功率來自電路切換；漏電是未切換時仍有的耗電。,常用 αCV²f 估動態功率；降頻不保證同比降低總能量。,α、C、f 不變，電壓從 1 V 降到 0.8 V，動態功率比例多少？,"1. 由 P≈αCV²f，其他因子固定後只需比較 V²。
+2. 新舊比例=(0.8/1)²=0.64。",動態功率降到 64%；漏電與總能量仍要另算。,3
+計算機組織,Benchmark／Geometric mean（基準測試／幾何平均）,benchmark；geometric；幾何平均；SPEC,benchmark 是比較系統表現的指定工作集合；幾何平均為數值乘積的 n 次方根。,不同基準的正規化比值常用幾何平均，不能任意平均不同單位。,兩測試加速比分別為 2 和 0.5，幾何平均是多少？,"1. 先將兩個正規化比值相乘：2×0.5=1。
+2. 兩個測試取平方根：√1=1。",幾何平均 1；不能以算術平均 1.25 代替。,13
+計算機組織,Bit／Byte／Word（位元／位元組／字組）,bit；byte；word；位元組,bit 是一個 0 或 1，byte 通常是 8 bits；word 大小由架構定義。,byte address 與 word address 差一個 word 大小因子。,32-bit word 放在 byte-addressed 位址 100，下一個 word 從哪開始？,"1. 先換大小：32 bits÷8=4 bytes。
+2. 每個位址前進一 byte，所以跨過此 word 需加 4。",下一個 word 起點為 104。,306
+計算機組織,KiB／MiB／GiB（二進位容量單位）,KiB；MiB；GiB,分別為 2¹⁰、2²⁰、2³⁰ bytes。,KB/MB/GB 通常用十進位，但舊題可能另有約定，先看題幹。,4 KiB 的頁，每個 PTE 占 8 B，能放幾個？,"1. 二進位容量 4 KiB=4×1024=4096 B。
+2. 可放項數=4096 B÷8 B/項=512。",512 個 PTE。,60
+計算機組織,ISA（指令集架構）,ISA；指令集,軟體可見的指令、暫存器、資料格式和執行規則。,同一 ISA 可以有不同管線、快取等硬體實作。,兩台都能執行同一份 RISC-V 二進位，是否速度必相同？,"1. 能執行同一機器碼，表示遵守相關 ISA 的指令語意。
+2. ISA 沒有固定每條指令 CPI、cache 或管線設計，這些仍可不同。",不必相同；ISA 相同不等於微架構相同。,41
+計算機組織,RISC／CISC（精簡／複雜指令集）,RISC；CISC；RISC-V；MIPS,兩類指令集設計取向；RISC-V、MIPS 常用來出組語題。,MIPS 也可能指每秒百萬指令，須依語境區分。,題目寫「MIPS add 指令」和「效能 100 MIPS」，兩個 MIPS 相同嗎？,"1. 前者搭配 add 與組語，指一種指令集。
+2. 後者搭配數字與效能單位，意為每秒百萬指令；100×10⁶=10⁸。",前者是 ISA，後者是指令完成速率。,153
+計算機組織,Register（暫存器）,register；暫存器,CPU 內供指令直接使用的小型儲存位置。,注意參數、回傳值、返回位址以及呼叫前後須保存的暫存器。,"r1=7、r2=5，執行 add r3,r1,r2 後，又呼叫可改 r3 的函式，如何保留和？","1. 先依指令語意算 r3=7+5=12。
+2. 若呼叫後還要用 12，須在呼叫前存到約定會保留的暫存器或記憶體。",和為 12；不能假設可被呼叫者破壞的 r3 仍保有舊值。,108
+計算機組織,ALU（算術邏輯單元）,ALU,執行加減、位元邏輯、比較等操作的電路。,資料路徑題常問輸入來源、操作碼和輸出送往何處。,ALU 輸入 6、3，控制選 ADD 或 AND 各出什麼？,"1. ADD 走算術加法路徑，6+3=9。
+2. AND 走位元邏輯：110₂ AND 011₂=010₂=2。",ADD 出 9，AND 出 2，功能由控制訊號選擇。,71
+計算機組織,PC／Program counter（程式計數器）,PC；program counter,保存取指相關位置的暫存器。,branch/jump 如何更新 PC 取決於 ISA，不能一律套 PC+4。,固定 4-byte 指令、PC=100，無跳躍時下一條在哪？,"1. PC 以 byte 計，而每條指令占連續 4 bytes。
+2. 順序下一條起點=100+4。",104；若發生跳躍則須改按 ISA 的目標規則算。,50
+計算機組織,Addressing mode（定址模式）,addressing；定址,指令指出運算元或有效位址的方式，例如立即值、暫存器、基底加位移。,位移單位、符號延伸及基底來源要分清。,base=1000、offset=12 bytes，基底加位移定址得到多少？,"1. 先確認 offset 已是 bytes，無須再次乘元素大小。
+2. 有效位址=base+offset=1000+12。",1012。若給的是陣列索引，才需先換成 byte 位移。,64
+計算機組織,Load／Store（載入／儲存）,load；store；載入,load 從記憶體讀到暫存器，store 把暫存器值寫入記憶體。,陣列索引需乘元素大小；load/store 的方向不要顛倒。,"M[100]=9，load r1,[100]；接著令 r1=4，再 store r1,[100]，結果？","1. load 把記憶體值讀入，所以 r1 先變 9；它不改 M[100]。
+2. 改 r1 為 4 後，store 才把 4 寫回 M[100]。",最後 r1=4、M[100]=4。,159
+計算機組織,Calling convention／Stack frame（呼叫慣例／堆疊框架）,calling convention；call convention；stack frame；procedure frame；呼叫慣例,約定參數、回傳值、暫存器保存及函式區域資料的放置方式。,caller-saved 由呼叫者保護，callee-saved 由被呼叫者維持原值。,f 的參數仍需使用，但放在 caller-saved 暫存器；f 要呼叫 g，應怎麼做？,"1. caller-saved 表示 g 可依慣例改寫此暫存器，不能依賴它自動保留。
+2. f 在呼叫前保存參數，g 返回後恢復；巢狀呼叫的返回位址也要按慣例保護。",由 f 保存仍會用到的值，而不是期待 g 一律代存。,4
+計算機組織,Tail call（尾端呼叫）,tail-call；tail call,函式最後直接回傳另一函式的結果，後面不再做其他工作。,可重用框架或改跳躍，但不是所有遞迴都能如此最佳化。,return g(x) 與 return 1+g(x)，哪個是尾端呼叫候選？,"1. 檢查 g 返回後是否還有工作：第一式直接把結果返回。
+2. 第二式仍要執行 +1，必須保留後續計算。",第一式是一般尾端呼叫候選，第二式不是同樣形式。,2
+計算機組織,Endianness（位元組順序）,endian；大小端,big-endian 低位址放最高有效 byte；little-endian 相反。,只改多位元組資料的 byte 排列，不把每個 byte 內的 bits 倒轉。,0x12345678 用 little-endian 放在 100～103，依序存什麼？,"1. 先拆成由高到低四 bytes：12、34、56、78。
+2. little-endian 要最低有效 byte 放最低位址，再依序向高位址放。",100～103 依序為 78、56、34、12，皆十六進位。,6
+計算機組織,Two's complement（二補數）,二補數；二的補數；two's complement,常見的有號整數編碼，以模 2ʷ 的形式表示負值。,w bits 範圍為 −2^(w−1) 到 2^(w−1)−1。,8-bit 二補數 11111101 是多少？,"1. 最高位是 1，按有號二補數視為負數。
+2. 先算無號值 253，再減 2⁸=256，得 253−256=−3。",−3；相同 bits 若作無號解讀則是 253。,14
+計算機組織,Sign extension／Overflow（符號延伸／溢位）,sign extension；overflow；溢位,符號延伸複製最高符號位；溢位指結果超出可表示範圍。,有號加法的 overflow 不能只看最高位 carry。,8-bit 二補數 01111111 加 00000001 是否溢位？,"1. 兩個輸入是正 127 與正 1，數學和為 128。
+2. 8-bit 有號最大為 127；留下的 bits 是 10000000，符號卻成負。",發生有號溢位；硬體 bits 不能當成合法有號數學和。,37
+計算機組織,IEEE 754／Significand／Exponent（浮點格式／有效數／指數）,IEEE；significand；exponent；浮點,以符號、指數及有效數表示近似實數的標準化格式。,正規數有隱含前導 1，次正規數前導為 0；特殊指數表示無窮與 NaN。,把 5.5 寫成二進位正規浮點的有效數與指數。,"1. 整數 5=101₂，小數 0.5=.1₂，所以 5.5=101.1₂。
+2. 將小數點移至第一個 1 後，得 1.011₂×2²。",有效數 1.011、真實指數 2，指數欄另存 2+bias。,63
+計算機組織,Subnormal／GRS／Ties-to-even（次正規數／捨入位／最近偶數）,subnormal；GRS；guard；sticky；次正規；最近偶數,次正規數表示極小值；guard、round、sticky bits 幫助判斷捨入。,恰好在兩數中間時選最低有效保留位為偶數者，不是一律進位。,用最近偶數把 2.5 與 3.5 捨入成整數，結果？,"1. 兩數都恰好位在兩個整數中間，要用 tie 規則而非一律進位。
+2. 2 與 3 中選偶數 2；3 與 4 中選偶數 4。",2.5→2，3.5→4；這是二進位 ties-to-even 的十進位類比。,14
+計算機組織,Datapath／Control signal（資料路徑／控制訊號）,datapath；資料路徑；控制訊號,資料路徑承載資料運算，控制訊號決定選哪條路、寫哪個元件。,單週期看最慢指令路徑，多週期還要數各指令的週期數。,資料路徑執行 add 與 store，RegWrite 是否都應開啟？,"1. add 的結果要回到一般暫存器，因此需啟用該寫入路徑。
+2. store 的目的地是記憶體，一般不需把結果寫回一般暫存器。",add 開 RegWrite，典型 store 關 RegWrite，並開對應記憶體寫入控制。,42
+計算機組織,Combinational／Sequential circuit（組合／循序電路）,combinational；sequential circuit；組合電路；循序電路,組合電路輸出只取決於目前輸入；循序電路還有記憶狀態。,DFF 是狀態元件，MUX、加法器通常是組合元件。,AND gate 與 DFF，何者具有記憶狀態？,"1. AND gate 輸出直接由目前輸入決定，輸入改輸出就依邏輯改。
+2. DFF 在有效時脈緣取樣後，可保留值到下一次更新。",DFF 是循序元件；AND gate 是組合元件。,4
+計算機組織,MUX／Decoder（多工器／解碼器）,MUX；multiplexer；decoder；多工器；解碼器,MUX 從多路輸入挑一路；decoder 依編碼啟動對應輸出。,時序題把 MUX 延遲算入真正通過的路徑。,2-to-1 MUX 的選擇位為 1，與 2-to-4 decoder 輸入 10，怎麼看？,"1. MUX 用選擇位從兩路資料挑一路；若約定 1 選 B，就輸出 B。
+2. decoder 把二進位 10 解碼成編號 2 的輸出被啟動。",MUX 選資料，decoder 選輸出編號，兩者不是同一功能。,20
+計算機組織,DFF／Setup／Hold（D正反器／建立／保持時間）,DFF；flip-flop；setup；hold；正反器,DFF 在有效時脈緣取樣 D；setup/hold 是取樣前後資料須穩定的時間。,setup 常限制最高時脈；hold 違反通常不能靠降頻修好。,tCQ=1 ns、組合最長 5 ns、setup=1 ns，忽略 skew，週期至少多少？,"1. 資料在時脈緣後要先花 tCQ 才離開起點暫存器，再通過組合邏輯。
+2. 終點還要預留 setup，因此 T≥1+5+1。",至少 7 ns；hold 要另外檢查最短路徑。,26
+計算機組織,Critical path／CLA／Carry-select（臨界路徑／超前進位／選擇進位）,critical path；CLA；lookahead；carry-select；臨界路徑,臨界路徑是最慢資料路徑；CLA 預算進位，carry-select 預算兩種進位再選。,平行分支取最大延遲，再加後續選擇延遲，不是全部相加。,並行兩路各 3 ns、5 ns，再經 1 ns MUX，最長延遲多少？,"1. 並行路徑不是接在一起，須等較慢一路，所以先取 max(3,5)=5。
+2. 後面的 MUX 與它串接，再加 1。",共 6 ns，不是 9 ns。,18
+計算機組織,Minterm／K-map／Prime implicant（最小項／卡諾圖／主涵項）,minterm；Karnaugh；implicant；卡諾；最小項,用布林項與相鄰格分組化簡邏輯式；主涵項是不能再擴大的合法群。,essential prime implicant 覆蓋至少一個其他主涵項都沒覆蓋的 1。,"化簡 F(A,B)=AB+AB′。","1. 把共同因子 A 提出，得 A(B+B′)。
+2. B 和 B′ 總有一個為真，故 B+B′=1。",F=A；卡諾圖上正是跨 B 兩值的相鄰合併。,4
+計算機組織,Pipeline（管線）,pipeline；管線,讓不同指令同時占用不同處理階段，以增加完成速率。,理想 k 級跑 n 條約 k+n−1 拍，另加停頓與清除成本。,理想五級管線跑 10 條，另有兩拍 stall，共多久？,"1. 先計填滿與排空：k+n−1=5+10−1=14 拍。
+2. 再加題目指定額外停頓 2 拍。",共 16 拍，不是把每條都單獨乘五拍。,147
+計算機組織,Hazard／RAW／WAR／WAW（冒險與相依）,hazard；RAW；WAR；WAW；冒險,RAW 是先寫後讀的真資料相依；WAR/WAW 是名稱重用造成的相依。,是否真的需要停頓取決於管線實作；重新命名可消除 WAR/WAW。,I1 寫 r1、I2 讀 r1，是哪種相依？若順序改成先讀後寫呢？,"1. 先寫後讀，I2 真正需要 I1 的結果，是 Read After Write。
+2. 先讀後寫則是 Write After Read；若兩者都寫則是 Write After Write。",分別為 RAW、WAR；兩寫是 WAW。,72
+計算機組織,Forwarding／Stall／Flush（轉送／停頓／清除）,forwarding；stall；flush；轉送,轉送把尚未寫回的結果直接送給後續使用者；停頓延後，清除丟棄錯路指令。,典型五級 load-use 即使有 forwarding 仍可能停一拍。,為何有 forwarding，load 後立刻用結果仍可能停一拍？,"1. 在典型五級管線，load 的資料到 MEM 階段後才得到。
+2. 緊接使用者原先在更早時點進 EX，資料尚未準備好，須延後再轉送。",forwarding 不能送尚未產生的值，典型 load-use 仍停一拍。,90
+計算機組織,Branch prediction／BTB／BHT（分支預測與表格）,branch predict；BTB；BHT；分支預測,預猜分支方向或目標；BTB 常存目標，BHT 常用歷史狀態猜方向。,2-bit 飽和計數器要依原初態逐次更新。,2-bit 預測器初態 01，10 以上猜 taken；連續兩次 taken 如何變？,"1. 第一次以 01 猜 not-taken，實際 taken，所以錯一次，計數加至 10。
+2. 第二次以 10 猜 taken，這次正確，再加至 11。",兩次後狀態 11，第一次錯、第二次對。,27
+計算機組織,Superscalar／Out-of-order／Tomasulo（超純量／亂序／動態排程）,superscalar；out-of-order；Tomasulo；超純量；亂序,超純量可一拍發多指令，亂序讓已準備好的指令先做，Tomasulo 用標記等機制動態排程。,先做完不代表可亂序提交；精確例外仍需維持正確架構狀態。,I1 等 cache miss，獨立 I2 已就緒，亂序核心可先做什麼？,"1. 檢查 I2 是否需要 I1 結果；若不需要，執行它不違反真資料相依。
+2. 即使 I2 先完成，對外提交仍需符合核心的精確狀態規則。",可先執行 I2，但不能任意把較晚結果提前公開。,26
+計算機組織,Cache／Locality（快取／區域性）,cache；locality；快取；區域性,把可能再使用的資料放在較快小容量儲存；時間區域性是重用，空間區域性是鄰近存取。,陣列 row/column-major 及迴圈順序會改命中率。,讀 A[0] 後讀 A[1]，與反覆更新 sum，分別是哪種區域性？,"1. A[0] 與 A[1] 位址相近，前一次存取暗示附近也會用到。
+2. sum 是同一位置短時間再度使用。",前者是空間區域性，後者是時間區域性。,294
+計算機組織,Cache line／Tag／Index／Offset（快取區塊與位址欄位）,tag；offset；cache line；cache block；標記位,line 是搬移和替換單位；index 選 set、tag 判是哪塊、offset 選塊內位置。,index bits＝log₂sets，offset bits＝log₂block bytes，須確認定址單位。,16-bit byte address，block=16 B、4 sets，tag/index/offset 各幾位？,"1. 塊內有 16 個 byte，所以 offset=log₂16=4；選 4 sets 需 index=2。
+2. 剩餘位元給 tag：16−4−2=10。",tag/index/offset=10/2/4 bits。,91
+計算機組織,Associativity（相聯度）,associative；相聯；相連,一個記憶體區塊在指定 set 內可放的位置數。,direct-mapped 為一個位置，全相聯只有一個 set。,cache 共 8 blocks，2-way 時有幾個 sets？全相聯又如何？,"1. 2-way 表示每個 set 放兩塊，因此 sets=8/2=4。
+2. 全相聯表示每塊可放任何位置，全部 8 個位置合成一個 set。",2-way 有 4 sets；全相聯有 1 set、8 ways。,92
+計算機組織,Hit／Miss／AMAT（命中／失誤／平均存取時間）,hit；miss；AMAT；命中,hit 是快取有資料，miss 須往下一層；AMAT 把兩者時間依機率加權。,AMAT＝hit time＋miss rate×額外 penalty；注意題目 penalty 是否已含查找。,hit=2 ns、miss=5%、額外 penalty=40 ns，求 AMAT。,"1. 每次一定先付 2 ns hit 查找成本。
+2. 只有 5% 額外付 40 ns，平均增加 0.05×40=2 ns。",AMAT=2+2=4 ns。,196
+計算機組織,Compulsory／Capacity／Conflict miss（三類失誤）,compulsory；capacity miss；conflict miss；衝突失誤,分別因首次使用、總容量不足、映射位置競爭造成失誤。,增加相聯度主要減 conflict，不能根除所有 miss。,A、B 映到同一 direct-mapped 槽而交替使用，即使總容量足夠仍失誤，屬哪類？,"1. 先排除首次使用：重複存取仍發生，所以不只是 compulsory。
+2. 總容量放得下，但映射位置互斥而互踢，原因在映射限制。",是 conflict miss；提升相聯度可能改善。,18
+計算機組織,Write-through／Write-back（直寫／回寫）,write-through；write-back；直寫；回寫,直寫更新快取時也往下寫；回寫先改快取，髒區塊淘汰才往下寫。,dirty bit 表示快取內容比下一層新。,cache 中 x 從 1 改 2，write-through 與 write-back 各何時更新下層？,"1. write-through 在這次更新時就把新值往下寫。
+2. write-back 先改 cache 並設 dirty，等需要寫回時才更新下層。",兩者寫出時機不同；write-back 的 dirty 不能漏記。,39
+計算機組織,Write-allocate／Prefetch（寫入配置／預取）,write-allocate；prefetch；預取,寫 miss 時是否先載入區塊；預取是在真正需求前先搬資料。,預取不準會耗頻寬或污染快取；與寫回政策是不同維度。,寫 miss 時先載入整個 block，以及使用前先搬下一塊，各叫什麼？,"1. 第一種由當下的寫入 miss 觸發配置快取區塊。
+2. 第二種在真正需求前預測未來會用到並搬入。",前者 write-allocate，後者 prefetch。,19
+計算機組織,SRAM／DRAM（靜態／動態記憶體）,SRAM；DRAM,SRAM 常用於快取；DRAM 以電容存資料並須刷新，常用於主記憶體。,DRAM 刷新會占用資源；兩者通常都不是斷電保留資料的儲存。,DRAM 與 SRAM，哪個通常須刷新？為何？,"1. DRAM 以電容電荷存位元，電荷會隨時間流失。
+2. 刷新重建資料；SRAM 的儲存電路在持續供電時不靠相同刷新方式保持。",DRAM 通常須刷新；兩者都通常不是斷電保留的儲存。,40
+計算機組織,Memory wall／Bandwidth（記憶體牆／頻寬）,memory wall；bandwidth；頻寬,CPU 與記憶體速度落差使搬資料成瓶頸；頻寬是每秒可搬多少資料。,頻寬不等於一次存取延遲；加容量未必改善 memory-bound。,搬 1 GB，理想有效頻寬 10 GB/s，純傳輸下限多久？,"1. 把需求量與每秒可搬量用相同 GB 單位。
+2. 時間=1 GB/(10 GB/s)=0.1 s。",至少 0.1 秒，尚未計額外延遲與其他工作。,31
+計算機組織,Local／Global miss rate（本地／全域失誤率）,local miss；global miss；本地失誤,本地率以送到該層的請求為分母；全域率以最初送入階層的請求為分母。,下層 global miss rate 通常是沿途 local miss rates 的乘積，勿在 AMAT 重複乘。,L1 miss=10%，抵達 L2 者又有 20% miss，L2 全域 miss 多少？,"1. 把全部 100 次原請求想成 L1 有 10 次送 L2。
+2. 這 10 次中有 20%，即 2 次再 miss。",L2 local miss=20%，global miss=2/100=2%。,2
+計算機組織,Memory bank／Interleaving（記憶體庫／交錯配置）,bank；interleav；交錯,把位址分散到可相對獨立操作的記憶體庫，增加重疊與頻寬。,連續位址映到哪些 bank，取決於低位或高位交錯方式。,bank=word address mod 4，連讀 0、1、2、3 與讀 0、4、8、12 有何不同？,"1. 前組取餘數得 0、1、2、3，分散四個 bank。
+2. 後組餘數全為 0，全部集中同 bank。",步長 4 可能失去 bank 平行性；不能只看請求數相同。,27
+計算機組織,Precise exception（精確例外）,precise exception；精確例外,發生例外時，看起來較早指令已完成、出錯及較晚指令未破壞架構狀態。,亂序執行需透過提交等機制維持可恢復的指令順序。,I3 例外時，若 I4 已對外留下不可撤銷寫入，為何不精確？,"1. 精確例外要求狀態等效於較早指令完成、出錯及較晚指令尚未提交。
+2. I4 比 I3 晚，其寫入卻已永久可見，無法呈現此分界。",必須延後或可撤銷 I4 寫入，才能維持精確狀態。,3
+計算機組織,HBM／GDDR（高頻寬記憶體介面）,HBM；GDDR,常見於 GPU／加速器的記憶體技術，採不同封裝與介面取捨來提供頻寬。,容量、頻寬、耗電和成本是不同指標，規格以題目提供數據計算。,工作需 800 GB/s，介面 A 有效 1000 GB/s、B 為 400 GB/s，哪個頻寬夠？,"1. 先固定同一需求，不把峰值計算能力拿來代替搬移能力。
+2. 分別比較：1000≥800，而 400<800。",A 的頻寬條件可滿足；B 在此需求下成瓶頸，不代表 A 實測必達。,2
+作業系統與安全,Little's law（利特爾法則）,Little；利特爾,穩定系統中，平均系統內數量 L＝平均進入率 λ×平均逗留時間 W。,L 與 W 的系統邊界須一致；系統逗留時間不只是佇列等待。,穩定系統每秒進 5 件，平均逗留 2 秒，系統內平均幾件？,"1. 確認 λ=5 件/秒，W=2 秒，且兩者量的是相同系統範圍。
+2. 套 L=λW，5×2=10，秒單位相消。",平均 10 件，不是最大可容納量。,19
+作業系統與安全,Processor affinity／Push-pull migration（親和性／工作遷移）,affinity；push migration；pull migration,affinity 希望工作留在熟悉的 CPU；push 由忙者送工作，pull 由閒者拉工作。,遷移雖平衡負載，也可能損失 cache 區域性。,CPU0 忙、CPU1 閒，怎樣區分 push/pull？遷移可能有何代價？,"1. 由 CPU0 主動送工作是 push；由 CPU1 主動拉工作是 pull。
+2. 工作換 CPU 後，原 CPU0 已暖好的 cache 可能無法直接利用。",遷移能平衡負載，也可能損失 processor affinity 的好處。,7
+作業系統與安全,Segmentation／Address binding（分段／位址繫結）,segmentation；address binding；位址繫結,分段以邏輯單位切記憶體；binding 把程式中的位址關聯到實際執行位址。,編譯、載入及執行期繫結的彈性不同，分段和固定大小分頁也不同。,segment base=1000、limit=200，offset=50 與 250 哪個合法？,"1. 合法 offset 須先落在題定範圍；以 0≤offset<200 檢查。
+2. 50 通過，實體位址=1000+50=1050；250 超界，不做有效映射。",50→1050；250 應觸發保護處理。,11
+作業系統與安全,Bitmap／Free-space management（位元圖／空間管理）,bitmap；free memory；free-memory；位元圖,用每個 bit 表示一個配置單位是否空閒。,所需 bits＝配置單位數，不是直接等於記憶體 bytes 數。,1 GiB RAM 以 4 KiB 為配置單位，bitmap 需多少 bytes？,"1. 單位數=2³⁰/2¹²=2¹⁸，每單位用 1 bit。
+2. 將 2¹⁸ bits 除 8 得 2¹⁵ bytes=32 KiB。",bitmap 需 32 KiB，不是 256 KiB。,4
+作業系統與安全,Capability／Protection domain／setuid（能力／保護域／身分切換）,capability；protection domain；setuid；保護域,保護域列可存取物件與權限；capability 是可授權的物件權限憑證；setuid 可使程式以檔案擁有者的有效身分執行。,必須檢查權限如何取得與切換，不能只說已登入就安全。,程序只持有 F 的唯讀 capability，可以寫 F 或讀 G 嗎？,"1. 憑證權限同時限定物件 F 和操作「讀」。
+2. 寫 F 超出操作集合；讀 G 超出物件範圍。",兩者都不由此 capability 授權。,4
+演算法,Minimax／Maximin（最小化最大值／最大化最小值）,minimax；maximin；最大值最小；最小化各段,在候選方案中選最小的最壞成本，或最大的最弱收益。,常出現在分段與調度 DP；min 與 max 的順序不能任意交換。,方案 A 段成本 3、9，B 為 6、7；最小化最大成本要選誰？,"1. 先求各方案的最壞段：A=max(3,9)=9，B=max(6,7)=7。
+2. 再在這兩個最大值中取較小者：min(9,7)=7。",選 B；不是比較兩段加總。,1
+演算法,Pseudo-polynomial（偽多項式）,pseudo-polynomial；pseudopolynomial；偽多項式,成本對輸入數值多項式，但未必對數值的編碼長度多項式。,O(nW) 背包若 W 用二進位編碼，不能直接稱對輸入長度多項式。,O(nW) 背包演算法，W=2ᵇ，為何不保證對編碼長度多項式？,"1. 二進位寫出 W 只需 b+1 位元。
+2. 把 W 代回時間得 O(n2ᵇ)，對位元長度 b 是指數。",這是偽多項式界，不能把數值大小當輸入長度。,2
+演算法,Monge array（蒙日陣列）,Monge,"對 i<k、j<l 滿足 A[i,j]+A[k,l]≤A[i,l]+A[k,j] 的陣列結構。",其列最小值位置具有可利用的單調性；局部不等式與索引方向要核對。,"[[1,3],[2,4]] 與 [[1,0],[0,1]]，哪個通過 2×2 Monge 條件？","1. Monge 要左上+右下≤右上+左下。第一個算 1+4≤3+2，即 5≤5。
+2. 第二個算 1+1≤0+0，即 2≤0，為假。",第一個通過；第二個不是 Monge。,1
+程式與資料結構,Order-statistic tree（次序統計樹）,order-statistic；OS-SELECT；次序統計,在搜尋樹中增廣子樹大小，支援找第 i 小與計算排名。,目前節點排名為左子樹大小+1，往右搜尋須扣掉此數。,order-statistic tree 根的左子樹有 3 個鍵，找第 5 小怎麼轉？,"1. 左側佔排名 1～3，根自己排名 3+1=4。
+2. 第 5 小在右側，扣掉左側與根共 4 個，轉找右子樹第 1 小。","往右遞迴 OS-SELECT(right,1)。",2
+程式與資料結構,Leftist heap／WBLT（左偏堆／重量偏左樹）,leftist；WBLT；左偏,以左右子樹的距離或重量不變量，讓沿右路徑的合併操作有效率。,右脊短不代表整棵樹總高度也對數；height-biased 與 weight-biased 定義不同。,左偏樹右脊短，能推論整棵樹高度也對數嗎？,"1. 右脊限制只約束一直走右邊的路。
+2. 左邊仍可有很深鏈，整棵高度由最深路徑決定，未必是右脊。",不能；合併效率依受限路徑，不等於全樹都矮。,9
+離散數學,Well-founded induction（良基歸納）,well-founded；良基,沿沒有無限下降鏈的關係證明：若所有更小情形成立，當前情形也成立。,比自然數逐一歸納更一般；全序本身不保證能用良基歸納。,自然數上的良基歸納為何可用？,"1. 若有反例集合，良序性保證其中存在最小反例 n。
+2. 所有比 n 小者都不是反例；歸納推論便會使 n 也成立，矛盾。",藉不存在無限下降／最小反例論證，推出全體成立。,1
+離散數學,Stirling number／Partition（斯特林數／分割）,Stirling；partition；分割,"第二類斯特林數 S(n,k) 數 n 個相異物件分成 k 個無標號非空群的方式。",若群有標號通常再乘 k!；集合分割不同於整數分拆。,"{a,b,c} 分成兩個無標號非空群有幾種？","1. 兩群大小必為 1 和 2，先選獨自一群者，有 a、b、c 三選。
+2. 另一群被迫是其餘兩者；群沒有標號，不再乘 2!。","S(3,2)=3。",66
+線性代數,Idempotent／Nilpotent（冪等／冪零）,idempotent；nilpotent；冪等；冪零,冪等滿足 A²=A，冪零滿足某正整數 k 下 A^k=0。,冪等特徵值只能 0 或 1；冪零只能 0，但只有零特徵值不表示 A 本身是零矩陣。,"A=diag(1,0)、N=[[0,1],[0,0]]，誰冪等、誰冪零？","1. A²=diag(1²,0²)=A，所以冪等。
+2. 把 N 相乘得到四項全為 0，所以 N²=0，但 N 本身不為 0。",A 冪等；N 冪零，兩概念不同。,8
+線性代數,LU／Cholesky（下上三角／正定分解）,Cholesky；LU分解；LU decomposition,LU 把矩陣分成下、上三角，可能需置換；Cholesky 對正定矩陣寫成 LL*。,LU 的 pivoting、矩陣是否正定，決定可用的具體形式。,"驗證 L=[[2,0],[1,√2]] 是否給 A=[[4,2],[2,3]] 的 Cholesky 分解。","1. 先轉置 Lᵀ=[[2,1],[0,√2]]。
+2. 相乘：左上 4、右上 2、左下 2、右下 1+2=3。",LLᵀ=A，因此此 L 是有效分解。,9
+線性代數,Bilinear form（雙線性形式）,bilinear；雙線性,對兩個輸入分別各自線性的純量函數，可在指定基底下以 x^TBy 表示。,矩陣取決於基底；複數內積通常是共軛線性而非兩邊都線性。,"f(x,y)=x₁y₁+2x₂y₂ 在標準基底的矩陣是什麼？","1. 以 B_ij=f(e_i,e_j) 算四項：B11=1、B12=0、B21=0、B22=2。
+2. 組成 B 後展開 xᵀBy，得到 x₁y₁+2x₂y₂ 驗回原式。","B=diag(1,2)，且對兩輸入分別線性。",2
+計算機組織,Coherence／Consistency（快取一致性／記憶體順序模型）,coherence；consistency；一致性,coherence 管同一位置的副本，consistency 管不同位置讀寫可用哪些順序觀察。,coherent 不保證 sequential consistency。,寫 x 後另一核心副本如何更新，與寫 x 再寫 flag 的可見順序，是同一問題嗎？,"1. 第一問只管同一位置 x 的不同副本，屬 coherence。
+2. 第二問比較不同位置 x、flag 的讀寫順序，屬 consistency 模型。",兩者不同；有 coherence 不代表自動具有 SC。,24
+計算機組織,MESI／False sharing（快取協定／假共享）,MESI；false sharing,MESI 四狀態為 Modified、Exclusive、Shared、Invalid；假共享是不同資料同 line 引起無謂競爭。,程式沒有共享同一變數，也可能因同快取線而變慢。,兩核心各寫不同變數 x、y，為何仍互相 invalidation？,"1. 先查 x、y 是否在同一 cache line；一致性操作通常以 line 為單位。
+2. 若同線，一方取得寫入權可能使另一方整線失效，即使不是同一變數。",這是 false sharing，不是真正共用同一資料。,5
+計算機組織,SC／Memory barrier（循序一致／記憶體屏障）,sequential consistency；memory barrier；SC系統,SC 要存在保留各程序自身順序的共同交錯；barrier 對操作重排施加限制。,先把讀值轉成先後約束，再檢查是否存在合法全序。,P1 寫 x 再讀 y，P2 寫 y 再讀 x，初值皆 0；SC 下兩讀可都為 0 嗎？,"1. 讀 y=0 要 R(y) 排在 W(y) 前；讀 x=0 要 R(x) 排在 W(x) 前。
+2. 合自身順序得 W(x)→R(y)→W(y)→R(x)→W(x)，形成循環。",不能；不存在符合全部約束的共同全序。,1
+計算機組織,NUMA／SIMD／MIMD（非均勻存取／平行分類）,NUMA；SIMD；MIMD,NUMA 的存取時間依資料位置而異；SIMD 同指令多資料，MIMD 多指令多資料。,本地和遠端記憶體成本不同；不要把 SIMD 當多個獨立指令串流。,同一運算施加到多筆資料，與各核心跑不同指令串流，如何分類？,"1. 先看是否共用一條指令控制多份資料；若是，符合 SIMD。
+2. 若不同處理器有各自指令與資料，屬 MIMD；NUMA 另問記憶體位置成本。",分別 SIMD、MIMD；NUMA 是另一個分類維度。,18
+計算機組織,ILP／DLP／TLP／MLP（平行性）,ILP；DLP；TLP；MLP,分別是指令、資料、執行緒及記憶體層級的平行機會。,提出加速技術時，要說明它增加哪種重疊或減少哪個瓶頸。,同時執行兩個獨立 add、同時跑多 threads、重疊多個讀取，分別用哪種平行性？,"1. 獨立指令重疊為 instruction-level，即 ILP。
+2. threads 重疊為 TLP，多個未完成記憶體請求重疊為 MLP。",依次 ILP、TLP、MLP；一個應用可能同時利用多種。,7
+計算機組織,GPU／SIMT／Warp（圖形處理器／執行模型／執行群）,GPU；SIMT；warp,GPU 適合大量相似運算；SIMT 以一群 threads 同時執行，warp 是常見群組單位。,同 warp 分支分歧可能使不同路徑分批執行。,同 warp 一半走 if、一半走 else，為何可能慢？,"1. 找出同群 threads 有不同控制路徑，無法全都用同一遮罩完成同一分支。
+2. 硬體可能先啟用一半跑 if，再啟用另一半跑 else，其他 lanes 暫閒置。",分歧降低有效利用率，並非兩支路都免費同時完成。,29
+計算機組織,Coalescing／Occupancy（合併存取／占用率）,coalesc；occupancy,合併存取把鄰近請求合成較少交易；occupancy 表示可駐留工作相對硬體上限的比例。,高 occupancy 不保證最快，還看暫存器、頻寬及相依。,相鄰 threads 讀相鄰 4-byte 元素，與讀相隔很遠位置，哪個較易 coalescing？,"1. 相鄰元素可能集中在少數記憶體交易範圍。
+2. 分散位置可能落入多個範圍，要拆成更多交易，即使 threads 數相同。",前者通常較易合併；實際仍看對齊和架構規則。,0
+計算機組織,Roofline／Arithmetic intensity（效能屋頂／運算強度）,roofline；arithmetic intensity,用每搬一 byte 做多少運算來判計算或頻寬瓶頸。,"上限取 min(峰值運算率, 頻寬×強度)，精度和單位須一致。",峰值 1000 GFLOP/s、頻寬 100 GB/s、強度 2 FLOP/B，上限多少？,"1. 頻寬屋頂=100×2=200 GFLOP/s，B 單位相消。
+2. 計算屋頂 1000 與頻寬屋頂 200 取小值。",理論上限 200 GFLOP/s，屬頻寬瓶頸。,9
+計算機組織,TPU／Tensor core／LLM（加速器與大型語言模型）,TPU；tensor core；LLM；GPGPU,TPU、tensor core 為特定矩陣等運算加速；LLM 是大量參數的語言模型，GPGPU 指 GPU 一般運算。,速度須連同數值格式、批次大小和資料搬移評估。,低精度矩陣加速器峰值很高，為何小矩陣未必快？,"1. 總時間包含設定、傳輸與計算，不能只取計算峰值。
+2. 小工作量使固定啟動成本占比大，省下的乘法時間可能不足抵銷搬移。",高峰值不保證低延遲；要把完整資料路徑成本列出。,13
+作業系統與安全,Kernel／User mode（核心／使用者模式）,kernel；user mode；核心模式,核心是 OS 中管理資源的核心部分；user/kernel mode 限制可做的操作。,核心、kernel thread 和 linear-map kernel 是不同術語用法。,user-mode 程式想直接關中斷，應怎麼判斷？,"1. 關中斷會影響系統控制，通常被定義為特權操作。
+2. user mode 不具該權限，應由保護機制拒絕，或透過受控核心服務處理。",不能因程式知道指令編碼，就視為有權執行。,78
+作業系統與安全,System call／Trap／Interrupt（系統呼叫／陷入／中斷）,system call；trap；interrupt；系統呼叫；中斷,系統呼叫請 OS 代辦；trap 常是同步觸發的控制移轉，中斷常來自外部事件。,用語依架構可異，先看題目；可遮罩與不可遮罩中斷不同。,read 系統呼叫與網卡資料到達中斷，觸發方式有何不同？,"1. read 由目前執行的程式主動請核心服務，與當前指令有同步關係。
+2. 網卡事件由外部裝置通知，不要求目前程式正執行 read。",前者系統呼叫，後者外部中斷；兩者都可能使控制進核心。,96
+作業系統與安全,Privileged instruction／Mechanism／Policy（特權指令／機制／政策）,privileged；mechanism；policy；特權,特權指令只允許適當權限執行；機制是怎麼做，政策是決定做什麼。,timer 是機制，誰先排程或多久換密碼通常是政策。,timer 和「每工作分配 10 ms」誰是機制、誰是政策？,"1. timer 提供時間到便觸發事件的能力，描述怎麼實作。
+2. 10 ms 是系統選擇的資源分配規則，描述決定分多少。",timer 是機制，時間片長度是政策。,75
+作業系統與安全,Process／Thread／PCB（程序／執行緒／控制區塊）,process；thread；PCB；程序；執行緒,process 有資源與位址空間，thread 是其中執行單位；PCB 保存程序管理資訊。,同程序 threads 通常共享資料與 heap，各有 stack 和暫存器狀態。,同程序兩 threads 是否共用 global x 和各自區域呼叫堆疊？,"1. 兩者位於同一程序位址空間，普通 global x 指向同一物件。
+2. 每條執行路徑要各自保存呼叫狀態，所以有自己的 stack 與暫存器狀態。",global 通常共享，執行堆疊各自獨立；共享資料仍需同步。,335
+作業系統與安全,Context switch（上下文切換）,context switch；context-switch；上下文,保存目前執行狀態再恢復另一個執行單位的狀態。,切入核心處理呼叫不一定切換到另一程序。,OS 存 A 的 PC、暫存器，再恢復 B 並跑 B，這是什麼？,"1. 保存 A 是為了之後能從相同執行狀態接續。
+2. 恢復 B 讓 CPU 切換為另一工作狀態，而不只是代 A 執行核心程式。",這是 context switch。,24
+作業系統與安全,fork／exec／wait／Zombie（程序操作／殭屍程序）,fork；exec；wait；zombie；殭屍,fork 建子程序，exec 替換映像，wait 回收子程序結束狀態；zombie 已結束但尚未被回收。,exec 成功通常不返回原程式；wait 不提供共享記憶體互斥。,子程序退出後、父程序尚未 wait，為何可有 zombie？,"1. 退出後子程序不再正常執行，但 OS 要保留退出碼等資訊給父程序。
+2. 父程序尚未回收該資訊，記錄便暫時仍存在。",zombie 是未回收的結束紀錄，不是仍在工作的程序。,95
+作業系統與安全,IPC／Pipe／FIFO（程序通訊／管線／具名管線）,IPC；pipe；FIFO；具名管線,IPC 是程序間交換資料；pipe 是位元組串流通道，named pipe 以檔案名稱識別。,FIFO 也可指先進先出替換或佇列，須依情境讀。,ls 的輸出接給 wc，pipe 如何串起？,"1. 把 ls 的標準輸出導向 pipe 的寫入端。
+2. 把 wc 的標準輸入導向讀取端，傳的是 bytes，不會自動理解檔案名稱或資料結構。",形成程序間串流通道；具體阻塞行為依 pipe/API 規則。,56
+作業系統與安全,Blocking／Nonblocking（阻塞／非阻塞）,blocking；nonblocking；non-blocking；阻塞,阻塞操作可能等待事件才完成；非阻塞在無法立即完成時會返回或依 API 規則處理。,與同步／非同步不是完全相同的分類，send 和 receive 要分開判。,空 pipe 上 blocking read 與 nonblocking read，差在哪？,"1. 先確認目前沒有可立即讀取的資料。
+2. blocking 可等待資料或結束事件；nonblocking 依 API 回報目前不能讀，而不是假造讀取成功。",主要差在是否等待，立即返回不等於成功取得資料。,32
+作業系統與安全,CPU burst／Arrival／Quantum（執行段／到達／時間片）,burst；arrival；quantum；time slice,burst 是連續用 CPU 的區段；arrival 是可參與排程的時點；quantum 限制一次輪轉可用多久。,完成時間、首次執行時間及到達時間要分開記。,CPU burst=5 ms，RR quantum=2 ms，第一次跑完還剩多少？,"1. 此輪最多可用 min(5,2)=2 ms。
+2. 用原需求減已執行：5−2=3 ms，尚未完成則回 ready queue。",還剩 3 ms；quantum 不是整個工作需求。,50
+作業系統與安全,FCFS／SJF／SRTF／RR（排程法）,FCFS；SJF；SRTF；round-robin；round robin,依先到、最短工作、最短剩餘時間、輪轉時間片選下一個工作。,SJF 通常不搶佔，SRTF 可搶佔；同時事件的 tie-break 須固定。,A、B 同時到達，burst=6、2，tie 先 A；比較 FCFS、SJF 和 RR(q=2)。,"1. FCFS 按到達/tie：A 跑 6 再 B 跑 2；SJF 選較短 B，再 A。
+2. RR 先 A 跑 2 剩 4，B 跑 2 完成，再讓 A 分兩輪各 2。",FCFS A→B，SJF B→A，RR A2→B2→A2→A2。,66
+作業系統與安全,MLFQ／Aging／Starvation（回饋佇列／老化／飢餓）,MLFQ；aging；starvation；飢餓,MLFQ 依行為調整優先佇列；aging 逐步提升等候者優先權；starvation 是一直得不到服務。,沒有死結仍可能飢餓。,低優先工作一直等不到 CPU，aging 如何幫忙？,"1. 先判它不是被循環鎖住，而是新高優先工作持續搶先，屬飢餓風險。
+2. aging 讓等候時間越長的工作逐步提高優先權，增加被選中的機會。",aging 是改善飢餓的政策；具體保證仍取決於排程規則。,30
+作業系統與安全,Turnaround／Waiting／Response time（周轉／等待／回應）,turnaround；waiting time；response time；周轉,分別為到達到完成、在 ready queue 等待、到達到首次執行的時間。,有 I/O 時 waiting 不能只用 turnaround−CPU burst 而不扣其他非等待時間。,工作 2 ms 到達、5 ms 首跑、9 ms 完成，CPU 用 4 ms且無 I/O，求三種時間。,"1. response=首次跑−到達=5−2=3 ms；turnaround=完成−到達=9−2=7 ms。
+2. 無 I/O 時 waiting=turnaround−CPU=7−4=3 ms。",response 3、turnaround 7、waiting 3 ms，三者定義不同。,37
+作業系統與安全,EDF／RMS／Hard real-time（即時排程）,EDF；rate-monotonic；RMS；hard real-time；硬即時,EDF 優先最早 deadline，RMS 優先較短 period；硬即時要求期限不能錯過。,利用率測試有任務獨立性、搶佔、期限等假設，不可無條件套用。,A deadline=8、period=4；B deadline=5、period=10，EDF 和 RMS 各先誰？,"1. EDF 比目前絕對 deadline，5 小於 8，所以選 B。
+2. RMS 按固定 period，4 小於 10，故 A 優先。",EDF 先 B，RMS 先 A；不要互換兩者比較欄位。,9
+作業系統與安全,Race condition／Critical section（競爭條件／臨界區）,race condition；data race；critical section；臨界,結果依不受控制的交錯而變；臨界區操作共享狀態，需要正確協調。,C/C++ data race 有特定語言定義，可能直接造成未定義行為。,count=0，兩 threads 各讀、加一、寫回，為何可能遺失更新？,"1. 安排 T1 讀 0、T2 也讀 0，兩者各自在本地算 1。
+2. T1 寫 1 後 T2 再寫 1，後者覆蓋前者，未累積成 2。",此交錯得 1；實際 C/C++ 未同步 data race 還有語言未定義行為問題。,41
+作業系統與安全,Mutex／Spinlock（互斥鎖／自旋鎖）,mutex；spinlock；spin-lock；互斥,鎖使臨界區同時只讓允許的執行者進入；spinlock 忙等而不睡眠。,忙等會耗 CPU；適用性取決於等待長度與是否可被搶佔。,等鎖可能幾 cycles 或幾 ms，spinlock 適合度如何比較？,"1. spinlock 等待時仍反覆用 CPU 檢查，不會自動睡眠。
+2. 很短等待可避免睡醒開銷；若持鎖者等磁碟數 ms，忙等可能白耗大量 CPU。",要看等待長度、核心數與搶佔條件，不能永遠選 spin。,49
+作業系統與安全,Semaphore／Monitor／Condition variable（號誌／監視器／條件變數）,semaphore；monitor；condition variable；號誌,semaphore 用計數許可控制進入；monitor 封裝共享資料與互斥；condition variable 等待條件改變。,condition signal 不儲存永久許可；喚醒後通常以 while 重驗條件。,producer-consumer 緩衝區 3 格且初始空，empty/full 初值怎麼設？,"1. empty 計可用空格，初始三格都空，故為 3。
+2. full 計已放資料數，初始為 0；producer 先取 empty 許可再放入，完成後增加 full。",empty=3、full=0；共享操作還需適當互斥。,54
+作業系統與安全,Atomic／TAS／CAS／LL-SC／FAA（原子操作）,atomic；TestAndSet；CompareAndSwap；LoadLinked；FetchAndAdd；TAS；CAS,不可被其他執行者觀察到中間狀態的操作；這些是常用硬體同步原語。,單一原子計數不代表整段複合操作都原子，也不自動解決所有排序問題。,"兩人同時 CAS(x,0,1)，x 初始 0，能都成功嗎？","1. CAS 把比較與更新視為一個原子操作；先成功者把 0 改成 1。
+2. 第二人的比較看到 1≠0，所以不再完成同一個 0→1 更新。",在無其他修改時只有一人成功，另一人須依返回結果重試或離開。,14
+作業系統與安全,Deadlock／Safe state／Banker's algorithm（死結／安全狀態／銀行家法）,deadlock；safe state；banker；死結；安全狀態,死結是一組工作互等而無法前進；安全狀態表示存在讓全部完成的順序。,目前沒有死結不等於安全；Need＝Max−Allocation。,A 持 X 等 Y，B 持 Y 等 X，為何死結？,"1. A 要前進必須 B 釋 Y，B 要前進又必須 A 釋 X。
+2. 若兩者都不主動釋鎖且不允許搶奪，便沒有任何一方先完成的順序。",形成循環等待死結；目前無死結與 Banker 安全狀態仍是不同概念。,63
+作業系統與安全,Priority inversion（優先權反轉）,priority inversion；優先權反轉,高優先工作因低優先者持鎖而被拖住，還可能被中優先工作加劇。,priority inheritance 暫時提升持鎖者優先權，以減少反轉影響。,低優先 L 持鎖，高優先 H 等鎖，中優先 M 不斷執行，如何造成反轉？,"1. H 被 L 的鎖阻塞，但 L 又因 M 優先較高而無法取得 CPU 釋鎖。
+2. priority inheritance 可暫把 L 提至等待者 H 的優先權，讓 L 先完成臨界區。",可減少由 M 加劇的優先權反轉；不表示所有死結也一起解決。,8
+作業系統與安全,Virtual memory／Paging／Page frame（虛擬記憶體／分頁／頁框）,virtual memory；paging；page frame；分頁,程序用虛擬位址，分頁把虛擬頁對到實體頁框。,page 和 frame 大小通常相同，但頁號與框號是不同資訊。,page=4096 B，虛擬位址 8200，VPN 映到 PFN=7，實體位址多少？,"1. 先除頁大小：8200=2×4096+8，所以 VPN=2、offset=8。
+2. 只換頁框號：PA=7×4096+8=28680。",實體位址 28680；offset 保持不變。,105
+作業系統與安全,Page table／PTE／VPN／PFN（頁表與編號）,page table；PTE；VPN；PFN；頁表,頁表以虛擬頁號 VPN 查實體框號 PFN；PTE 保存映射、有效性與權限等。,多級頁表的理論最大頁數不等於目前實際配置頁數。,32-bit VA、4 KiB page、PTE=4 B，完整單層頁表多大？,"1. 頁大小 2¹²，offset 12 bits，所以 VPN=32−12=20 bits，共 2²⁰ 頁。
+2. 每頁對應一個 PTE，容量=2²⁰×4=2²² bytes。",4 MiB；這是完整單層表，不是實際多級表配置量。,128
+作業系統與安全,TLB／VIPT（轉譯快取／虛擬索引實體標記）,TLB；VIPT,TLB 快取位址轉譯；VIPT 用虛擬 index 與實體 tag 查資料快取。,TLB miss 不一定 page fault；VIPT 常檢查 index+offset 是否超過頁內位元。,TLB 無 VPN=3，但頁表已有有效且駐留的映射，需讀磁碟嗎？,"1. TLB miss 只說快速轉譯副本沒找到，應再查頁表。
+2. 頁表已有駐留 PFN 時，可補入 TLB 並繼續存取，無須載入頁資料。",不需因這次 TLB miss 就讀磁碟；它不等於駐留缺頁。,91
+作業系統與安全,Page fault／Demand paging（缺頁／需求分頁）,page fault；demand paging；缺頁,頁不在實體記憶體等情況觸發例外，由 OS 處理；需求分頁等真正用到才載入。,缺頁可能很慢；要區分不存在、權限不符與需要載入等原因。,第一次使用尚未載入的合法頁，demand paging 如何完成？,"1. CPU 因未駐留映射觸發 page fault，核心驗證此次存取合法。
+2. 核心取得頁框、載入資料、更新映射，再按架構機制重試指令。",先處理 fault 才繼續，不可把整段時間當普通命中成本。,76
+作業系統與安全,FIFO／LRU／OPT／Belady anomaly（頁替換）,LRU；OPT；Belady；page replacement,依最早載入、最久未用、最晚再用淘汰頁；Belady 指加框反增缺頁的異常。,OPT 需要未來資訊；FIFO 可能 Belady，典型 LRU 無此異常。,"兩個框參考 1,2,1,3，載 3 時 FIFO/LRU 各淘汰誰？","1. 載入 1、2 後 FIFO 年齡次序是 1 舊、2 新；再讀 1 不改載入年齡。
+2. LRU 會因再讀 1 更新最近使用次序，於是 2 最久未用。",FIFO 淘汰 1；LRU 淘汰 2。,85
+作業系統與安全,Working set／Thrashing（工作集合／抖動）,working set；thrashing；工作集合,工作集合是某時間窗活躍使用的頁；框不足時頻繁缺頁，形成 thrashing。,提高多工度可能惡化抖動，CPU 利用率反而下降。,活躍工作要 10 頁卻僅 3 框，為何可能 thrashing？,"1. 觀察剛載入的頁常在再次使用前就被替換，產生大量缺頁。
+2. CPU 不斷等頁交換，真正完成計算的比例下降。",這是工作集合裝不下導致抖動的典型情境，未必增加多工度就更好。,29
+作業系統與安全,COW／Memory-mapped file（寫時複製／記憶體映射檔案）,COW；copy-on-write；memory-mapped；寫時複製,COW 先共享頁，寫入時才複製；mmap 讓檔案內容以位址空間方式存取。,乾淨 file-backed 頁可由檔案重讀，anonymous dirty 頁回收方式不同。,fork 後用 COW，子程序第一次寫共享頁時發生什麼？,"1. 一開始父子可共用受寫入保護的實體頁，節省立即複製。
+2. 子寫入觸發處理，核心替它複製一頁並更新子映射，之後才在副本寫。",父仍看原值，子看新值；邏輯記憶體不是普通共享可寫變數。,24
+作業系統與安全,Fragmentation／Buddy／Slab（碎片／配置器）,fragmentation；buddy；slab；碎片,內部碎片是已配區塊內浪費，外部碎片是空間散落；buddy 以倍增區塊分合，slab 重用物件儲存。,總空間足夠仍可能找不到連續大區塊。,需 6 KiB 分到 8 KiB；另有兩個不相鄰 4 KiB 空塊，分別是哪種碎片？,"1. 已配 8 KiB 內有 8−6=2 KiB 用不到，浪費在區塊內。
+2. 兩個空塊總量雖為 8 KiB，卻不能滿足需連續 8 KiB 的請求，浪費在布局間隙。",前者內部碎片 2 KiB，後者外部碎片情境。,31
+作業系統與安全,Dynamic loading／Linking（動態載入／連結）,dynamic loading；dynamic linking；動態載入,載入決定程式何時進記憶體；連結解析程式與函式庫之間的符號關係。,兩者不是同一件事，位址 binding 的時機也須依模型說明。,第一次用功能才載其程式，與解析 printf 外部符號，有何不同？,"1. 前者問程式資料何時進記憶體，是 loading。
+2. 後者問名稱如何接到實作位址與函式庫，是 linking。",分別是動態載入、動態連結；不是同一個動作。,7
+作業系統與安全,Inode／FAT／Extent（檔案配置）,inode；FAT；extent,inode 保存檔案中繼資料與區塊索引；FAT 用表串接區塊；extent 記連續區間。,算容量要先確認每個指標大小、區塊大小與間接層數。,inode 有兩個 direct pointers，block=1 KiB，直接可達多少？FAT 5→9→12 又表示什麼？,"1. direct 每指標連一個資料塊，所以直接容量=2×1 KiB。
+2. FAT 鏈表示檔案從 5 取到 9 再到 12，區塊不必連續。",direct 可達 2 KiB；FAT 以鏈追蹤各塊。,33
+作業系統與安全,Hard link／Symbolic link／Mount（硬連結／符號連結／掛載）,hard link；symbolic link；mount；掛載,硬連結是另一個指向同檔案物件的名稱；符號連結保存路徑；掛載把檔案系統接到命名樹。,刪除一個名稱不一定刪除資料；符號連結可能懸空。,a、b 是同檔案硬連結，s 是指向路徑 a 的符號連結；刪 a 後如何？,"1. b 仍直接指到同一檔案物件，刪一個名稱不會消除另一個硬連結。
+2. s 要解析路徑 a；若 a 不再存在，解析便可能失敗。",b 仍可用，s 可能懸空；假設沒有另行重建 a。,4
+作業系統與安全,File descriptor／Open-file table（描述符／開檔表）,file descriptor；open-file；開檔表,descriptor 是程序用來指稱開啟檔案的編號，開檔表保存位置和模式等狀態。,fork 後哪些層共享，會影響檔案位移是否共同變動。,父子共享同一 open-file description，父先讀 10 bytes，子從哪讀？,"1. 共用 description 表示共用其中的檔案 offset，而不只是碰巧開同一檔名。
+2. 父讀後 offset 前進 10；子再讀會由此新 offset 開始。",通常接續讀；仍以題目給的共享層次與操作成功條件為準。,6
+作業系統與安全,Journaling／Consistency semantics（日誌／一致性語意）,journaling；consistency semantics；session semantic,日誌記錄更新以協助崩潰恢復；一致性語意定義一方修改何時對別人可見。,不等於檔案鎖的擁有者規則，也不保證所有修改立即永久保存。,journaling 與「另一台何時看見改動」，為何是兩個問題？,"1. journal 記錄更新以便崩潰後恢復有效結構，關心失敗恢復。
+2. 跨用戶端可見時點由 consistency semantics 定義，關心觀察順序。",有日誌不代表每個遠端用戶都立即看到相同新值。,5
+作業系統與安全,Seek／Rotational latency／Transfer（尋道／旋轉／傳輸）,seek；rotation；rotational；磁碟,磁頭移動、等待目標轉到位置，以及實際傳資料的三段成本。,讀很多相鄰塊未必每塊都重付完整 seek。,一次隨機讀 seek=4 ms、rotation=3 ms、transfer=0.1 ms，總時間？,"1. 這次操作須依序定位磁頭、等旋轉、傳資料，所以是串接成本。
+2. 總和=4+3+0.1=7.1 ms。",7.1 ms；連續下一塊未必重付同樣 seek/rotation。,93
+作業系統與安全,SSTF／SCAN／C-SCAN（磁碟排程）,SSTF；SCAN；C-SCAN,選最近要求、來回掃描、單方向循環掃描等服務順序。,先確認目前位置、移動方向及是否掃到端點。,磁頭 50，請求 45、90；SSTF 與往大編號掃的 SCAN 各先誰？,"1. SSTF 比距離：到 45 是 5，到 90 是 40，故先 45。
+2. SCAN 按目前掃描方向，在往大的方向先遇 90。",SSTF 先 45，指定方向的 SCAN 先 90。,27
+作業系統與安全,RAID／Parity／Sector sparing（磁碟陣列／同位／備援磁區）,RAID；parity；sector sparing,RAID 組合多碟；parity 讓部分故障可重建；sector sparing 把壞磁區重新映射到備用位置。,RAID5 通常可容一碟失效；RAID 不能取代備份。,4 個各 1 TB 的等容量碟做 RAID5，資料容量與容錯為何？,"1. 分散 parity 開銷合計約占一碟容量，資料為 (4−1)×1 TB。
+2. 一份 parity 可由其餘碟重建一個失效碟，但通常不能同時重建兩碟。",理想資料容量 3 TB，可容一碟失效，不計其他開銷。,39
+作業系統與安全,DMA（直接記憶體存取）,DMA,裝置或控制器直接在裝置與記憶體間搬資料，減少 CPU 逐筆搬移。,CPU 仍須設定、同步及處理完成事件。,DMA 搬磁碟資料到 RAM，CPU 是否完全不參與？,"1. CPU 先設定裝置、目標緩衝區與搬移長度等控制資訊。
+2. 控制器執行大量資料搬移，完成後再通知 CPU 處理結果。",CPU 不必逐 byte 搬，但仍需設定、同步與完成處理。,22
+作業系統與安全,VM／Hypervisor／Paravirtualization（虛擬機與管理層）,hypervisor；virtual machine；paravirtual；虛擬機,hypervisor 管理 guest OS 使用的虛擬資源；paravirtualization 讓 guest 配合虛擬化介面。,guest 往往要修改；container 通常共享 host kernel，模型不同。,同機兩 guest OS 與兩 containers，核心模型如何不同？,"1. 虛擬機通常由 hypervisor 提供虛擬硬體，每個 guest 可跑自己的 kernel。
+2. containers 通常隔離程序與資源，但共用 host kernel。",不能把容器一律當成有獨立 guest kernel 的 VM。,10
+作業系統與安全,CIA／Least privilege（安全三性／最小權限）,confidentiality；integrity；availability；CIA；最小權限；機密性,CIA 分別為機密性、完整性、可用性；最小權限只給完成工作所需權限。,洩漏內容、篡改內容、阻斷服務損害的性質不同。,檢視圖片只給讀權限，為何是最小權限？改圖和偷看各傷哪項？,"1. 工作只需讀圖片，所以不必額外給刪目錄或寫其他檔的能力。
+2. 偷看未授權內容傷機密性；擅改內容傷完整性。",權限應與需求相配；CIA 的各項不能互相代稱。,13
+作業系統與安全,Authentication／Authorization（身分驗證／授權）,authentication；authorization；認證；授權,前者確認是誰，後者決定此人可以做什麼。,驗證成功不代表擁有全部資源的存取權。,用密碼登入後只准讀自己的成績，兩個檢查怎麼分？,"1. 密碼先證明使用者宣稱的身分，是 authentication。
+2. 按該身分決定可讀哪份成績，是 authorization。",登入成功不代表能讀全校或改分數。,12
+作業系統與安全,Symmetric／Asymmetric encryption（對稱／非對稱加密）,symmetric key；asymmetric；對稱金鑰；非對稱,對稱加密由共享秘密保護；非對稱使用公開／私密金鑰對。,大資料常採混合加密，先交換或保護工作階段金鑰。,如何用混合加密傳大型檔案？,"1. 產生工作階段對稱金鑰，用它有效率地加密大份內容。
+2. 再用接收者公鑰保護此金鑰，接收者用私鑰取回後解內容。",大內容用對稱、金鑰交付用非對稱；完整性另依方案處理。,15
+作業系統與安全,Hash／MAC／Signature（雜湊／訊息驗證碼／簽章）,MAC；signature；數位簽章；單向雜湊,hash 壓縮資料，MAC 需共享秘密驗完整性與來源；簽章由私鑰產生、公開金鑰驗證。,MAC 不提供第三方可驗的不可否認性；簽章不是把整份文件當一般加密反向操作。,"M 加上 MAC(K,M)，能讓第三方公開驗證是誰簽的嗎？","1. 驗 MAC 需共享 K，且每個持 K 者原則上都能產生相同類型的有效碼。
+2. 無法只靠這個碼向不持秘密的第三方證明某一方獨自產生。",MAC 可驗完整性與共享秘密來源，不取代公開可驗的數位簽章。,18
+作業系統與安全,Replay／Nonce／Side channel（重放／一次值／旁通道）,replay；nonce；side channel；旁通道,重放重送舊合法訊息；nonce 提供新鮮度；旁通道利用時間、功耗等資訊推秘密。,合法 MAC 本身未必防重放；旁通道不必找密碼算法數學漏洞。,昨天有效付款訊息今天重送，為何 MAC 正確仍可能有危險？,"1. 重送完全相同 bytes，MAC 檢查仍會通過，因內容沒被改。
+2. 若沒有記住 nonce/序號已用過，系統可能把舊請求當新請求再處理。",需加入新鮮度與防重複機制，單靠 MAC 不防重放。,3
+作業系統與安全,DoS／Trojan／Virus／Worm（阻斷／木馬／病毒／蠕蟲）,DoS；Trojan；virus；worm；木馬；蠕蟲,DoS 耗盡服務資源；木馬偽裝有用程式；病毒附著宿主，蠕蟲可自行傳播。,偽裝、傳播及破壞服務是不同面向，分類可能交疊。,大量請求拖垮服務、偽裝遊戲的惡意程式、自行網路傳播程式，如何分類？,"1. 按主要行為判：耗盡服務是 DoS，偽裝有用軟體是 Trojan。
+2. 可自行傳播的特性指向 worm；同程式也可能具多種惡意行為。",分別對應 DoS、Trojan、worm，分類不一定互斥。,9
+作業系統與安全,Buffer overflow／ASLR（緩衝區溢位／位址隨機化）,buffer overflow；ASLR；緩衝區溢位,越界寫可能破壞控制資料；ASLR 隨機化位址以增加利用難度。,strncpy 不無條件保證 NUL；ASLR 不是根除越界寫。,"char buf[4] 為何不能安全放入 C 字串 ""hello""？","1. 內容有五個字元，另外還需一個終止 NUL。
+2. 共需 5+1=6 bytes，超過 buf 的 4；直接完整寫入會越界。",容量不足；ASLR 不會把越界寫變合法。,5
+網路與資料庫,TCP／UDP／IP（傳輸與網路協定）,TCP；UDP；IPv4；IPv6；IP address,IP 提供分組定址與轉送；TCP 提供可靠有序位元組串流，UDP 提供資料報服務。,TCP 不保證固定延遲；UDP 沒有內建 TCP 那套可靠傳輸。,TCP、UDP、IP 如何在下載情境分工？,"1. IP 處理封包定址和轉送，本身不是檔案下載的可靠串流介面。
+2. 應用若選 TCP 可用可靠有序串流；選 UDP 則依資料報服務並自行設計需要的可靠性。",協定處於不同層，不是三者只能任選一種。,12
+網路與資料庫,DNS／HTTP／FTP／SMTP／POP3（應用協定）,DNS；HTTP；FTP；SMTP；POP3,DNS 查名稱資料；HTTP 網頁等請求回應；FTP 檔案傳輸；SMTP 送信；POP3 取信。,它們屬應用層，與 TCP、IP 不同層。,從查網站到取網頁，DNS 與 HTTP 各做什麼？,"1. 先以 DNS 查名稱對應的位址等資料，取得連線所需資訊。
+2. 再由 HTTP 表達網頁資源請求與回應；底層傳輸仍另有協定。",DNS 查名稱資料，HTTP 取資源；不是互相替代。,10
+網路與資料庫,Socket／RTT／Transmission delay（端點／往返／傳輸延遲）,socket；RTT；傳輸延遲,socket 是通訊端點介面；RTT 是來回時間；傳輸延遲是把 bits 推上鏈路所需時間。,傳輸延遲＝bits/bit rate，不等於傳播或排隊延遲。,1 MB 經 100 Mb/s 鏈路，純傳輸多久？採十進位單位。,"1. 先將 bytes 轉 bits：1×10⁶×8=8×10⁶ bits。
+2. 時間=bits/bit rate=8×10⁶/10⁸=0.08 秒。",80 ms，尚未含傳播、排隊和往返。,2
+網路與資料庫,SAN／NAS（區塊儲存網路／網路檔案儲存）,SAN；NAS,SAN 常提供區塊層級儲存，NAS 經網路提供檔案層級存取。,比較介面與工作負載，不能只憑名稱說哪個永遠較快。,SAN 與 NAS 誰讓客戶端自己在區塊裝置上建檔案系統？,"1. 先區分介面：區塊介面暴露 block，檔案介面暴露檔名與檔案操作。
+2. SAN 常提供區塊裝置，NAS 常提供遠端檔案服務。",通常是 SAN 讓主機自己管理該區塊裝置的檔案系統。,2
+網路與資料庫,Transaction／ACID（交易與四性）,transaction；atomicity；ACID；交易原子,交易把多個讀寫視為一個邏輯工作；ACID 為原子性、一致性、隔離性、持久性。,交易原子性是全成或全不成，與單條 CPU 原子指令不同層次。,轉帳先扣 A 100，再加 B 100，中間當機只留扣款，違反何性質？,"1. 把兩個更新視為同一筆交易，而非兩個獨立完成的工作。
+2. 只扣未加是部分生效，不符合全成或全不成。",違反 atomicity，需以交易復原機制避免留下半筆更新。,17
+網路與資料庫,Serializability／Conflict graph（可序列化／衝突圖）,serializability；serializable；conflict,若交錯交易等效某種依序執行，就可序列化；衝突圖記錄讀寫先後限制。,不同交易同資料、至少一方寫才有衝突；圖無環等價衝突可序列化。,W1(x)、R2(x)、W2(y)、R1(y) 的衝突圖怎麼畫？,"1. W1(x) 在 R2(x) 前，異交易同資料且至少一寫，畫 T1→T2。
+2. W2(y) 在 R1(y) 前，同理畫 T2→T1，形成環。",此 schedule 非 conflict serializable。,21
+網路與資料庫,2PL／Timestamp ordering（兩階段鎖／時間戳排序）,two-phase；timestamp ordering；W-timestamp；R-timestamp,2PL 先擴張取鎖再收縮釋鎖；timestamp ordering 依交易時間戳限制讀寫。,基本 2PL 仍可死結；strict 2PL 額外保留寫鎖到交易結束。,T1 先放一把鎖，之後再取得新鎖，符合 2PL 嗎？,"1. 基本 2PL 的擴張階段可拿鎖，開始放鎖後就進入收縮階段。
+2. 收縮階段不能再取得新鎖，此操作順序跨回取鎖，違反規則。",不符合基本 2PL；strict 2PL 還有寫鎖保留要求。,4
+網路與資料庫,Wait-die／Wound-wait（時間戳死結預防）,wait-die；wound-wait,wait-die 讓年長者等、年輕者重啟；wound-wait 讓年長者中止年輕持鎖者，年輕者等。,先確認時間戳較小代表較老，再追哪個交易持鎖。,老 T1 要年輕 T2 持有的鎖，wait-die/wound-wait 各怎麼做？,"1. 先固定小時間戳較老，這裡 requester T1 比 holder T2 老。
+2. wait-die 讓老者等；wound-wait 讓老者中止年輕持鎖者。",wait-die：T1 等；wound-wait：T2 中止，不能把 requester/holder 倒置。,2
+程式與資料結構,Pointer／Reference（指標／參考）,pointer；reference；指標；參考參數,指標保存位址，C++ reference 是物件的別名；兩者使用與重新綁定規則不同。,pointer+1 按所指型別前進，不一定只加一 byte。,"int a[3]={10,20,30}，p=a，sizeof(int)=4，*(p+1) 是多少？","1. p 指向 a[0]；指標加一按所指型別跨一元素，即 4 bytes。
+2. 因此 p+1 指向 a[1]，再解參考取該元素。",20，位址前進 4 bytes 而非 1 byte。,150
+程式與資料結構,Scope／Lifetime／Static（作用域／存活期／靜態）,scope；lifetime；static；作用域,作用域決定名稱哪裡可見，存活期決定物件何時存在；區域 static 可跨呼叫保留值。,區域變數名不可見不代表其底層物件已消失，反之指標可見也不保證物件仍活著。,函式內 static int n=0，每次先 ++n 再返回，連呼三次得什麼？,"1. static 區域物件只做一次初始設定，之後跨呼叫保持值。
+2. 依序由 0 加成 1、再 2、再 3，而不是每次重設為 0。",三次為 1、2、3；名稱的區域作用域不等於短存活期。,45
+程式與資料結構,NULL／NUL／Undefined behavior（空指標／終止字元／未定義行為）,NULL；NUL；undefined；未定義,NULL 表空指標語意；NUL 是值為零的字元；未定義行為沒有語言規範保證的結果。,越界、有號溢位、部分未排序副作用等不能硬算唯一輸出。,"""A"" 需幾個 bytes？它的終止字元與 NULL 一樣嗎？","1. C 字串內容一個 'A'，再一個值為 0 的字元 '\0'，合計兩字元。
+2. NULL 用於空指標語意，不能因數值常見為零就把兩個角色混為一談。",通常需 2 bytes；終止字元是 NUL，不是「指標物件」。,69
+程式與資料結構,Memory leak／Dangling pointer（洩漏／懸空指標）,memory leak；dangling；記憶體洩漏,洩漏是資源不再可用卻沒釋放；懸空指標指向已結束生命期的物件。,delete/free 後把一個指標設空，不會自動修好其他別名。,malloc 後覆蓋唯一指標，與 free 後繼續讀 p，差在哪？,"1. 覆蓋唯一指標使已配置物件無法再回收，資源仍占著，是 leak。
+2. free 後物件已失效，p 即使還保存舊位址也不能合法讀取，是 dangling。",前者未釋放造成洩漏，後者已失效造成懸空存取。,7
+程式與資料結構,Struct／Class／Constructor／Destructor（結構／類別／建構／解構）,struct；class；constructor；destructor；建構；解構,結構與類別組合資料及操作；建構建立有效初態，解構在生命期結束清理。,C struct、C++ struct/class 的規則不同；建構子沒有回傳型別。,檔案物件建構時開檔、解構時關檔，離開作用域時怎麼走？,"1. 進入生命期時建構子建立持有資源的有效狀態。
+2. 正常離開作用域觸發解構子，依設計關閉持有檔案，避免忘記清理。",這是利用物件生命期管理資源的典型做法。,95
+程式與資料結構,Inheritance／Polymorphism／Virtual（繼承／多型／虛擬）,inheritance；polymorphism；virtual；繼承；多型,繼承建立型別關係，virtual 呼叫可依物件動態型別選覆寫版本。,非 virtual 通常依靜態型別；object slicing 會失去衍生部分。,Base* p 指向 Derived；f 為 virtual 且 Derived 覆寫，p->f() 選誰？,"1. 先看靜態型別 Base*，它決定可見介面。
+2. virtual 派送再依實際物件的動態型別 Derived 選覆寫版本。",呼叫 Derived::f；假設物件仍存活且宣告合法。,112
+程式與資料結構,Overload／Override／Template／Const（多載／覆寫／泛型／常量限制）,overload；override；template；const；泛型,多載是同名不同參數；覆寫是衍生類別替代虛函式；template 以型別等參數生成程式。,const 指標和指向 const 的指標不同；const member function 限制經 this 修改物件。,f(int)/f(double)、Derived 覆寫 virtual f()、const int* p，分別怎麼解讀？,"1. 同名不同參數是 overload；衍生替換相符虛函式是 override。
+2. const int* 限制經 p 修改所指 int，並未把 p 本身宣告成 const。",前兩者是多載/覆寫；p 可改指向，不能經它改所指值。,19
+程式與資料結構,Array／Row-major／Column-major（陣列與配置）,array；row-major；column-major；列優先；欄優先,陣列按規則連續放元素；row-major 同一橫列連續，column-major 同一直欄連續。,英文 row/column 和中文列／行翻譯可能不同，以公式與圖為準。,0 起始 3×4 int 陣列，int=4 B，A[1][2] 的 row/column-major offset？,"1. row-major 先跨一整 row，再跨兩元素：(1×4+2)×4=24 B。
+2. column-major 先跨兩整 columns，再跨一元素：(2×3+1)×4=28 B。",兩種 offset 分別 24 B、28 B，需再加 base 才是位址。,156
+程式與資料結構,Linked list／Head／Tail（鏈結串列／頭／尾）,linked list；head；tail；鏈結,以指標串接節點，可為單向、雙向或循環。,刪除須修正前後連結及 head/tail；找節點的成本另算。,雙向串列 A↔B↔C 要刪 B，哪些連結須改？,"1. 保存 B 的前後節點，將 A.next 改成 C，跳過 B。
+2. 把 C.prev 改回 A；確認 head/tail 等邊界，本例 B 是內部節點。",完成 A↔C；只改 next 會留下錯誤的 prev。,85
+程式與資料結構,Stack／Queue／Deque（堆疊／佇列／雙端佇列）,stack；queue；deque；堆疊；佇列,stack 後進先出，queue 先進先出，deque 兩端都可插刪。,push/pop 可交錯，單看一種輸出不一定能唯一辨識結構。,全部放入 1、2、3 後才依序取出，stack/queue 結果各為何？,"1. stack 最後放的先取，先出 3，再 2、1。
+2. queue 最早放的先取，先出 1，再 2、3。","stack 為 3,2,1；queue 為 1,2,3；不可偷偷交錯插入取出。",146
+程式與資料結構,Infix／Prefix／Postfix（中序／前序／後序式）,infix；prefix；postfix；前綴；後綴；後序式,運算子在運算元之間、之前、之後的表示法。,postfix 求值時先 pop 的是右運算元，減除法尤其要注意。,將 (2+3)×4 寫成 postfix 並求值。,"1. 先按運算結構把括號部分寫成 2 3 +，再接 4 ×。
+2. stack 遇 + 取 2、3 算 5，再遇 × 取 5、4 算 20。",postfix=2 3 + 4 ×，結果 20。,59
+程式與資料結構,Tree／Root／Leaf／Height／Depth（樹的名詞）,tree；root；leaf；height；depth；樹高,root 為根，leaf 無子節點；depth 從根到節點，height 從節點到最深後代。,以邊數或節點數計高可能差 1，先確認定義。,R→A→B 是一條根到葉鏈，以邊數定義高與深度，求 depth(B)、height(R)。,"1. 從 R 到 B 走兩條邊，所以 depth(B)=2。
+2. R 到最深後代 B 也兩邊，height(R)=2；葉 B 下方零邊，height(B)=0。",depth(B)=2、height(R)=2；需先固定以邊數計算。,356
+程式與資料結構,Traversal（樹走訪）,inorder；preorder；postorder；level-order；走訪,preorder 根左右、inorder 左根右、postorder 左右根；level-order 逐層。,一般樹、二元樹和圖的走訪可有不同排序規則。,根 2、左 1、右 3，三種深度走訪如何列？,"1. preorder 先根再左右，所以 2,1,3；inorder 左根右，所以 1,2,3。
+2. postorder 先左右再根，所以 1,3,2。","依次 2,1,3／1,2,3／1,3,2。",61
+程式與資料結構,BST／AVL／Red-black tree（搜尋平衡樹）,BST；AVL；red-black；紅黑樹,BST 左小右大；AVL 控制高度差；紅黑樹用顏色限制保持對數高度。,普通 BST 最壞可退化成鏈；旋轉須維持搜尋次序。,AVL 依序插 30、20、10，如何旋轉？,"1. 先按 BST 形成 30 的左子 20、20 的左子 10，為左左 LL 失衡。
+2. 對 30 做右旋，使 20 上升、30 成其右子、10 留左子。","新根 20，左右 10/30；中序仍為 10,20,30。",129
+程式與資料結構,Heap／Heapify／Priority queue（堆積／建堆／優先佇列）,heap；heapify；priority queue；堆積,heap 使父鍵不大於或不小於子鍵，支援快速取極值。,建堆 Θ(n)，逐次插入建堆上界 O(n log n)；heap 不是完全排序。,"min-heap [1,3,2] 取出最小值後如何修復？","1. 先取根 1，把末元素 2 搬到根，移除原末格。
+2. 剩 [2,3] 已滿足父≤子，不必再下沉。","取出 1，修復後 [2,3]；heap 陣列本來不必全排序。",143
+程式與資料結構,B-tree／B+ tree／Order（多路搜尋樹與階數）,B-tree；B+；B tree；B樹；B+樹,以多鍵節點降低高度；B+ 常將資料集中在葉、內部放分隔鍵。,order m 和 minimum degree t 是不同參數慣例，分裂／刪除前先讀定義。,B-tree minimum degree t=2，非根節點 keys 數界限？,"1. 依此定義下界 t−1=1 key。
+2. 上界 2t−1=3 keys；內部 children 通常比 keys 多一。",非根 1～3 keys；不要直接混套另一種 order 慣例。,61
+程式與資料結構,Trie／Treap／Binomial heap（字首樹／隨機搜尋樹／二項堆）,trie；treap；binomial；字首樹,trie 依字元或位元分路；treap 同時滿足 BST 鍵序及優先值 heap 序；二項堆由特定二項樹組成。,trie 與每個節點存完整 key 的 digital search tree 不同。,cat、car 插 trie，哪些路徑可共用？,"1. 逐字比，第一字 c 相同，第二字 a 也相同，可沿同一路徑。
+2. 第三字 t/r 不同，才從 a 下分叉，並記錄完整字的終止。",共用 c→a，之後分 t、r；不是每節點必存完整字。,18
+程式與資料結構,DSU／Union-find／Path compression（並查集／路徑壓縮）,DSU；union；find-set；path compression；並查集,維護互不重疊集合，find 找代表、union 合集合；壓縮讓沿途節點更靠近根。,union-by-rank/size 要合根；rank 在壓縮後不必等於真高度。,DSU 父鏈 a→b→r，find(a) 後怎樣壓縮？,"1. 先沿父指標找到代表根 r。
+2. 返回途中把 a 的父直接改 r，b 也可指 r，保持集合代表不變。",a→r，未改變所屬集合，但縮短未來查找路徑。,11
+程式與資料結構,Hash table／Load factor／Collision（雜湊表／負載／碰撞）,hash；load factor；collision；雜湊,將 key 映到槽位，碰撞是不同 key 到同槽；負載 α 常為鍵數除槽數。,期望 O(1) 需適當雜湊與負載，最壞不保證常數。,10 槽存 7 keys，h(12)=h(22)=2，負載與碰撞各是什麼？,"1. 負載 α=鍵數/槽數=7/10=0.7。
+2. 12≠22 卻映同槽 2，所以是 hash collision，須依方案處理。",負載 0.7，12/22 碰撞；碰撞不表示原 key 相等。,81
+程式與資料結構,Chaining／Open addressing／Probing（鏈結／開放定址／探查）,chaining；open addressing；probing；探查,chaining 在桶中串鍵；open addressing 碰撞後按序找表內其他槽。,linear/quadratic/double hashing 序列不同；刪除常需 tombstone。,長 5、h(k)=k mod 5，linear probing 插 1、6，放哪？,"1. 1 mod 5=1，槽 1 空，放入 1。
+2. 6 mod 5 也為 1，碰撞後試下一槽 2；槽 2 空則放入 6。",1 在槽 1，6 在槽 2；不是把 6 覆蓋舊鍵。,47
+程式與資料結構,Bloom filter／False positive（預篩／假陽性）,Bloom；false positive；precheck；預篩,用位元等壓縮集合資訊快速排除不可能者；可能把不在集合內者判成可能存在。,陽性還要 exact check；標準只增不刪模型不應有 false negative。,預篩說 x 可能在集合，exact check 說不在，算哪種錯？,"1. 先把 exact check 的「不在」當實際狀態。
+2. 預篩卻給陽性，便是把負例誤判成可能存在。",false positive；不能只用預篩陽性當存在確證。,8
+演算法,Asymptotic／O／Ω／Θ／o（漸近界）,asymptotic；漸近；大O；大Ω；小o；Theta,O 為漸近上界，Ω 下界，Θ 同階緊界，o 表相對比例趨零。,f=O(g) 不表示同階，也不表示每個 n 都小於 g。,3n²+10n 為何是 Θ(n²)，卻不是 Θ(n³)？,"1. 除以 n² 得 3+10/n，趨近常數 3，因此與 n² 同階。
+2. 除以 n³ 得 3/n+10/n²，趨零，所以相對 n³ 是小 o，缺同階下界。",Θ(n²) 且 O(n³)，但非 Θ(n³)。,66
+演算法,Worst-case／Average-case／Amortized（最壞／平均／攤銷）,worst-case；average；amortiz；攤銷,最壞看最難輸入，平均依輸入分布，攤銷界定一串操作的總成本。,攤銷 O(1) 仍允許某次 O(n)，不需隨機假設。,動態陣列 append 為何單次 O(n)、攤銷卻可 O(1)？,"1. 滿時要搬 n 個舊元素，故某次有線性成本。
+2. 倍增間隔使總搬移為 1+2+4+…，到 n 次插入仍是 O(n)。",整串 O(n) 分攤 n 次為 O(1)，不是每次都常數。,152
+演算法,Recurrence／Master theorem（遞迴式／主定理）,recurrence；Master；遞迴,用子問題成本描述總成本；主定理處理特定等比分割型態。,T(n)=aT(n/b)+f(n) 有條件；T(n−1) 或缺 base case 不能直接硬套。,T(1)=1、T(n)=2T(n/2)+n，n 為 2 的冪，怎麼求階？,"1. 第 j 層有 2ʲ 個大小 n/2ʲ 的子問題，合併工作仍共 n。
+2. 共有 log₂n 個內部層，加葉端 n，總 n log₂n+n。",Θ(n log n)，前提含基底與分割形式。,248
+演算法,Divide and conquer／Recursion（分治／遞迴）,divide；conquer；recursion；分治,分治拆成較小同型問題再合併；遞迴是函式透過自身定義或呼叫。,遞迴不必都是分治，也不一定指數時間。,merge sort 為何同時是遞迴與分治？,"1. 程式在較小陣列上再次呼叫相同排序程序，是遞迴。
+2. 演算法把問題拆兩半、解各半再合併，是分治結構。",遞迴描述呼叫方式，分治描述解題策略；不是所有遞迴都分治。,52
+演算法,Potential method（位能法）,potential；位能,把資料結構狀態視為儲存未來工作量的信用。,攤銷成本＝實際成本＋位能變化；須控制初始與最終位能。,二元計數器 0111 加一到 1000，Φ=1 的數量，攤銷翻轉成本？,"1. 實際翻三個 1 為 0，再一個 0 為 1，共 4 次。
+2. 位能由 3 降為 1，ΔΦ=−2；攤銷=實際+ΔΦ=4−2。",該次攤銷成本 2，雖然實際成本 4。,8
+演算法,Stable／In-place sort（穩定／原地排序）,stable；in-place；穩定；原地,穩定保留同鍵原順序；原地通常要求少量額外空間，遞迴堆疊是否計入看定義。,時間相同的排序仍可能在穩定性與空間需求上不同。,"排序 (2,A),(1,X),(2,B)，如何檢查穩定？","1. 只比較 key=2 的原相對順序：A 原先在 B 前。
+2. 排序後若為 (1,X),(2,A),(2,B)，次序保留；若 B 跑前就不穩定。",穩定性只要求同鍵保序，不直接決定額外空間。,26
+演算法,Quicksort／Partition／Pivot（快排／分割／樞紐）,quicksort；partition；pivot；快速排序,選 pivot 把元素分到兩側，再遞迴排序。,最壞 Θ(n²)、隨機化期望 Θ(n log n)；Hoare/Lomuto 中間結果不同。,"[3,1,2] 以 2 為 pivot，partition 至少要完成什麼？","1. 辨認比 pivot 小的 1、比它大的 3，兩者應分到對應側。
+2. 依選定版本移動元素，並依該版本不變量確定 pivot 或分界位置。","可得到 [1,2,3]；不能由單一例子的結果推所有 partition 中間陣列都相同。",86
+演算法,Merge／Heap／Insertion／Radix sort（排序法）,merge sort；heapsort；insertion sort；radix；合併排序,分別以合併有序段、堆極值、插入前綴、逐位鍵值完成排序。,radix 不是比較排序，時間還看位數與每位範圍。,"合併 [1,4] 與 [2,3]，逐步怎麼做？","1. 先比兩頭 1、2，取 1；再比 4、2，取 2。
+2. 接著比 4、3，取 3；右邊耗盡，把剩餘 4 接上。","得到 [1,2,3,4]；每次只前進被取出那側指標。",55
+演算法,Selection／Binary search（選擇／二分搜尋）,selection；binary search；二元搜尋；第k小,selection 找第 k 小；binary search 在有序或單調條件下縮小一半候選區間。,找第 k 小不必完整排序；二分邊界需固定閉／半開區間。,"有序 [2,5,8,11,14] 找 11，mid 向下取整，如何二分？","1. 0-based 閉區間 [0,4] 的 mid=2，值 8<11，改 lo=3。
+2. 區間 [3,4] 的 mid=3，值 11 等於目標，停止。",找到 index 3，做兩次中點比較。,92
+演算法,Graph representation／Adjacency（圖表示／鄰接）,adjacency；鄰接,鄰接矩陣用 V×V 表存邊，鄰接串列列出各頂點鄰居。,矩陣查單邊 O(1)，串列遍歷全圖常為 O(V+E)。,1000 點、100 邊的稀疏圖，矩陣與串列儲存如何比較？,"1. 矩陣為每一對點留格，需要 V²=10⁶ 格，不管邊少不少。
+2. 鄰接串列保存頂點清單與實際邊，規模 O(V+E)；無向邊通常記兩份。",此稀疏例串列通常更省，但矩陣查單邊可 O(1)。,39
+演算法,BFS／DFS（廣度／深度優先搜尋）,BFS；DFS,BFS 先近後遠用 queue；DFS 先深入再返回，用遞迴或 stack。,BFS 的邊數最短路以無權或等權為前提。,A 接 B、C，B 接 D，先挑 B，BFS/DFS 如何走？,"1. BFS 先把 A 的鄰居 B、C 排入 queue，再由 B 發現 D，因此 A,B,C,D。
+2. DFS 先深入 B 再 D，返回後才走 C，因此 A,B,D,C。",兩個合法順序不同；鄰居選擇次序要固定。,67
+演算法,DAG／Topological order（無環有向圖／拓樸序）,DAG；topological；拓樸；拓撲,DAG 沒有有向環；拓樸序讓每條 u→v 都由前排到後。,可能有多個合法序；有環則不存在完整拓樸序。,A→C、B→C，拓樸序可有哪些？加入 C→A 呢？,"1. 原本只要求 C 在 A、B 之後，所以 A/B 可以互換。
+2. 加 C→A 後又要求 C 在 A 前，與 A→C 形成環。","原可 A,B,C 或 B,A,C；加邊後不存在完整拓樸序。",33
+演算法,Relaxation／Dijkstra（鬆弛／戴克斯特拉）,RELAX；Dijkstra；鬆弛,"鬆弛用 d[u]+w(u,v) 改善 d[v]；Dijkstra 每次確定目前最小未定距離。",標準 Dijkstra 要非負邊，負邊可能破壞貪婪正確性。,d[B]=10、d[A]=3、邊 A→B=2，relax 做什麼？,"1. 先算經 A 到 B 的候選距離：3+2=5。
+2. 比較候選 5 和目前 10，較小才更新，並可記 predecessor=A。",d[B] 改 5；relax 不是無條件加邊權。,56
+演算法,Bellman–Ford／Floyd–Warshall（最短路算法）,Bellman；Floyd；Warshall,前者反覆鬆弛並可檢測來源可達負環；後者以允許中繼點做全點對 DP。,Warshall 也常單指關係遞移閉包，與加權最短距離版本要區分。,A→B=2、B→C=−3、A→C=1，A 到 C 最短多少？,"1. 直達路徑成本 1；經 B 的路徑成本 2+(−3)=−1。
+2. 此圖無環，更無負環，較小的 −1 是合法最短值；可用 Bellman–Ford 處理負邊。",最短 −1；不能因看到負邊就說無解。,58
+演算法,MST／Cut／Cycle property（最小生成樹與性質）,MST；Kruskal；Prim；生成樹,MST 用 V−1 條邊連通所有點並使總權重最小；Prim 擴樹、Kruskal 合森林。,MST 不是單源最短路樹；權重相同可能有多個 MST。,三角形 AB=1、BC=2、AC=5，MST 選哪些邊？,"1. 先選最輕 AB，再選 BC；兩邊連通三點且無環。
+2. 比較其餘兩邊組合：AB+AC=6、BC+AC=7，皆大於 1+2=3。",MST 為 AB、BC，總重 3。,93
+演算法,Difference constraints（差分限制）,difference constraint；差分限制；差分約束,每條約束為 x_v−x_u≤w，可轉為 u→v 權重 w。,系統不可行對應負環；有負邊本身不代表不可行。,x₂−x₁≤3、x₁−x₂≤−5，為何無解？,"1. 兩式相加，左側抵銷成 0，右側為 3−5=−2。
+2. 得到 0≤−2，為矛盾；圖上也對應總重 −2 的循環。",不可行，原因是負環／矛盾，不是僅有負邊。,5
+演算法,DP／State／Transition（動態規劃／狀態／轉移）,DP；dynamic programming；動態規劃,用足以決定未來的狀態保存子問題答案，再按依賴順序計算。,要寫狀態意義、轉移、初值、順序及答案位置，不能只列公式。,每次上 1 或 2 階，走到第 4 階有幾種？,"1. 令 dp[0]=1、dp[1]=1，最後一步不是從 n−1 就是 n−2，故 dp[n]=dp[n−1]+dp[n−2]。
+2. 逐項算 dp[2]=2、dp[3]=3、dp[4]=5。",5 種；先定狀態及初值才往下計。,64
+演算法,Optimal substructure／Greedy（最佳子結構／貪婪）,optimal substructure；greedy；最佳子結構；貪婪,最優解可由適當子問題最優解組成；貪婪每步作當下選擇。,有最佳子結構不代表隨便貪婪都對，需交換論證等證明。,面額 1、3、4 湊 6，貪婪取最大面額是否最少？,"1. 貪婪先取 4，餘 2 只能 1+1，共 3 枚。
+2. 另一方案 3+3 只要 2 枚；6 不是單一面額，故不可能僅 1 枚。",最少 2 枚，貪婪在此反例失敗。,43
+演算法,LCS／LIS／Alignment（子序列與序列比對）,LCS；LIS；alignment；子序列,LCS 找共同子序列，LIS 找遞增子序列，alignment 以配對及 gap 評分。,subsequence 可不連續，substring 必連續；global/local alignment 目標不同。,ABC 與 AC 的 LCS 是什麼？AC 在 ABC 中是 substring 嗎？,"1. AC 依序對到 ABC 的第 1、3 字，可跳過 B，所以是共同子序列。
+2. 短字串 AC 長 2，LCS 不可能超過 2；但 A、C 在 ABC 中不連續。",LCS=AC、長 2；不是 ABC 的 substring。,29
+演算法,Knapsack／Matrix-chain／Huffman（經典最佳化）,knapsack；matrix-chain；Huffman；背包；矩陣鏈,背包選物品滿足容量；矩陣鏈選乘法括號；Huffman 反覆合併最小頻率建前綴碼。,0/1 與無限背包更新方向不同；Huffman 不是依字元順序合併。,A=10×100、B=100×5、C=5×50，兩種括號成本如何算？,"1. 先 AB 成本 10×100×5=5000，結果 10×5；再乘 C 成本 10×5×50=2500，共 7500。
+2. 先 BC 成本 100×5×50=25000，結果 100×50；再乘 A 成本 10×100×50=50000，共 75000。",選 (AB)C，需 7500 次純量乘法。,59
+演算法,P／NP／NP-hard／NP-complete（複雜度類別）,NP-hard；NP-complete；NPC；NP完全；NP困難,P 可在多項式時間解；NP 的是實例有多項式可驗證明；NP-hard 至少和 NP 問題一樣難；NP-complete 又屬 NP。,NP 不是非多項式的縮寫；NP-hard 不必可判定或屬 NP。,SAT 給一組指派可快速驗證，這能證 P=NP 嗎？,"1. 逐子句檢查在該指派下是否為真，屬驗證候選答案的工作。
+2. 「能快速找到指派」是另外的求解要求，不能由驗證速度直接推出。",不能；只描述了 NP 類型的有效驗證，不等於 P 求解法。,57
+演算法,Reduction／Certificate（歸約／證書）,reduction；certificate；歸約,歸約把一問題的實例有效轉成另一問題；證書讓 verifier 檢查是實例。,證新問題 B 困難，要由已知困難 A 歸約到 B，並證雙向等價。,要證新問題 B 是 NP-hard，歸約方向怎麼選？,"1. 從已知 NP-hard 的 A 開始，把任意 A 實例有效轉成 B 實例。
+2. 證轉換保持是／否答案；若能解 B 就能藉此解 A，才把困難性傳到 B。",要證 A≤pB，而不是只寫 B≤pA。,39
+演算法,Approximation ratio（近似比）,approximation；近似比；近似演算法,衡量近似解相對最優解的最壞保證品質。,最小化和最大化比值方向須先定；不是某個範例上表現好就有保證。,某最小化算法在一例輸出 12、OPT=10，能稱 1.2-approx 嗎？,"1. 此例比率為 12/10=1.2，只衡量這一輸入。
+2. 近似保證要對全部合法輸入都有 ALG≤1.2OPT，單一例子未涵蓋最壞情況。",不能只憑此例宣稱保證，需一般性證明。,16
+演算法,Flow／Residual graph／Min-cut（流／殘餘圖／最小割）,flow；residual；min-cut；最小割；最大流,流遵守容量與中間點守恆；殘餘圖表示還能增加或撤回多少流；割分開 s、t。,反向殘餘邊可撤銷舊流量；最大流值等於最小割容量。,s→a 容量 3、a→t 容量 2，最大流多少？,"1. 串接路徑的瓶頸為 min(3,2)=2，所以可送 2。
+2. 割 {s,a}/{t} 的容量也是 2，給任何流的上界。",最大流=2；送流後的反向殘餘邊可撤回舊流。,50
+演算法,Matching／Disjoint paths／Node splitting（配對／互斥路徑／拆點）,matching；disjoint；node-split；配對,matching 中每點最多被選一邊；互斥路徑限制共用邊或內部點；拆點可加入頂點容量。,edge-disjoint 和 node-disjoint 不是同一要求。,邊 u1-v1、u1-v2、u2-v1，如何找大小 2 matching？,"1. 若先選 u1-v1，u2 暫無可用 v1；不能就判最大只有 1。
+2. 改把 u1 配 v2，釋出 v1 配 u2，兩邊不共享頂點。","{u1-v2,u2-v1} 大小 2，亦達兩側點數上界。",42
+演算法,SCC／Articulation／Bridge／Lowlink（連通分析）,strongly connected；articulation；bridge；lowlink；割點；橋邊,SCC 內有向點互相可達；割點／橋刪除後增加無向分量數；low 記 DFS 可回達的早期位置。,無向割點 root 有特殊規則；SCC 的 lowlink 不照搬橋的判式。,無向鏈 A-B-C，哪些是割點與橋？有向 A↔B 的 SCC 呢？,"1. 刪 B 使 A、C 分離，所以 B 是割點；刪任一邊也使圖分離，所以兩邊為橋。
+2. 有向 A、B 可互相到達，因此屬同一強連通分量。",鏈的割點 B、兩橋 AB/BC；雙向 A/B 同一 SCC。,24
+演算法,Convex hull／Voronoi／Sweep line（計算幾何）,convex hull；Voronoi；sweep line；凸包,凸包是包住所有點的最小凸集合；Voronoi 按最近站點分區；掃描線依事件順序更新結構。,共線、重點、邊界及距離相同等退化情形須明訂。,正方形四角加中心點，凸包會包含中心作頂點嗎？,"1. 四角已形成包含全部點的凸集合，中心可由角點的凸組合表示。
+2. 中心不會讓外側邊界外擴，因此不需作凸包頂點。",凸包頂點仍只有四角；不是所有輸入點都會在包上。,1
+演算法,KMP／Prefix function／FFT（字串匹配與快速轉換）,KMP；failure function；prefix function；FFT,KMP 重用已匹配的前後綴資訊；FFT 快速轉換可加速多項式卷積。,KMP 的 prefix 是真前綴；FFT 卷積須補零避免循環混疊。,ABAB 最長真前綴且同為後綴是什麼？,"1. 列真前綴 A、AB、ABA，不可把整串 ABAB 列入。
+2. 比後綴：長 3 為 BAB 不符，長 2 為 AB 相符。",最長為 AB、長 2，可用作 KMP 回退資訊。,13
+演算法,Randomized／Las Vegas／Monte Carlo（隨機演算法）,randomized；Las Vegas；Monte Carlo；隨機化,以隨機選擇影響行為；Las Vegas 保證正確、時間隨機，Monte Carlo 可有錯誤機率。,等機率選位置不代表整體排列均勻，要證每種輸出機率。,隨機 pivot quicksort 為何屬 Las Vegas 型？,"1. 隨機 pivot 會改子問題分割與執行時間。
+2. 只要實作正確，任何 pivot 選擇都仍完成正確排序，沒有因隨機選擇而給錯答案。",正確性固定、時間隨機，屬 Las Vegas 型。,6
+演算法,Backtracking／Pruning／Hanoi（回溯／剪枝／河內塔）,backtrack；pruning；hanoi；回溯；河內塔,搜尋候選，失敗時撤銷；剪枝提前排除不可能或不需探索的分支。,標準 2ⁿ−1 步只適用整疊三柱河內塔的指定初態。,"回溯列舉 {1,2} 排列，為何一定要撤銷？","1. 先選 1，再選剩下 2，輸出 12；返回時把這次選取標記還原。
+2. 回到第一層才可改選 2，再接 1，輸出 21；未還原可能誤認元素仍被使用。",兩個排列 12、21，還原狀態避免漏解或污染下一分支。,8
+演算法,k-means／Centroid（分群／中心）,k-means；centroid；分群,以 k 個中心把向量分群，標準版本交替分配最近中心及更新群內平均。,一般只保證到某種局部穩定解；距離、初始化、空群處理會影響結果。,"點 {0,2,10,12}、k=2，初始中心 0、10，做一輪 k-means。","1. 按距離分配：0、2 較近 0；10、12 較近 10。
+2. 各群取平均，新中心 (0+2)/2=1、(10+12)/2=11。",新中心 1、11；再分配是否改變才判是否穩定。,1
+演算法,LP／ILP／Relaxation／Integrality gap（線性與整數規劃）,LP；linear programming；integrality；整數規劃；鬆弛,LP 用線性目標與限制；ILP 限變數整數；鬆弛移除部分限制，gap 比較鬆弛與整數最優值。,最小化時 LP 值是下界；LP 可行不代表整數可行。,最小化 x、x≥0.5，LP 與整數限制的最優值各多少？,"1. 連續變數可取最小可行邊界 x=0.5，所以 LP 值 0.5。
+2. 要求 x 整數後，0 不可行，最小可行整數變 1。",LP=0.5、整數=1，鬆弛在最小化問題提供下界。,11
+離散數學,Proposition／Predicate／Quantifier（命題／謂詞／量詞）,proposition；predicate；quantifier；命題；謂詞；量詞,命題有真假；謂詞含變數；∀ 表全部，∃ 表至少一個。,∀x∃y 與 ∃y∀x 不同，否定量詞時須互換並否定內文。,「每人都有朋友」是否表示「有同一人是大家朋友」？,"1. 前句 ∀x∃y，允許不同 x 各選不同 y。
+2. 後句 ∃y∀x 要先固定一個 y，再對全部 x 成立，要求更強。",不能直接互推；量詞順序改變了依賴關係。,43
+離散數學,Implication／Contrapositive（蘊涵／逆否）,implication；contrapositive；蘊涵；逆否,p→q 只在 p 真 q 假時為假；¬q→¬p 與原式等價。,逆命題 q→p 不自動成立；充分條件在箭頭左，必要條件在右。,「下雨→地濕」的逆否與逆命題如何分？,"1. 逆否同時交換並否定：地不濕→沒下雨，與原命題等價。
+2. 逆命題只交換：地濕→下雨；灑水能讓地濕卻沒下雨，構成反例。",原式不自動保證逆命題；逆否才等價。,13
+離散數學,Tautology／Satisfiability／CNF（永真／可滿足／合取標準式）,tautology；satisfi；CNF；永真；可滿足,永真對所有指派為真，可滿足只需某一指派；CNF 是多個析取子句的合取。,可滿足不等於永真；2-SAT 與一般 SAT 的難度不同。,p∨¬p、p∧q、p∧¬p，各是永真、可滿足或不可滿足？,"1. p∨¬p 對 p 真/假皆真；p∧¬p 對兩種值皆假。
+2. p∧q 在兩者真時為真，但其他指派會假。",依次永真、可滿足但非永真、不可滿足。,12
+離散數學,Induction／Contradiction／Counterexample（歸納／反證／反例）,induction；contradiction；counterexample；歸納；反證；反例,歸納由基底及遞推步推全體；反證假設否定推出矛盾；反例否證全稱命題。,歸納假設不可偷用待證的下一步結論。,如何否證「所有質數都是奇數」？如何避免反例不合法？,"1. 全稱命題只要找一個滿足前提「是質數」卻不滿足結論「奇數」者。
+2. 2 的正因數只有 1、2，所以是質數；2 可被 2 整除，所以非奇數。",2 是有效反例；4 雖非奇數卻不滿足質數前提，不能用。,58
+離散數學,Set／Power set／Cartesian product（集合／冪集／直積）,power set；Cartesian；冪集；集合,冪集為所有子集形成的集合；直積由各集合元素的有序組成對。,a、{a} 和 {{a}} 不同；空集合的冪集是 {∅}。,"A={a,b} 的冪集與 A×{0} 分別是什麼？","1. 冪集列所有子集：∅、{a}、{b}、{a,b}。
+2. 直積則每個 A 元素搭配 0，得 (a,0)、(b,0)。",前者有 4 個集合元素，後者有 2 個有序對，不是同一種物件。,104
+離散數學,Injection／Surjection／Bijection（單射／滿射／雙射）,injection；surjection；bijection；單射；滿射；雙射,單射不同輸入不撞輸出；滿射每個 codomain 元素都被打到；雙射兼具兩者。,codomain 不必等於 image；有限 A→B 的函數總數為 ∣B∣^∣A∣。,f:ℤ→ℤ、f(n)=2n，是否單射與滿射？,"1. 若 2a=2b，可消去 2 得 a=b，所以不同輸入不撞，為單射。
+2. 輸出永為偶數，codomain 中的 1 無原像，所以不是滿射。",單射非滿射；若 codomain 改偶整數集合才成雙射。,27
+離散數學,Countability／Cardinality（可數性／基數）,countab；cardinal；可數；基數,基數比較集合大小；可數指有限或可與自然數建立枚舉對應。,無限不代表不可數；有理數可數，實數不可數。,正偶數集合可數嗎？,"1. 定義 n↦2n，將正整數 1,2,3,… 對應 2,4,6,…。
+2. 每正偶數有唯一 n，一對一又覆蓋全部正偶數，形成雙射。",可數；「只占自然數一半」不代表無限基數更小。,23
+離散數學,Reflexive／Symmetric／Antisymmetric／Transitive（關係性質）,reflexive；symmetric；antisymmetric；transitive；自反；反對稱,分別要求自我相關、可反向、雙向相關必同點，以及可接續推得關係。,"反對稱不是「完全不對稱」，(a,a) 不違反反對稱。",整數關係 ≤ 為何反對稱但非對稱？,"1. 若 a≤b 且 b≤a，必有 a=b，符合反對稱。
+2. 但 2≤3 成立、3≤2 不成立，對稱要求失敗。",反對稱成立，對稱不成立；兩者不是彼此否定的同義說法。,80
+離散數學,Equivalence relation／Class（等價關係／等價類）,equivalence；等價關係；等價類,同時自反、對稱、遞移的關係；每類把與某元素等價者聚在一起。,等價類彼此相同或不相交，形成集合的 partition。,模 3 同餘如何把整數分等價類？,"1. 兩數差可被 3 整除就同類，例如 7−1=6，所以 1、7 同類。
+2. 任意整數餘數只為 0、1、2，按此分三群，每數恰屬一群。",得到三個互不交疊的等價類。,21
+離散數學,Partial／Total／Well order／Hasse（偏序／全序／良序）,partial order；total order；well order；Hasse；偏序；良序,偏序要求自反、反對稱、遞移；全序任兩可比較；良序每個非空子集有最小元。,全體有最小元不代表良序；Hasse 圖省略自反及可由遞移推出的邊。,ℤ 的通常大小順序是全序，為何不是良序？,"1. 任兩整數可以比較，所以滿足全序的可比性。
+2. 良序要求每個非空子集有最小元；取 ℤ 本身，任給 n 都有更小 n−1。",ℤ 無最小元，故此順序非良序。,32
+離散數學,Maximal／Maximum／Lattice（極大／最大／格）,maximal；maximum；lattice；最大下界,極大表示無嚴格更大者，最大要不小於所有元素；格要求每對有 join/meet。,偏序中極大可多個、最大至多一個；join/meet 未必就是其中某點。,"子集族 {∅,{a},{b}} 按包含排序，極大與最大各為何？","1. {a}、{b} 都沒有本族中更大者，所以各是極大元。
+2. 最大元須包含全族元素，但沒有一個同時包含 {a} 和 {b}。",有兩個極大元，無最大元。,170
+離散數學,Closure（閉包）,closure；閉包,加入最少需要的關係對，使關係具有指定性質，如自反、對稱或遞移。,遞移閉包對應可達性，不能把矩陣普通乘法與布林運算混用。,R 有 aRb、bRc，做遞移閉包至少補哪個？,"1. 遞移性要求 aRb 與 bRc 同時成立就必有 aRc。
+2. 將 aRc 補入，再檢查是否有其他串接路徑；本例這三點無其他新要求。",至少補 aRc；補反向關係是對稱性問題。,22
+離散數學,Permutation／Combination／Multiset（排列／組合／多重集合）,permutation；combination；multiset；排列；組合,排列考順序、組合不考順序；多重集合允許元素重複。,物件和盒子是否可辨、能否重複選取，要先讀清。,"從 A,B,C 選兩個，排列與組合各多少？","1. 排列第一位 3 選、第二位 2 選，所以 3×2=6。
+2. 組合不計順序，每一對被 AB/BA 等算兩次，故 6/2=3。",排列 6、組合 3，先確認順序是否重要。,84
+離散數學,Stars and bars／Inclusion–exclusion（隔板／容斥）,stars and bars；inclusion；exclusion；隔板；容斥,隔板計非負整數分配；容斥透過交集交替加減避免重算。,先平移下界再處理上界；不同禁用事件的交集可能重疊。,1～10 中可被 2 或 3 整除有幾個？,"1. 可被 2 整除有 5 個，被 3 整除有 3 個，先加成 8。
+2. 兩集合交集是被 6 整除的 6，共 1 個，被算兩次需扣一次。",5+3−1=7 個。,24
+離散數學,Pigeonhole／Ramsey（鴿籠／拉姆齊性質）,pigeonhole；Ramsey；鴿籠；抽屜；互識,物件多於可用格就有重複；Ramsey 類問題保證足夠大結構含同型子結構。,求至少保證多少時，還須構造少一個仍可失敗的例子。,至少多少人可保證兩人同出生月份？,"1. 12 個月份是 12 個格；若僅 12 人，可安排每月一人，尚不保證。
+2. 第 13 人不論哪月，都要進已有人的某格。",13 人；同時給了保證與少一人的反例。,15
+離散數學,Binomial／Derangement／Catalan（二項／錯排／卡塔蘭）,binomial；derangement；Catalan；二項；錯排,二項係數計選取；錯排沒有元素留原位；Catalan 計某些合法括號、樹與路徑結構。,相似題目未必直接套 Catalan，要確認限制完全對應。,三元素錯排與三對括號的 Catalan 計數一樣嗎？,"1. 錯排檢查每元素不在原位，123 的錯排只有 231、312，共 2。
+2. 三對合法括號計數 C₃=(1/4)C(6,3)=5，計的是另一種限制。",兩者分別 2 與 5，不能看到排列結構就任套同一公式。,32
+離散數學,Recurrence／Characteristic equation／Generating function（數列工具）,generating function；characteristic equation；生成函數；特徵方程,遞迴連接前後項；特徵方程解常係數齊次式；生成函數用冪級數編碼整個數列。,重根需乘 n 的多項式；非齊次還需特解及足夠初值。,a₀=0、aₙ=2aₙ₋₁+1，如何求閉式？,"1. 令 bₙ=aₙ+1，代入得 bₙ=2(aₙ₋₁+1)=2bₙ₋₁，且 b₀=1。
+2. 所以 bₙ=2ⁿ，再還原 aₙ=bₙ−1。",aₙ=2ⁿ−1；不是只列前幾項猜答案。,44
+離散數學,Graph／Degree／Path／Walk（圖／度／路徑／步行）,graph；degree；path；walk；度數；步行,圖由點邊構成；度數數相接邊；walk 常准重訪，simple path 不重複頂點。,原卷可能採不同 path 定義，要先按原定義；無向度數和為 2E。,無向鏈 A-B-C 的度數和多少？A-B-A 是 simple path 嗎？,"1. A、C 各接一邊度 1，B 接兩邊度 2，合計 4=2E。
+2. A-B-A 重複頂點 A，因此若 simple path 禁重訪就不合法，但可算 walk。",度數和 4；A-B-A 是 walk 而非此定義下的 simple path。,407
+離散數學,Euler／Hamilton（歐拉／哈密頓）,Euler；Hamilton；歐拉；尤拉；哈密頓,Euler 路線每邊恰一次，Hamilton 路線每點恰一次。,Euler 的奇度點判準不可拿來判 Hamilton。,兩三角形只共用頂點 v，為何有 Euler circuit 卻無 Hamilton cycle？,"1. 連通且 v 度 4、其餘度 2，全偶，滿足 Euler circuit 條件。
+2. 刪 v 會分兩側；涵蓋兩側的單一環若想來回，必再用 v，違反 Hamilton 不重點。",有 Euler circuit，無 Hamilton cycle；邊與點的限制不同。,29
+離散數學,Bipartite／Planar／Isomorphism（二分／平面／同構）,bipartite；planar；isomorph；二分圖；平面；同構,二分圖邊跨兩群；平面圖可無交叉嵌入；同構是保鄰接的頂點雙射。,度數序列相同不足證同構；滿足 E≤3V−6 不足證平面。,三角形能否二分？四邊形呢？,"1. 三角形交替塗兩色到最後一邊會接到同色，因有奇環。
+2. 四邊形可依序紅藍紅藍，每邊跨色，形成兩個頂點群。",三角形非二分；四邊形是二分圖。,76
+離散數學,Probability／Conditional／Independence（機率／條件／獨立）,probability；conditional；independent；機率；獨立事件,條件機率在已知事件下重算；獨立表示知道一方不改變另一方機率。,互斥通常不是獨立；抽樣是否放回會改分布。,公平骰子已知為偶數，P(6) 多少？出 1 與出 2 是否獨立？,"1. 條件樣本空間變 {2,4,6}，每個等可能，所以 P(6∣偶)=1/3。
+2. 出 1、出 2 交集為 0，但各機率乘積=1/36，不相等。",條件機率 1/3；兩事件互斥卻不獨立。,106
+離散數學,Expectation／Variance／Indicator（期望／變異／指示變數）,expectation；expected；variance；indicator；期望；變異數,期望是加權平均；變異衡量散布；指示變數在事件成立時為 1。,期望可直接相加不需獨立，變異數一般還有 covariance。,公平幣擲兩次，X 為正面數，如何用 indicator 求期望？,"1. 令 I1、I2 在各次正面時取 1，否則 0，故 X=I1+I2。
+2. E[I1]=E[I2]=1/2，線性性給 E[X]=1/2+1/2。",期望 1；期望相加本身不需額外使用獨立性。,41
+離散數學,Modulo／GCD／Bézout／Inverse（同餘／最大公因數／模逆）,mod；gcd；Bézout；同餘；模逆,同餘比較除以模數的餘數；Bézout 將 gcd 寫成整數線性組合；模逆滿足 ax≡1。,"a 在模 m 可逆當且僅當 gcd(a,m)=1，不能任意約分。",求 3 在模 7 的逆元，2 在模 4 有逆嗎？,"1. 試 3×5=15=2×7+1，故 5 滿足 3x≡1 mod 7。
+2. 2 在模 4 的所有乘積皆偶數，不可能餘 1；亦可看 gcd(2,4)=2≠1。",3 的模 7 逆元為 5；2 的模 4 逆元不存在。,140
+離散數學,CRT／Fermat／Euler φ（剩餘定理與冪）,CRT；Fermat；totient；費馬；剩餘定理；Euler函數,CRT 合併同餘；φ(m) 數與 m 互質的剩餘類；Euler 定理約束互質元素的冪。,基本 CRT 唯一性以模數兩兩互質為前提；費馬小定理要求質數模數。,解 x≡1 mod 2、x≡2 mod 3。,"1. 寫第一式解 x=1+2k，代第二式得 1+2k≡2，故 2k≡1 mod 3。
+2. 2 的模 3 逆元為 2，所以 k≡2；代回 x=1+2(2+3t)=5+6t。",x≡5 mod 6；模數互質保證此模乘積下唯一類別。,11
+離散數學,Group／Subgroup／Order／Coset（群／子群／階／陪集）,group；subgroup；coset；元素階；子群；群論,群有封閉、結合、單位及逆元；元素階是冪回單位的最小正次數，陪集是子群的平移。,群階和元素階不同；Lagrange 給子群階整除群階，反向不普遍成立。,加法群 ℤ₆ 中元素 2 的階與生成子群為何？,"1. 從單位元 0 開始反覆加 2：0→2→4→0。
+2. 第一次回 0 用了三次，所以階為 3；途中不同元素為 0、2、4。","階 3，生成子群 {0,2,4}；群本身的階則是 6。",27
+離散數學,Ring／Integral domain／Field（環／整環／域）,ring；integral domain；field；整環；域運算,環有相容加乘法；整環是無零因子的交換環，域的非零元素皆有乘法逆元。,有限整環必為域；各課程對環是否必含 1 的慣例可能不同。,模 5 與模 6，為何只有前者是域？,"1. 模 5 非零元素各有逆元，例如 2×3≡1、4×4≡1。
+2. 模 6 有非零 2、3 卻 2×3≡0，是零因子，2 也無乘法逆元。",ℤ₅ 是域；ℤ₆ 不是整環也不是域。,35
+離散數學,Alphabet／Substring／Subsequence／Proper prefix（字串名詞）,alphabet；substring；subsequence；proper prefix；真前綴,alphabet 是字母集合；substring 連續，subsequence 可跳；proper prefix 為不等於原串的前綴。,ε 是空字串，∅ 是空語言，{ε} 是含空字串的語言。,ABC 中 AB、AC、ABC，誰是真前綴或子序列？,"1. AB 從起點連續取得且短於原串，所以 proper prefix。
+2. AC 可依序跳過 B，故 subsequence 非 substring；ABC 等於原串，排除於 proper prefix。",AB 是真前綴，AC 是不連續子序列，ABC 不是真前綴。,34
+離散數學,DFA／NFA／Regular expression（有限自動機／正規式）,DFA；NFA；regular expression；有限狀態,DFA 每狀態每符號唯一轉移，NFA 可有多種選擇；正規式描述正規語言。,NFA 不比 DFA 有更強語言表達能力，但可能更精簡。,如何用兩狀態 DFA 判 0 的個數為偶數？,"1. E 記偶、O 記奇；初始沒有 0，從 E 開始並設 E 為接受。
+2. 讀 0 使奇偶翻轉 E↔O，讀 1 不改狀態；依字串逐字更新。",例如 001 停 E 接受，0010 停 O 拒絕；空串也接受。,9
+離散數學,Pumping lemma／Turing machine（抽引引理／圖靈機）,pumping；Turing；圖靈；抽引,抽引引理提供正規等語言必備的重複結構；圖靈機是一般計算模型。,抽引引理是必要條件；證非正規時須涵蓋所有合法切法。,用 pumping lemma 為何能否證 {0ⁿ1ⁿ} 正規？,"1. 若正規有 pumping length p，取 0ᵖ1ᵖ；合法分割的 xy 長≤p、y 非空，故 y 只含 0。
+2. 抽掉 y 後 0 少於 p、1 仍有 p，不在原語言，且涵蓋任意合法 y，矛盾。",語言非正規；關鍵是處理所有合法切法而非只挑一種。,1
+離散數學,Floor／Ceiling／Invariant（下取整／上取整／不變量）,floor；ceil；取整；不變量,floor 是不大於 x 的最大整數，ceiling 是不小於 x 的最小整數；不變量在操作中保持成立。,取整一般不能拆過加法乘法；遊戲題可用模數不變量找必勝策略。,floor(1.7)+floor(1.7) 是否等於 floor(1.7+1.7)？,"1. 先各自取整得到 1+1=2。
+2. 先加後取整得到 floor(3.4)=3，兩結果不同。",不等；floor 一般不能分配到加法兩項。,39
+線性代數,Matrix／Transpose／Trace（矩陣／轉置／跡）,matrix；transpose；trace；矩陣；轉置；跡,矩陣記線性運算；轉置交換行列；trace 為方陣對角和。,tr(AB)=tr(BA) 在尺寸適合時成立，不代表 AB=BA。,"A=[[1,2],[3,4]]，求轉置與跡。","1. 轉置交換行列：原第一列成第一欄、第二列成第二欄，得 [[1,3],[2,4]]。
+2. trace 只加原方陣對角元素：1+4=5。","Aᵀ=[[1,3],[2,4]]，tr(A)=5。",428
+線性代數,Determinant／Inverse／Singular（行列式／逆／奇異）,det；determinant；inverse；singular；行列式；反矩陣,det 是方陣的重要純量；逆矩陣乘回為 I；singular 方陣不可逆。,det=0 等價奇異；(AB)^−1=B^−1A^−1，順序相反。,"A=[[1,2],[2,4]] 有逆嗎？","1. 二階行列式 det=1×4−2×2=0。
+2. 方陣 det=0 即奇異；也能看到第二列是第一列兩倍，資訊冗餘。",沒有逆矩陣，不可對每個元素取倒數冒充逆。,120
+線性代數,Gaussian elimination／RREF／Pivot（消去／簡化列階梯／主元）,RREF；pivot；Gaussian；消去；主元,用基本列操作化簡方程組，pivot 標示基本變數位置。,記錄交換與倍乘對 det 的影響；中文行列叫法以實際操作為準。,用消去解 x+y=3、x−y=1。,"1. 把兩式相加消去 y：2x=4，得到 x=2。
+2. 將 x=2 代入第一式：2+y=3，得到 y=1，回第二式驗 2−1=1。","唯一解 (2,1)；每步保留等價方程。",47
+線性代數,Rank／Nullity（秩／零度）,rank；nullity；秩；零度,rank 是像空間維度，nullity 是零空間維度。,對 m×n 矩陣 rank+nullity=n；不是一律等於列數 m。,"A=[[1,2,3],[2,4,6]] 的 rank、nullity？","1. 第二列等於第一列兩倍，消去只剩一個非零主元，所以 rank=1。
+2. domain 有 3 個變數，rank-nullity 給 nullity=3−1=2。",rank 1、nullity 2；不能拿兩列的 2 去減。,68
+線性代數,Vector space／Subspace／Span（向量空間／子空間／張成）,vector space；subspace；span；向量空間；子空間,向量空間允許線性組合；子空間是仍符合規則的子集合；span 為所有線性組合。,有零向量只是必要條件，還須對加法和純量乘法封閉。,ℝ² 的 y=2x 與 y=2x+1，哪個是子空間？,"1. y=2x 可寫 t(1,2)，包含零且任意線性組合仍同型。
+2. y=2x+1 不包含 (0,0)，已違反子空間必要條件。",前者是、後者不是；對前者還檢查了封閉性。,87
+線性代數,Basis／Dimension／Linear independence（基底／維度／獨立）,basis；dimension；independent；基底；線性獨立,基底是一組既獨立又張成空間的向量，其個數為維度。,獨立只保證無冗餘，不保證張成指定的整個空間。,"{(1,0),(0,1),(1,1)} 是否是 ℝ² 基底？","1. 前兩向量能張成 ℝ²，但第三個等於前兩相加。
+2. 存在非零係數 1,1,−1 使線性組合為 0，所以三者相依。",整組不是基底；抽掉第三個後可成基底。,181
+線性代數,Kernel／Image／Column space／Row space（核／像／欄列空間）,kernel；image；column space；row space；零空間,kernel 是映到零的輸入，image 是可達輸出；column/row space 由欄／列向量張成。,取 column-space 基底用原矩陣的 pivot 欄，不是直接用 RREF 欄。,"T(x,y)=(x,0)，求 kernel 與 image。","1. kernel 需 T(x,y)=(0,0)，所以 x=0、y 任意，即 y 軸。
+2. image 是所有可能輸出 (x,0)，x 任意，即 x 軸。","kernel={(0,t)}，image={(t,0)}，分別是輸入解集與輸出集合。",113
+線性代數,Linear transformation／Change of basis（線性映射／換基）,linear transformation；linear map；change of basis；線性映射；換基,線性映射保持加法及純量倍數；換基改同一向量或映射的座標表示。,矩陣各欄是 domain 基底像在 codomain 基底中的座標。,"β={(1,1),(1,−1)}，座標 [v]β=(2,1)，標準座標是什麼？","1. 座標數字代表基底的組合係數，先寫 v=2(1,1)+1(1,−1)。
+2. 逐項加：第一分量 2+1=3，第二分量 2−1=1。","v=(3,1)；座標換了，同一向量未改變。",27
+線性代數,Eigenvalue／Eigenvector／Eigenspace（特徵值／向量／空間）,eigenvalue；eigenvector；eigenspace；特徵值；特徵向量,非零 v 滿足 Av=λv，表示此方向只被縮放；相同 λ 的向量與零構成特徵空間。,v 不能為零；特徵空間是 ker(A−λI)。,"A=diag(2,3)，為何 (1,0) 是 λ=2 的特徵向量？","1. 實際相乘 A(1,0)ᵀ=(2,0)ᵀ。
+2. 結果等於 2(1,0)ᵀ，且原向量非零，符合 Av=λv。",是 λ=2 的特徵向量，其特徵空間為 x 軸。,88
+線性代數,Multiplicity／Diagonalization／Similarity（重數／對角化／相似）,multiplicity；diagonaliz；similar；對角化；相似,代數重數是特徵根次數，幾何重數是特徵空間維度；相似是換基，對角化是換到對角表示。,重根不必不能對角化；要有 n 個獨立特徵向量。,"2I 與 [[2,1],[0,2]] 都有重根 2，是否都可對角化？","1. 2I 的 A−2I=0，kernel 有兩維，足夠兩個獨立特徵向量。
+2. 後者 A−2I=[[0,1],[0,0]]，要求 y=0，只剩一維 kernel。",2I 可對角化；後者不可；重根本身不能決定答案。,81
+線性代數,Cayley–Hamilton／Jordan／Matrix exponential（矩陣多項式工具）,Cayley；Jordan；matrix exponential；矩陣指數,方陣滿足自己的特徵多項式；Jordan 處理不足以對角化的情形；e^A 用冪級數定義。,e^A 不等於逐元素取 exp；A^n 極限還要看 Jordan 區塊。,"N=[[0,1],[0,0]]，如何求 eᴺ？","1. 先算 N²=0，所以所有二次以上的冪也全為 0。
+2. 把 eᴺ=I+N+N²/2!+… 截成 I+N。","eᴺ=[[1,1],[0,1]]；不是逐元素套 exp。",7
+線性代數,Orthogonal／Orthonormal（正交／標準正交）,orthogonal；orthonormal；正交,向量正交表示內積為零；orthonormal 另要求每向量長度為 1。,正交矩陣 Q 滿足 Q^TQ=I，並非各元素互相正交。,"(2,0)、(0,3) 是否標準正交？怎樣變成標準正交？","1. 內積=2×0+0×3=0，所以正交；長度為 2、3，並非各為 1。
+2. 各除自身長度：(2,0)/2=(1,0)，(0,3)/3=(0,1)。",原組僅正交，正規化後才標準正交。,99
+線性代數,Inner product／Norm／Projection（內積／範數／投影）,inner product；norm；projection；內積；範數；投影,內積描述角度與長度；範數量大小；投影找目標子空間中最接近的向量。,非標準內積須照題目權重；投影後殘差與子空間正交。,"把 b=(2,3) 投影到 a=(1,0) 的方向。","1. 投影係數=(aᵀb)/(aᵀa)=2/1=2。
+2. 乘回方向得 (2,0)，殘差 b−投影=(0,3)，與 a 內積為 0。","投影 (2,0)，並已用殘差正交驗證。",65
+線性代數,Gram–Schmidt／QR（正交化／分解）,Gram；Schmidt；QR,逐一扣除既有方向分量得到正交基；QR 把矩陣分為正交欄與上三角。,每步若要標準正交就須正規化；線性相依輸入可能產生零向量。,"Gram–Schmidt 處理 v1=(1,0)、v2=(1,1)，第二方向怎麼來？","1. 先以 v1 作第一方向，v2 在 v1 上投影=(1,0)。
+2. 扣除重複分量：v2−投影=(0,1)，與 v1 正交且長度為 1。","得到標準正交基 (1,0)、(0,1)。",37
+線性代數,Least squares／Minimum norm（最小平方／最小範數）,least squares；least-squares；minimum norm；最小平方,最小平方使 ∥Ax−b∥ 最小；最小範數在候選解中使 ∥x∥ 最小。,兩個最小化目標不同；A 不滿欄秩時最小平方解可能不唯一。,以常數 x 擬合 1、2、6，如何求最小平方解？,"1. 寫平方誤差 F=(x−1)²+(x−2)²+(x−6)²。
+2. 微分 F′=2[(x−1)+(x−2)+(x−6)]=6x−18，設零得 x=3；F″=6>0。",x=3 是唯一最小值，等於三觀測平均。,40
+線性代數,Symmetric／Hermitian／Spectral theorem（對稱／厄米／譜定理）,symmetric；Hermitian；spectral；對稱矩陣；譜定理,實對稱 A=A^T，Hermitian A=A*；可用正交／酉基底對角化並有實特徵值。,複數情況要用共軛轉置，不是普通轉置。,"A=[[2,1],[1,2]] 的特徵方向能否正交？","1. 乘 (1,1) 得 (3,3)=3(1,1)，乘 (1,−1) 得 (1,−1)。
+2. 兩向量內積 1−1=0；各除 √2 可標準化。",特徵值 3、1，對應方向可取標準正交基，符合實對稱譜定理。,84
+線性代數,Positive definite／PSD／Quadratic form（正定／半正定／二次型）,positive definite；PSD；semidefinite；正定；半正定；二次型,對稱情況下 x^TAx 對所有非零 x 為正叫正定，非負叫半正定。,正定看所有 leading principal minors>0；半正定不能只檢查 leading minors≥0。,"diag(2,3) 與 diag(2,0)，誰正定？","1. 前者二次型 2x₁²+3x₂²，非零 x 至少一平方項正，所以嚴格大於 0。
+2. 後者為 2x₁²，取非零 (0,1) 就為 0，但不會負。",前者正定，後者半正定但非正定。,28
+線性代數,SVD／Singular value／Pseudoinverse（奇異值分解／偽逆）,SVD；singular value；pseudoinverse；Moore；奇異值；偽逆,A=UΣV*；Σ 非負對角為奇異值；偽逆將非零奇異值取倒數再重組。,適用非方陣及奇異矩陣；奇異值平方是 A*A 的特徵值。,"A=diag(3,0)，奇異值與偽逆怎麼算？","1. AᵀA=diag(9,0)，特徵值開非負平方根得奇異值 3、0。
+2. 偽逆對非零奇異值取倒數，零仍保留零。","A⁺=diag(1/3,0)，不能對零做 1/0。",25
+線性代數,Gradient／Hessian／Convexity／Regularization（最佳化名詞）,gradient；Hessian；convex；regulariz；梯度；正則化,梯度記一階變化，Hessian 記二階曲率；凸性讓局部最小同時全域最小；正則化加入懲罰抑制不穩定。,梯度零不保證極小；Hessian 判定要符合可微及定義域條件。,f(x)=x² 與 g(x)=−x² 在 0 都梯度零，為何極值不同？,"1. f′=2x、g′=−2x，在 0 都為 0，這只說是駐點。
+2. 再看二階導數：f″=2>0 向上彎，g″=−2<0 向下彎。",f 在 0 最小，g 在 0 最大；答案需曲率判斷支持。,3

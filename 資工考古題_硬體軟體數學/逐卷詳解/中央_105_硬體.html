@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央105｜硬體逐題詳解</h1>
 <p>本卷共21題，已逐題分析全部題號。 其中11題提供答案與詳解，10題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%A4%AE/105/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,15 +22,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央105硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Single choice (單選題，答錯倒扣 2 分)
+<div class="transcript"><div class="original-text">Single choice (單選題，答錯倒扣 2 分)
 
 (4 pts.) Use 32-bit IEEE 754 single precision to encode “-1234.6875”. If K is the number of “1” in this 32-bit value, then what is “K mod 5”?
 
-(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把 −1234.6875 以 IEEE 754 單精度表示，設其中 1 的數量為 K，求 K mod 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (B) 1，K=11。</p>
 <p>1234=1024+128+64+16+2，故整數部分為 10011010010₂；0.6875=1/2+1/8+1/16，故小數部分為 .1011₂。規格化得 1.00110100101011₂×2¹⁰，符號位 1，偏移指數 10+127=137=10001001₂。尾數補至 23 位為 00110100101011000000000，整體十六進位 C49A5600。1 的個數是 1+3+7=11。</p>
@@ -37,18 +41,20 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央105硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4 pts.) Assume that the number of data dependencies existing in the following MIPS code segment is K. What is “K mode 5”?
+<div class="transcript"><div class="original-text">(4 pts.) Assume that the number of data dependencies existing in the following MIPS code segment is K. What is “K mode 5”?
 
 (A) 0 (B) 1 (C) 2 (D) 3 (E) 4
 
     add $6, $4, $5
     add $2, $5, $6
     sub $3, $6, $4
-    add $2, $2, $3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+    add $2, $2, $3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對題目中的四條 MIPS 指令計算資料相依數 K，再求 K mod 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按 RAW 計為 4，若另計名稱相依 WAW 則有 5 個分類關係。</p>
 <p><strong>答案：</strong> 只算 RAW 為 (E) 4；計入 WAW 則為 (A) 0。</p>
@@ -58,15 +64,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p01.webp" alt="中央105硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4 pts.) Following the previous question. Assume that the code will be processed by the pipelined datapath shown below and assume that the registers initially contain their number plus 100. For example, $2 contains 102 and $5 contains 105, etc. In the fifth clock, calculate the sum of A, B, C, D, E, F and G. If this sum is equal to K, what is “{Round(K/3)} mod 5”?
+<div class="transcript"><div class="original-text">(4 pts.) Following the previous question. Assume that the code will be processed by the pipelined datapath shown below and assume that the registers initially contain their number plus 100. For example, $2 contains 102 and $5 contains 105, etc. In the fifth clock, calculate the sum of A, B, C, D, E, F and G. If this sum is equal to K, what is “{Round(K/3)} mod 5”?
 
 (A) 0 (B) 1 (C) 2 (D) 3 (E) 4
 
-Datapath labels from figure: A = ID/EX Rt, B = ID/EX Rs, C = EX/MEM destination register, D = MEM/WB destination register, E and F = forwarded ALU inputs, G = EX/MEM ALU result on the address line.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Datapath labels from figure: A = ID/EX Rt, B = ID/EX Rs, C = EX/MEM destination register, D = MEM/WB destination register, E and F = forwarded ALU inputs, G = EX/MEM ALU result on the address line.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承上題，起始暫存器值為編號加 100。沿題圖計算第 5 個時脈 A 到 G 的訊號總和 K，再求 Round(K/3) mod 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (A) 0，K=645。</p>
 <p>第 5 拍 I₁ 在 WB、I₂ 在 MEM、I₃ 在 EX、I₄ 在 ID，四條算術指令可用轉送連續發出。I₃ 是 sub $3,$6,$4，故 A=Rt=4、B=Rs=6。C 是 I₂ 目的 $2，D 是 I₁ 目的 $6。E 轉送 I₁ 的 $6=104+105=209，F 讀 $4=104。G 是 I₂ 的 ALU 結果 105+209=314。七項加總為 645，除 3 得 215，取模為 0。</p>
@@ -75,16 +83,18 @@ Datapath labels from figure: A = ID/EX Rt, B = ID/EX Rs, C = EX/MEM destination 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央105硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4 pts.) A system has a 256 Kbyte cache memory and the address format is
+<div class="transcript"><div class="original-text">(4 pts.) A system has a 256 Kbyte cache memory and the address format is
 
     31                   14 13          4 3        0
     |         Tag          |     Set     |  Offset  |
 
-The cache should be (A) 2-way set associative (B) 4-way set associative (C) 8-way set associative (D) a direct mapped cache (E) None of above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+The cache should be (A) 2-way set associative (B) 4-way set associative (C) 8-way set associative (D) a direct mapped cache (E) None of above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>快取容量 256 Kbyte，Tag 為位元 31..14，Set 為 13..4，Offset 為 3..0。求相聯度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (E) 以上皆非，16-way。</p>
 <p>按位元組定址，4 個 offset 位元給出 2⁴=16 B 的區塊，10 個 set 位元給 2¹⁰ 組。容量 256 KiB=2¹⁸ B，所以相聯度=2¹⁸/(2¹⁰·2⁴)=16。題列選項為 2、4、8 路及直接映射，沒有 16 路。</p>
@@ -93,18 +103,20 @@ The cache should be (A) 2-way set associative (B) 4-way set associative (C) 8-wa
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央105硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(4 pts.) In a 3-level memory hierarchy system, the hit time for each level is
+<div class="transcript"><div class="original-text">(4 pts.) In a 3-level memory hierarchy system, the hit time for each level is
 T1=10ns (L1-cache)
 T2=200ns (L2-cache)
 T3=600ns (Main memory)
 The local hit rate in each level is H1=0.9 (L1-cache), H2=0.8 (L2-cache), and H3=1.
 (It is assumed that we can always find the data in main memory.) If the average access time (in ns) of this memory system is K. What is “{Round(K*123)} mod 5”?
 
-(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 (B) 1 (C) 2 (D) 3 (E) 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>L1、L2、主記憶體查詢延遲為 10、200、600 ns，本地命中率 0.9、0.8、1。若平均時間為 K ns，求 Round(123K) mod 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (B) 1，循序查找時 K=42 ns。</p>
 <p>每次都花 10 ns 查 L1。L1 未命中機率 0.1，這時才花 200 ns 查 L2；兩層都未命中機率 0.1×0.2=0.02，才再花 600 ns。故 K=10+0.1×200+0.02×600=42，123K=5166，餘 1。若將 10、200、600 分別解成包含先前成本的端到端命中時間，則 K=0.9·10+0.08·200+0.02·600=37，選項剛好仍為 (B)。</p>
@@ -113,18 +125,20 @@ The local hit rate in each level is H1=0.9 (L1-cache), H2=0.8 (L2-cache), and H3
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央105硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Suppose you want to perform the following executions:
+<div class="transcript"><div class="original-text">(5 pts.) Suppose you want to perform the following executions:
 
 (a) 100 sums of scalar variables which can only be performed sequentially
 (b) A matrix sum of a pair of two-dimensional arrays, size 1000 by 1000.
 
 What speedup do you get with 1000 processors (compared with only one processor)?
 
-(A) 900 (B) 909 (C) 919 (D) 929 (E) 939</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 900 (B) 909 (C) 919 (D) 929 (E) 939</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>先做 100 次只能循序的純量加法，再做兩個 1000×1000 矩陣的加總。求 1000 顆處理器相對於單顆的加速比。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (B) 約 909。</p>
 <p>把每次加法當成相同單位，忽略通訊與排程成本。單核心做 100+1,000,000 次。矩陣加法每格獨立，可平均分配給 1000 顆，每顆做 1000 次；循序 100 次仍必須單獨完成。加速比 1,000,100/1100≈909.18。</p>
@@ -135,13 +149,15 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p02.webp" alt="中央105硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央105硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Compute the clock cycle per instruction (CPI) for the following instruction mix. The mix includes 20% loads, 20% stores, 35% R-format operations, 20% branches, and 5% jumps. The number of clock cycles for each instruction class is listed as follows: 4 cycles for loads, 4 cycles for stores, 4 cycles for R-format instructions, 3 cycles for branches, 3 cycles for jumps.
+<div class="transcript"><div class="original-text">(5 pts.) Compute the clock cycle per instruction (CPI) for the following instruction mix. The mix includes 20% loads, 20% stores, 35% R-format operations, 20% branches, and 5% jumps. The number of clock cycles for each instruction class is listed as follows: 4 cycles for loads, 4 cycles for stores, 4 cycles for R-format instructions, 3 cycles for branches, 3 cycles for jumps.
 
-(A) 3.15 (B) 3.25 (C) 3.5 (D) 3.75 (E) 3.9</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 3.15 (B) 3.25 (C) 3.5 (D) 3.75 (E) 3.9</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>load、store、R-format、branch、jump 的比例是 20%、20%、35%、20%、5%，各需 4、4、4、3、3 拍，求 CPI。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (D) 3.75。</p>
 <p>前三類合計 75%，每條 4 拍；其餘 25%，每條 3 拍。平均 0.75×4+0.25×3=3.75。</p>
@@ -150,9 +166,9 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央105硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">Multiple choice (多選題，每個選項單獨計分，答錯一個選項倒扣 1 分)
+<div class="transcript"><div class="original-text">Multiple choice (多選題，每個選項單獨計分，答錯一個選項倒扣 1 分)
 
 (5 pts.) Which of the following statements are correct?
 
@@ -160,9 +176,11 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 (B) In a pipelined system, forwarding can eliminate all the data hazards.
 (C) A write-through cache and a write-back cache will have the same miss rate.
 (D) In the analysis using 3C miss model, a cache miss will be classified as one of the three types of misses, i.e. compulsory miss, conflict miss and capacity miss.
-(E) Given a 32-bit long address, if a page size is 8K bytes, the virtual page number is of 19 bits long.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Given a 32-bit long address, if a page size is 8K bytes, the virtual page number is of 19 bits long.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷五項關於 TLB miss 後的頁表與快取命中、轉送能否消除所有資料危障、兩種寫入策略的失誤率、3C 分類、32 位址搭配 8 KiB 頁面的 VPN 位元數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 只改寫回時機、其他快取策略保持一致才可保證 (C)。</p>
 <p><strong>答案：</strong> (A)(D)(E)，其餘策略相同時也選 (C)。</p>
@@ -174,9 +192,9 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p03.webp" alt="中央105硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央105硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) For the C code A = B + C; Which of the following are correct.
+<div class="transcript"><div class="original-text">(5 pts.) For the C code A = B + C; Which of the following are correct.
 
     (A) The accumulator style assembly would be
         Load  Address(B)
@@ -196,9 +214,11 @@ What speedup do you get with 1000 processors (compared with only one processor)?
         Load  R1, Address(A)
         Add   R2, R1, Address(B)
         Store Address(C), R2
-    (E) None of the above is correct.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+    (E) None of the above is correct.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對 C 敘述 A=B+C，判斷題列累加器、記憶體對記憶體、堆疊、暫存器對記憶體的四段組合語言。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (A)。</p>
 <p>(A) Load B 到累加器、Add C 到同一累加器、Store A，順序及目的正確。(B) 結果雖正確，但加法的三個運算元都是暫存器，因此是 load/store 形式。(C) 原碼把 A 和 B 相加後寫 C；應 push B、push C、add、pop A。(D) 雖然 Add 可用暫存器與記憶體的運算元，原碼同樣讀 A、B 並把結果寫 C。</p>
@@ -207,17 +227,19 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央105硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) What of the following statements are true?
+<div class="transcript"><div class="original-text">(5 pts.) What of the following statements are true?
 
 (A) Using registers is more efficient for a compiler than other forms of internal storage.
 (B) Load interlock can be resolved by forwarding hardware.
 (C) For a cache with write through strategy, read misses might result in writes.
 (D) Compilers can schedule the instructions to avoid unnecessary hazards
-(E) None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷暫存器配置效率、轉送能否解決 load interlock、寫穿快取的讀取未命中是否可能導致寫入、編譯器能否排程避開多餘危障。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 把 (C) 的寫入理解為下層記憶體寫回；讀取未命中仍會回填快取。</p>
 <p><strong>答案：</strong> 教科書慣例下為 (A)(D)。</p>
@@ -227,9 +249,9 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p04.webp" alt="中央105硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Assume the following execution time for different operations: MUL takes 6 cycles, DIV takes 15 cycles, and ADD and SUB both take 1 cycle to complete. The instructions are issued into the pipeline in order, but out of order execution and completion is allowed. What hazards will be encountered when executing this code sequence?
+<div class="transcript"><div class="original-text">(5 pts.) Assume the following execution time for different operations: MUL takes 6 cycles, DIV takes 15 cycles, and ADD and SUB both take 1 cycle to complete. The instructions are issued into the pipeline in order, but out of order execution and completion is allowed. What hazards will be encountered when executing this code sequence?
 
     MUL F1, F3, F2
     ADD F2, F7, F8
@@ -241,9 +263,11 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 (B) There will be a data hazard when the ADD instruction is executed.
 (C) There will be a data hazard when the SD instruction is executed
 (D) There will be a data hazard when the DIV instruction is executed.
-(E) A Write After Read (WAR) hazard is possible when SUB instruction completes execution.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) A Write After Read (WAR) hazard is possible when SUB instruction completes execution.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依序發出但可亂序執行和完成，MUL 需 6 拍，DIV 15 拍，ADD/SUB 1 拍。判斷五指令序列中 ADD、SD、DIV 的資料危障及 SUB 完成時的 WAR。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 區分靜態相依與實際停頓，後者取決於讀取、轉送及寫回時機。</p>
 <p><strong>答案：</strong> 必須處理 (D)，無更名且延後讀取時有 (E)；(B)(C) 有相依，是否變成危障視時序。</p>
@@ -253,17 +277,19 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央105硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Which of the following instructions should be sensitive in a VM executes native instructions?
+<div class="transcript"><div class="original-text">(5 pts.) Which of the following instructions should be sensitive in a VM executes native instructions?
 
 (A) Set value of timer.
 (B) Read the clock.
 (C) Clear memory.
 (D) Issue a trap instruction.
-(E) Disable interrupts.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Disable interrupts.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>VM 原生執行指令時，判斷設定計時器、讀時鐘、清記憶體、發出 trap、停用中斷哪些是敏感操作。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 是否須截獲 trap 取決於原生指令會進入宿主還是由硬體虛擬化至客體。</p>
 <p><strong>答案：</strong> (A)(B)(E)；若 trap 會進入宿主管理狀態，(D) 也需處理。</p>
@@ -273,9 +299,9 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央105硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Consider the following segment table:
+<div class="transcript"><div class="original-text">(5 pts.) Consider the following segment table:
 
     Segment   Base   Length
     0         219    600
@@ -286,9 +312,11 @@ What speedup do you get with 1000 processors (compared with only one processor)?
 
 What are the physical addresses reference in the following item will cause an illegal address trap to OS for the following logical addresses?
 
-(A) 0,830 (B) 1,10 (C) 2,104 (D) 3,350 (E) 4,112</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0,830 (B) 1,10 (C) 2,104 (D) 3,350 (E) 4,112</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用題列段表判斷五個 (段號,偏移) 中哪些會引發非法位址 trap，並換算有效位址。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (A)(C)(E) 越界；(B)=2310，(D)=1677。</p>
 <p>偏移必須滿足 0≤offset&lt;length。830≥600、104≥100、112≥96，分別是段 0、2、4 的越界請求。段 1 偏移 10&lt;14，實體位址 2300+10=2310。段 3 偏移 350&lt;580，實體位址 1327+350=1677。</p>
@@ -297,9 +325,9 @@ What are the physical addresses reference in the following item will cause an il
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央105硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Consider a demand-paging system with the following time-measured utilizations:
+<div class="transcript"><div class="original-text">(5 pts.) Consider a demand-paging system with the following time-measured utilizations:
 
 CPU utilization 20%, Paging disk 97.7%, Other I/O devices 5%
 
@@ -309,9 +337,11 @@ Which (if any) of the following will (probably) improve CPU utilization?
 (B) Install a bigger paging disk.
 (C) Increase the degree of multiprogramming.
 (D) Decrease the degree of multiprogramming.
-(E) Install more main memory.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Install more main memory.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU 使用率 20%、分頁磁碟 97.7%、其他 I/O 5%。判斷提高 CPU 速度、增加分頁磁碟容量、增減多工程度、增加主記憶體哪些較可能提高 CPU 使用率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (D)(E)。</p>
 <p>高分頁磁碟利用率和低 CPU 使用率指出多數時間可能花在缺頁。降低同時執行的行程數可讓剩餘行程取得較多頁框；增加 RAM 也能容納更多工作集。增加多工程度會進一步競爭頁框；提高 CPU 速度不直接減少分頁等待，磁碟容量變大也不等於每次 I/O 變快。</p>
@@ -322,17 +352,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p05.webp" alt="中央105硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央105硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Spinlock synchronization schemes are “not” appropriate in which system?
+<div class="transcript"><div class="original-text">(5 pts.) Spinlock synchronization schemes are “not” appropriate in which system?
 
 (A) Single processor system
 (B) Multi core system
 (C) Multi-processor system
 (D) Multiple computer system
-(E) Real Time system</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Real Time system</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>單處理器、多核心、多處理器、多電腦、即時系統中，哪些環境不適合一般自旋鎖？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 單處理器忙等及無共享記憶體的多電腦不適合一般 spinlock；即時情境須看等待上界。</p>
 <p><strong>答案：</strong> 典型判斷為 (A)(D)，等待無上界的即時系統也不宜 (E)。</p>
@@ -342,17 +374,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央105硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Which of the following programming techniques and structures are good for a demand-paged environment?
+<div class="transcript"><div class="original-text">(5 pts.) Which of the following programming techniques and structures are good for a demand-paged environment?
 
 (A) Stack
 (B) Hashed symbol table
 (C) Sequential search
 (D) Binary search
-(E) pure code</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) pure code</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷堆疊、雜湊符號表、循序搜尋、二元搜尋及純程式碼哪些有利於需求分頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以空間／時間區域性和程式頁共享判斷；單次搜尋的缺頁數也依資料布局而異。</p>
 <p><strong>答案：</strong> 按典型的區域性與共享原則選 (A)(C)(E)。</p>
@@ -362,17 +396,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央105硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) A program initializes a global variable X to zero, and spawns three threads. Each of the three threads reads X, increases it by one, and then stores the result back. What are the possible values of X when all threads terminate?
+<div class="transcript"><div class="original-text">(5 pts.) A program initializes a global variable X to zero, and spawns three threads. Each of the three threads reads X, increases it by one, and then stores the result back. What are the possible values of X when all threads terminate?
 
 (A) X=0.
 (B) X=1.
 (C) X=2.
 (D) X=3.
-(E) None of the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>X 初值 0，三個執行緒分別讀 X、加一、寫回。所有執行緒完成時 X 可為哪些值？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 使用題意的讀、加、寫交錯模型。</p>
 <p><strong>答案：</strong> (B)(C)(D)，即 1、2、3。</p>
@@ -382,17 +418,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央105硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Choose the correct statements from the multiple choices regarding context switching.
+<div class="transcript"><div class="original-text">(5 pts.) Choose the correct statements from the multiple choices regarding context switching.
 
 (A) Context switch time is independent of hardware support.
 (B) Switching between threads of a single process is faster than switching between two separate processes.
 (C) A spinlock will ultimately result in a context switch when a process must wait on a lock.
 (D) Context of a process is represented in the PCB.
-(E) None of the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷硬體是否影響切換成本、同一行程的執行緒切換是否較快、自旋鎖等待是否必觸發上下文切換，以及 PCB 是否表示行程上下文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 同一行程的執行緒切換通常較快，實際延遲也依實作與工作集而異。</p>
 <p><strong>答案：</strong> (B)(D)，(B) 採一般比較。</p>
@@ -404,17 +442,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p06.webp" alt="中央105硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="中央105硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Choose the correct statements from the multiple choices regarding deadlock.
+<div class="transcript"><div class="original-text">(5 pts.) Choose the correct statements from the multiple choices regarding deadlock.
 
 (A) If the resource allocation graph contains a cycle, a deadlock exists.
 (B) Banker&#x27;s algorithm for resource allocation deals with deadlock avoidance.
 (C) There are no deadlocks if the system is in safe state.
 (D) Process termination is used for deadlock prevention.
-(E) None of the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷資源配置圖有環是否必死結、銀行家演算法屬於何種方法、安全狀態是否沒有死結、終止行程是否為預防。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (B)(C)。</p>
 <p>單實例資源的配置圖有環才可直接判定死結；有多實例時，第三個行程可能釋放循環中所需的另一個實例，讓環解除。(B) 銀行家在核准請求前檢查下一狀態是否安全，屬於避免。(C) 安全狀態存在一個讓每個行程依序取得所需資源並完成的順序，因此目前沒有死結。(D) 終止行程解除已形成的死結屬復原，預防則事先破壞一個必要條件。</p>
@@ -423,17 +463,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="中央105硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Choose the correct statements from the multiple choices regarding Linux.
+<div class="transcript"><div class="original-text">(5 pts.) Choose the correct statements from the multiple choices regarding Linux.
 
 (A) atd is the daemon that deals with command to be executed a single time.
 (B) cron is the daemon responsible for executing scheduled and recurring commands.
 (C) init is the parent of all processes.
 (D) systemd allows more processing to be done concurrently or in parallel during system booting.
-(E) None of the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 atd 是否執行單次排程、cron 是否執行排定及週期命令、init 是否為所有行程的父行程、systemd 是否能並行啟動。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> init 是一般使用者空間行程樹的根，並非所有 Linux 行程的直接父行程。</p>
 <p><strong>答案：</strong> (A)(B)(D)；(C) 作為使用者空間祖先的教材簡稱時也可選。</p>
@@ -443,17 +485,19 @@ Which (if any) of the following will (probably) improve CPU utilization?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q21及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94_p07.webp" alt="中央105硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_105_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5 pts.) Choose the correct statements from the multiple choices regarding IPv6.
+<div class="transcript"><div class="original-text">(5 pts.) Choose the correct statements from the multiple choices regarding IPv6.
 
 (A) In IPv6, routers are not allowed to fragment packets.
 (B) Fragment header does not exist in IPv6 protocol.
 (C) IPv6 does not support Anycast.
 (D) 2001:DB8:2de::e13 is a legal IPv6 address.
-(E) None of the above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 IPv6 路由器能否分段、是否存在 Fragment Header、是否支援 Anycast，以及 2001:DB8:2de::e13 是否為合法位址。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (A)(D)。</p>
 <p>IPv6 只允許來源節點分段，路由器發現封包過大時可回報 ICMPv6 Packet Too Big，來源可用 Fragment Header，因此 (A) 真而 (B) 假。IPv6 支援 anycast，故 (C) 假。:: 只用一次，可將 2001:DB8:2de::e13 展開成 2001:0db8:02de:0000:0000:0000:0000:0e13，恰為八組，每組最多四個十六進位數字。<a href="https://datatracker.ietf.org/doc/html/rfc8200">IPv6 規格 RFC 8200</a> <a href="https://datatracker.ietf.org/doc/html/rfc4291">IPv6 定址 RFC 4291</a></p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

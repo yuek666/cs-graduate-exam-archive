@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山113｜軟體逐題詳解</h1>
 <p>本卷共8題，已逐題分析全部題號。 其中7題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,9 +21,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山113軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. What is printed by each ofthe following C program?
+<div class="transcript"><div class="original-text">1. What is printed by each ofthe following C program?
 (a) ( 5 % )
 主 n 七 d = 48 ;
 printf(&quot;%d \n
@@ -42,9 +44,11 @@ b=max 【 m 主 ♂ 十丄 , right) ;
 cout &lt; &lt; b &lt; &lt; endl;
 return b;
 int maxn ㄑ )
-max ( 1 , 5 ),</code></pre></details>
-<h3>3. 題目翻譯</h3>
+max ( 1 , 5 ),</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>各程式印出什麼？(a)int d=48; printf(&quot;%d \n&quot;,(d&amp;(-d+1))+3); &amp;是bitwise AND。(b)x[]={8,5,3,9,7,4,6,2}；max(left,right)令mid=(left+right)/2採整數除法，若left==right，b=x[mid]；否則先c=max(left,mid)，若c&gt;max(mid+1,right)則b=c，否則b=max(mid+1,right)。每次呼叫都cout&lt;&lt;b&lt;&lt;endl後return b。main呼叫max(1,5)。完整程式標點見原圖，尤其右子呼叫在條件與else重複出現。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)19；(b)逐行為5、3、5、9、9、9、7、4、7、9。</strong></p>
 <p>(a)採一般二補數int，d=48=…00110000₂，−d+1=−47=…11010001₂，AND為…00010000₂=16，加3印19。原式是−d+1，不能誤看成常見的d&amp;−d。</p>
@@ -56,16 +60,18 @@ max ( 1 , 5 ),</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山113軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%)Atwo-dimensional arrayNstoresthenonnegatrve integerswiththe (t) 「 le showninthefollowtng
+<div class="transcript"><div class="original-text">2. (10%)Atwo-dimensional arrayNstoresthenonnegatrve integerswiththe (t) 「 le showninthefollowtng
 table. For example, ㄒ 0 亅网 = 0 , then Ⅳ 卩亅 = 3 , Ⅳ = 4 , Ⅳ 卩 Ⅱ 0 亅 = 2 , and so on. Please present
 fomula forthevalue stored inNT11[Jl, expressed in terms 0 &amp; andj.
 一 0 一 1 丄 OO 0 , 一
 1-1 1 , 1 • 1
-一 , 0 / OO O</code></pre></details>
-<h3>3. 題目翻譯</h3>
+一 , 0 / OO O</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>二維陣列N以原表規律存非負整數。表格前5列依次[0,3,4,15,16]、[1,2,5,14,17]、[8,7,6,13,18]、[9,10,11,12,19]、[24,23,22,21,20]，向右、向下延伸。求N[i][j]以i,j表示的公式。原題例句另印N[0][0]=0、N[0][1]=3、N[0][2]=4、N[1][0]=2，最後一值與表格不同，照錄。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：原表格與例句N[1][0]=2矛盾；以下以完整表格為準，表格N[1][0]=1、N[1][1]=2。</strong>令k=max(i,j)，i,j≥0，逐圈編號的公式為</p>
 <pre><code data-language="text">若k為偶數：
@@ -80,12 +86,14 @@ fomula forthevalue stored inNT11[Jl, expressed in terms 0 &amp; andj.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山113軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Please indicate whether each of the following sorting algorithms is a stable sort or not: bubble
-sort, heap sort, quick sort, merge sort, radix sort.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. (10%) Please indicate whether each of the following sorting algorithms is a stable sort or not: bubble
+sort, heap sort, quick sort, merge sort, radix sort.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>逐一指出bubble sort、heap sort、quick sort、merge sort、radix sort是否stable。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：Bubble穩定、Heap不穩定、Quick不穩定、Merge穩定、Radix穩定（標準實作）。</strong>穩定表示相同key的records保留輸入相對次序。</p>
 <p>Bubble只在前者嚴格大於後者時相鄰交換，等值不交叉。Heap的root與末元素長距離交換、Quick的典型原地partition都可能翻轉同key順序。Merge在相等時先取左run就穩定。標準LSD Radix每一位都用stable distribution，逐位保留已排的低位順序；若換成不穩定的子排序，就不保證這個性質。這是標準演算法版本的判斷，特製stable quicksort不在此慣例內。</p>
@@ -96,9 +104,9 @@ sort, heap sort, quick sort, merge sort, radix sort.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山113軟體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山113軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 4. A large block with a height of 2 units and a width of m units, denoted by 2 x m, can be decomposed
 into small pieces of two possible types: L-shape (with three units) and square (with one unit). For
 example, a block of 2 x I has only one decomposition method, which is decomposed into two squares.
@@ -114,9 +122,11 @@ and d ( 2 ) = 5. We also assume that 0 ) = 1.
 (a) ( 5 % ) What is value 。 f 3 ) ?
 (b) ( 10 % ) We can express d(m) with arecurrence formula. ) = a x d(m-l) ÷ b x 一 2 ) + c × -
 3 ) , for &quot; 2 ~ 4. What are the values of ld c?
-囗田丨</code></pre></details>
-<h3>3. 題目翻譯</h3>
+囗田丨</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>2×m長方形可用面積3的L形及面積1的正方形鋪滿，L允許原圖所示各方向。d(m)為鋪法數，d(0)=1、d(1)=1、d(2)=5。(a)求d(3)；(b)m≥4時d(m)=a·d(m−1)+b·d(m−2)+c·d(m−3)，求a,b,c。五種2×2鋪法完整保留原圖。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)d(3)=11；(b)a=1、b=4、c=2。</strong>允許L形旋轉成四個方向，與原圖d(2)=5一致。</p>
 <p>以左至右鋪各column，令Aₘ為已處理m欄且下一欄未被占的狀態；Bₘ為下一欄只有上格預占的狀態，依上下對稱亦等於只有下格預占的數目；Cₘ為下一欄兩格均被預占。列舉第一個未填格可放的單格或L，得</p>
@@ -131,12 +141,14 @@ A₀=1，B₀=C₀=0，d(m)=Aₘ。</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山113軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (a) (6%)Expla1n the three methods to translate addresses in a real-time system.
-(b) ( 4 % ) Whatis the differencebetweennon-maskable and maskable interrupts?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5. (a) (6%)Expla1n the three methods to translate addresses in a real-time system.
+(b) ( 4 % ) Whatis the differencebetweennon-maskable and maskable interrupts?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)解釋real-time system的三種位址轉換方法。(b)non-maskable interrupts與maskable interrupts有何差異？原題未列出三方法名稱，若需假設應先明列。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)compile-time、load-time、execution-time binding；(b)maskable可依控制位遮罩，non-maskable不受一般中斷遮罩控制。</strong>原題未列三方法名稱，此處依OS記憶體管理常見的三個位址繫結時機作答。</p>
 <div class="tablewrap"><table><thead><tr><th>繫結時機</th><th>轉換方式與限制</th></tr></thead><tbody><tr><td>Compile time</td><td>執行位置預先已知，編譯產absolute addresses；位置改變通常需重編</td></tr><tr><td>Load time</td><td>產relocatable code，loader載入時依起始實體位址重定位；載入後不能任意搬移而不重定位</td></tr><tr><td>Execution time</td><td>程式使用logical/virtual addresses，每次由MMU以base/limit或page table/TLB動態轉換；可在執行中搬移</td></tr></tbody></table></div>
@@ -147,18 +159,20 @@ A₀=1，B₀=C₀=0，d(m)=Aₘ。</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山113軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (a) ( 6 % ) Given five processes arriving attime 0 , processes PI, P2, P3, P4, and P5 have burst times 0
+<div class="transcript"><div class="original-text">6. (a) ( 6 % ) Given five processes arriving attime 0 , processes PI, P2, P3, P4, and P5 have burst times 0
 10 , 1 , 2 , 1 , and 5 and are assigned W1th priority of 3 , 1 , 3 , 4 , and 2 , respectively. A smaller priorrty
 number indicates a higher prtority. Calculate the average waltlng time ofprocesses using the round-
 robin (with quantum = 1), the shortestjob first, andthe non-preemptive priority scheduhng schemes.
 (b) ( 4 % ) Suppose that the memory access time is 150 nanoseconds andthe average page fault time is
 60 , 000 nanoseconds. What is the expectedpage faultrateto keep the effective access time for demand
 pagmg lower than 175 nanoseconds?
-40t 司 n listthe c c &quot; 0 2 0 wer ; otherwise, opo will awarded.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+40t 司 n listthe c c &quot; 0 2 0 wer ; otherwise, opo will awarded.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)P1到P5全部於0到達，burst依次10,1,2,1,5，priority依次3,1,3,4,2，小數字優先。算RR quantum1、SJF、非搶占priority的平均waiting time。(b)memory access150ns、平均page-fault time60000ns，要求demand paging的EAT&lt;175ns，page-fault rate需低於多少？必須列計算，僅答案不給分。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)RR平均5.4、SJF平均3.2、非搶占priority平均8.2；(b)p&lt;1/2394≈0.00041771，約0.041771%。</strong>全部到達0，忽略context-switch成本；同priority依原P1到P5順序。</p>
 <p>RR quantum1的執行順序逐個時間單位為P1,P2,P3,P4,P5,P1,P3,P5,P1,P5,P1,P5,P1,P5，之後P1連跑至19。完成時間C=(19,2,7,4,14)，等待W=C−burst=(9,1,5,3,9)，平均27/5。</p>
@@ -170,16 +184,18 @@ pagmg lower than 175 nanoseconds?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山113軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 10 % ) For each transaction Ti in the system, we associate a unique timestamp TS(Ti). Each data item
+<div class="transcript"><div class="original-text">7. ( 10 % ) For each transaction Ti in the system, we associate a unique timestamp TS(Ti). Each data item
 Q is aISO associated with two timestamp values: I) W-timestamp(Q) is the largest timestamp ofany
 fransaction that successfully executed write(Q), and 2 ) R-timestamp(Q) denotesthe largestümestamp
 Of any transaction that successfully executed read(Q). PIease show how the timestamp ordering
 protocol operates to check if a non-serial schedule is conflict serializable.
-[Hmt] You c IS ow ow p o co / op 尸 e when r a issuesread(Q) andwrite (Q)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Hmt] You c IS ow ow p o co / op 尸 e when r a issuesread(Q) andwrite (Q)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>每個transaction Tᵢ有唯一timestamp TS(Tᵢ)。Data item Q有W-timestamp(Q)，為成功write(Q)的最大交易timestamp；R-timestamp(Q)為成功read(Q)的最大timestamp。說明timestamp ordering protocol如何運作，使非串行schedule具conflict serializability。提示可分別說明readᵢ(Q)、writeᵢ(Q)的檢查。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：按交易時間戳排序衝突操作；違反既有較新操作時rollback並以新時間戳重啟。</strong>設t=TS(Tᵢ)，R(Q)、W(Q)分別為已成功讀／寫Q的最大timestamp。</p>
 <pre><code data-language="text">readᵢ(Q)：
@@ -197,9 +213,9 @@ writeᵢ(Q)：
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山113軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 · ( 20 % ) Fill-in questlons ( 2 pomts each)
+<div class="transcript"><div class="original-text">8 · ( 20 % ) Fill-in questlons ( 2 pomts each)
 (a) Eachthreadhas a
 tO mdicate the address ofthe next instruction to be executed.
 (b)Any solutionto the critical-sectionproblem has to meet three requrements, includingmutual
@@ -220,9 +236,11 @@ and256 bits and works on 128-bitblocks.
 (j)A
 V1rus attemptsto avoid detection bymodifyingparts ofthe systemthat could be used to
 detect it.
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>填10格：(a)thread的____指下一指令位址；(b)critical-section解法須mutual exclusion、progress及____；(c)____ buffer可當page table的cache；(d)____ unit把logical pages映到physical frames；(e)____表示paging時間多於execution；(f)含file system的實體稱____；(g)RAID6採____ redundancy；(h)RBAC的____是執行syscall或其option的權利；(i)AES keys128、____、256bits，block128bits；(j)____ virus修改可用來偵測它的system部分以避偵測。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案依(a)至(j)：program counter、bounded waiting、translation lookaside、memory-management、thrashing、volume、P+Q／dual-parity、privilege、192、stealth。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>格</th><th>填入及理由</th></tr></thead><tbody><tr><td>a</td><td>program counter（PC），記錄thread下一個instruction的位址</td></tr><tr><td>b</td><td>bounded waiting，有界等待，與mutual exclusion、progress構成三要求</td></tr><tr><td>c</td><td>translation lookaside，完整名為translation lookaside buffer（TLB），快取page-table mappings</td></tr><tr><td>d</td><td>memory-management，完整為memory-management unit（MMU），logical page轉physical frame</td></tr><tr><td>e</td><td>thrashing，系統花在paging的時間多於有效執行</td></tr><tr><td>f</td><td>volume，含file system的儲存實體／邏輯單位，未必整顆physical disk</td></tr><tr><td>g</td><td>P+Q（dual-parity）redundancy，RAID6使用兩組獨立冗餘資訊</td></tr><tr><td>h</td><td>privilege，執行system call或其特定選項的權利</td></tr><tr><td>i</td><td>192，AES key sizes為128/192/256，block固定128bits</td></tr><tr><td>j</td><td>stealth，修改可供偵測的system部分以隱藏感染；polymorphic偏重改自身表示，不是本句所指</td></tr></tbody></table></div></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

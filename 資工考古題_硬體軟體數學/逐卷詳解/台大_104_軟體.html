@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大104｜軟體逐題詳解</h1>
 <p>本卷共6題，已逐題分析全部題號。 其中3題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/104/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(30 points) In this problem, and this problem only, please choose among the following items and show your answers by the item labels.
+<div class="transcript"><div class="original-text">(30 points) In this problem, and this problem only, please choose among the following items and show your answers by the item labels.
 
 [A] O(1)   [B] O(n)   [C] O(log n)   [D] O(n log n)
 
@@ -47,9 +49,11 @@ Besides the useful singly linked list, doubly linked list is a more continent da
     Search(L,k)    (7)                 (8)
     Remove(L,p)    (9)                 (10)
 
-Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) removes a node pointed by pointer p from L.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) removes a node pointed by pointer p from L.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 A=O(1)、B=O(n)、C=O(log n)、D=O(n log n) 中，填陣列／單向串列 vector 的 Access、Insert、Delete，以及單／雙向串列的 Search 和 Remove。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1)–(10) 依序 A,B,B,B,B,B,B,B,B,A。</p>
 <p>陣列可由索引直接算位址，Access 常數。題設陣列沒有備用容量，增減需配置新陣列並搬動元素，最壞線性。單向鏈結串列按索引操作需沿鏈找到節點或其前驅，最壞線性；定位後改鏈是常數。以鍵 Search 時，無額外索引的單向與雙向串列都可能掃遍。給節點 p 的 Remove，雙向可從 p 直接找前後節點並更新頭尾，單向可能需從頭找 p 的前驅。即使複製後繼內容的技巧可處理部分節點，也不能刪尾端且不保留 p 的原物件身分。</p>
@@ -58,9 +62,9 @@ Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) rem
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20 points) Please answer the following short questions about trees. (Note: You do NOT need to prove the results.)
+<div class="transcript"><div class="original-text">(20 points) Please answer the following short questions about trees. (Note: You do NOT need to prove the results.)
 
 (1) (2 points) What is the maximum number of nodes on level i of a binary tree?
 (2) (2 points) What is the maximum number of nodes in a binary tree of depth k?
@@ -76,9 +80,11 @@ Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) rem
 
 (7) (2 points) In order to access the tree nodes quickly, the binary tree in the previous question is stored level-by-level in a one-dimensional array A[1..n]. What are the indices of nodes g and j within the array?
 (8) (2 points) Draw the binary tree if the preorder sequence is [1,2,3,4,5,6,7] and the inorder sequence is [2,4,3,1,6,5,7].
-(9) (2 points) Draw the binary tree if the postorder sequence is [7,4,2,5,6,3,1] and the inorder sequence is [7,4,2,1,5,3,6].</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(9) (2 points) Draw the binary tree if the postorder sequence is [7,4,2,5,6,3,1] and the inorder sequence is [7,4,2,1,5,3,6].</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>答二元樹層和深度上界、葉數、完全樹深度、空鏈結、左子右兄弟圖、層序索引，以及由題給前／後序和中序還原兩棵樹。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 列出根層號兩種慣例；陣列以題示 A[1..n] 採無空位層序。</p>
 <p><strong>答案：</strong> 以根層 0：2ⁱ、2^(k+1)−1、n₀=n₂+1、⌊log₂n⌋、n+1；g=7、j=10。</p>
@@ -93,11 +99,13 @@ Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) rem
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6 points) Please use a stack to illustrate how to evaluate the postfix expression “62/3-42*+” step by step. Please draw the stack status after each step.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(6 points) Please use a stack to illustrate how to evaluate the postfix expression “62/3-42*+” step by step. Please draw the stack status after each step.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>逐步畫出堆疊求後序式 62/3-42*+。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 8。</p>
 <p>由底到頂，依序讀入 token 6、2、/、3、−、4、2、*、+。堆疊依序為 [6]、[6,2]、[3]、[3,3]、[0]、[0,4]、[0,4,2]、[0,8]、[8]。每個運算先彈出右運算元，再彈左運算元，除法與減法也遵守這個順序。</p>
@@ -106,15 +114,17 @@ Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) rem
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8 points) Please answer the following short questions about quick sort. (Note: Do NOT use the table in Question 1)
+<div class="transcript"><div class="original-text">(8 points) Please answer the following short questions about quick sort. (Note: Do NOT use the table in Question 1)
 
 (1) (3 points) What is the average time complexity of quick sort on n numbers?
 (2) (3 points) What is the worst-case time complexity of quick sort on n numbers?
-(3) (2 points) For using quick sort towards a non-decreasing sequence, if quick sort is implemented by always choosing the first component as the midpoint, for all permutations of {1,2,…,6}, what is the permutation that exhibits the worst case behavior of quick sort?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) (2 points) For using quick sort towards a non-decreasing sequence, if quick sort is implemented by always choosing the first component as the midpoint, for all permutations of {1,2,…,6}, what is the permutation that exhibits the worst case behavior of quick sort?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求 quicksort 平均與最壞時間，並給固定選第一元素為 pivot 時 {1,…,6} 的最壞排列。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 首元素 pivot 下給一組最壞排列，最壞排列通常並不唯一。</p>
 <p><strong>答案：</strong> (1) Θ(n log n)；(2) Θ(n²)；(3) 1,2,3,4,5,6 是一例。</p>
@@ -124,15 +134,17 @@ Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) rem
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(18 points) (Note: You do NOT need to prove the results.) Prim’s algorithm can be used for producing a minimum spanning tree. The essence of the algorithm involves greedily searching for a vertex that is connected by the lightest edge to but is not within the current tree. When running Prim’s algorithm on a graph with V vertices and E=O(V^1.5) edges stored with the adjacency list representation, what is the worst case asymptotic time complexity of the algorithm with respect to V if
+<div class="transcript"><div class="original-text">(18 points) (Note: You do NOT need to prove the results.) Prim’s algorithm can be used for producing a minimum spanning tree. The essence of the algorithm involves greedily searching for a vertex that is connected by the lightest edge to but is not within the current tree. When running Prim’s algorithm on a graph with V vertices and E=O(V^1.5) edges stored with the adjacency list representation, what is the worst case asymptotic time complexity of the algorithm with respect to V if
 
 (1) (6 points) no other data structures are used
 (2) (6 points) a loser tree is used to store the vertices, where the leaves hold the smallest direct edge length to the current tree (or ∞ if a direct edge does not exist or the vertex is within the current tree)
-(3) (6 points) a Fibonacci heap is used to store the vertices</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) (6 points) a Fibonacci heap is used to store the vertices</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>鄰接串列圖有 V 頂點、E=O(V^1.5)。求 Prim 以一般掃描、loser tree、Fibonacci heap 三種方式的最壞漸近時間上界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 基準採無優先佇列的線性掃 key，若完全重掃鄰接邊另列成本。</p>
 <p><strong>答案：</strong> (1) O(V²)；(2) O(V^1.5 log V)；(3) O(V^1.5)。</p>
@@ -142,15 +154,17 @@ Here Search(L,k) returns the object whose key equals k in L, and Remove(L,x) rem
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_104_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(18 points) (Note: You do NOT need to prove the results.) The recursive closest-point finding algorithm is a classic divide and conquer algorithm for finding closest points on a Euclidean plane. The algorithm recursively separates the set of points to two equal-sized subsets according to their x-axis, and find the closest points within the subsets as well as between the subsets. For a set of N points, what is the asymptotic time complexity of the algorithm with respect to N if
+<div class="transcript"><div class="original-text">(18 points) (Note: You do NOT need to prove the results.) The recursive closest-point finding algorithm is a classic divide and conquer algorithm for finding closest points on a Euclidean plane. The algorithm recursively separates the set of points to two equal-sized subsets according to their x-axis, and find the closest points within the subsets as well as between the subsets. For a set of N points, what is the asymptotic time complexity of the algorithm with respect to N if
 
 (1) (6 points) finding the closest points between two size-N/2 subsets take O(N) time
 (2) (6 points) finding the closest points between two size-N/2 subsets take O(N log N) time
-(3) (6 points) finding the closest points between two size-N/2 subsets take O(N²) time</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) (6 points) finding the closest points between two size-N/2 subsets take O(N²) time</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>平面最近點對每次分成兩個等大的點集。跨兩半找最近點若分別花 O(N)、O(N log N)、O(N²)，求整體時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) O(N log N)；(2) O(N log² N)；(3) O(N²)。</p>
 <p>假設一開始依 x 排序 O(N log N)，遞迴分割用索引或線性傳遞，不逐層重新排序。T(N)=2T(N/2)+f(N)。第一種每層工作 O(N)，共 O(log N) 層。第二種第 i 層為 O(N(log N−i))，加總 O(N log² N)。第三種第 i 層為 O(N²/2ⁱ)，幾何級數加總 O(N²)。若各 f 達到相應的 Θ 界，這些也是緊界。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

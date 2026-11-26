@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大103｜硬體逐題詳解</h1>
 <p>本卷共28題，已逐題分析全部題號。 其中9題提供答案與詳解，19題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/103/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. Which one of the following statements about CPU scheduling is correct?
+<div class="transcript"><div class="original-text">1. Which one of the following statements about CPU scheduling is correct?
 (a) A set of processes scheduled have a shorter average turnaround time under RR (Round-Robin) than under FCFS (First-Come First Serve).
 (b) Interactive processes should be assigned to lower priorities because their CPU bursts are short.
 (c) Processes have better response when they are scheduled by RR with a large time quantum.
 (d) Processes scheduled by FCFS suffer the convoy effect and thus the I/O utilization will be low.
-(e) Processes must be migrated among CPUs very frequently for load balancing.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Processes must be migrated among CPUs very frequently for load balancing.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU 排程的五個敘述中選正確者，涉及 RR 與 FCFS 周轉、互動程式優先級、RR 時間片、FCFS 護航效應、跨核遷移。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (d) 描述 FCFS 可能有的 convoy effect。並非任一工作負載都會降低 I/O 利用率。</p>
 <p><strong>答案：</strong> (d)。FCFS 可能產生 convoy effect，降低 I/O 利用率。。</p>
@@ -39,9 +43,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. The following code fragments describe a solution of the bounded-buffer problem. The three variables S1, S2, and S3 are all semaphores. Suppose that the buffer initially has 10 empty slots. What are the correct initial values of the semaphores?
+<div class="transcript"><div class="original-text">2. The following code fragments describe a solution of the bounded-buffer problem. The three variables S1, S2, and S3 are all semaphores. Suppose that the buffer initially has 10 empty slots. What are the correct initial values of the semaphores?
 
 Producer processes:                Consumer processes:
 do {                               do {
@@ -57,9 +61,11 @@ do {                               do {
 (b) S1=1; S2=0; S3=0.
 (c) S1=9; S2=1; S3=1.
 (d) S1=1; S2=10; S3=0.
-(e) S1=0; S2=10; S3=10.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) S1=0; S2=10; S3=10.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有界緩衝區起初有十個空槽。依生產者、消費者的 wait／signal 順序判定 S1、S2、S3 的初值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)，S1=1，S2=10，S3=0。。</p>
 <p>S1 由兩邊在存取緩衝區前 wait、之後 signal，故為互斥號誌，初始 1。S2 由生產者消耗、消費者歸還，是空槽數，初值 10。S3 由生產者增加、消費者取走，是已填項目數，初值 0。</p>
@@ -68,16 +74,18 @@ do {                               do {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Which of the following statement about memory management is incorrect?
+<div class="transcript"><div class="original-text">3. Which of the following statement about memory management is incorrect?
 (a) For a fixed workload, the number of page faults under First-In-First-Out page replacement policy is monotonically decreasing with respect to the number of memory frames on the machine.
 (b) The address space of a process can exceed the total size of installed RAM, system paging files, and swap partitions.
 (c) A memory block allocated via vmalloc() in Linux kernel is not necessarily physically contiguous.
 (d) LRU is a sub-optimal page replacement algorithm
-(e) The TLB cache may require a flush after a page table update</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The TLB cache may require a flush after a page table update</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 FIFO 缺頁單調性、虛擬空間大小、vmalloc 實體連續性、LRU 是否全知最佳、TLB 失效五項敘述中選錯誤。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)。FIFO 可能發生 Belady’s anomaly。。</p>
 <p>以 1,2,3,4,1,2,5,1,2,3,4,5 為參考串，從空頁框開始的 FIFO，3 框缺頁 9 次、4 框缺頁 10 次。(b) 位址空間可含未配置與檔案映射區域，不受 RAM+swap 的同等大小限制。(c) vmalloc 提供虛擬連續的區域，其底層頁可不連續。(d) LRU 不知道未來，OPT 才能依下一次使用作最優替換。(e) 修改映射或權限可能要使舊 TLB 項失效。參考 <a href="https://docs.kernel.org/6.14/core-api/memory-allocation.html">Linux 核心記憶體配置文件</a>。</p>
@@ -88,16 +96,18 @@ do {                               do {
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大103硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. Consider a file system that uses inode-like structure (combined scheme with multilevel indices) to represent files. Disk blocks are 8-KB in size and a pointer to a disk block requires 4 bytes. To record a file, this file system has 12 pointers in the primary index block, composed of 9 direct block pointers, and a single, a double, and a triple indirect block pointers. The space of other indirect index blocks is fully used to store pointers. If we want to access the first to the 5120th logical disk blocks of a file, how many physical disk blocks must be read from the disk? (Hint: please take into account the primary and other index blocks)
+<div class="transcript"><div class="original-text">4. Consider a file system that uses inode-like structure (combined scheme with multilevel indices) to represent files. Disk blocks are 8-KB in size and a pointer to a disk block requires 4 bytes. To record a file, this file system has 12 pointers in the primary index block, composed of 9 direct block pointers, and a single, a double, and a triple indirect block pointers. The space of other indirect index blocks is fully used to store pointers. If we want to access the first to the 5120th logical disk blocks of a file, how many physical disk blocks must be read from the disk? (Hint: please take into account the primary and other index blocks)
 (a) 5120
 (b) 5121
 (c) 5123
 (d) 5125
-(e) None of the above number is correct</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) None of the above number is correct</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>磁碟區塊 8 KiB，指標 4 bytes。主索引有 9 直接及單、雙、三重間接各一指標。讀檔案第 1 至 5120 個邏輯區塊，含索引共讀幾個實體區塊？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 計算冷狀態下讀取的相異區塊，並假設各索引讀一次後可重用，原檔沒有洞。</p>
 <p><strong>答案：</strong> (d)，5125 個。。</p>
@@ -107,18 +117,20 @@ do {                               do {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. A 32bit multiplication can be designed as sequential version (A) in the above figure. The same multiplication function can be achieved by a reduced hardware version (B). In particular, since when a shift is usually faster than addition, a Booth’s algorithm is to find a string of 1’s in multiplier and to replace the sequential additions with an initial subtract from Multiplicand when we see a first 1 and then later add Multiplicand for the test bit after the last 1. Which one of the following statements is incorrect?
+<div class="transcript"><div class="original-text">5. A 32bit multiplication can be designed as sequential version (A) in the above figure. The same multiplication function can be achieved by a reduced hardware version (B). In particular, since when a shift is usually faster than addition, a Booth’s algorithm is to find a string of 1’s in multiplier and to replace the sequential additions with an initial subtract from Multiplicand when we see a first 1 and then later add Multiplicand for the test bit after the last 1. Which one of the following statements is incorrect?
 
 [Figure transcription. (A) sequential version of multiplication: multiplicand shift, ALU, Product Write 64 bits, Control test, Multiplier shift right 32 bits. (B) reduced version with Booth’s multiplication: 32b multiplicand, ALU, 64b product shift/write, and Control test. The ALU feeds the high part of the product and takes a feedback operand from it.]
 (a) The Multiplicand of version (A) has to be a 64-bit register.
 (b) The product register of version (B) has to perform a logical shift right.
 (c) The product register of version (B) has to be initialized with the Multiplier.
 (d) The ALU of version (B) has to be a 64-bit adder (can also perform subtract).
-(e) For a multiplier value 0x00FF0F00, a Booth multiplication will perform only 2 adds, 2 subtracts, and 32 shifts.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) For a multiplier value 0x00FF0F00, a Booth multiplication will perform only 2 adds, 2 subtracts, and 32 shifts.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較原順序乘法與縮減硬體的 Booth 乘法，選出關於被乘數寬度、右移、初值、ALU 寬度及 0x00FF0F00 操作數的錯誤敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷要求單選，但標準二補數 Booth 乘法下 (b)、(d) 都錯。</p>
 <p><strong>答案：</strong> 按標準 Booth 算法，(b) 與 (d) 都錯，原卷沒有唯一錯項。。</p>
@@ -128,18 +140,20 @@ do {                               do {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. A load-use hazard is that the data being loaded by a load instruction is not available yet when it is needed by another dependent instruction. When the hazard detection unit in 5 pipeline stages (IF, ID, EX, MEM, and WB) of MIPS CPU detects a load-use hazard, the CPU will stall for one cycle. Which one of the following statements is incorrect?
+<div class="transcript"><div class="original-text">6. A load-use hazard is that the data being loaded by a load instruction is not available yet when it is needed by another dependent instruction. When the hazard detection unit in 5 pipeline stages (IF, ID, EX, MEM, and WB) of MIPS CPU detects a load-use hazard, the CPU will stall for one cycle. Which one of the following statements is incorrect?
 (a) The detection condition is
     if (ID/EX.MemRead &amp;&amp; ((ID/EX.RegisterRt = IF/ID.RegisterRs) ||
         (ID/EX.RegisterRt = IF/ID.RegisterRt)) )
 (b) Once the hazard is detected and the CPU is stalled, the forwarding logic will be no longer needed.
 (c) Once the hazard is detected, the PC register will be disabled for a new write.
 (d) Once the hazard is detected, the IF/ID register will be disabled from changes.
-(e) The pipeline stages starting from EX stage must be flushed by setting all control signals to 0 (disabling controls).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The pipeline stages starting from EX stage must be flushed by setting all control signals to 0 (disabling controls).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五級 MIPS 偵測 load-use 時停一拍。在偵測條件、轉送、凍結 PC、凍結 IF/ID、置零控制等選項中找錯誤。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (b) 肯定錯；(e) 若解成清除當時全部 EX/MEM/WB 指令也錯，只有對單一氣泡的控制置零才成立。</p>
 <p><strong>答案：</strong> 典型單選是 (b)，停一拍後仍需 forwarding。。</p>
@@ -151,16 +165,18 @@ do {                               do {
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大103硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大103硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Which one of the following statements is correct?
+<div class="transcript"><div class="original-text">7. Which one of the following statements is correct?
 (a) The main reason why CPU’s working frequency does not increases significantly these years is that CPU designers focus to push CPU architecture to multi-core platform.
 (b) The consumed power of a circuit increases linearly with the used working voltage.
 (c) The CPU operating clock rate has not been continuously and significantly improved these years because Moor’s law has become invalidate.
 (d) Consider the issues of integrated circuit manufacturing, manufacturing yield increases as die area decreases.
-(e) The cost per die decreases as manufacturing yield decreases.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The cost per die decreases as manufacturing yield decreases.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>由多核趨勢、電壓功耗、Moore 定律、晶粒面積與良率、以及良率與成本的敘述選正確者。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)。相同製程及缺陷密度下，晶粒越小，良率通常越高。。</p>
 <p>若以隨機缺陷模型估算，面積越大越可能包含缺陷。動態功耗通常近似 αCV²f，對 V 不是線性。時脈成長受功耗、散熱與電壓縮放等制約，多核是設計回應之一。Moore 定律談密度／電晶體數量，不直接決定時脈。良率降低時，每片可賣的良品數減少，單位良品成本反而上升。</p>
@@ -169,16 +185,18 @@ do {                               do {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大103硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. Which one of the following statements is not correct?
+<div class="transcript"><div class="original-text">8. Which one of the following statements is not correct?
 (a) Induction-variable access is an example of temporal locality.
 (b) Array access is an example of spatial locality.
 (c) For a fixed-size cache, initially larger block can reduce miss rate due to spatial locality; however, as block size increases to a certain level, miss rate may increase.
 (d) For cache access scheme, write-through scheme has to write data to memory and data consistency is realized, but CPU has to wait.
-(e) Write buffer scheme is similar to write-through except that write buffer scheme writes data to buffers rather than to memory. CPU also needs to wait for the completion of buffer writing but does not need to wait too long since buffer writing is much faster than memory writing.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Write buffer scheme is similar to write-through except that write buffer scheme writes data to buffers rather than to memory. CPU also needs to wait for the completion of buffer writing but does not need to wait too long since buffer writing is much faster than memory writing.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較迴圈索引和陣列存取的區域性、固定容量時調整區塊大小、write-through 及 write buffer，選不正確敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目混用 write-through 寫入政策與 write buffer。主答依「rather than to memory」的字面，另列其他讀法。</p>
 <p><strong>答案：</strong> 按 (e)「以寫緩衝取代對記憶體的寫入」的字面，選 (e)。這題需說明採用的模型。。</p>
@@ -190,9 +208,9 @@ do {                               do {
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大103硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大103硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. There is a Linux server machine equipped with 16GB RAM running program P. The Linux kernel is patched so that it makes extensive use of on-demand paging. There is no support of pre-paging. Data is loaded from disk to memory either through explicit file system API calls or memory mapping (i.e. page fault handling). Assume that program P is the only major workload on the server and that program P is deterministic (e.g. P might be a benchmark program that applies the same workload on the server every time it gets executed).
+<div class="transcript"><div class="original-text">9. There is a Linux server machine equipped with 16GB RAM running program P. The Linux kernel is patched so that it makes extensive use of on-demand paging. There is no support of pre-paging. Data is loaded from disk to memory either through explicit file system API calls or memory mapping (i.e. page fault handling). Assume that program P is the only major workload on the server and that program P is deterministic (e.g. P might be a benchmark program that applies the same workload on the server every time it gets executed).
 
 The page fault rate per memory access by P during its execution is shown in the following figure. Assume that we now upgrade the server to 512GB RAM and re-run program P. Which of the following outcomes are reasonable?
 [Figure transcription: page fault rate versus time in minutes, with three peaks and termination near minute 6.]
@@ -205,9 +223,11 @@ The page fault rate per memory access by P during its execution is shown in the 
 (d) After adding a sufficient amount of memory, only first-time data loading will cause page faults. As a result, the page faults are concentrated at the beginning of P’s execution. The execution time remains the same because most of P’s page faults are due to first-time data loading. The page faults are shifted but not removed. There will be no time-saving.
 [Graph: a large initial peak, low later fault rate, and termination near the original time.]
 (e) Adding memory effectively removes all page faults. The execution time is reduced because program P’s execution is not interrupted by any page fault.
-[Graph: page fault rate = 0 until termination.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Graph: page fault rate = 0 until termination.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>確定性工作 P 在 16 GB、需求分頁且無預先分頁下有三波缺頁。升到 512 GB，從五種缺頁及完工時間曲線選合理者。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 假設同等冷啟動條件、沒有額外的預先分頁。圖只描繪失誤率，不能唯一確定工作集與重複失誤比例。</p>
 <p><strong>答案：</strong> (a)、(c)。。</p>
@@ -217,16 +237,18 @@ The page fault rate per memory access by P during its execution is shown in the 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大103硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. Which of the following statements about file systems and I/O are correct?
+<div class="transcript"><div class="original-text">10. Which of the following statements about file systems and I/O are correct?
 (a) A file system must be mounted at the root level.
 (b) A single write operation in RAID-5 requires two read and two write block access.
 (c) Data on a disk can be directly moved to memory without CPU intervention through direct-memory-access (DMA) scheme.
 (d) Contiguous allocation is adequate to sequential access but of poor performance for random access.
-(e) Linked allocation does not suffer from the external fragmentation problem.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Linked allocation does not suffer from the external fragmentation problem.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷檔案系統掛載點、RAID-5 小寫入、DMA、連續配置的隨機存取及鏈結配置的外部碎片。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (b) 採單一小區塊且未快取舊資料的 RAID-5 read-modify-write 模型。</p>
 <p><strong>答案：</strong> (b)、(c)、(e)。。</p>
@@ -238,9 +260,9 @@ The page fault rate per memory access by P during its execution is shown in the 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大103硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大103硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. You are so smart to find out an important observation that most branch instructions simply compare one register with zero or non-zero. Now we no longer provide beq rs,rt,target and instead you change the MIPS processor design so that we only allow one register operand for branch compare instructions:
+<div class="transcript"><div class="original-text">11. You are so smart to find out an important observation that most branch instructions simply compare one register with zero or non-zero. Now we no longer provide beq rs,rt,target and instead you change the MIPS processor design so that we only allow one register operand for branch compare instructions:
     bez r3, 1000 means if r3==0, then PC=(PC+4)+4000
 Because comparing with zero is easier than a subtract comparison, now the outcome of a branch can be determined earlier in the EX stage.
 Which of the following statements are correct for your change?
@@ -248,9 +270,11 @@ Which of the following statements are correct for your change?
 (b) If we take “assume-branch-not-taken” prediction to handle the branch stall and bez branches are really untaken half the time, the recover mechanism would be simply to flush instructions in the IF, ID, and EX stages of the pipeline.
 (c) The 2-bit branch prediction will have more accurate prediction rate.
 (d) If the bez instruction is implemented as a delayed branch, there will be 2 delayed slots for compiler to schedule instructions.
-(e) It would take less hardware cost to move the bez branch resolution earlier to the ID stage, as we don’t need to provide forwarding logic for the bez.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) It would take less hardware cost to move the bez branch resolution earlier to the ID stage, as we don’t need to provide forwarding logic for the bez.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把雙暫存器 beq 改成與零比較的 bez，分支由 MEM 提前在 EX 定案。選出正確的效能、flush、預測、delay slot 和轉送敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按分支在 EX 結尾定案，且 (d) 問需填滿兩個延遲拍的教科書模型。實際 ISA 可定義較少 delay slots。</p>
 <p><strong>答案：</strong> (a)、(d)。。</p>
@@ -260,9 +284,9 @@ Which of the following statements are correct for your change?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大103硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. Following the same design in the above question, now your boss requires you to evaluate the real performance for the new design. We know that the cache has the longest latency in the pipeline and the original MIPS design determines branches in the MEM stage. Assume that originally 40% of the total instructions are beq, where 75% of them compare one register with zero. Other 25% original “beq” has to be changed:
+<div class="transcript"><div class="original-text">12. Following the same design in the above question, now your boss requires you to evaluate the real performance for the new design. We know that the cache has the longest latency in the pipeline and the original MIPS design determines branches in the MEM stage. Assume that originally 40% of the total instructions are beq, where 75% of them compare one register with zero. Other 25% original “beq” has to be changed:
     beq r3,r5,1000 is changed into
     sub r1,r3,r5
     bez r1,1000
@@ -272,9 +296,11 @@ Consider the law of performance as (instructions/program) × (cycles/instruction
 (b) The new number of instructions will be 1.1 times more than the one in the original design.
 (c) Assume no dynamic prediction and no assume-branch-not-taken prediction are provided, the CPI of your new design will be 1.9.
 (d) Same as the above (without any prediction), the overall speedup over the original design will be no more than 1.16.
-(e) The compiler has no extra overhead to schedule the new instructions, as the branch function is equivalent.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) The compiler has no extra overhead to schedule the new instructions, as the branch function is equivalent.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原指令 40% 是 beq，其中 25% 需用 sub 加 bez。快取仍是管線最慢級，且沒有分支預測。判斷指令數、時脈、CPI、加速與編譯代價。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採同時脈、基本 CPI=1，且舊新分支停頓各 3、2 週期的比較。真實改寫需防 sub 溢位例外並重算跳躍位移。</p>
 <p><strong>答案：</strong> (b)、(d)。指令數為 1.1 倍，新 CPI=19/11，理想加速 22/19≈1.158。。</p>
@@ -284,16 +310,18 @@ Consider the law of performance as (instructions/program) × (cycles/instruction
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大103硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. Which of the following statements are not correct?
+<div class="transcript"><div class="original-text">13. Which of the following statements are not correct?
 (a) If a disk manufacturer quotes MTTF as 90 years, it means the manufacturer claims that each disk produced by that manufacturer can operate normally for 90 years in average.
 (b) RAID 0 duplicates data to multiple disks, which improves access performance.
 (c) If the disk to be accessed fails, RAID 1 will reads data from a mirroring disk.
 (d) For RAID 3, a data is split at block level.
-(e) RAID 4 needs to read all disks for a read access since data has been split and distributed to redundant disks.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) RAID 4 needs to read all disks for a read access since data has been split and distributed to redundant disks.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在廠商 MTTF、RAID 0 複製、RAID 1 鏡像讀、RAID 3 的條帶粒度、RAID 4 單次讀取中，選不正確敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (a) 按教材否定由廠商的推估直接推論個別硬碟可運作 90 年。若只陳述某假設母體的平均失效時間，MTTF 就是該期望值。</p>
 <p><strong>答案：</strong> 按教材用語選 (a)、(b)、(d)、(e)。若 (a) 僅定義同條件下的母體期望，則選 (b)、(d)、(e)。。</p>
@@ -305,9 +333,9 @@ Consider the law of performance as (instructions/program) × (cycles/instruction
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大103硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
+<div class="transcript"><div class="original-text">A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
 
 Process P₁                         Process P₂
 High priority, arrives at time 1  Low priority, arrives at time 0
@@ -321,9 +349,11 @@ main() {                           main() {
 
 Ignore the time overhead of semaphore operations and context switches. Let the average turnaround time of the two processes be X₁*5²+X₂*5¹+X₃*5⁰ (0≤X₁,X₂,X₃&lt;5), please answer the following:
 
-14. X₁=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+14. X₁=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>P₁ 高優先且時間 1 到，P₂ 低優先且時間 0 到。依題組 A 模擬搶占排程，求平均周轉時間的五進位最高位 X₁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (e)，X₁=0。。</p>
 <p>先用 P₂ 於 [0,1) 持有 S 執行一拍。P₁ 到達並於 [1,3) 跑完第一個 busy(2)，接著 wait(S) 阻塞。P₂ 於 [3,4) 跑完臨界區並 signal，P₁ 立刻搶占，於 [4,6) 跑臨界區、[6,7) 跑最後一拍。P₂ 最後 [7,8) 完成。兩者周轉是 7−1=6、8−0=8，平均 7=(012)₅。 因 7&lt;25，最高位為 0。</p>
@@ -334,9 +364,9 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大103硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
+<div class="transcript"><div class="original-text">A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
 
 Process P₁                         Process P₂
 High priority, arrives at time 1  Low priority, arrives at time 0
@@ -350,9 +380,11 @@ main() {                           main() {
 
 Ignore the time overhead of semaphore operations and context switches. Let the average turnaround time of the two processes be X₁*5²+X₂*5¹+X₃*5⁰ (0≤X₁,X₂,X₃&lt;5), please answer the following:
 
-15. X₂=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+15. X₂=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續題組 A 的 P₁、P₂ 排程，求平均周轉時間五進位的 X₂。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)，X₂=1。。</p>
 <p>先用 P₂ 於 [0,1) 持有 S 執行一拍。P₁ 到達並於 [1,3) 跑完第一個 busy(2)，接著 wait(S) 阻塞。P₂ 於 [3,4) 跑完臨界區並 signal，P₁ 立刻搶占，於 [4,6) 跑臨界區、[6,7) 跑最後一拍。P₂ 最後 [7,8) 完成。兩者周轉是 7−1=6、8−0=8，平均 7=(012)₅。 7 除以 5 的商為 1，所以中位是 1。</p>
@@ -363,9 +395,9 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大103硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
+<div class="transcript"><div class="original-text">A. Consider the following code fragments of two processes P₁ and P₂. Let busy(x) be a function that keeps the CPU busy for x units of time. Now let P₁ and P₂ arrive at the system at time 1 and 0, respectively. S is a semaphore whose initial value is 1. Let the CPU scheduler be preemptive and priority-driven, and the priority of P₁ is higher than that of P₂.
 
 Process P₁                         Process P₂
 High priority, arrives at time 1  Low priority, arrives at time 0
@@ -379,9 +411,11 @@ main() {                           main() {
 
 Ignore the time overhead of semaphore operations and context switches. Let the average turnaround time of the two processes be X₁*5²+X₂*5¹+X₃*5⁰ (0≤X₁,X₂,X₃&lt;5), please answer the following:
 
-16. X₃=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+16. X₃=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續題組 A 的 P₁、P₂ 排程，求平均周轉時間五進位的 X₃。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)，X₃=2。。</p>
 <p>先用 P₂ 於 [0,1) 持有 S 執行一拍。P₁ 到達並於 [1,3) 跑完第一個 busy(2)，接著 wait(S) 阻塞。P₂ 於 [3,4) 跑完臨界區並 signal，P₁ 立刻搶占，於 [4,6) 跑臨界區、[6,7) 跑最後一拍。P₂ 最後 [7,8) 完成。兩者周轉是 7−1=6、8−0=8，平均 7=(012)₅。 7 mod 5=2。</p>
@@ -390,14 +424,16 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">B. Assume we have a smartphone equipped with 8 processor cores, 2GB RAM DDR2 and 64GB flash storage. If according to an extensive study, the majority of the smartphone applications allocate at most 512MB memory (per application) and have a working set size of at most 256MB (per application). Also, the study indicates that the majority of the applications are single-threaded. We plan to employ virtual memory subsystem into the design of the smartphone’s OS so that the applications can transparently utilize both the RAM and the flash as memory space. In the following, you need to estimate some of the key design parameters of the OS. Your estimates do not need to be exactly precise but they have to be as accurate as possible.
+<div class="transcript"><div class="original-text">B. Assume we have a smartphone equipped with 8 processor cores, 2GB RAM DDR2 and 64GB flash storage. If according to an extensive study, the majority of the smartphone applications allocate at most 512MB memory (per application) and have a working set size of at most 256MB (per application). Also, the study indicates that the majority of the applications are single-threaded. We plan to employ virtual memory subsystem into the design of the smartphone’s OS so that the applications can transparently utilize both the RAM and the flash as memory space. In the following, you need to estimate some of the key design parameters of the OS. Your estimates do not need to be exactly precise but they have to be as accurate as possible.
 
 17. If you were to estimate the maximum number of applications that can be launched simultaneously on the smartphone, which of the following numbers would be the most likely choice?
-(a) 1, (b) 2, (c) 4, (d) 128, (e) 256</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(a) 1, (b) 2, (c) 4, (d) 128, (e) 256</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>8 核、2 GB RAM、64 GB flash，典型 App 配置不超過 512 MB，工作集不超過 256 MB。若 flash 亦用作虛擬記憶體，估算同時啟動上限。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷只給多數應用的需求上限和硬體容量，結果是選項中的估計，非嚴格上限。</p>
 <p><strong>答案：</strong> (d)，128 是最接近的選項。。</p>
@@ -407,14 +443,16 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">B. Assume we have a smartphone equipped with 8 processor cores, 2GB RAM DDR2 and 64GB flash storage. If according to an extensive study, the majority of the smartphone applications allocate at most 512MB memory (per application) and have a working set size of at most 256MB (per application). Also, the study indicates that the majority of the applications are single-threaded. We plan to employ virtual memory subsystem into the design of the smartphone’s OS so that the applications can transparently utilize both the RAM and the flash as memory space. In the following, you need to estimate some of the key design parameters of the OS. Your estimates do not need to be exactly precise but they have to be as accurate as possible.
+<div class="transcript"><div class="original-text">B. Assume we have a smartphone equipped with 8 processor cores, 2GB RAM DDR2 and 64GB flash storage. If according to an extensive study, the majority of the smartphone applications allocate at most 512MB memory (per application) and have a working set size of at most 256MB (per application). Also, the study indicates that the majority of the applications are single-threaded. We plan to employ virtual memory subsystem into the design of the smartphone’s OS so that the applications can transparently utilize both the RAM and the flash as memory space. In the following, you need to estimate some of the key design parameters of the OS. Your estimates do not need to be exactly precise but they have to be as accurate as possible.
 
 18. If you were to estimate the maximum number of applications that can be concurrently executed on the smartphone without noticeable performance lags, which of the following numbers would be the most likely choice?
-(a) 1, (b) 2, (c) 4, (d) 128, (e) 256</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(a) 1, (b) 2, (c) 4, (d) 128, (e) 256</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>同一支手機在無明顯延遲時，估算可同時順暢運行多少典型單執行緒 App。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按 CPU 與工作集共同限制估算。理想原始容量上界約 8，但選項未列 8，4 為留 OS 空間的可行近似。</p>
 <p><strong>答案：</strong> (c)，在題目給的數值中選 4。純理想估計約 8。。</p>
@@ -424,13 +462,15 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
+<div class="transcript"><div class="original-text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
 
-19. S₃=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+19. S₃=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依題組 C 求 SSTF、LOOK、SCAN 距離 A、B、C，將 S=min(A,B)+C 寫成五進位，求 S₃。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> SCAN 依前次 165→目前 120 判為朝小號，轉向前到實體端點 0。</p>
 <p><strong>答案：</strong> (a)，S₃=4。。</p>
@@ -442,13 +482,15 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
+<div class="transcript"><div class="original-text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
 
-20. S₂=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+20. S₂=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續題組 C，求 S=min(A,B)+C 在 5² 的係數 S₂。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 沿用題組 C 的向低號 SCAN，至 0 才轉向。</p>
 <p><strong>答案：</strong> (e)，S₂=0。。</p>
@@ -460,13 +502,15 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q21及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
+<div class="transcript"><div class="original-text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
 
-21. S₁=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+21. S₁=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續題組 C，求 S=min(A,B)+C 在 5¹ 的係數 S₁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 沿用題組 C 的向低號 SCAN，至 0 才轉向。</p>
 <p><strong>答案：</strong> (b)，S₁=3。。</p>
@@ -478,13 +522,15 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大103硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q22及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
+<div class="transcript"><div class="original-text">C. Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 120, and the previous request was at cylinder 165. The queue of pending requests in FIFO order is: 88, 190, 134, 103, 97, 52. Starting from the current head position, A, B, C are the total distances (in cylinders) that the disk arm moves to satisfy all the pending requests for Shortest-seek-time-first (SSTF), LOOK and SCAN algorithms, respectively. Assume that S=(min(A,B)+C), S=S₃*5³+S₂*5²+S₁*5¹+S₀ (0≤S₀,S₁,S₂,S₃&lt;5). Please choose the correct values of S₃, S₂, S₁, and S₀ in the following.
 
-22. S₀=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+22. S₀=? (a) 4, (b) 3, (c) 2, (d) 1, (e) 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續題組 C，求 S=min(A,B)+C 在 5⁰ 的係數 S₀。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 沿用題組 C 的向低號 SCAN，至 0 才轉向。</p>
 <p><strong>答案：</strong> (d)，S₀=1。。</p>
@@ -494,13 +540,15 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q23及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">D. Consider 32-bit byte address, a direct-mapped cache of size 64K Bytes with each block of size 4 words. A series of memory accesses occur as follows (assume all states are reset initially): 0XDF105670, 0XDF10567C, 0X23A033A0, 0X23A034A0, 0XDF105678.
+<div class="transcript"><div class="original-text">D. Consider 32-bit byte address, a direct-mapped cache of size 64K Bytes with each block of size 4 words. A series of memory accesses occur as follows (assume all states are reset initially): 0XDF105670, 0XDF10567C, 0X23A033A0, 0X23A034A0, 0XDF105678.
 
-23. The number of tag bits is (a) 12 bits, (b) 16 bits, (c) 20 bits, (d) 8 bits.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+23. The number of tag bits is (a) 12 bits, (b) 16 bits, (c) 20 bits, (d) 8 bits.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32 位元 byte address，64 KiB 直接對映快取，每區塊 4 words，求標籤位數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採每 word 為 4 bytes 的 32-bit MIPS 常見模型。</p>
 <p><strong>答案：</strong> (b)，16 位元。。</p>
@@ -510,13 +558,15 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q24及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">D. Consider 32-bit byte address, a direct-mapped cache of size 64K Bytes with each block of size 4 words. A series of memory accesses occur as follows (assume all states are reset initially): 0XDF105670, 0XDF10567C, 0X23A033A0, 0X23A034A0, 0XDF105678.
+<div class="transcript"><div class="original-text">D. Consider 32-bit byte address, a direct-mapped cache of size 64K Bytes with each block of size 4 words. A series of memory accesses occur as follows (assume all states are reset initially): 0XDF105670, 0XDF10567C, 0X23A033A0, 0X23A034A0, 0XDF105678.
 
-24. The number of blocks in the cache is (a) 4K, (b) 2K, (c) 1K, (d) 8K.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+24. The number of blocks in the cache is (a) 4K, (b) 2K, (c) 1K, (d) 8K.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組 D 的 64 KiB 直接對映快取，每塊 4 words，求區塊個數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採每 word 為 4 bytes 的 32-bit MIPS 常見模型。</p>
 <p><strong>答案：</strong> (a)，4K=4096 塊。。</p>
@@ -526,17 +576,19 @@ Ignore the time overhead of semaphore operations and context switches. Let the a
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q25及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">D. Consider 32-bit byte address, a direct-mapped cache of size 64K Bytes with each block of size 4 words. A series of memory accesses occur as follows (assume all states are reset initially): 0XDF105670, 0XDF10567C, 0X23A033A0, 0X23A034A0, 0XDF105678.
+<div class="transcript"><div class="original-text">D. Consider 32-bit byte address, a direct-mapped cache of size 64K Bytes with each block of size 4 words. A series of memory accesses occur as follows (assume all states are reset initially): 0XDF105670, 0XDF10567C, 0X23A033A0, 0X23A034A0, 0XDF105678.
 
 25. The hit access is
 (a) Only 0XDF10567C.
 (b) Only 0X23A034A0.
 (c) 0XDF10567C and 0XDF105678.
-(d) 0XDF10567C, 0X23A034A0 and 0XDF105678.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) 0XDF10567C, 0X23A034A0 and 0XDF105678.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組 D 五次 byte address 存取，找出命中的位址。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採每 word 為 4 bytes 的 32-bit MIPS 常見模型，初始全部 invalid。</p>
 <p><strong>答案：</strong> (c)，0xDF10567C 與 0xDF105678 命中。。</p>
@@ -553,18 +605,20 @@ DF105678    DF10   567    8        hit</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q26及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q26.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">E. Two different compilers A and B are employed to compile a program that will be run on a machine with four types of instructions. The CPI of four types of instructions and the instruction counts (IC) produced by two compilers are listed below. The code sequence 1 requires P₀ clock cycles for execution while the code sequence 2 requires P₁ clock cycles for execution. If we want to reduce by 50% the required clock cycles for executing code sequence 1 by lowering CPI of class C instruction and remaining the CPIs of the other instructions unchanged, the CPI of class-C instruction should be lowered to cp.
+<div class="transcript"><div class="original-text">E. Two different compilers A and B are employed to compile a program that will be run on a machine with four types of instructions. The CPI of four types of instructions and the instruction counts (IC) produced by two compilers are listed below. The code sequence 1 requires P₀ clock cycles for execution while the code sequence 2 requires P₁ clock cycles for execution. If we want to reduce by 50% the required clock cycles for executing code sequence 1 by lowering CPI of class C instruction and remaining the CPIs of the other instructions unchanged, the CPI of class-C instruction should be lowered to cp.
 
 Class                          | A | B | C | D
 CPI for class                  | 2 | 3 | 5 | 1
 IC in sequence 1 by Compiler A | 4 | 4 | 9 | 7
 IC in sequence 2 by Compiler B | 8 | 4 | 6 | 8
 
-26. P₀ = (a) 71, (b) 66, (c) 72, (d) 70, (e) 60.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+26. P₀ = (a) 71, (b) 66, (c) 72, (d) 70, (e) 60.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組 E 之四類 CPI 為 2,3,5,1。求編譯器 A 的序列週期 P₀。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)，72。。</p>
 <p>序列 1 的各類指令數為 4,4,9,7。逐類乘其 CPI，總和 4·2+4·3+9·5+7·1=8+12+45+7=72。</p>
@@ -573,18 +627,20 @@ IC in sequence 2 by Compiler B | 8 | 4 | 6 | 8
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q27及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q27.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">E. Two different compilers A and B are employed to compile a program that will be run on a machine with four types of instructions. The CPI of four types of instructions and the instruction counts (IC) produced by two compilers are listed below. The code sequence 1 requires P₀ clock cycles for execution while the code sequence 2 requires P₁ clock cycles for execution. If we want to reduce by 50% the required clock cycles for executing code sequence 1 by lowering CPI of class C instruction and remaining the CPIs of the other instructions unchanged, the CPI of class-C instruction should be lowered to cp.
+<div class="transcript"><div class="original-text">E. Two different compilers A and B are employed to compile a program that will be run on a machine with four types of instructions. The CPI of four types of instructions and the instruction counts (IC) produced by two compilers are listed below. The code sequence 1 requires P₀ clock cycles for execution while the code sequence 2 requires P₁ clock cycles for execution. If we want to reduce by 50% the required clock cycles for executing code sequence 1 by lowering CPI of class C instruction and remaining the CPIs of the other instructions unchanged, the CPI of class-C instruction should be lowered to cp.
 
 Class                          | A | B | C | D
 CPI for class                  | 2 | 3 | 5 | 1
 IC in sequence 1 by Compiler A | 4 | 4 | 9 | 7
 IC in sequence 2 by Compiler B | 8 | 4 | 6 | 8
 
-27. P₁ = (a) 71, (b) 66, (c) 72, (d) 70, (e) 60.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+27. P₁ = (a) 71, (b) 66, (c) 72, (d) 70, (e) 60.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組 E 的編譯器 B 產生第二個序列，求總週期 P₁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)，66。。</p>
 <p>序列 2 各類數量為 8,4,6,8，總週期 8·2+4·3+6·5+8·1=16+12+30+8=66。</p>
@@ -593,18 +649,20 @@ IC in sequence 2 by Compiler B | 8 | 4 | 6 | 8
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q28及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大103硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_103_%E7%A1%AC%E9%AB%94/q28.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">E. Two different compilers A and B are employed to compile a program that will be run on a machine with four types of instructions. The CPI of four types of instructions and the instruction counts (IC) produced by two compilers are listed below. The code sequence 1 requires P₀ clock cycles for execution while the code sequence 2 requires P₁ clock cycles for execution. If we want to reduce by 50% the required clock cycles for executing code sequence 1 by lowering CPI of class C instruction and remaining the CPIs of the other instructions unchanged, the CPI of class-C instruction should be lowered to cp.
+<div class="transcript"><div class="original-text">E. Two different compilers A and B are employed to compile a program that will be run on a machine with four types of instructions. The CPI of four types of instructions and the instruction counts (IC) produced by two compilers are listed below. The code sequence 1 requires P₀ clock cycles for execution while the code sequence 2 requires P₁ clock cycles for execution. If we want to reduce by 50% the required clock cycles for executing code sequence 1 by lowering CPI of class C instruction and remaining the CPIs of the other instructions unchanged, the CPI of class-C instruction should be lowered to cp.
 
 Class                          | A | B | C | D
 CPI for class                  | 2 | 3 | 5 | 1
 IC in sequence 1 by Compiler A | 4 | 4 | 9 | 7
 IC in sequence 2 by Compiler B | 8 | 4 | 6 | 8
 
-28. cp = (a) 2, (b) 1.5, (c) 3, (d) 1, (e) no solution.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+28. cp = (a) 2, (b) 1.5, (c) 3, (d) 1, (e) no solution.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>題組 E 只調整類別 C 的 CPI，若要使編譯器 A 產生的序列週期減半，求新 CPI cp。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)，cp=1。。</p>
 <p>原 72 拍的目標是 36 拍。固定 A、B、D 類共 8+12+7=27 拍，C 類有 9 條，故 27+9cp=36，解得 cp=1。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

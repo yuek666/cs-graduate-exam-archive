@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正111｜軟體設計逐題詳解</h1>
 <p>本卷共20題，已逐題分析全部題號。 其中18題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,14 +22,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正111軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. ( 2 % ) The maximum number of comparisons needed forthe binary search of a 2 000 element array is
+<div class="transcript"><div class="original-text">l. ( 2 % ) The maximum number of comparisons needed forthe binary search of a 2 000 element array is
 (a) 1 , 999
 (b) 9
-(d) 13</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) 13</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對2000-element array做binary search，最多需幾次key comparisons？(a)1999；(b)9；(c)11；(d)13。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，11。</strong>以每次比較中間key為一個三向comparison，最壞最多⌊log₂2000⌋+1=11，因2¹⁰=1024≤2000&lt;2048=2¹¹。</p>
 <p>等價說法是深度11的binary decision tree足以處理此長度。這是key comparisons的課本計法；實作若把<code>==</code>及<code>&lt;</code>兩個language operators各計一次，會是另一種低階操作數，不能拿來換掉題目選項的標準比較模型。</p>
@@ -36,15 +40,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正111軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , ( 2 % ) Which ofthe following gives the number ofelements in the array int r[l ?
+<div class="transcript"><div class="original-text">2 , ( 2 % ) Which ofthe following gives the number ofelements in the array int r[l ?
 (a) sizeof ( r )
 (b) sizeof( *r )
 ( 。 ) sizeof( r ) /sizeof ( int )
-(d) sizeof( ) / sizeof( int)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) sizeof( ) / sizeof( int)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些expression給int r[]陣列的element count？(a)sizeof(r)；(b)sizeof(*r)；(c)sizeof(r)/sizeof(int)；(d)sizeof(*r)/sizeof(int)。詳解註明完整array與function parameter decay的區別。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，sizeof(r)/sizeof(int)。</strong>在r仍為完整int array object、而非已decay的function parameter時，sizeof(r)是整個array bytes，sizeof(int)是單元素bytes，相除得到元素個數；亦常寫sizeof(r)/sizeof(r[0])。</p>
 <p>sizeof(*r)只是一個int的大小，因此b不是個數，d的比值是1。a則是bytes，不是elements。若r是參數宣告<code>int r[]</code>，它會adjust成int*，sizeof(r)不再給array大小；此公式的適用範圍必須記住。</p>
@@ -53,13 +59,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正111軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (2%) If bPtr is assigned b (the name of an array), then array element b[ 3 | can altematively be referenced with the
+<div class="transcript"><div class="original-text">3. (2%) If bPtr is assigned b (the name of an array), then array element b[ 3 | can altematively be referenced with the
 pointer expression
-(a) *( bPtr + 3) (b) bPtr+31 (c) *b [ bPtr+3] (d) *bPtr +3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(a) *( bPtr + 3) (b) bPtr+31 (c) *b [ bPtr+3] (d) *bPtr +3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>bPtr已設為array name b，要以pointer expression表示b[3]，選何者？(a)*(bPtr+3)；(b)b[bPtr+3]；(c)*b[bPtr+3]；(d)*bPtr+3。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a，*(bPtr+3)。</strong>bPtr=b時指向b[0]，pointer加3表示前進3個elements，解參考即b[3]。一般恆等式p[i]=*(p+i)。</p>
 <p>d的*bPtr+3是把b[0]的數值加3，不是移pointer；b/c把pointer expression當array index，型別不合法。前提是b確有至少4個elements，原題是在合法array indexing語境。</p>
@@ -68,14 +76,16 @@ pointer expression
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正111軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (2%) Let x be an int on a machine with four-byte ints. What effect does
+<div class="transcript"><div class="original-text">4. (2%) Let x be an int on a machine with four-byte ints. What effect does
 have?
 (a) There is no effect. (b) The leftmost bit of x is set to zero.
-(c) The rightmost bit of x is set to zero. (d) The leftmost bit of x is set to one.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) The rightmost bit of x is set to zero. (d) The leftmost bit of x is set to one.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x為four-byte signed int，依序執行x&lt;&lt;=1；x&gt;&gt;=1有何效果？(a)無效果；(b)最高位設0；(c)最低位設0；(d)最高位設1。原題未給x範圍或signed shift額外假設。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：原x為signed int且沒有值域限制，無可攜的唯一選項。若採C且0≤x≤INT_MAX/2，使左移有定義，兩行無效果，選a；若自行改unsigned、logical right shift，才是b清最高位。</strong></p>
 <p>在前述nonnegative範圍，x&lt;&lt;1=2x且可表示，接著右移1就是原x。負signed值左移，或正值乘2超出signed可表示範圍，在C11/C17不保證有定義；不能用某次執行輸出推導通則。原題4-byte int不會自動把signed變unsigned。</p>
@@ -85,9 +95,9 @@ have?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正111軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 ( 2 % ) What valuedoes function mystery return when called withavaIueof4 ?
+<div class="transcript"><div class="original-text">5 ( 2 % ) What valuedoes function mystery return when called withavaIueof4 ?
 int mystery( int number ){
 T( number &lt; = 1 )
 return 1 ;
@@ -96,9 +106,11 @@ return number* mystery( number
 (a) 4
 (b) 6
 (c)12
-(d) 24</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) 24</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>mystery(number)在number≤1時回1，其餘回number*mystery(number−1)。輸入4回多少？(a)4；(b)6；(c)12；(d)24。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d，24。</strong>number≤1時回1，其餘回number*mystery(number−1)，所以mystery(4)=4·3·2·1=24。</p>
 <p>這是factorial的遞迴；4在int範圍內不溢位。原題沒有要求一般大n的overflow處理，也不能把base case的1誤看成只乘到2後再返回number。</p>
@@ -107,9 +119,9 @@ return number* mystery( number
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正111軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 15 % ) Please write a program using CtO reverse digits ofan integer. Given a s•gned 32-bit integerx, returnxwith
+<div class="transcript"><div class="original-text">6 15 % ) Please write a program using CtO reverse digits ofan integer. Given a s•gned 32-bit integerx, returnxwith
 its digits reversed.lfreversing x causesthe value tO go outside thesigned 32-bit integerrange 卜 231 , 231 一 1], then
 return 0.
 ExampIeI: x= 123 ,
@@ -118,9 +130,11 @@ Fxample3 : x = 120 ,
 int reverse(int x){
 return 321
 retum-321
-return21</code></pre></details>
-<h3>3. 題目翻譯</h3>
+return21</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以C完成int reverse(int x)，反轉signed32-bit整數的digits，保留sign；結果超出[−2³¹,2³¹−1]時回0。例123→321、−123→−321、120→21。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：每次取signed最後一位，在乘10與加digit之前檢查上下界。</strong>以下為C程式，題設int為signed32bit，<code>INT_MAX=2147483647</code>、<code>INT_MIN=−2147483648</code>。</p>
 <pre><code data-language="c">#include &lt;limits.h&gt;
@@ -144,9 +158,9 @@ int reverse(int x) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正111軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 14 % ) Find the best match ofeach term withthe descriptions by writing a letterfrom 0 to 8 in each ofthe
+<div class="transcript"><div class="original-text">7. ( 14 % ) Find the best match ofeach term withthe descriptions by writing a letterfrom 0 to 8 in each ofthe
 blanks.
 A. constluctor
 D. member fimction
@@ -163,9 +177,11 @@ F. public
 5 , called when a variable of that class ceases existence (i.e., de-allocated)
 6. called when a variable of that class comes into existence (i.e., allocated)
 7. the parts Ofa class definitionthat any code can access
-8 , thepatts Ofa class definition that only code from thatclass can access</code></pre></details>
-<h3>3. 題目翻譯</h3>
+8 , thepatts Ofa class definition that only code from thatclass can access</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>配對A constructor、B destructor、C data member、D member function、E private、F public、G recursive，填描述編號0..8。0 class裡的function；1 呼叫自己的function；2 改private member的setter；3 讀private member的getter；4 class裡的variable；5 object消失時呼叫；6 object出現時呼叫；7 任何code可access；8 只有class內code可access。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A→6、B→5、C→4、D→0、E→8、F→7、G→1。</strong>Constructor在object開始lifetime時呼叫；destructor在lifetime結束時執行；data member是class裡的變數；member function是class裡的函式。</p>
 <p>Private對外限制存取（此初等題未展開friends等例外），public允許外部透過介面存取；recursive是函式呼叫自身。描述2是mutator/setter，3是accessor/getter，原terms沒列這兩者，故不拿來錯配constructor/destructor。</p>
@@ -174,9 +190,9 @@ F. public
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正111軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 10 % ) For each ofthe two data types below, and each ofthe five properties listed, select the correct
+<div class="transcript"><div class="original-text">8. ( 10 % ) For each ofthe two data types below, and each ofthe five properties listed, select the correct
 answer (True or False).
 a dynamically allocated
 character array (char*)
@@ -196,9 +212,11 @@ G. True or False
 H. True or False
 l. True or False
 」 . True or False
-5 , The = operator (ass gnment) makes a deep cop E. True or False</code></pre></details>
-<h3>3. 題目翻譯</h3>
+5 , The = operator (ass gnment) makes a deep cop E. True or False</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對dynamic character array(char*)與string object各判五項T/F：(1)能包含內嵌null characters；(2)memory自動deallocate；(3)可修改characters；(4)合法第k字元可constant-time access；(5)assignment operator =作deep copy。char*各格為A..E、string各格為F..J；原文混用array/string的範圍另見詳解。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：若按原列「dynamic char array」實體容器解讀，char*為T/F/T/T/F，std::string為T/T/T/T/T。若把前者嚴格限定為C-string的內容，第一格改F；原題混用了array與string用語。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>property</th><th>dynamic char array（A–E）</th><th>std::string（F–J）</th></tr></thead><tbody><tr><td>可存內嵌NUL字符</td><td>T（容器可存）</td><td>T</td></tr><tr><td>自動釋放所擁有buffer</td><td>F</td><td>T（object結束lifetime）</td></tr><tr><td>可改characters</td><td>T</td><td>T</td></tr><tr><td>合法kth character可O(1)access</td><td>T</td><td>T</td></tr><tr><td>assignment複製內容而非只alias</td><td>F</td><td>T（value semantics）</td></tr></tbody></table></div>
@@ -209,16 +227,18 @@ l. True or False
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正111軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 1 % ) (Select one answer.) C++templates allow:
+<div class="transcript"><div class="original-text">9. ( 1 % ) (Select one answer.) C++templates allow:
 A. The same generic code t0 operate on different variables/arguments
 B. The same generic code to operate on different types ofdata
 0 COde skeletons to be easily distributed
 D. Users tO re-writetheir code for different implementation options
-E. None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+E. None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Single answer：C++ templates允許什麼？(A)相同generic code處理不同variables/arguments；(B)處理不同data types；(C)容易散布code skeleton；(D)讓使用者為不同implementation選項重寫code；(E)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，相同generic code可用於不同data types。</strong>例如<code>template&lt;class T&gt; T max(T a,T b)</code>可為不同符合操作要求的T生成或選擇對應程式。</p>
 <p>A的不同variables/arguments是普通functions已能做到的事，沒有指出templates的type泛化特性。C的散布code skeleton不是語言機制的定義；D也不是要求使用者為每個type重寫程式。題目single answer選B。</p>
@@ -227,16 +247,18 @@ E. None ofthe above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正111軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (3%) ( ) Suppose that an AVL tree is implemented/represented as an array, and we insert the following
+<div class="transcript"><div class="original-text">10. (3%) ( ) Suppose that an AVL tree is implemented/represented as an array, and we insert the following
 numbers one by one to construct an AVL tree:
 51, 26, 11, 6, 8, 4, 7
 What does the array that represents the AVL tree look like?
 a. (51, 26, 11, 6, 4, 8, 7) b. (26, 11, 51, 6, 4, 8, 7) c. (8, 6, 26, 4, 7, 11, 51)
-d. (26, 8, 51, 6, 11, a, 7) e. None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d. (26, 8, 51, 6, 11, a, 7) e. None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依序將51,26,11,6,8,4,7插入AVL，以array表示最後tree。選(a)[51,26,11,6,4,8,7]、(b)[26,11,51,6,4,8,7]、(c)[8,6,26,4,7,11,51]、(d)[26,8,51,6,11,4,7]、(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，[8,6,26,4,7,11,51]。</strong>按通常在由下往上第一個失衡點旋轉的AVL insertion：插51/26/11時在51做LL右旋；插6/8時在11做LR；插4後在26做LL右旋；最後7放到6的right，不再失衡。</p>
 <pre><code data-language="tree">        8
@@ -250,16 +272,18 @@ d. (26, 8, 51, 6, 11, a, 7) e. None of the above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正111軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (3%) ( ) There exists a binary tree, each of whose nodes contains a letter. In a post-order traversal, the
+<div class="transcript"><div class="original-text">11. (3%) ( ) There exists a binary tree, each of whose nodes contains a letter. In a post-order traversal, the
 sequence of the output is E D A C G F B H. Suppose that the number of children of the nodes is listed
 here:
 Is the tree unique? What is the order of the nodes in a pre-order traversal of the binary tree?
 a. No, (HADEBCFG) b. Yes, (H DCAGFBE) c. No, (H B FGCAD E)
-d. Yes, (HADEBFCG) e. None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d. Yes, (HADEBFCG) e. None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Binary tree的postorder為E D A C G F B H，各點children數為A1/B2/C0/D1/E0/F1/G0/H2。Tree唯一嗎？Preorder是什麼？(a)不唯一，H A D E B C F G；(b)唯一，H D C A G F B E；(c)不唯一，H B F G C A D E；(d)唯一，H A D E B F C G；(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a，不唯一，但preorder必為H A D E B C F G。</strong>反向讀postorder最後是H，有2children；right subtree root B，其right subtree是F→G、left child為C；left subtree為A→D→E的單鏈。</p>
 <p>H的兩個child subtrees與B的兩child順序已由postorder確定；但A、D、F各只有1child，該child在binary tree中可為left或right，child count無法區分。因此共有2³=8種left/right-oriented binary trees。</p>
@@ -269,17 +293,19 @@ d. Yes, (HADEBFCG) e. None of the above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正111軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (3%) ( ) Given an unsorted array containing the following numbers. You should construct a binary
+<div class="transcript"><div class="original-text">12. (3%) ( ) Given an unsorted array containing the following numbers. You should construct a binary
 tree from the array and convert it into a max-heap.
 45, 83, 7, 61, 12, 99, 44, 77, 14, 29
 What does the array look like after the second phase (continuously output the first two largest numbers)
 of performing a heap sorting?
 a. 77, 61, 45, 14, 29, 7, 44, 12 b. 45, 7, 61, 12, 44, 77, 14, 29 c. 77, 61, 44, 45, 29, 7, 12, 14
-d. 77, 61, 44, 45, 12, 7, 29, 14 e. None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d. 77, 61, 44, 45, 12, 7, 29, 14 e. None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將45,83,7,61,12,99,44,77,14,29建成max heap，再連續取出前兩個maximum，剩餘array為何？(a)[77,61,45,14,29,7,44,12]；(b)[45,7,61,12,44,77,14,29]；(c)[77,61,44,45,29,7,12,14]；(d)[77,61,44,45,12,7,29,14]；(e)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a，[77,61,45,14,29,7,44,12]。</strong>按array所對應complete binary tree做bottom-up max-heapify，建好為[99,83,45,77,29,7,44,61,14,12]。</p>
 <p>第一次移走99，最後12補root後sift-down得[83,77,45,61,29,7,44,12,14]；第二次移走83，最後14補root，再下沉，得[77,61,45,14,29,7,44,12]。</p>
@@ -291,10 +317,10 @@ d. 77, 61, 44, 45, 12, 7, 29, 14 e. None of the above</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正111軟體設計原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正111軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
+<div class="original-text">國立中正大學 111 學年度碩士班招生考試試題
 科目名 : 軟體設計
 系所組別 : 資訊工程學系一甲組
 本科目共 6 頁第 3 頁
@@ -386,9 +412,9 @@ C.
 102
 11
 11
-11</code></pre>
+11</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/111/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 111 學年度碩士班招生考試式題
+<div class="original-text">國立中正大學 111 學年度碩士班招生考試式題
 科目名稱 &#x27; 軟體設計
 科
 第
@@ -426,9 +452,11 @@ bydoing a depth-first search ofthe graph.lnstead ofchoos•ngan arbitraryvertext
 must be set tO vertex B, and select the smallest vertex in alphabetical order first when performing the
 depth-first search. The depth-first number starts at 1.
 16.1 ( 1 % ) (
-) What are the edges ofthe depth-first spanning tree?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) What are the edges ofthe depth-first spanning tree?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Table size11、index從0，division hash與linear probing依序插25,42,96,101,102,162,197,201，選正確table配置。圖選項跨第5、6頁，完整圖保留；原刻度多畫index11空格，詳解依明列size11作答。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，使用table size11的index0至10；原圖額外畫的11格不屬本table。</strong>h(k)=k mod11，各插入位置如下：25→3，42→9，96→8，101→2，102→4，162從8碰撞後至10，197從10碰撞繞至0，201從3碰撞至5。</p>
 <div class="tablewrap"><table><thead><tr><th>index</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr></thead><tbody><tr><td>key</td><td>197</td><td>empty</td><td>101</td><td>25</td><td>102</td><td>201</td><td>empty</td><td>empty</td><td>96</td><td>42</td><td>162</td></tr></tbody></table></div>
@@ -438,15 +466,17 @@ depth-first search. The depth-first number starts at 1.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正111軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. (3%) ( ) The following is a list representation for a tree. The format of P(CI, C2) in the representation
+<div class="transcript"><div class="original-text">14. (3%) ( ) The following is a list representation for a tree. The format of P(CI, C2) in the representation
 represents that P is a parent node with two children nodes Cl and C2.
 Please draw this tree and convert it into a binary tree. What is the order of the nodes in a post-order
 traversal of the binary tree?
-e. None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+e. None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>General tree以A(B(E(K,L),F),C(G),D(H(M),I,J))表示，P(C₁,C₂)代表P有children C₁/C₂。畫原tree並轉為binary tree，問轉換後binary postorder。四選序列差在K/L及H/I/J順序，另有皆非；完整選項見原圖，詳解列全序列與對應b。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b，binary postorder為L K F E G M J I H D C B A。</strong>原tree是A(B(E(K,L),F),C(G),D(H(M),I,J))；binary轉換令left pointer指第一個child、right pointer指下一個sibling。</p>
 <p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E6%AD%A3111_LCRS.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E6%AD%A3111_LCRS.svg" alt="原一般樹與左子右兄弟二元樹" loading="lazy"></a></p>
@@ -458,18 +488,20 @@ e. None of the above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正111軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. ( 3 % ) ( ) What is the prefix form ofthe following expression?
+<div class="transcript"><div class="original-text">15. ( 3 % ) ( ) What is the prefix form ofthe following expression?
 一 + 一 B / E 一 / F A / *A D F * * E C D * + A B E
 b.
 + / 一 8 E / 一 F A / * A D F 一 * * E C D * + A B E
 一 B / E + 一 / F A / * A D F * E C 一 * D * + A B E
 d.
 一 * / F A A D F 十 E 一 * * C D + * A B E
-e. Noneofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+e. Noneofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求B−E/(F/A−A*D/F)+E*C*D−(A+B)*E的prefix form。原四個prefix候選與皆非均保留在原圖，詳解按association逐層還原並列對應a的完整prefix。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>依*/同階left associative、再+-同階left associative，將原式分成T₁=B−E/(F/A−(A*D)/F)、T₂=(E*C)*D、T₃=(A+B)*E，整體為(T₁+T₂)−T₃。</p>
 <p>先建立expression tree，再作root–left–right，得到：</p>
@@ -482,9 +514,9 @@ e. Noneofthe above</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正111軟體設計原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正111軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 16. ( 4 % ) Tofind the articulation points inthe graph below, start with constructinga depth-first spanning tree
 bydoing a depth-first search ofthe graph.lnstead ofchoos•ngan arbitraryvertexto start, yourfirstvertex
 must be set tO vertex B, and select the smallest vertex in alphabetical order first when performing the
@@ -507,9 +539,11 @@ e. ( 1 , 1 , 1 , 4 , 5 , 6 , 6 , 6 )
 None ofthe above
 d. ( 1 , 1 , 1 , 1 , 1 , 6 , 6 , 6 )
 163 ( 1 % ) ( ) What are the articulation points in the graph?
-e. None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+e. None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對原undirected graph求articulation points，必須從B做DFS，鄰居按alphabetical order，DFS numbering從1。Edges為AB,AC,BC,BD,BE,DE,DF,EF,FG,FH,GH。(16.1)選DFS spanning-tree edges；(16.2)列A..H的low values；(16.3)選articulation points。題幹/graph與選項跨第6、7頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：16.1 d；16.2 b；16.3 a（B、F）。</strong>依題設從B開始，鄰居選alphabetically smallest、DFS numbering從1起，visit order為B,A,C,D,E,F,G,H。</p>
 <p>Tree edges依探索順序為B−A、A−C、B−D、D−E、E−F、F−G、G−H，與d的undirected edge set相同。</p>
@@ -520,9 +554,9 @@ e. None ofthe above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正111軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. (4%) Given the below directed graph, please answer the following questions.
+<div class="transcript"><div class="original-text">17. (4%) Given the below directed graph, please answer the following questions.
 a3=3
 O a13-4
 al-5 a8=5
@@ -542,9 +576,11 @@ c. (I +3 +4 +7 9 + IO) e. None of the above
 edge as the weight and find the shortest path from vertex 1 to all vertices. What are the vertices in
 the order they are selected by Dijkstra&#x27;s algorithm?
 a. (1, 2, 3, 4, 5, 6, 7, 8, 9, 10) b. (1, 2, 3, 5, 6, 4, 7, 8, 9, 10) c. (1, 2, 3, 4, 5, 7, 6, 8, 9, 10)
-d. (1, 2, 5, 6, 3, 4, 7, 9, 8, 10) e. None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d. (1, 2, 5, 6, 3, 4, 7, 9, 8, 10) e. None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對原directed AOE graph作答：(17.1)以edge weights為activity duration求critical path；(17.2)以同weights跑source1的Dijkstra，列vertices被選出的順序。全部14條arcs、weights與選項見原圖，詳解另列longest與shortest表。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：17.1 c，1→3→4→7→9→10，duration24；17.2 c，1,2,3,4,5,7,6,8,9,10。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>vertex</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr></thead><tbody><tr><td>AOE earliest（longest from1）</td><td>0</td><td>5</td><td>6</td><td>12</td><td>15</td><td>16</td><td>17</td><td>19</td><td>22</td><td>24</td></tr><tr><td>Dijkstra shortest from1</td><td>0</td><td>5</td><td>6</td><td>8</td><td>9</td><td>12</td><td>10</td><td>13</td><td>15</td><td>16</td></tr></tbody></table></div>
@@ -554,12 +590,14 @@ d. (1, 2, 5, 6, 3, 4, 7, 9, 8, 10) e. None of the above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正111軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. (4%) Argue whether the following algorithms are asymptotically optimal or not. Write down your
-reasoning. (a) Quicksort; (b) Mergesort.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">18. (4%) Argue whether the following algorithms are asymptotically optimal or not. Write down your
+reasoning. (a) Quicksort; (b) Mergesort.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明下列algorithms是否asymptotically optimal並寫理由：(a)Quicksort；(b)Mergesort。詳解區別comparison model與worst/expected cases。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：comparison sorting模型下，mergesort最壞Θ(n log n)為optimal；通常quicksort最壞Θ(n²)不optimal，但randomized expected Θ(n log n)為expected optimal。</strong></p>
 <p>有n!種不同keys的排列，comparison decision tree需要height≥log₂(n!)=Ω(n log n)，這是worst-case lower bound。Mergesort分半遞迴、每層linear merge，T(n)=2T(n/2)+Θ(n)=Θ(n log n)，達下界。</p>
@@ -569,9 +607,9 @@ reasoning. (a) Quicksort; (b) Mergesort.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正111軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. (17%) a. (2%) Argue what the output will be if we specify a source node and input the graph
+<div class="transcript"><div class="original-text">19. (17%) a. (2%) Argue what the output will be if we specify a source node and input the graph
 6 at left into the Dijkstra algorithm. Write down your reasoning.
 b. (4%) Reweight the graph at left.
 2 c. (8%) Apply Floyd-Warshall algorithm to the left graph and derive the distance and
@@ -580,9 +618,11 @@ d
 -3
 d. (3%) Given another graph G={V,E}, how do you tell which of Floyd-Warshall
 algorithm and Johnson&#x27;s algorithm is theoretically faster to solve the shortest path
-problem?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+problem?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Graph arcs為a→b6、a→c3、b→d2、c→d5、d→c−3、d→a−7。(a)選source輸入Dijkstra後會輸出什麼，解釋。(b)Reweight原圖。(c)跑Floyd–Warshall，推導distance與predecessor matrices，必須寫derivation。(d)另給G=(V,E)，如何比較Floyd–Warshall與Johnson理論上哪個較快？斜邊方向是d→a。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)這張特定圖四個source的標準Dijkstra都恰巧算對；(b)h=(−7,−1,−4,0)使重標權皆非負；(c)完整矩陣推導如下；(d)比較density與priority-queue模型。</strong>原斜邊是d→a、weight−7，不能讀反。</p>
 <p>(a) Dijkstra對一般負邊圖沒有正確性保證，但不等於每張有負邊的圖都算錯。對此圖，以(a,b,c,d)排列，各source的結果為：</p>
@@ -625,9 +665,9 @@ D(4), via d =          Pi(4) =
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正111軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_111_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20 , ( 4 % ) Derive the optimal ternary Huffman code forthe following symbols with probabilities
+<div class="transcript"><div class="original-text">20 , ( 4 % ) Derive the optimal ternary Huffman code forthe following symbols with probabilities
 SymboIs
 Probabilities 0.25
 02
@@ -637,9 +677,11 @@ Probabilities 0.25
 0
 0 』 8
 11
-0.05</code></pre></details>
-<h3>3. 題目翻譯</h3>
+0.05</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求optimal ternary Huffman code，symbols及probabilities為α.25、β.20、γ.15、δ.14、ε.13、θ.08、η.05。原題為三元而非二元code。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：一組optimal code為α=0、η=10、θ=11、ε=12、δ=20、γ=21、β=22；平均1.75 trits/symbol。</strong>7個leaves滿足(7−1)可被3−1整除，無需補dummy。</p>
 <p>每次合併三個最小probabilities：η.05+θ.08+ε.13=.26；再δ.14+γ.15+β.20=.49；最後α.25、.26、.49合為1。每個internal node的三個children可任意置換0/1/2，得到等長、等成本的其他正確codes。</p>

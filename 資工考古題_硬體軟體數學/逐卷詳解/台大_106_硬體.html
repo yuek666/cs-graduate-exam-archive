@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大106｜硬體逐題詳解</h1>
 <p>本卷共14題，已逐題分析全部題號。 其中5題提供答案與詳解，9題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/106/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大106硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 5 pts) For a 5-stage MIPS processor with separate LI data/instruction caches ( 32KB / 256KB ) , the
+<div class="transcript"><div class="original-text">1. ( 5 pts) For a 5-stage MIPS processor with separate LI data/instruction caches ( 32KB / 256KB ) , the
 latencyfor each stage is listed below.
 Pipeline
 Latenc
@@ -39,9 +41,11 @@ The CPI with a perfect cache is 1 and both I/D caches are blocking caches. The c
 the frequency Ofthe load/store instructions is 35 % · The architecture team is consideringto increasethe
 data cache size tO 512KB SO the data miss rate could be reduced tO 5 % for the target benchmark. But it
 increases the MEM pipel ine stage latency tO 250ps. PIease justify if increasing the data size is a good design
-decision or not.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+decision or not.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較原 MIPS 流水線與更大 D-cache，以執行時間判斷是否值得。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依題以 200 cycles 為固定罰時，另列固定實體時間時的不同結論。</p>
 <p><strong>答案：</strong> 200 CPU cycles 固定時，原 3600 ps/inst，新 3625 ps/inst，約慢 0.69%。</p>
@@ -51,10 +55,10 @@ decision or not.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大106硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/106/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/106/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-1">PDF 第 1 頁的文字</a></p>
+<div class="original-text">題號 ·
 節次 :
 412
 科目 : 計算機結構與作業系 %(B)
@@ -108,9 +112,11 @@ performance:
 (a) Software prefetching
 (b) Loop unrolling
 (c) AppIySIMD (Single instruction Multiple Data)
-見背面</code></pre></details>
-<h3>3. 題目翻譯</h3>
+見背面</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較 Code A 逐元素更新陣列與 Code B 逐節點追指標，何者較適合 stride prefetch？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> Code A 原卷迴圈有排印問題，按意圖依序走訪已初始化的陣列。</p>
 <p><strong>答案：</strong> Code A（按循序陣列迴圈的出題意圖）。</p>
@@ -122,9 +128,9 @@ performance:
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="台大106硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大106硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 1 頁〕
 3.
 ( 5 pts)Astride-based prefetching scheme exploits regularstreams ofmemory accessesto hide
 memory latency. Which ofthefollowing code segments.can getmore benefitfrom stride-based
@@ -170,9 +176,11 @@ u88 dO 9 91qeu!P•RV
 8
 16
 4
-Arithmetictntensity: FLOPsByte R 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Arithmetictntensity: FLOPsByte R 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>強度 0.5 至 2，峰值 16 GB/s 與 16 GFLOP/s，判斷 prefetch、unroll、SIMD、locality 是否可能改善效能。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> Roofline 給上界。題問 could，必須區分逼近上界與提高上界。</p>
 <p><strong>答案：</strong> 若問可能改善未達峰值的程式，a、b、c、d 皆可，但作用階段及前提不同。</p>
@@ -182,17 +190,19 @@ Arithmetictntensity: FLOPsByte R 0</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大106硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 · ( 5 pts) (Multiple 、 Choices: no partial points) For applications with high data-level parallelism, which of
+<div class="transcript"><div class="original-text">4 · ( 5 pts) (Multiple 、 Choices: no partial points) For applications with high data-level parallelism, which of
 the followingarchitectural features are effectiveforperformance improvement:
 (a) SIMD (Single instruction MuItipIe Data)
 (b) SIMT (Single instruction MuItipIe Threads)
 (c) VLIW (Very Long lnstruction Wo 「 d 》
 (d) SMT (Simultaneous Multi-Threading)
-(e) Vectorlnstruction Extension</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Vectorlnstruction Extension</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 SIMD、SIMT、VLIW、SMT、向量擴充中找直接有效的 DLP 特徵。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 主答直接支援 DLP 的架構，另解釋 VLIW、SMT 也可能間接受益。</p>
 <p><strong>答案：</strong> （a）（b）（e）。</p>
@@ -202,9 +212,9 @@ the followingarchitectural features are effectiveforperformance improvement:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大106硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 5 pts) FO 「 the M IPS instruction set (32-bit instruction/32 registers), if the register.file size is increased
+<div class="transcript"><div class="original-text">5. ( 5 pts) FO 「 the M IPS instruction set (32-bit instruction/32 registers), if the register.file size is increased
 tO 128 registers, what is the total number of bits needed for a R-type format instruction (register
 instructions)? Could more registers decrease thesize ofa MIPS assemblyprogram? Why?
 Benchmarks
@@ -273,9 +283,11 @@ SpecRatio
 29 , 5
 191
 36.2
-2.70</code></pre></details>
-<h3>3. 題目翻譯</h3>
+2.70</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>保留 R 型格式其餘欄位時，32 個暫存器增至 128 個需幾位？程式可否變小？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 38 bits。更多暫存器可減少 spill/reload，二進位總大小仍要看新編碼。</p>
 <p>R 型原本 opcode 6、rs/rt/rd 各 5、shamt 5、funct 6，合計 32。128 個暫存器需 7 bits 編號，三欄共加 6，變 38。暫存器足夠時可保留更多變數、刪除暫存值的 load/store，組合語言指令數可降，但每條機器指令更寬，還可能對齊補位，總 bytes 取決於省下的指令數與編碼方式。</p>
@@ -286,9 +298,9 @@ SpecRatio
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大106硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 6. ( 8 pts) The above table gives measurements Of running SPECint2006 on one lntel machine and one
 AMD machine. Executiontimeis reported inseconds.SPECratioisthe referencetime,supplied bySPEC,
 divided by the measured execution time.
@@ -303,9 +315,11 @@ divided by the measured execution time.
 題號 ·
 頁之第
 412
-2</code></pre></details>
-<h3>3. 題目翻譯</h3>
+2</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>由 12 項 benchmark 比較兩機，並用表中時間與 CPI 選優化候選。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以 SPEC 比率的幾何平均作主答。另列各程式各跑一次的總秒數。</p>
 <p><strong>答案：</strong> Machine 2 的 SPEC 幾何平均約快 0.79%。逐項各跑一次的總時間則快約 5.78%。</p>
@@ -316,10 +330,10 @@ divided by the measured execution time.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/106/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">題號 ·
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/106/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">題號 ·
 節次 :
 國立臺灣大學 106 學年度碩士班招生考試試題
 412
@@ -369,9 +383,11 @@ a) ( 4 pts) FO 「 each bra nch instruction type, please gives one C construct w
 would generate that branch instruction
 b) ( 2 pts) Which one in the fourtypes is easierto predict? Which one is most difficultto predict?
 c) ( 2 pts) What hardware structures are Often used tO predicttype ( 2 ) and type ( 4 ) branches
-見背面</code></pre></details>
-<h3>3. 題目翻譯</h3>
+見背面</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對本機儲存當雲端快取，回答層級差異、區塊大小、預取、相連度、替換策略與標籤。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 檔案／分塊級軟體快取，用可變大小的串流分塊，雜湊索引可提供邏輯全相連。若分組，採分段 LRU 或成本加權。</p>
 <p>（a）CPU cache 由硬體以短固定線操作且延遲通常以 cycles 計。雲端資料快取多由軟體管理，網路 RTT、吞吐、離線、資料同步與持久性更重要。</p>
@@ -385,9 +401,9 @@ c) ( 2 pts) What hardware structures are Often used tO predicttype ( 2 ) and typ
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 ,
+<div class="transcript"><div class="original-text">8 ,
 共
 a) ( 5 pts) Which machine isfaster? HOW much faster?
 (You must showyourcalculation, without showingthe calculation, youranswercan only receive
@@ -426,9 +442,11 @@ architecture. SO a branch instruction can be classified as one Of the following 
 a) ( 4 pts) FO 「 each bra nch instruction type, please gives one C construct which the compiler
 would generate that branch instruction
 b) ( 2 pts) Which one in the fourtypes is easierto predict? Which one is most difficultto predict?
-c) ( 2 pts) What hardware structures are Often used tO predicttype ( 2 ) and type ( 4 ) branches</code></pre></details>
-<h3>3. 題目翻譯</h3>
+c) ( 2 pts) What hardware structures are Often used tO predicttype ( 2 ) and type ( 4 ) branches</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>各給一個 C 例子，排出最易與最難預測類型，指出條件間接與無條件間接分支的預測硬體。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> C 原始碼本身不保證編譯器產生某種跳躍，列具體 ISA 可用的轉譯。</p>
 <p><strong>答案：</strong> 最易為 unconditional direct。通常最難是 conditional indirect，須預測方向與目標。</p>
@@ -438,9 +456,9 @@ c) ( 2 pts) What hardware structures are Often used tO predicttype ( 2 ) and typ
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 15 pts) TaipeiBox is the device to be installed on the intersections. Eva has to choose the best
+<div class="transcript"><div class="original-text">9. ( 15 pts) TaipeiBox is the device to be installed on the intersections. Eva has to choose the best
 configuration ofhardwareand software platforms between Arduino MEGA2560 and lntel Edison.
 (a) ( 5 pts) On lntel Edison, Eva can install Linuxto manage physical and logical resources on the
 platforms, which has one dual-core Atom processor, IGB memory, and 4GB storage. suppose
@@ -454,9 +472,11 @@ segments. Please describes the segmentation mecha nism, incl uding their names a
 be stored in each segment.
 (c) ( 5 pts) On Arduino MEGA2560device, there are 256KB Flash and 8KB SRAM. Supposethat each
 function requires 50KBfO 「 binarycode and variables. Can EVAdepIoy IOfunctions tothe
-device? lfyes, please illustrate howthis can be done. If not, please explain it.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+device? lfyes, please illustrate howthis can be done. If not, please explain it.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 Linux 超過實體容量時的 VM、C 程式各區段，以及 Mega 2560 上十個函式的容量限制。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 不能將 50 KiB 的 code 和 runtime variables 合算成同一種儲存容量。</p>
 <p><strong>答案：</strong> 以 VM 的 demand paging 和 backing store 超額配置。十個獨立 50 KiB 函式無法同時常駐在題給板載空間。</p>
@@ -470,9 +490,9 @@ device? lfyes, please illustrate howthis can be done. If not, please explain it.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大106硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 10 , (5pts)Thefollowingcodesegmentisthe partoftheprogramonTaipeiBox. Please answerthefollowing
 questions.
 (a) Whatarethe succeeding 3 program counters, in terms of line number inthis program, afterthe
@@ -537,9 +557,11 @@ exit ( 0
 #inalude
 * i 01 de
 int
-snum) ,</code></pre></details>
-<h3>3. 題目翻譯</h3>
+snum) ,</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>問第 18 行後的三個使用者源碼位置，並解釋系統呼叫遭 signal 中斷的重啟與失敗。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 第18行原碼是未定義行為。另按典型 Linux fault 示範，SIGSTOP 後要等 SIGCONT。</p>
 <p><strong>答案：</strong> 典型 fault 路徑為 27、28，收到 SIGCONT 後才可能到 29。原 C 程式沒有保證的 PC 序列。</p>
@@ -549,13 +571,15 @@ snum) ,</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 5 pts) The 1 and 2nd part in the above code segment can be separated intO multiple processes or
+<div class="transcript"><div class="original-text">11. ( 5 pts) The 1 and 2nd part in the above code segment can be separated intO multiple processes or
 multiple threads. Please describe hOW the measured flOW in lst part can be sent tO 2nd part when
-multiple process and multiple thread are used•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+multiple process and multiple thread are used•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把測量和改號誌拆成多行程或多執行緒，分別說明如何傳遞資料。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 多行程用 pipe/socket 或帶同步的共享記憶體，多執行緒用有界佇列及同步。</p>
 <p>行程位址空間獨立，可讓測量行程以 pipe 或本地 socket 送固定欄位紀錄，例如位置、序號、觀測時間和流量。使用共享映射時，用跨行程鎖或號誌發布資料。執行緒共享位址空間，可以 mutex 保護 ring buffer，用 condition variable 通知控制執行緒。兩法都需定義佇列滿時合併或丟棄策略、時間戳與資料過期判定，避免控制器採用陳舊測量。</p>
@@ -564,13 +588,15 @@ multiple process and multiple thread are used•</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. ( 8 p 》 TO implement low-levellocking mechanism fO 「 process synchronization utilities such as muteX&#x27;
+<div class="transcript"><div class="original-text">12. ( 8 p 》 TO implement low-levellocking mechanism fO 「 process synchronization utilities such as muteX&#x27;
 semaphore, 0 「 else.we need tO considerusing hardware solution orsoftwaresolution&#x27; and in a single-
-processor environ ment or multiple-processor environment. Please describe the pros and cons•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+processor environ ment or multiple-processor environment. Please describe the pros and cons•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較單、多處理器中實作 mutex、semaphore 的低階硬體與軟體方法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 單核核心可用短暫禁中斷／禁搶佔。多核須跨核原子性與順序，短等可 spin，長等用阻塞。</p>
 <p>單核核心可在極短、不能睡眠的臨界段抑制搶佔，若同時防中斷處理器存取才需屏蔽相關中斷。操作成本低，但會提高中斷延遲，使用者通常無此權限，多核亦不能靠本核停中斷阻止別核。軟體互斥如 Peterson 在固定兩執行緒、原子讀寫與適當順序模型下能證明互斥，忙等且對弱記憶體順序須加原子或 fence。多核常用 TAS、CAS 或 LL/SC 做短 critical section，需 acquire/release 且競爭會造成快取線來回。較長等待可用核心等待佇列或 futex 類阻塞，在無爭用時仍保留低成本 fast path。</p>
@@ -579,13 +605,15 @@ processor environ ment or multiple-processor environment. Please describe the pr
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13 · ( 9 pts) Whenwespecifyordescribe devicesin Linux&#x27;thereareseveral approachessuch asdevfsin/deu
+<div class="transcript"><div class="original-text">13 · ( 9 pts) Whenwespecifyordescribe devicesin Linux&#x27;thereareseveral approachessuch asdevfsin/deu
 sysfs in /sys, 0 「 using Device Tree• Please describe the differences Of the three examples. especiallY&#x27;
-whento use it.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+whento use it.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明三者各表示什麼，什麼時候使用。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> /dev 是裝置操作節點，sysfs 是執行中核心物件及屬性，Device Tree 是提供給核心的硬體描述。</p>
 <p>裝置節點提供 open/read/write/ioctl 等介面，major/minor 對應核心裝置。題中的 devfs 是歷史機制，典型 Linux 以 devtmpfs 及使用者空間裝置管理整理 /dev。sysfs 掛在 /sys，輸出核心已註冊的裝置、bus、driver 關係與屬性，可查狀態或用受支援屬性設定。Device Tree 以節點與屬性描述硬體接線、暫存器、IRQ、clock、compatible 等，對不可自動枚舉的 SoC 元件尤其重要，核心依它建立裝置與選驅動。<a href="https://docs.kernel.org/filesystems/sysfs.html">Linux sysfs 文件</a> · <a href="https://docs.kernel.org/devicetree/usage-model.html">Linux Device Tree 文件</a> · <a href="https://github.com/torvalds/linux/blob/master/drivers/base/devtmpfs.c">Linux devtmpfs 原始碼</a></p>
@@ -594,18 +622,20 @@ whento use it.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. ( 8 pts)TocoIIectinformation frompartoforalt intersectionstomakethe besttimingdecisiontochange
+<div class="transcript"><div class="original-text">14. ( 8 pts)TocoIIectinformation frompartoforalt intersectionstomakethe besttimingdecisiontochange
 the traffic lights, Eva can have a centralized server solutiom a decentralized distributed solution&#x27; 0 「
 even a hybrid solution between them• 20t in the order Of priority and you might define your own&#x27;
 considering minimum budget, maximum safety, and minimum (tOtal or maximum) waitingtime&#x27; hOW
 you would help Eva tOfind a solution with as detail designfeatures andjustification as you can for the
 system, SO that MaYOG drivers&#x27; and pedestrians are happy• Hint: scheduling&#x27; reaching consensus&#x27;
 memory, security, storage, communication “
-試題隨繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題隨繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選中央、分散或混合架構，在安全、預算、總等待與最長等待間給設計及理由。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 設計題沒有唯一答案，詳解明定安全優先、可用的網路與故障降級策略。</p>
 <p><strong>答案：</strong> 採混合式。路口端維持安全狀態機與離線方案，區域或中央端協調相鄰路口的時相參數。</p>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大106｜硬體逐題詳解</h1>
 <p>本卷共31題，已逐題分析全部題號。 其中18題提供答案與詳解，13題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大106硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · W chof 0f0 Ⅱ ow go ve iden calbi a prese onnoma r em h 0 litleendian
+<div class="transcript"><div class="original-text">1 · W chof 0f0 Ⅱ ow go ve iden calbi a prese onnoma r em h 0 litleendian
 orbigendian.
 ( 2 &#x27; scomp 0 um r · 1
 inti=0xABBAABBA
 (c) Asingleprecisionnumber-0.0 EE7 58d g at )
-( ACnuIIpointer</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( ACnuIIpointer</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 −1、0xABBAABBA、單精度 −0.0 與 C 空指標在大小端下位元組排列是否相同。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 常見 ABI 的全零空指標和 C 語言可攜保證不同。</p>
 <p><strong>答案：</strong> (a)；一般全零 null pointer ABI 另選 (d)。</p>
@@ -39,15 +43,17 @@ inti=0xABBAABBA
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大106硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 · For ep e plemen 0 of Sprocessor , ch teme low eNOTco 吖 ?
+<div class="transcript"><div class="original-text">2 · For ep e plemen 0 of Sprocessor , ch teme low eNOTco 吖 ?
 (a) Allpipe edr i 。 ve 0 s 罒 0 lengff
 (b) 1 epipel 0d8k0y010 me eave 睠 geof s gel cies ,
 (c) Exceptionsin apipelinearehandledlikemis-predictedbranches•
-(d) epipelinedd , pa , c 0 d memo 0 ceda ha ds.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) epipelinedd , pa , c 0 d memo 0 ceda ha ds.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在各級暫存器寬度、時脈、例外處理、指令與資料記憶體等四項中挑錯。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(b)、(d)。</p>
 <p>(a) IF/ID 與 ID/EX 需要保存的資料和控制位不同。(b) 時脈須容納最慢級的延遲和流水線暫存器開銷。(c) 精確例外與分支誤測都要清掉較年輕的無效指令並重導 PC，例外另外要保存狀態和進 handler。(d) 分離 I/D 記憶體避免同週期爭用同一埠，屬結構冒險。</p>
@@ -56,9 +62,9 @@ inti=0xABBAABBA
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大106硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 · A ume eregister um 20f $ d $ 017Ed0 , res vely · Given 0 Sc 0 ue
+<div class="transcript"><div class="original-text">3 · A ume eregister um 20f $ d $ 017Ed0 , res vely · Given 0 Sc 0 ue
 210 ifwe assumeitsurG IOC iO 880480h memo , whichoffollowingstatemenuue
 8000 4000h
 add
@@ -70,9 +76,11 @@ add
 (c) A ume 15d $ yco tege 5 d6 , 0 v Y• · &#x27; ev ue $ vOis30a er
 eexecutionof ewh0 codes 0 0
 ( d ) W 罒 0 unp n ( c ) $ 1 d $ i i ycon n tegers5 d6 , tiv Y ·
-&#x27; Ⅰ 0 i ctionwi Ⅱ 0x8 ed6tim for is c 0 sequence•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+&#x27; Ⅰ 0 i ctionwi Ⅱ 0x8 ed6tim for is c 0 sequence•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>程式從 0x80004000 開始，依題設暫存器編號計算 beq、j 機器碼，追蹤兩個暫存器初值 5、6 時的輸出與分支次數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依題給的暫存器編號與指令位址，按教科書無 delay slot 的模型執行，減一視為一條指令。</p>
 <p><strong>答案：</strong> 只有 (a)，beq 為 0x12200003，j 為 0x08001001，v0=130，beq 執行 7 次。</p>
@@ -82,17 +90,19 @@ eexecutionof ewh0 codes 0 0
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大106硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 · Co ider 0 f0110wingsequenceofacOal 0u30m forabr · Tme 8 ebr ch 圡如 N
+<div class="transcript"><div class="original-text">4 · Co ider 0 f0110wingsequenceofacOal 0u30m forabr · Tme 8 ebr ch 圡如 N
 Branch• T-N-T-N-N-T-N
 (a) lfl-bitpredictorisused,
 (b) If2-bitpredictorisused,theP1*dictions for b 罒 ch T - T• - T - N ·
 r 00f1 itpr i orisa 7 ·
 (d) Ⅰ f 0 罒 epa m pe 0 0f mes , ep ic on accuracyrateof2-bitPEdictor is
-about4/7.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+about4/7.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對重複的 T,N,T,N,N,T,N，從預測 T 開始比較 1-bit 和 2-bit 預測序列及長期準確率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 二位元預測器以飽和計數器為準，已分開計算第一輪和穩態。</p>
 <p><strong>答案：</strong> (a)、(d)。</p>
@@ -104,9 +114,9 @@ about4/7.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p01.webp" alt="陽明交大106硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大106硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 1 頁〕
 5 · Given 00a2 0 times r emajor n onalu e : 200psf8m0m0 a802 , lOOpsforALU
 operation; and50ps ster 0 ador te · Assumi g at 0 0 d ays 08 01
 Which of
@@ -129,9 +139,11 @@ time,åeclockcycletimeis 35 s ·
 I. lw $tl, $ sl )
 3. add $ , $ , $s3
 4 · add $t3,$sI,$s2
-5. lw $tl</code></pre></details>
-<h3>3. 題目翻譯</h3>
+5. lw $tl</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用記憶體 200 ps、ALU 100 ps、暫存器讀或寫 50 ps，比較單週期與流水線執行五條指令。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)、(c)，流水線時脈 200 ps、單週期五條共 3000 ps。</p>
 <p>單週期最長的 lw 路徑為 IF 200 + ID 50 + EX 100 + MEM 200 + WB 50=600 ps，故五條固定各 600 ps。(a) 350 錯。流水線取最慢級 200 ps。第 5 條 lw 依賴第 3 條 add，標準 forwarding 可轉送到 EX，無須 stall。由空流水線到完成為 5+4=9 週期即 1800 ps，所以 (d) 1000 ps 漏算填管與排空。</p>
@@ -140,18 +152,20 @@ I. lw $tl, $ sl )
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大106硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 · Whichofthe f0110 gs t 0c0E0
+<div class="transcript"><div class="original-text">6 · Whichofthe f0110 gs t 0c0E0
 notonlybythe in 0 04
 om I.5GHzt02GHz,andalsochangingits
 ( 。 ) Bychangingtheclockfiequencyofarcessor
 supplyvo ge 0m1v01t31 · 25
 tically incre 2
 (d) law, achieve a6Xspeedup onexecüga
-0 w ch 87 % P ll b10 , byusinga 16-cormulüprocessor</code></pre></details>
-<h3>3. 題目翻譯</h3>
+0 w ch 87 % P ll b10 , byusinga 16-cormulüprocessor</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷流水線、編譯器對 CPI、升頻升壓對功率，以及 87% 平行度在 16 核的加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 動態功率模型給 2.083 倍，整機總功率另受其他項影響。</p>
 <p><strong>答案：</strong> (b) 成立；採理想動態功率模型時 (c) 也成立。</p>
@@ -161,17 +175,19 @@ tically incre 2
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大106硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 · Consideral KB , 4 ysetassoci v003h0 ( yempty ) blocks 00f b · Themai
+<div class="transcript"><div class="original-text">7 · Consideral KB , 4 ysetassoci v003h0 ( yempty ) blocks 00f b · Themai
 memo consis 0f 6 bloc d er 0 bloc is 0 Ⅱ owingo 0 0 , 255 , 1 , 4 ,
 3 , 8 , 142 , 133 , 159 , 216 , 113, 129 , 63 , 8 7 , 48 , 32 , 73 , 92 卩 55 · Which one(s) 0f 0 Ⅱ ow gmemo
 blockswillNOTbe 0c3 ifLRUreplacemempolicy isused?
 (a) 3
 (c 133
-( 216</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 216</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>1 KB 快取以 64 B 為一塊、4-way，對題給存取序列，問 3、8、133、216 最後哪些不在快取。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (c)、(d)，即 133 與 216。</p>
 <p>共有 1024/64=16 塊、4 組，以塊號 mod 4 選組。逐次將命中塊移至 MRU，miss 在滿組時丟掉 LRU。終局由舊至新：組 0 為 [8,48,32,92]，組 1 為 [113,129,17,73]，組 2 為 [142]，組 3 為 [3,159,63,155]。因此 3、8 還在，133 和 216 已逐出。</p>
@@ -182,9 +198,9 @@ blockswillNOTbe 0c3 ifLRUreplacemempolicy isused?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p02.webp" alt="陽明交大106硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 8 · A esy emu s - memo cachetoca edi bloc · Them s230f 03ch0 show 0
 ms; sides , 00 hes | isZMB ( mu p180f10 ) · A ume 08 ofchee ngwhe era
 blockexists ec he isnegligible•
@@ -201,9 +217,11 @@ owmgcon
 (a) X=0.9,Y=9,Z=10
 (b) X=1.3,Y=13,Z=20
 ( X - 1 · 9 : Y = 19 : Z =
-c 0 0 aver 0 1 0 msor</code></pre></details>
-<h3>3. 題目翻譯</h3>
+c 0 0 aver 0 1 0 msor</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>查找成本忽略，依圖的 miss 率判斷哪些配置的平均讀延遲至多 8 ms。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(c)、(d)。</p>
 <p>命中以 X 讀快取，未命中以 Y 讀磁碟，所以 E=(1−m)X+mY。10、20、30、40 MB 對應 m=0.80、0.60、0.40、0.35。四項分別為 7.38、8.32、7.36、7.885 ms。只有第二項超過 8 ms。</p>
@@ -212,16 +230,18 @@ c 0 0 aver 0 1 0 msor</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. Whichof 伍 0f0u0 gs 3m0 ( a utv almemo dP 0 b10 ) econ
+<div class="transcript"><div class="original-text">9. Whichof 伍 0f0u0 gs 3m0 ( a utv almemo dP 0 b10 ) econ
 a) Forvirtual memory,write-backis mo •calthanwrite-thto*•
 ) Givena32-bit 、 ,i碔ual叼由02印鷃0wi 4KBperp 0 d4b esperp 0 b 0 ,
 b s 0 4 ·
 possibletomiss cache andp 0 ble , b h 0 】 00k - asidebu ( TLB ).
-d ItispossibIetomissinTLB,buthitmcuheandpagetable.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d ItispossibIetomissinTLB,buthitmcuheandpagetable.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 write-back、頁表大小，以及 TLB、頁表、資料快取的 hit/miss 能否共存。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 4 MiB 是完整單層頁表的大小。</p>
 <p><strong>答案：</strong> (a)、(b)、(d)。</p>
@@ -231,9 +251,9 @@ d ItispossibIetomissinTLB,buthitmcuheandpagetable.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 ,
+<div class="transcript"><div class="original-text">10 ,
 Whichof 伍 0f0u0 gs 3m0 ( a utv almemo dP 0 b10 ) econ
 a) Forvirtual memory,write-backis mo •calthanwrite-thto*•
 ) Givena32-bit 、 ,i碔ual叼由02印鷃0wi 4KBperp 0 d4b esperp 0 b 0 ,
@@ -246,9 +266,11 @@ stor e , andcan a 03t 0 | rmanceof acc 8 •
 RAID 1 pmvides faulttolerancebyrqlicatingdatatomirrordisks.
 Thead , 、 geofRAID40 &quot; - RAID3i &quot; “ · b10 · le “ 1 ip &quot; i ” gof - 、 -
 ( 03vE3g00fRA260v RADS edi bu 0 0fP , b18 a 02d ,
-avoid asingleparitydiskfrom g 58k.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+avoid asingleparitydiskfrom g 58k.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 RAID 的可靠性／效能、RAID 1 鏡像、RAID 4 相對 RAID 3、RAID 6 相對 RAID 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(b)、(c)。</p>
 <p>(a) 冗餘與平行 I/O 分別可提升可用性及效能，視 RAID 級別和負載而定。(b) RAID 1 使用鏡像。(c) RAID 3 的細粒度分條讓單次 I/O 常動用多碟，RAID 4 區塊分條使不同小讀取可各走不同資料碟。(d) RAID 5 已將同位元分散；RAID 6 多一份獨立的同位元資訊，可容忍兩碟故障。</p>
@@ -257,16 +279,18 @@ avoid asingleparitydiskfrom g 58k.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 · AnVO 38i als eCPU rou a dw 0 t 、 enitcompl 08 00a2 0 劜 W ch
+<div class="transcript"><div class="original-text">11 · AnVO 38i als eCPU rou a dw 0 t 、 enitcompl 08 00a2 0 劜 W ch
 0 s ) of efollow gpr si c 罒 s bY eh w pt ?
 ( readytonmning
 gto æady
 (c) waitingtoready
-( waitingtorunning</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( waitingtorunning</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>I/O 裝置完成時發出中斷，問能造成哪些行程狀態轉移。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 若只算 I/O handler 直接更新，只有 waiting→ready；若含搶佔後排程則另有兩種。</p>
 <p><strong>答案：</strong> 直接轉移 (c)。計入中斷後的搶佔與 dispatch，可另有 (a)、(b)。</p>
@@ -276,17 +300,19 @@ gto æady
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12.Regardingprocess scheduling inintemgtivecomputersystem*which one(s) of 10 3m5
+<div class="transcript"><div class="original-text">12.Regardingprocess scheduling inintemgtivecomputersystem*which one(s) of 10 3m5
 g 。 n Ⅱ yco ?
 te u ypr uce 0 CPUburs
 CPU · u p eses ould a i edt0hi ori 0y0 8mp103280n
 po
 (c) I/O - 罒 dp s omsta Ⅳ a 0 fi t me t · se Ⅳ es 3u1 g •
-(d) Sho , j0b tisastrate improvewaitingtimeofprocesses•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Sho , j0b tisastrate improvewaitingtimeofprocesses•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷互動程式 CPU burst、CPU-bound 優先級、FCFS 飢餓與 SJF 等敘述。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(d)。</p>
 <p>互動程式多以短計算接續 I/O 或等待事件，常見短 burst。(b) 一律讓 CPU-bound 優先會損害互動回應。(c) FCFS 在前面工作能結束的正常條件下依到達順序服務，I/O-bound 可能受 convoy effect 拖延但不會因後到者一直插隊而飢餓。(d) 已知服務時間、同時到達時，SJF 以短工作優先最小化平均等待。</p>
@@ -295,15 +321,17 @@ po
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. Which 0 8 ) of 0f0u0 ngp 2d02 involve lea 0 systemcall?
+<div class="transcript"><div class="original-text">13. Which 0 8 ) of 0f0u0 ngp 2d02 involve lea 0 systemcall?
 ( Readingarecordfromafile.
 CopyingaMring•
 (c) Creatinganewprocess.
-( Di lay ga d0w04 08r84 •</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( Di lay ga d0w04 08r84 •</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷讀檔案紀錄、複製字串、建立程序、顯示視窗哪些涉及至少一個系統呼叫。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以 OS 服務的常規執行路徑判定，緩衝讀和已映射圖面有例外。</p>
 <p><strong>答案：</strong> 典型完整操作為 (a)、(c)、(d)。</p>
@@ -313,18 +341,20 @@ CopyingaMring•
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14 · W cho s ) of 0 10 ng tementsad 01yd03h 03 - d · setin c 0 rproc s
+<div class="transcript"><div class="original-text">14 · W cho s ) of 0 10 ng tementsad 01yd03h 03 - d · setin c 0 rproc s
 synchronizmion?
 (a) ltdoesnotworkinmulti-processorenvimnments.
 (b) 罒 p m ted eu rspace , pro ded elockv ableis ashared memo
 g 01 ·
 (c)
 (d) 1heCPUmu gu 2t00 0 - d - seti c 0 isan om ope 0
-罒 causethrashin inavirtual mem</code></pre></details>
-<h3>3. 題目翻譯</h3>
+罒 causethrashin inavirtual mem</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 test-and-set 的多處理器支援、使用者空間、等待成本與原子性。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)、(d)。</p>
 <p>test-and-set 原子地讀舊鎖值並設為鎖定，硬體可對各核心提供同一原子次序。(b) 共享記憶體已配置時，可在使用者空間以原子指令實作 spinlock，並搭配 acquire/release 保證資料可見。(c) 取得鎖失敗時持續重試會耗用 CPU。(d) 若讀和設可被交錯，兩個執行者都可能讀到舊的未鎖狀態。</p>
@@ -335,9 +365,9 @@ g 01 ·
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p03.webp" alt="陽明交大106硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 15 · W s of 0 罒 causethrashin inavirtual mem
 
 〔PDF 第 4 頁〕
@@ -349,9 +379,11 @@ g 01 ·
 (a) Decreasingåe d 。 ofmultiprogamming
 cre ing es 00f page 0 (orswapputition)
 (c) Under-cloc ng 0 CPU
-(d) Remov go h f0f 0m0m0 chips rm 0 system</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Remov go h f0f 0m0m0 chips rm 0 system</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>從降低多工、加大 swap、降 CPU 時脈、減半 RAM 四項選出會造成 thrashing 的變動。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)。</p>
 <p>移除一半 RAM 會縮減頁框，當活躍行程的工作集裝不下，常用頁才換出就被再度請求，造成大量 page faults。降低多工程度通常反而降低同時駐留需求。加大 swap 增加後備容量，降 CPU 時脈降低運算速率，兩者本身都未縮小可用頁框。</p>
@@ -360,17 +392,19 @@ cre ing es 00f page 0 (orswapputition)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. Suppose 0 application ofacomputerspends 100/0 ofitstime 04 0 d 9 石 0f time onCPU• If
+<div class="transcript"><div class="original-text">16. Suppose 0 application ofacomputerspends 100/0 ofitstime 04 0 d 9 石 0f time onCPU• If
 we pmve 0 performanceofthecomputer&#x27;sCPUby 100 me wh WO d 0 0v02 Ⅱ performance
 ovem t ?
 (a) Lessthan 18 %
 (b) Betwea15 mes d 10times
 ( 0 ) Betwea115 timesand 50 mes
-( M02 50 mes</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( M02 50 mes</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原執行時間 I/O 占 10%、CPU 占 90%；CPU 快 100 倍後求整體加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)，約 9.17 倍。</p>
 <p>原耗時規一為 1，新耗時為 0.10+0.90/100=0.109。加速比 1/0.109≈9.174，落在 5 與 10 倍之間。</p>
@@ -379,15 +413,17 @@ ovem t ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17 · desiYiing a 02 subsystem, 、 i 0f 0 llow g 0 】 elyco u0n890fi4c2 i g 0
+<div class="transcript"><div class="original-text">17 · desiYiing a 02 subsystem, 、 i 0f 0 llow g 0 】 elyco u0n890fi4c2 i g 0
 memory(RAM) sizeofacomputer?
 (a) Di tm 0m08d0m edby t08
 (c) Useofjournalingfilesystan d31 g sys mc hesbecomes 罒 ecessary
-( 1 eperfo ceov ead gd ke tion l*yeliminated</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 1 eperfo ceov ead gd ke tion l*yeliminated</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷擴充 RAM 對讀寫比、隨機 seek、journaling 與磁碟加密開銷的可能影響。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> RAM 的影響由工作集與工作負載決定，詳解列出各項成立條件。</p>
 <p><strong>答案：</strong> 在更多常用讀取能由快取吸收的模型下，(a)、(b)、(d) 可能；(c) 錯。</p>
@@ -397,14 +433,16 @@ memory(RAM) sizeofacomputer?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18 · pra , whi of 0 f0110 gopen 0 c emcie 1y2 30 0 pe ivab 0 Ⅶ rhe
+<div class="transcript"><div class="original-text">18 · pra , whi of 0 f0110 gopen 0 c emcie 1y2 30 0 pe ivab 0 Ⅶ rhe
 duet0 accessing eda bloe ?
 Mov g 。 twe directoriesonthe samediskputition
-(d) DeIetingfilesonaharddisk</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) DeIetingfilesonaharddisk</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷移到 USB、同分割區搬移、跨分割區搬移與刪檔，哪些通常可避開讀寫檔案內容塊。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)、(d)。</p>
 <p>同一檔案系統的 rename 只更新目錄及相關 metadata，內容塊維持原位。普通 unlink 移除目錄項，最後一個引用結束時回收塊，無須逐塊讀寫內容。移到 USB 或跨檔案系統通常須複製內容再刪來源。若特別要求安全覆寫，才會額外寫內容塊。</p>
@@ -413,15 +451,17 @@ Mov g 。 twe directoriesonthe samediskputition
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. Whichof 0f0 Ⅱ owingsec i me res 0 ex p100f 0 incip Ofl pri 10g0
+<div class="transcript"><div class="original-text">19. Whichof 0f0 Ⅱ owingsec i me res 0 ex p100f 0 incip Ofl pri 10g0
 ( lnstallingantivimssoftwareonasystem
 ( S fi wallrulesto ock w ted 0M0 水 co ecti0
 ( C pe tra nte ona m
-( Periodicallynmning d s</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( Periodicallynmning d s</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>防毒、防火牆規則、滲透測試、系統更新，哪個體現最小權限？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)。</p>
 <p>將網路存取限制在工作所需的主機與服務是把權限縮到需求範圍。防毒偵測威脅、滲透測試驗證弱點、更新修補漏洞，三者本身未指定允許主體做哪些動作。</p>
@@ -430,15 +470,17 @@ Mov g 。 twe directoriesonthe samediskputition
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p04.webp" alt="陽明交大106硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20 · Whichof 0f0 0 gsecuri me rsc help w 0 r t0fbu ove owa k ?
+<div class="transcript"><div class="original-text">20 · Whichof 0f0 0 gsecuri me rsc help w 0 r t0fbu ove owa k ?
 (a) Uses d00 ysistolook rmemo t08 yonda aybo d 08
 (b) R domi eb sof 0 51 ib ies 由 0m0m0
 (c) Randomizethebaseaddressesofprogram ac in 020m0
-( DeveIopapplicationsinJavaorPython</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( DeveIopapplicationsinJavaorPython</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷靜態分析、函式庫基址隨機化、堆疊基址隨機化、Java/Python 是否有助抵抗溢位攻擊。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(b)、(c)、(d)。</p>
 <p>靜態分析能在執行前找到部分越界寫入；隨機化函式庫和堆疊位址分別增加預測函式碼位置及堆疊資料位置的難度；具陣列邊界檢查的語言會阻止許多越界寫入。ASLR 只提高利用難度，原生擴充或執行環境本身仍可能帶有漏洞。</p>
@@ -447,12 +489,14 @@ Mov g 。 twe directoriesonthe samediskputition
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q21及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q21.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">21. Assume forwarding and stall mechanisms have been it is not shown in tie figure), which
-ins&amp;uction is in nge when code sequence runs to the cycle?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">21. Assume forwarding and stall mechanisms have been it is not shown in tie figure), which
+ins&amp;uction is in nge when code sequence runs to the cycle?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共八條指令，有 forwarding 和 stall。求第 7 週期的 IF 指令。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b) sw $s1,0($t3)，即第六條。</p>
 <p>把原圖指令編為 I1…I8。I2、I3 的 ALU 依賴可轉送。I4 緊接 I3 的 lw，於第 5 週期 ID 偵測到 load-use 冒險。第 6 週期 I4、I5 分別留在 ID、IF，EX 注入 bubble。第 7 週期 I4 進 EX、I5 進 ID，IF 才能取 I6。</p>
@@ -461,13 +505,15 @@ ins&amp;uction is in nge when code sequence runs to the cycle?</code></pre></det
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q22及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q22.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">22. Wiå åe same assumptim as queün 21, which inmction is in stage when åe code sequence nms
+<div class="transcript"><div class="original-text">22. Wiå åe same assumptim as queün 21, which inmction is in stage when åe code sequence nms
 to åe 7å cycle?
-(c) sub SO, SO, SO</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) sub SO, SO, SO</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用 Q21 的 forwarding 與 stall，求第 7 週期 EXE 的指令。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d) add $t1,$s1,$s2，即第四條。</p>
 <p>I3 在第 5 週期 EX、6 週期 MEM，資料在第 6 週期末才就緒。I4 第 5 週期進 ID，於第 6 週期仍在 ID，EX 是 bubble；第 7 週期 I4 進 EX，接收由 I3 送來的 $s2。</p>
@@ -476,9 +522,9 @@ to åe 7å cycle?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q23及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p05.webp" alt="陽明交大106硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q23.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 分 。 姐 A 包含題號 21 ~ 23 , 題組 B 包含題號 24 ~ 25 , 題組 C 包含題號 26 ~ 28 , 題組 D 包含題
 號 29 ~ 31 ·
 A. CO id ePipe CPU five ge , , E ) own IOW d ec 0
@@ -494,9 +540,11 @@ add 1 , 2 , $ 81
 、 ite 罒 done 0 0 010 , chin c onis M 010 u0ng223
 e c | 0 ?
 ( 。 ) lw$s2, 1)
-(d) sub $sl, 1 , $</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) sub $sl, 1 , $</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>取消 forwarding，允許同一週期先寫再讀暫存器檔。求第 7 週期的 MEM 指令。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d) sub $s1,$s1,$s2，即第二條。</p>
 <p>I1 的 $s1 在第 5 週期 WB。相依 I2 先在第 3 週期到 ID，等到第 5 週期才讀到新值，因此 EX 在第 6、MEM 在第 7、WB 在第 8 週期。依賴 I2 的 I3 要在 ID 等到第 8 週期。</p>
@@ -505,16 +553,18 @@ e c | 0 ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q24及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大106硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q24.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">24. Whenåeprocessorrquestssome4-worddata,butü1ereisamissintheL1 cachemdahitintheL2
+<div class="transcript"><div class="original-text">24. Whenåeprocessorrquestssome4-worddata,butü1ereisamissintheL1 cachemdahitintheL2
 0 , howmuchisületotalrequiredtime fordantransferuponthisrquest?
 (a) 20
 22
 c 80
-r ue 8m04w0 b «eisam s 0f 0L1c8h0 d 0L2</code></pre></details>
-<h3>3. 題目翻譯</h3>
+r ue 8m04w0 b «eisam s 0f 0L1c8h0 d 0L2</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>L1 查找 2 ns、L2 每四字 20 ns，L1 線有 16 字。請求四字且 L1 miss、L2 hit 時算傳輸時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 主答完整填入一條 L1 line，另列 critical-word-first 的延遲。</p>
 <p><strong>答案：</strong> (d) 82 ns（完整填線）；只等關鍵四字時為 22 ns。</p>
@@ -524,9 +574,9 @@ r ue 8m04w0 b «eisam s 0f 0L1c8h0 d 0L2</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q25及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大106硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q25.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">25 , When 0
+<div class="transcript"><div class="original-text">25 , When 0
 0 , dPi : : em memo , howmuch 02 120m0 accesstime r r ue ?
 (a) 0ns
 ) 222
@@ -553,9 +603,11 @@ wa1t (mutex) ;
 g aI (mutex) ~
 3 gnal (empty);
 / / co e the removed item
-while ( 七 r e 》</code></pre></details>
-<h3>3. 題目翻譯</h3>
+while ( 七 r e 》</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四字請求在 L1、L2 都 miss 且需到主記憶體，求存取時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依選項採完整填入 L1 且四個 L2 子塊僅指定的那一個 miss。</p>
 <p><strong>答案：</strong> (c) 282 ns（完整填線、單一 L2 子塊 miss）。</p>
@@ -565,13 +617,15 @@ while ( 七 r e 》</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q26及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大106硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94/q26.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">26.Whatisüie v ueof 0 m hO empty?
+<div class="transcript"><div class="original-text">26.Whatisüie v ueof 0 m hO empty?
 (a) 0
-( Noneof ea ve</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( Noneof ea ve</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>容量 10 的 FIFO 起始為空，求 empty 信號量初值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (d)，初值 10。</p>
 <p>empty 表示可由生產者預約的空格數。起初十格都空，故初始化 10。生產者先 wait(empty)，消費者取出一筆後 signal(empty)。</p>
@@ -580,10 +634,10 @@ while ( 七 r e 》</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q27及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大106硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">國立交通大學 1 0 6 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">國立交通大學 1 0 6 學年度碩士班考試入學試題
 科目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
 考試日期 : 106 年 2 月 10 日第 3 節
@@ -632,9 +686,11 @@ while ( 七 r e 》
 ( Noneof ea ve
 27 · W tis 0 v ueof 0 m ho full?
 (a) 0
-d Noneof 0 above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d Noneof 0 above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>同一 FIFO 起始為空，求 full 信號量初值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)，初值 0。</p>
 <p>full 計數可供消費者預約的項目，起初沒有。生產者放入項目並釋放 mutex 後 signal(full)，消費者先 wait(full) 才可取出。</p>
@@ -645,10 +701,10 @@ d Noneof 0 above</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p06.webp" alt="陽明交大106硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q28及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大106硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">國立交通大學 1 0 6 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">國立交通大學 1 0 6 學年度碩士班考試入學試題
 科目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
 考試日期 : 106 年 2 月 10 日第 3 節
@@ -697,9 +753,9 @@ while ( 七 r e 》
 ( Noneof ea ve
 27 · W tis 0 v ueof 0 m ho full?
 (a) 0
-d Noneof 0 above</code></pre>
+d Noneof 0 above</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+<div class="original-text">科目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
 國立交通大學 1 0 6 學年度碩士班考試入學試題
 #include &lt;StdiO.h&gt;
@@ -773,9 +829,11 @@ RAND—bytes(1v, 16 ) ;
 write(fdDSt, iv, slzeof(lv));
 EW_EncryptIn1t—ex(ctx, EW—aes—2S6—cbc(), NLJLL, key, iv);
 while( (bytes-read · read(fdSrc, plaintext, BUF-SIZE))»e ) (
-int ci hertext le 酽</code></pre></details>
-<h3>3. 題目翻譯</h3>
+int ci hertext le 酽</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>同一生產者／消費者程式，求 mutex 信號量初值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (b)，初值 1。</p>
 <p>緩衝區起初無人持鎖，故給一個許可。任一方 wait(mutex) 取得它後，另一方等到 signal(mutex) 才能進入。先等 empty 或 full 再拿 mutex，可避免持著鎖等待另一方改變緩衝區狀態。</p>
@@ -786,10 +844,10 @@ int ci hertext le 酽</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大106硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q29及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大106硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<div class="original-text">科目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
 國立交通大學 1 0 6 學年度碩士班考試入學試題
 #include &lt;StdiO.h&gt;
@@ -863,9 +921,9 @@ RAND—bytes(1v, 16 ) ;
 write(fdDSt, iv, slzeof(lv));
 EW_EncryptIn1t—ex(ctx, EW—aes—2S6—cbc(), NLJLL, key, iv);
 while( (bytes-read · read(fdSrc, plaintext, BUF-SIZE))»e ) (
-int ci hertext le 酽</code></pre>
+int ci hertext le 酽</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">國立交通大學 106 學年度碩士班考試入學試題
+<div class="original-text">國立交通大學 106 學年度碩士班考試入學試題
 考試日期 : 106 年 2 月 10 日第 3 節
 料目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
@@ -901,9 +959,11 @@ si t ou of O edi ?
 (a) L
 Line 43
 (c) L 0
-(d) L 048</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) L 048</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 UNIX 執行 ./a.out ./a.out，程式建立的檔名是什麼？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原題稱 C，源碼使用 std::string，按成功編譯執行的題意回答。</p>
 <p><strong>答案：</strong> (d) a.out.encrypted。</p>
@@ -915,10 +975,10 @@ Line 43
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大106硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q30及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大106硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<div class="original-text">科目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
 國立交通大學 1 0 6 學年度碩士班考試入學試題
 #include &lt;StdiO.h&gt;
@@ -992,9 +1052,9 @@ RAND—bytes(1v, 16 ) ;
 write(fdDSt, iv, slzeof(lv));
 EW_EncryptIn1t—ex(ctx, EW—aes—2S6—cbc(), NLJLL, key, iv);
 while( (bytes-read · read(fdSrc, plaintext, BUF-SIZE))»e ) (
-int ci hertext le 酽</code></pre>
+int ci hertext le 酽</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">國立交通大學 106 學年度碩士班考試入學試題
+<div class="original-text">國立交通大學 106 學年度碩士班考試入學試題
 考試日期 : 106 年 2 月 10 日第 3 節
 料目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
@@ -1030,9 +1090,11 @@ si t ou of O edi ?
 (a) L
 Line 43
 (c) L 0
-(d) L 048</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) L 048</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>輸入 163,900 bytes，求第 49 行 write 的執行次數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 假設普通檔案且每次 read 盡可能讀滿請求長度。</p>
 <p><strong>答案：</strong> (c) 11 次。</p>
@@ -1044,10 +1106,10 @@ Line 43
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p07.webp" alt="陽明交大106硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q31及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94_p08.webp" alt="陽明交大106硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">科目 : 計算機系統 ( 1103 )
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<div class="original-text">科目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
 國立交通大學 1 0 6 學年度碩士班考試入學試題
 #include &lt;StdiO.h&gt;
@@ -1121,9 +1183,9 @@ RAND—bytes(1v, 16 ) ;
 write(fdDSt, iv, slzeof(lv));
 EW_EncryptIn1t—ex(ctx, EW—aes—2S6—cbc(), NLJLL, key, iv);
 while( (bytes-read · read(fdSrc, plaintext, BUF-SIZE))»e ) (
-int ci hertext le 酽</code></pre>
+int ci hertext le 酽</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/106/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_106_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">國立交通大學 106 學年度碩士班考試入學試題
+<div class="original-text">國立交通大學 106 學年度碩士班考試入學試題
 考試日期 : 106 年 2 月 10 日第 3 節
 料目 : 計算機系統 ( 1103 )
 系所班別 : 資訊聯招
@@ -1159,9 +1221,11 @@ si t ou of O edi ?
 (a) L
 Line 43
 (c) L 0
-(d) L 048</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) L 048</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>加密 500 MB 檔案，在 40、43、46、48 行中找造成大量磁碟 I/O 的一行。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目假設輸入需從磁碟讀，頁面快取可能吸收部分或全部讀取。</p>
 <p><strong>答案：</strong> (c)，第 46 行。</p>

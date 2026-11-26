@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山105｜軟體逐題詳解</h1>
 <p>本卷共8題，已逐題分析全部題號。 其中6題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/105/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,15 +22,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Process and Synchronization: 10%]
+<div class="transcript"><div class="original-text">[Process and Synchronization: 10%]
 
 (1) What is the priority inversion problem? How can we solve this problem? (4%)
 (2) Please explain how a deadlock avoidance scheme works? (3%)
-(3) Please give three necessary conditions for any solution to the critical-section problem. (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Please give three necessary conditions for any solution to the critical-section problem. (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 何謂優先權反轉，如何處理？(2) 死結避免機制如何運作？(3) 臨界區問題解法需滿足哪三項條件？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 優先權繼承或天花板；(2) 只授予仍使狀態安全的請求；(3) 互斥、進展、有界等待。</p>
 <p>(1) 低優先權 L 持有鎖，高優先權 H 要此鎖而阻塞。中優先權 M 可搶占 L，使 H 間接等 M。優先權繼承讓 L 暫時提升到等待者中的最高優先權，釋放後按仍持有的鎖重新計算。優先權天花板預先依可取得資源的工作設定上限，並按協定限制搶占或鎖取得。</p>
@@ -39,16 +43,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[File System and I/O: 10%]
+<div class="transcript"><div class="original-text">[File System and I/O: 10%]
 
 (1) What is a mount point? (2%)
 (2) What is the advantage of multilevel naming? (2%)
 (3) What are the two parts of the random-access time for a magnetic disk? (2%)
-(4) Please explain the two interrupt request lines for a CPU? (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4) Please explain the two interrupt request lines for a CPU? (4%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 定義掛載點。(2) 說明多層命名的好處。(3) 磁碟隨機定位的兩項時間是什麼？(4) 說明 CPU 的兩種中斷請求。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 磁碟的兩個定位成本不含資料傳輸；實際中斷的遮罩規則依硬體而異。</p>
 <p><strong>答案：</strong> (1) 接入目錄樹的位置；(2) 分層路徑容許局部同名；(3) 尋道、旋轉等待；(4) 可遮罩與不可遮罩。</p>
@@ -61,16 +67,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Memory Management: 15%]
+<div class="transcript"><div class="original-text">[Memory Management: 15%]
 
 (1) Please explain the three common solutions to the dynamic storage allocation problem in memory. (6%)
 (2) What are the purposes of MMU and TLB? (2%)
 (3) Show that a stack algorithm will never encounter the Belady’s anomaly. (4%)
-(4) How does the Buddy system work to allocate kernel memory? (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4) How does the Buddy system work to allocate kernel memory? (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 解釋三種動態空間配置策略。(2) MMU 與 TLB 有何用途？(3) 證明 stack replacement 不發生 Belady 異常。(4) 說明 buddy 的核心記憶體配置。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> first fit、best fit、worst fit；MMU 轉址，TLB 快取轉譯；集合包含保證缺頁單調；buddy 二分與合併。</p>
 <p>(1) first fit 取第一個足夠大的洞，通常找到即停；best fit 取可容納請求的最小洞，可能留下許多極小洞；worst fit 取最大洞，讓分割餘塊盡量大。配置後可把多餘部分放回空閒表，釋放時合併物理相鄰的空閒區。</p>
@@ -82,17 +90,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Protection and Security: 15%]
+<div class="transcript"><div class="original-text">[Protection and Security: 15%]
 
 (1) Please give three methods to implement a protection domain and explain when domain switching will occur in each method. (3%)
 (2) Please list the advantages of using language-based protection. (4%)
 (3) What is the difference between a computer virus and a computer worm? (4%)
 (4) In asymmetric encryption, how do you realize key distribution? (2%)
-(5) What is the difference between signature-based and anomaly detection? (2%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(5) What is the difference between signature-based and anomaly detection? (2%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 列三種保護域的實作及切換時機。(2) 語言式保護有何優點？(3) 病毒與蠕蟲如何區別？(4) 非對稱加密如何配送金鑰？(5) 比較特徵碼與異常偵測。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 公開金鑰的發布要另外驗證身分，並列出三種典型的保護域配置。</p>
 <p><strong>答案：</strong> 使用者、行程、程序三種保護域；靜態與動態語言檢查；區分宿主與獨立傳播；用可信憑證分發公鑰；已知模式與行為偏離。</p>
@@ -106,9 +116,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Hash and Heap: 10%]
+<div class="transcript"><div class="original-text">[Hash and Heap: 10%]
 
 (1) Supposing that we store n keys in a hash table with size of n² by a universal hash function, prove that the collision probability is less than 0.5. (5%)
 (2) Given a binomial heap below, please show the result of extracting the node with minimum key. (5%)
@@ -119,9 +129,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
     4:  9,19,15,28
     9:  11,17,32  11: 14,20   14: 30   17: 41
     19: 29,26     29: 45
-    15: 21</code></pre></details>
-<h3>3. 題目翻譯</h3>
+    15: 21</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) n 個鍵存到 n² 格，以均勻選取的萬用雜湊證明發生至少一次碰撞的機率小於 0.5。(2) 對題圖的二項最小堆刪除最小鍵並畫結果。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 至多 (n−1)/(2n)；(2) 刪 4 後根串列 28→15→9，階數為 0、2、4。</p>
 <p>(1) 假定 n 個鍵互異。每一對不同鍵 x,y 的碰撞機率至多 1/n²。由聯集界，至少一次碰撞的機率 ≤Σ_(x&lt;y) Pr[h(x)=h(y)]≤binom(n,2)/n²=(n−1)/(2n)&lt;1/2。此界不要求各碰撞事件獨立。</p>
@@ -137,15 +149,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山105軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Search and Sort: 10%]
+<div class="transcript"><div class="original-text">[Search and Sort: 10%]
 
 (1) What is the major property of a binary search tree? (2%)
 (2) Given a set of numbers 8, 2, 7, 9, 14, 16, 3, 1, 4, and 10, draw the heap used by the heapsort method. (5%)
-(3) Prove that the best-case complexity of the quicksort method is O(n lgn). (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Prove that the best-case complexity of the quicksort method is O(n lgn). (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) BST 的主要性質？(2) 對 8,2,7,9,14,16,3,1,4,10 畫出 heapsort 用的堆。(3) 證明 quicksort 的最佳情況是 O(n lg n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> BST 左小右大；Floyd 建堆為 [16,14,8,9,10,7,3,1,4,2]；均分時 Θ(n lg n)。</p>
 <p>(1) 每個節點的整棵左子樹鍵值都小於它，整棵右子樹鍵值都大於它。重複鍵如要允許，必須另訂一致的存放規則。</p>
@@ -156,15 +170,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山105軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Trees: 15%]
+<div class="transcript"><div class="original-text">[Trees: 15%]
 
 (1) What are the two major properties of a tree? (2%)
 (2) Prove that any red-black tree with k internal nodes can have a height no more than 2lg(k+1). (10%)
-(3) Explain three variants of a B-tree: B⁺-tree, B*-tree, and 2-3-4 tree. (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Explain three variants of a B-tree: B⁺-tree, B*-tree, and 2-3-4 tree. (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(1) 說明樹的兩個主要性質。(2) 證明含 k 個內部節點的紅黑樹高度 ≤2lg(k+1)。(3) 解釋 B⁺、B* 與 2-3-4 tree。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 連通無環；黑高度下界內點數；B⁺ 以葉存資料，B* 先重分配，2-3-4 每節點最多四子。</p>
 <p>(1) 無向樹是連通且無環的圖，等價於任兩頂點間恰有一條簡單路徑。有 n 個頂點時有 n−1 條邊。</p>
@@ -175,9 +191,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山105軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_105_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">[Graphs: 15%]
+<div class="transcript"><div class="original-text">[Graphs: 15%]
 
 Given a graph below, please answer the following questions, where you should denote an edge between two vertices i and j by (i,j).
 
@@ -201,9 +217,11 @@ Given a graph below, please answer the following questions, where you should den
 (2) Starting from node D, give the sequence by depth-first-search. If you have multiple choices, just follow the alphabetical order. (3%)
 (3) Show the result by the Kruskal’s algorithm. (3%)
 (4) Starting from node I, show the result by the Prim’s algorithm. (3%)
-(5) Show the minimum connected dominating set. (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(5) Show the minimum connected dominating set. (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依題圖，(1) 從 E 做 BFS；(2) 從 D 做 DFS，同層選擇按字母；(3) 用 Kruskal；(4) 從 I 用 Prim；(5) 求最小連通支配集。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> BFS E,B,C,F,H,A,D,G,I；DFS D,B,A,C,E,F,G,H,I；MST 39；最小連通支配數 3。</p>
 <p>(1) E 的相鄰點按字母順序 B,C,F,H 入列。取 B 時發現 A,D，取 C 時沒有新點，取 F 時發現 G，取 H 時發現 I。從前往後出列順序為 E,B,C,F,H,A,D,G,I。</p>

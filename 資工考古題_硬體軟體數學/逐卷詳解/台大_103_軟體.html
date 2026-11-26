@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大103｜軟體逐題詳解</h1>
 <p>本卷共5題，已逐題分析全部題號。 其中3題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E5%8F%B0%E5%A4%A7/103/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,14 +22,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (15 points) Give asymptotically upper (big O) bounds for T(n) in each of the following recurrences, where we assume that T(n) is constant for small n. Make your bounds as tight as possible, and justify your answers.
+<div class="transcript"><div class="original-text">1. (15 points) Give asymptotically upper (big O) bounds for T(n) in each of the following recurrences, where we assume that T(n) is constant for small n. Make your bounds as tight as possible, and justify your answers.
 (a) (5 points) T(n) = 2T(√n) + lg n
 (b) (5 points) T(n) = T(n/2 + √n) + n
-(c) (5 points) T(n) = T(n−1) + 1/n</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (5 points) T(n) = T(n−1) + 1/n</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>T(n) 小時為常數，求三個式子的最緊漸近上界：(a) 2T(√n)+lg n，(b) T(n/2+√n)+n，(c) T(n−1)+1/n。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) Θ(log n·log log n)，(b) Θ(n)，(c) Θ(log n)。。</p>
 <p>(a) 令 m=lg n、S(m)=T(2ᵐ)，得到 S(m)=2S(m/2)+m。遞迴樹每層工作 Θ(m)，共有 Θ(log m) 層，因此 Θ(m log m)。(b) n≥16 時 √n≤n/4，故子問題≤3n/4。各層成本形成幾何級數，總 O(n)，首層給 Ω(n)。取基底至少 16 可避免小 n 的非縮減。(c) 展開後為常數加調和級數，透過積分界得 Θ(log n)。</p>
@@ -36,14 +40,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大103軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (20 points) The binomial tree Bₖ is a rooted tree defined recursively. The binomial tree B₀ consists of a single node. The binomial tree Bₖ consists of two binomial trees Bₖ₋₁ that are linked together: the root of one is the leftmost child of the root of the other. Answer the following two questions.
+<div class="transcript"><div class="original-text">2. (20 points) The binomial tree Bₖ is a rooted tree defined recursively. The binomial tree B₀ consists of a single node. The binomial tree Bₖ consists of two binomial trees Bₖ₋₁ that are linked together: the root of one is the leftmost child of the root of the other. Answer the following two questions.
 Each solution can use at most 200 Chinese characters or 200 English words. Over-sized description will be ignored.
 (a) (10 points) For the binomial tree Bₖ, how many nodes are there at depth i for i = 0,1,…,k? Justify your answer.
-(b) (10 points) What is the maximum degree of any node in an n-node binomial tree? Justify your answer.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (10 points) What is the maximum degree of any node in an n-node binomial tree? Justify your answer.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>由兩個 Bₖ₋₁ 合成 Bₖ，求 (a) 深度 i 的節點數，(b) n 節點二項樹的最大度數。原卷限制每小題篇幅。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) C(k,i)。(b) lg n。。</p>
 <p>(a) 一份 Bₖ₋₁ 深度不變，另一份整體深一層。深度 i 的節點數因此為 C(k−1,i)+C(k−1,i−1)=C(k,i)，由 B₀ 起歸納。(b) 節點數每階倍增，n=2ᵏ。根每階多一子，所以有 k 子。非根節點最多 k−1 子，即使計父邊也至多 k。最大度數 k=lg n。</p>
@@ -54,9 +60,9 @@ Each solution can use at most 200 Chinese characters or 200 English words. Over-
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p01.webp" alt="台大103軟體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (15 points) We consider the following problems of undirected graphs.
+<div class="transcript"><div class="original-text">3. (15 points) We consider the following problems of undirected graphs.
 Figure 1: Three undirected graphs
 [Figure transcription. All use vertices A,B,C,D,E. (a) Edges AB, AC, BD, CD, CE, DE. (b) Edges AB:4, AC:3, BD:2, CD:6, CE:1, DE:2. (c) Thick edges AB, AC, CD, CE; thin edges BC, BD, DE.]
 
@@ -70,9 +76,11 @@ Please prove the following three statements. Your proof must be concise and addr
 Each proof can only use at most 100 Chinese characters or 100 English words. Over-sized proofs will be ignored.
 (a) (5 points) If the given endpoint Hamiltonian path problem is NP-complete, then the Hamiltonian cycle problem is also NP-complete.
 (b) (5 points) If the Hamiltonian cycle problem is NP-complete, then the traveling salesman problem is also NP-complete.
-(c) (5 points) If the any endpoint Hamiltonian path problem is NP-complete, then the bounded degree spanning tree problem is also NP-complete.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (5 points) If the any endpoint Hamiltonian path problem is NP-complete, then the bounded degree spanning tree problem is also NP-complete.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>證明三個 NP-completeness 蘊含，分別從指定端點 Hamilton 路徑到 Hamilton 迴圈、從 Hamilton 迴圈到 TSP、從任意端點 Hamilton 路徑到限度生成樹。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採決策版 TSP 與指定端點相異的 Hamiltonian path。第三小題的上限 D 設為 2。</p>
 <p><strong>答案：</strong> 三者均成立。依序加入二度新點、用 1/2 權重補成完全圖、把最大度數上限設為 2。。</p>
@@ -84,17 +92,19 @@ Each proof can only use at most 100 Chinese characters or 100 English words. Ove
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大103軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (20 points) Find a shortest path in a DAG with given constraints. A graph is a DAG if it is directed and it has no cycle. Every edge has a positive integer distance, and is either thick or thin. Figure 2 illustrates such a DAG. For example, the edge from A to B is thick and with a distance 1, and the edge from A to C is thin and has a distance 2.
+<div class="transcript"><div class="original-text">4. (20 points) Find a shortest path in a DAG with given constraints. A graph is a DAG if it is directed and it has no cycle. Every edge has a positive integer distance, and is either thick or thin. Figure 2 illustrates such a DAG. For example, the edge from A to B is thick and with a distance 1, and the edge from A to C is thin and has a distance 2.
 Figure 2: A DAG
 [Figure transcription. Thick: A→B (1), B→E (4), C→E (6), D→E (10). Thin: A→C (2), B→C (3), B→D (9), C→F (4), E→F (5).]
 
 Now given nodes A and F, and two integers k, n, find the shortest path from A to F that goes through exactly k thick edges and n thin edges, and does not go through any node twice. For example, the shortest distance from A to F that goes through two thick and two thin edges is 15 by going through A-B-C-E-F. The path A-C-E-F is not a valid solution because it only goes through one thick edge. The path A-B-D-E-F does go through the right number of edges, but its total distance is 25, which is not the minimum.
 Please describe the key ideas in your algorithm without using pseudo code. Finally analyze the time complexity of your algorithm. We assume that there are N nodes and M edges in the DAG.
-Your entire description and analysis can only use at most 400 Chinese characters or 400 English words. Over-sized description or analysis will be ignored. Pseudo code will also be ignored.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Your entire description and analysis can only use at most 400 Chinese characters or 400 English words. Over-sized description or analysis will be ignored. Pseudo code will also be ignored.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>DAG 各邊有正權重，分粗細。求 A 到 F 恰用 k 條粗邊、n 條細邊的最短路，依原卷不用虛擬碼，並分析時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 拓樸順序做 DP，狀態 (頂點,已用粗邊數,已用細邊數)。時間 O((N+M)(k+1)(n+1))。。</p>
 <p>先做拓樸排序。D(v,i,j) 記從 A 到 v 恰用 i 粗、j 細邊的最短距離，只有 D(A,0,0)=0，其餘初為 ∞。訪問 u 時，沿每條出邊把對應粗或細計數加一並加邊權，鬆弛不超過預算的狀態。拓樸序保證所有前驅都已完成，也保證路徑不會重訪頂點。答案為 D(F,k,n)，可由前驅狀態反推路徑。每點和每邊至多處理 (k+1)(n+1) 種計數，儲存為 O(N(k+1)(n+1))。若 k+n&gt;N−1 可直接判無解。圖例 k=n=2 時，A–B–C–E–F 費用 1+3+6+5=15。</p>
@@ -105,16 +115,18 @@ Your entire description and analysis can only use at most 400 Chinese characters
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p02.webp" alt="台大103軟體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94_p03.webp" alt="台大103軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_103_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (30 points) Computational geometry has applications in a number of fields such as computer graphics, computer vision, robotics, molecular modeling and statistics. We consider the following problems of computational geometry in 2D space where the points are specified by their x and y coordinates, pᵢ = (xᵢ,yᵢ).
+<div class="transcript"><div class="original-text">5. (30 points) Computational geometry has applications in a number of fields such as computer graphics, computer vision, robotics, molecular modeling and statistics. We consider the following problems of computational geometry in 2D space where the points are specified by their x and y coordinates, pᵢ = (xᵢ,yᵢ).
 (a) (5 points) Give an algorithm to determine whether two line segments intersect. The inputs are segments p₁p₂ and p₃p₄, and the algorithm returns TRUE if the two segments intersect and FALSE if they do not.
 (b) (10 points) Give an efficient algorithm to determine whether any two line segments in a set of segments intersect. Please describe the key ideas and discuss its time complexity.
 (c) (15 points) Give an efficient algorithm to determine whether a given point is inside a given polygon. The vertices of the polygon are in counterclockwise order. We assume that the boundary of the polygon has no self-intersections, and that the given point is not on the polygon’s boundary. Please describe the key ideas and discuss its time complexity.
 Figure 3 illustrates a polygon. Point A is within the polygon and point B is outside of the polygon.
-[Figure transcription: the original figure shows a seven-vertex concave polygon, with A inside and B outside just to the left of its boundary.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Figure transcription: the original figure shows a seven-vertex concave polygon, with A inside and B outside just to the left of its boundary.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給出兩線段相交測試、從一組線段判斷是否有任兩線段相交的高效算法，以及簡單多邊形內點測試，說明原理與時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 相交包含共享端點及共線重疊。掃描線解明列避免垂直段、端點同時事件的處理。</p>
 <p><strong>答案：</strong> (a) 四個方向測試，O(1)。(b) 掃描線加平衡搜尋樹，O(n log n)。(c) 射線交點奇偶，O(n)。。</p>

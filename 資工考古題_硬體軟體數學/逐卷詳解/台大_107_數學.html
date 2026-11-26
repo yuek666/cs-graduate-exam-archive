@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大107｜數學逐題詳解</h1>
 <p>本卷共10題，已逐題分析全部題號。 其中8題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,12 +22,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. ( 10 % ) The number of nonnegative integer so lutions to
-XI 十十 … 十 xn</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">l. ( 10 % ) The number of nonnegative integer so lutions to
+XI 十十 … 十 xn</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求非負整數解數，使 L≤x₁+⋯+xₙ≤H。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 對整數 0≤L≤H，C(H+n,n)−C(L−1+n,n)。</p>
 <p>計數和 ≤H 時補一個 slack xₙ₊₁=H−Σxᵢ，等價於 n+1 個非負數和 H，有 C(H+n,n) 種。排除和 ≤L−1 同法。約定 H&lt;0 或 L&gt;H 時為 0；L≤0 時無須扣除。若界限為實數，先取 ceil(L) 與 floor(H)。</p>
@@ -34,12 +38,14 @@ XI 十十 … 十 xn</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , ( 10 % ) The solution to the recurrence equation
-with = 1 and = 1 is</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2 , ( 10 % ) The solution to the recurrence equation
+with = 1 and = 1 is</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>解 aₙ=2aₙ₋₁+3aₙ₋₂，a₀=a₁=1。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> aₙ=(3ⁿ+(−1)ⁿ)/2。</p>
 <p>特徵式 r²−2r−3=(r−3)(r+1)。令 aₙ=A3ⁿ+B(−1)ⁿ，初值給 A+B=1、3A−B=1，所以 A=B=1/2。</p>
@@ -48,11 +54,13 @@ with = 1 and = 1 is</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) The generating function for the square numbers 12, 22 32 .. is</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">3. (10%) The generating function for the square numbers 12, 22 32 .. is</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求平方數 1²,2²,3²,… 的普通生成函數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原列數列從 1² 起，未指定它是常數項還是 x 的係數。</p>
 <p><strong>答案：</strong> 常數項為 1 時是 (1+x)/(1−x)³；用 n² 作 xⁿ 係數則是 x(1+x)/(1−x)³。</p>
@@ -62,11 +70,13 @@ with = 1 and = 1 is</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) The number of reflexive symmetric relations on A where IAI = m is</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. (10%) The number of reflexive symmetric relations on A where IAI = m is</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A 有 m 個元素。多少關係同時反身、對稱？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 2^C(m,2)。</p>
 <p>m 個對角 (a,a) 因反身性全部固定存在。每對不同元素 {a,b} 可獨立決定是否將兩個有向序對 (a,b)、(b,a) 一起納入，正好 C(m,2) 個二選一。</p>
@@ -75,14 +85,16 @@ with = 1 and = 1 is</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 10 % ) The number ofsimple, labeled graphs (with self-loops allowed) with n nodes is
+<div class="transcript"><div class="original-text">5. ( 10 % ) The number ofsimple, labeled graphs (with self-loops allowed) with n nodes is
 The number Of simple, labeled graphs with nodes and edges is
 Please find 丆 ) , where f(t) = 一 3 ㄜ 3
-一 6b2 十十 2.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+一 6b2 十十 2.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（一）n 頂點的標號圖，允許自環，每對至多一邊，共幾種？（二）恰有 m 邊，共幾種？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 第二空未重複「允許自環」條件，列兩種讀法。</p>
 <p><strong>答案：</strong> 第一空 2^[n(n+1)/2]；第二空延續自環則 C(n(n+1)/2,m)，按標準無自環則 C(n(n−1)/2,m)。</p>
@@ -92,13 +104,15 @@ Please find 丆 ) , where f(t) = 一 3 ㄜ 3
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (10%) Let A = [12 32] . Please find f (A), where f (t) = t4 — 3t3 —
+<div class="transcript"><div class="original-text">6. (10%) Let A = [12 32] . Please find f (A), where f (t) = t4 — 3t3 —
 o o O
-—1 o 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+—1 o 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給 A 的兩列 (2,2)、(1,3)，求 f(A)，其中 f(t)=t⁴−3t³−6t²+7t+2。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> f(A)=2I−A，兩列 (0,−2)、(−1,−1)。</p>
 <p>tr A=5、det A=4，特徵式 (t−1)(t−4)。f(1)=1、f(4)=−2，故 f(t)−(2−t) 同時有根 1、4，是特徵式的倍數。依 Cayley–Hamilton，代入 A 得 f(A)=2I−A。</p>
@@ -107,18 +121,20 @@ o o O
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7.(10%)Let =
+<div class="transcript"><div class="original-text">7.(10%)Let =
 and be the × identity matrix. Find det(A 十 tln).
 一 1
 0
 0
 0
 0
-一 1 一 1</code></pre></details>
-<h3>3. 題目翻譯</h3>
+一 1 一 1</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A 的下次對角為 −1，最後一欄由上至下 a₀,…,aₙ₋₁，其他為零。求 det(A+tIₙ)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> tⁿ+aₙ₋₁tⁿ⁻¹+⋯+a₁t+a₀。</p>
 <p>沿最後欄展開。以 1-based 列 i≤n−1 選 aᵢ₋₁ 時，刪該列末欄的子式分塊，其前 i−1 對角為 t、後 n−i 對角為 −1，值 t^(i−1)(−1)^(n−i)。餘因子符號 (−1)^(i+n) 抵消負號。最後一列的 (aₙ₋₁+t)t^(n−1) 補齊最高兩次方。</p>
@@ -127,12 +143,14 @@ and be the × identity matrix. Find det(A 十 tln).
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 10 % ) Consider a subspace V = P2 (t) of P(t) with inner product defined as
-Please find an orthogonal set of 1 , t, ㄜ ) with integer coefficients and the projection of t3 onto</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8. ( 10 % ) Consider a subspace V = P2 (t) of P(t) with inner product defined as
+Please find an orthogonal set of 1 , t, ㄜ ) with integer coefficients and the projection of t3 onto</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在 [0,1] 以 ∫fg 定內積。求 P₂ 的整數係數正交基和 t³ 投影。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 基底 1、2t−1、6t²−6t+1；投影 (3/2)t²−(3/5)t+1/20。</p>
 <p>從 1,t,t² 做 Gram–Schmidt，將 t 減 1/2；t² 去掉在前兩方向的投影得 t²−t+1/6。分別乘 2、6 得整係數基底。t³ 減去所列二次式後為 (20t³−30t²+12t−1)/20；以 ∫₀¹tᵏ=1/(k+1) 對 1、t、t² 檢查，三個內積都是 0，因此這個差是正交殘差。</p>
@@ -141,10 +159,10 @@ Please find an orthogonal set of 1 , t, ㄜ ) with integer coefficients and the 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8.html#page-1">PDF 第 1 頁的文字</a></p>
-<pre><code data-language="text">國立臺灣大學 107 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8.html#page-1">PDF 第 1 頁的文字</a></p>
+<div class="original-text">國立臺灣大學 107 學年度碩士班招生考試試題
 4 數 4
 號目次
 題科節
@@ -200,9 +218,11 @@ D¯
 (c) lftwo matrices and B aresimilar, then they have the same eigenvectors.
 (d) Let V be a vector space Of &gt;&lt; matrices over . &lt; &gt; = tr(BTA) defines an inner product in
 (e) If U and are subspacesofa finite-dimensionalinnerproductspace V, then (U 十 ) 丄 = 丄
-拭題隨繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+拭題隨繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A 是 n×n 矩陣。判斷（a）兩特徵向量和仍是特徵向量，（b）反對稱必奇異，（c）冪等時 (A+I)ⁿ=I+(2ⁿ+1)A，（d）對稱可對角化，（e）題給上三角區塊逆公式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 實矩陣課程慣例選 d、e。</p>
 <p>a 不同特徵值的向量相加一般失敗，且反向量相加為零。b 實 2×2 的 [[0,1],[−1,0]] 反對稱且可逆；奇數維才由 det A=(−1)ⁿdet A 迫使奇異。c 冪等讓所有 Aᵏ=A（k≥1），係數和是 2ⁿ−1。d 實對稱譜定理；若另允許複對稱，不能直接套同一結論。e 對角逆為 B⁻¹、D⁻¹，乘回的右上塊為 −BB⁻¹CD⁻¹+CD⁻¹=0。</p>
@@ -211,10 +231,10 @@ D¯
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大107數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8.html#page-1">PDF 第 1 頁的文字</a></p>
-<pre><code data-language="text">國立臺灣大學 107 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E5%8F%B0%E5%A4%A7/107/%E5%8F%B0%E5%A4%A7_107_%E6%95%B8%E5%AD%B8.html#page-1">PDF 第 1 頁的文字</a></p>
+<div class="original-text">國立臺灣大學 107 學年度碩士班招生考試試題
 4 數 4
 號目次
 題科節
@@ -270,9 +290,11 @@ D¯
 (c) lftwo matrices and B aresimilar, then they have the same eigenvectors.
 (d) Let V be a vector space Of &gt;&lt; matrices over . &lt; &gt; = tr(BTA) defines an inner product in
 (e) If U and are subspacesofa finite-dimensionalinnerproductspace V, then (U 十 ) 丄 = 丄
-拭題隨繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+拭題隨繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷（a）u,v,w 獨立則 u+v、v+w、w+u 獨立，（b）相似同特徵值，（c）相似同特徵向量，（d）tr(BᵀA) 定義實矩陣內積，（e）和空間的正交補是正交補的聯集。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 實數空間選 a、b、d。</p>
 <p>a 線性組合為零時，u,v,w 的係數分別 α+γ、α+β、β+γ，都為 0，在實數上推出 α=β=γ=0。b 相似保特徵多項式。c B=P⁻¹AP 的對應向量為 P⁻¹x，可與 x 不同，例如對角(1,2) 與交換兩軸後的對角(2,1) 在特徵值 1 的空間不同；如要求整個特徵向量集合不同，可取 P=[[1,1],[0,1]]，B 的 λ=2 向量 (−1,1) 便不是 A 的特徵向量。d tr(BᵀA)=ΣᵢⱼAᵢⱼBᵢⱼ，是元素內積。e 向量須同時垂直 U 和 W，故是交集。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

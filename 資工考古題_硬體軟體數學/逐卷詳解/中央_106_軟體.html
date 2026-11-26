@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央106｜軟體逐題詳解</h1>
 <p>本卷共8題，已逐題分析全部題號。 其中4題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/106/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央106軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.
+<div class="transcript"><div class="original-text">1.
 參考用
 一亻冂巪 0 , 孠 , 3 , 4 , ;
 int m 血 nt 力
@@ -33,9 +35,11 @@ if(min(i, ) &lt; n ( + 1 ) n=min(), ;
 else = m ( 十 1 力 ;
 printf(&quot;%d %d %d ” , i,j, n); return &quot;
 void main(
-t ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+t ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>追蹤 A={0,1,2,3,4,5} 時 min(0,5) 印出的 (i,j,n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷是類 C 偽碼。列左運算元先算的輸出；C 不指定 &lt; 的兩運算元次序。</p>
 <p><strong>答案：</strong> 按左先右後，依序印 (0,1,0) 兩次、(0,2,0)、(3,4,3) 兩次、(3,5,3)、(0,1,0) 兩次、(0,2,0)、(0,5,0)。</p>
@@ -45,17 +49,19 @@ t ;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央106軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , Consider the Ⅱ OW g binarytree
+<div class="transcript"><div class="original-text">2 , Consider the Ⅱ OW g binarytree
 (a) ( 5 pomts) Adjust the bmary tree above t0 establish a max heap• Draw the resulting max
 heap.
 (b) ( 5 points) Drawthe resulting max heap after inserting 4 t0 the maxheap (a)•
 (c) ( 5 points) Drawthe resulting max heap afterremoving 8 fromthe maxheap (b)•
 注意
-: 背面有試題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+: 背面有試題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原樹層序為 7,3,2,5,8,1。(a) 建 max heap。(b) 插入 4。(c) 刪除 8。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) [8,7,2,5,3,1]；(b) [8,7,4,5,3,1,2]；(c) [7,5,4,2,3,1]，皆為層序。</p>
 <p>(a) 由底向上，索引 3 的 2 不動；索引 2 的 3 和 8 換；根 7 和 8 換後 7 已大於子鍵。(b) 新末尾 4 與父 2 換，到根 8 下停止。(c) 末尾 2 補根，先與 7 換，再與 5 換，移除舊尾，得到所列層序。各列用從 1 開始的陣列即可依 2i、2i+1 畫回樹。</p>
@@ -64,9 +70,9 @@ heap.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 , Consider the fO llowing bl.nary search tree.
+<div class="transcript"><div class="original-text">3 , Consider the fO llowing bl.nary search tree.
 3
 2
 〔 1 刀 7
@@ -88,9 +94,11 @@ If 刂 ◇ 一 1 (
 printf(&quot;%d ” , 刂 )
 preorder(
 preorder(
-· 背面有試題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+· 背面有試題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 原圖的後序。(b) 插入 5 後的樹。(c) 以父索引 floor(i/2) 的陣列存樹，補先序遞迴的兩個引數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 2,3,7,8,10,9,6；(b) 5 為 3 的右子；(c) 2i、2i+1。</p>
 <p>(a) 左子樹先讀 2 再 3；右子樹先 7、8，再 10，最後 9；全樹根 6 最後讀。(b) 5&lt;6 往左，5&gt;3 往右，到空位 A[5]。(c) 完全二元樹式編號的左子為 2i，右子為 2i+1，先印根、左、右。實作前要測 i 在陣列界內且 A[i]≠−1，避免走到不存在的節點讀越界。</p>
@@ -99,9 +107,9 @@ preorder(
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央106軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( 10 points) Fill the following two s t0 complete an insertion sort algorithm (which
+<div class="transcript"><div class="original-text">4. ( 10 points) Fill the following two s t0 complete an insertion sort algorithm (which
 elements ofarrayA[l•N]).
 Ⅶ id inseHionS 0 ( in 4 &amp; int
 { intj,t;
@@ -109,9 +117,11 @@ ert ( t , 1
 void insert()t t, in 乚 4 囗 , int i)
 While (t&lt;A 囝
 一 亻 [i + 1 亅 =
-1 」 =</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1 」 =</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>補上 while 迴圈內與迴圈後 A[i+1] 的兩個右側式子。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 依序為 A[i]、t。</p>
 <p>A[1..j−1] 已排序，t 暫存原本 A[j]。只要 A[i]&gt;t，就將 A[i] 向右搬一格並遞減 i；直到找到 ≤t 的位置，把 t 放在 i+1。A[0]=t 作為哨兵，到 i=0 時條件 t&lt;t 為假。只搬嚴格較大鍵，因此相等鍵的相對順序保留。</p>
@@ -120,15 +130,17 @@ While (t&lt;A 囝
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央106軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. Assume it is ak 0 fact that problemXis NP-complete•
+<div class="transcript"><div class="original-text">5. Assume it is ak 0 fact that problemXis NP-complete•
 (a) How can we prove that problem Y is also NP hard by taking advantage ofpolynomial-tme
 reduction and the fact? ( 6 % )
 (b) lfwe can prove Yis NP-hard and Yis NP, then we can prove Yis also NP-complete HOW can
-we prove that Yis NP? ( 6 % )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+we prove that Yis NP? ( 6 % )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>已知 X 為 NP 完全，(a) 如何用多項式歸約證 Y 為 NP-hard？(b) 如何證 Y 屬於 NP？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 證 X≤ₚY；(b) 給多項式長度證書和確定型多項式時間驗證器。</p>
 <p>對 X 的任意實例 x，設計多項式時間 f，使 x∈X 當且僅當 f(x)∈Y。任何 L∈NP 已可歸約到 X，合成 f 後可歸約至 Y，故 Y 為 NP-hard。證 Y∈NP 要使每個 yes 實例有一個可在多項式時間通過的短證書，no 實例則沒有任何會通過的證書。兩項合起來才證 NP-complete。</p>
@@ -137,9 +149,9 @@ we prove that Yis NP? ( 6 % )</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央106軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 ,
+<div class="transcript"><div class="original-text">6 ,
 ( 10 points) Fill the following two s t0 complete an insertion sort algorithm (which
 elements ofarrayA[l•N]).
 Ⅶ id inseHionS 0 ( in 4 &amp; int
@@ -171,9 +183,11 @@ any, tO the end Ofthe queue 0 byone.
 Ste 4 : lfthe ueue is em t thenreturnNIL and 0 Otherwise 0 tO St 2 ,
 注
 : 背面有試題
-意</code></pre></details>
-<h3>3. 題目翻譯</h3>
+意</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將題給 BFS 模板改成 DFS、hill climbing 與 best-first。各寫輸入、輸出及完整步驟。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採只保留目前路徑的 steepest-ascent hill climbing，並交代保留備選節點的變體。</p>
 <p><strong>答案：</strong> DFS 用堆疊，hill climbing 只走當前最佳子節點，best-first 用全域優先佇列。</p>
@@ -183,9 +197,9 @@ Ste 4 : lfthe ueue is em t thenreturnNIL and 0 Otherwise 0 tO St 2 ,
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央106軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">所別 ·
+<div class="transcript"><div class="original-text">所別 ·
 科目 •
 國立中央大學 106 學年度碩士班考試入學試題
 資工類
@@ -226,9 +240,11 @@ calculate the shortestpathfromsto 0 addinto setSP accordingtopæd[u], for each u
 0 :
 return SP
 意
-: 背面有試題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+: 背面有試題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>改寫題給的 Dijkstra，輸入圖 G、邊權 ew、節點權 nw、起點 s，輸出到各點最短路徑。路徑成本排除終點權。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 加入節點權後的有效邊權必須非負，Dijkstra 才有保證。</p>
 <p><strong>答案：</strong> 對每條 u→v 用有效權重 w′(u,v)=ew[u,v]+nw[u]，非負時再跑 Dijkstra。</p>
@@ -238,9 +254,9 @@ return SP
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央106軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_106_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">所別
+<div class="transcript"><div class="original-text">所別
 科目
 資工類
 資料結構與演算法
@@ -278,9 +294,11 @@ ifWiS w then
 , max ( 可卜 1 , + -1 , )
 , 卜 1 ,
 vev[n,q
-return V</code></pre></details>
-<h3>3. 題目翻譯</h3>
+return V</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 0/1 背包改為判定輸入 v₁…vₙ 是否存在子集恰達目標 C，給完整演算法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 主解採整數子集和，負整數用偏移範圍處理。</p>
 <p><strong>答案：</strong> 用可達和表 B，回傳 B[n,C]。</p>

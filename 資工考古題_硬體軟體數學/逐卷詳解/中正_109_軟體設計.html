@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正109｜軟體設計逐題詳解</h1>
 <p>本卷共14題，已逐題分析全部題號。 其中13題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,10 +22,10 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正109軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 109 學年度碩士班招生考試試題
 科目名稱 • 軟體設計
 系所組別 : 資訊工程學系一甲組
 ( 5 % ) Questions 1 tO 3. Circle Tfor true or F for false.
@@ -79,9 +81,11 @@ int intArray[] = ( 34 , 1432 , 1 , “ 54 , 16 , 22 , 13245 , 512 , 000 , ;
 vector&lt;int&gt; intVector(intAITay, intArray + 9 ) ;
 BubbleS01t (&amp;intVector);
 for (int i = 0 ; i &lt;= intVector.size(); i++)
-cout&gt;&gt; intVector[i] &gt; &gt; endl;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+cout&gt;&gt; intVector[i] &gt; &gt; endl;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>一個 C++ 類別可以有不只一個衍生類別。判斷真偽。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> T。</p>
 <p><code>struct Base {}; struct Left : Base {}; struct Right : Base {};</code> 合法，Left、Right 各自繼承 Base。一個基底被多個類別繼承，和一個類別繼承多個基底是兩個不同方向。</p>
@@ -90,10 +94,10 @@ cout&gt;&gt; intVector[i] &gt; &gt; endl;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正109軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 109 學年度碩士班招生考試試題
 科目名稱 • 軟體設計
 系所組別 : 資訊工程學系一甲組
 ( 5 % ) Questions 1 tO 3. Circle Tfor true or F for false.
@@ -149,9 +153,11 @@ int intArray[] = ( 34 , 1432 , 1 , “ 54 , 16 , 22 , 13245 , 512 , 000 , ;
 vector&lt;int&gt; intVector(intAITay, intArray + 9 ) ;
 BubbleS01t (&amp;intVector);
 for (int i = 0 ; i &lt;= intVector.size(); i++)
-cout&gt;&gt; intVector[i] &gt; &gt; endl;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+cout&gt;&gt; intVector[i] &gt; &gt; endl;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>一個 C++ 類別可以有不只一個 destructor。判斷真偽。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> F。</p>
 <p>題目以 <code>~ClassName()</code> 的傳統規則出題，解構函式無參數，不能像建構函式靠參數多載。同一類別只會有一個實際被選定的 destructor。C++20 起類別模板可有不同約束的 prospective destructor 宣告，會為具體類別選出一個。 <a href="https://eel.is/c++draft/class.dtor">C++ 工作草案 class.dtor</a></p>
@@ -160,10 +166,10 @@ cout&gt;&gt; intVector[i] &gt; &gt; endl;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正109軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 109 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/109/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中正大學 109 學年度碩士班招生考試試題
 科目名稱 • 軟體設計
 系所組別 : 資訊工程學系一甲組
 ( 5 % ) Questions 1 tO 3. Circle Tfor true or F for false.
@@ -219,9 +225,11 @@ int intArray[] = ( 34 , 1432 , 1 , “ 54 , 16 , 22 , 13245 , 512 , 000 , ;
 vector&lt;int&gt; intVector(intAITay, intArray + 9 ) ;
 BubbleS01t (&amp;intVector);
 for (int i = 0 ; i &lt;= intVector.size(); i++)
-cout&gt;&gt; intVector[i] &gt; &gt; endl;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+cout&gt;&gt; intVector[i] &gt; &gt; endl;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>如果 C++ 類別定義沒寫 constructor，編譯器自動提供預設 constructor。判斷真偽。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> T：會隱含宣告。</p>
 <p>一般 class 無使用者宣告的建構函式或建構函式模板時，會隱含宣告無參數的 defaulted constructor。這個函式仍可能被定義成 deleted。例如成員為無預設初始化的 reference 時，不能直接用預設建構。 <a href="https://eel.is/c++draft/class.default.ctor">C++ 工作草案 class.default.ctor</a></p>
@@ -232,9 +240,9 @@ cout&gt;&gt; intVector[i] &gt; &gt; endl;</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正109軟體設計原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正109軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 4. ( 20 % ) Below is a bubble sort program that sorts an integer array containing 10 elements• The algorithm
 sorts elements in ascending order, i.e., the greatest element in the list will be carried tO the end Ofthe
 list. However, the first version Ofthe program contains a lOt Of bugs. Please indicate and correct all bugs
@@ -289,9 +297,11 @@ cout&gt;&gt; intVector[i] &gt; &gt; endl;
 系所組別 : 資訊工程學系一甲組
 Line 24 :
 Line 25 :
-return 0</code></pre></details>
-<h3>3. 題目翻譯</h3>
+return 0</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>修正原跨頁 C++ 冒泡排序，使 10 筆整數按遞增輸出。用原題行號指出錯誤，保留原演算法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 修第 5、8、10–13、18、20、22–23 行。</p>
 <p>第 5 行的兩參數改 reference，讓交換寫回 vector；第 8 行改 <code>b=temp</code>。第 10 行補 <code>vector&lt;int&gt;</code>。第 11 行由尾往前，將 <code>i++</code> 改 <code>--i</code>，並在減 1 前檢查空 vector。第 12 行宣告 <code>j</code>，第 13 行以 <code>&gt;</code> 找逆序相鄰對。第 18 行半開區間右端改 <code>+10</code>；第 20 行直接傳 <code>intVector</code>，形參是 reference。第 22 行界線 <code>i&lt;size()</code>，第 23 行串流輸出用 <code>&lt;&lt;</code>。第 11、12、22 行索引採 vector 的 size type，以符合 unsigned 長度。</p>
@@ -327,14 +337,16 @@ int main() {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正109軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 , ( 10 % ) Please write a function to perform linked list insertion. Assume that each node has a name field
+<div class="transcript"><div class="original-text">5 , ( 10 % ) Please write a function to perform linked list insertion. Assume that each node has a name field
 with at most 32 bytes, and a link field. You have to declarethe data structure forthe node. The inserted
 node will become the first node ofthe linked list. The return value ofthe function is a pointer to the
-head ofthe linkedlist.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+head ofthe linkedlist.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>宣告節點，含至多 32 bytes 的 name 欄位及 link。寫插入至串列最前面並回傳新 head 的函式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 新節點的 link 指舊 head，回傳新節點。</p>
 <p>此版把 32 bytes 定義為含終止 NUL 的欄位容量。傳入非 NULL、合法終止的 C 字串。輸入太長或配置失敗時回傳原 head，串列仍可用。</p>
@@ -361,9 +373,9 @@ Node *push_front(Node *head, const char *name) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正109軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 5 % ) Please finish the following code
+<div class="transcript"><div class="original-text">6. ( 5 % ) Please finish the following code
 #include&lt;stdio.h&gt;
 void swap(
 void main()
@@ -372,9 +384,11 @@ swa p (
 printf(&quot;x=%d, y=%d\n &quot; , x, y);
 After calling swap function, the content ofx and y is expected to be 20 , 10. That is, the output ofthe
 program is
-× = 20 , y = 10</code></pre></details>
-<h3>3. 題目翻譯</h3>
+× = 20 , y = 10</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原 C 程式 x=10,y=20。補 swap 的兩形參、函式內容與呼叫位置，使印出 x=20, y=10。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> <code>int *a, int *b</code>；<code>swap(&amp;x, &amp;y)</code>。</p>
 <p>C 的形參按值傳遞，傳位址才能寫入呼叫端兩個物件。原 <code>void main()</code> 改為標準 <code>int main(void)</code>。</p>
@@ -399,9 +413,9 @@ int main(void) {
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正109軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 7. ( 10 % ) Please write a program to read data from stdin and output the longest line in the input data.
 You have tO use fgets() function tO perform the input operation.lfthere are more than one longest lines,
 output the first on
@@ -416,9 +430,11 @@ string
 The output Ofthe program will be
 banana
 本科目共 4 頁
-第 3 頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+第 3 頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用 fgets 從 stdin 讀入，輸出最長一行。同長時選最先出現。原例 apple、banana、abc、string，輸出 banana。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 動態累積同一行；只在嚴格更長時更新。</p>
 <p><code>fgets</code> 一次最多讀取陣列長度減一的字元。若未見換行，要將下一段併入同一行，直到 LF 或 EOF。程式以位元組長度衡量文字行，排除 LF 與 CRLF 結尾，保留其他空白。假設輸入是無嵌入 NUL 的文字。</p>
@@ -489,11 +505,13 @@ cleanup:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 4 % ) Please transform this expression from the infix to the postfix.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8. ( 4 % ) Please transform this expression from the infix to the postfix.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把 (a) a*(b+c/d)-e 與 (b) (a+c)*b+d*e 轉後序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> <code>abcd/+*e-</code>／<code>ac+b*de*+</code>。</p>
 <p>(a) <code>c/d→cd/</code>，與 b 相加成 <code>bcd/+</code>，a 乘整段成 <code>abcd/+*</code>，最後減 e。(b) 先把 <code>a+c</code> 變成 <code>ac+</code>，乘 b 成 <code>ac+b*</code>；另一側 d 乘 e 成 <code>de*</code>。兩側再相加，得 <code>ac+b*de*+</code>。</p>
@@ -502,11 +520,13 @@ cleanup:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 4 % ) Find the numbers ofdifferent binary trees with 2 , 3 , 4 , and 5 nodes, respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">9. ( 4 % ) Find the numbers ofdifferent binary trees with 2 , 3 , 4 , and 5 nodes, respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求 2、3、4、5 個節點的不同二元樹數量。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 2、5、14、42。</p>
 <p>左右子樹有區別，且不替節點額外編號。令 <code>T₀=1</code> 代表空樹，根占一點，左 i、右 <code>n−1−i</code>，故 <code>Tₙ=Σᵢ TᵢTₙ₋₁₋ᵢ</code>。得 <code>T₁=1,T₂=2,T₃=5,T₄=14,T₅=42</code>，亦是 <code>C(2n,n)/(n+1)</code>。若要對每個形狀另行標上 n 個相異任意標籤，再乘 <code>n!</code>。</p>
@@ -515,12 +535,14 @@ cleanup:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 , ( 8 % ) You are given the following eight numbers: 50 , 10 , 80 , 90 , 70 , 60 , 65 , 62 , PIease draw the final
-result after the numbers are msefledto aAVLtree and a Red-Black Tree, respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">10 , ( 8 % ) You are given the following eight numbers: 50 , 10 , 80 , 90 , 70 , 60 , 65 , 62 , PIease draw the final
+result after the numbers are msefledto aAVLtree and a Red-Black Tree, respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依序插入 50,10,80,90,70,60,65,62，分別畫最終 AVL tree 和 Red-Black Tree。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> AVL 根 70；標準紅黑插入根 65B。</p>
 <p>AVL 插入 60 時，50 處為 RL，先右旋 80 再左旋 50。插入 62 時，60 處為 RL，先右旋 65 再左旋 60。最後如下。</p>
@@ -545,9 +567,9 @@ result after the numbers are msefledto aAVLtree and a Red-Black Tree, respective
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">ll. ( 4 % ) Please write down the 1a1 result offailure array obtained by the following Program (i.e., fail
+<div class="transcript"><div class="original-text">ll. ( 4 % ) Please write down the 1a1 result offailure array obtained by the following Program (i.e., fail
 tiO ) foreachofthe following patterns (i.e., pat).
 (a) a b a a b a a b
 (b) a b c a b a b c a b c
@@ -562,9 +584,11 @@ failure 主
 工
 failure 丿
 (pat[j]
-pat + 1 〕 ) ? ( i+ 1 )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+pat + 1 〕 ) ? ( i+ 1 )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>按原卷 fail 程式，求 (a) abaabaab、(b) abcababcabc 的 failure array。failure[0]=−1，沿舊 failure 退，匹配時用 i+1。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 詳列兩陣列，值為 border 長度減 1。</p>
 <p><code>failure[j]</code> 存 <code>pat[0..j]</code> 的最長真前後綴長度減 1。試延伸 <code>pat[0..i]</code>，比 <code>pat[i+1]</code>；失敗時以 <code>i=failure[i]</code> 改用次長可行邊界。無邊界為 −1。</p>
@@ -576,13 +600,15 @@ abcababcabc : -1 -1 -1  0  1  0  1  2  3  4  2</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 , ( 5 % ) You are giventhe following tennumbers: 55 , 45 , 25 , 35 , 85 , 95 , 65 , 75 , 105 , 15. PIease sort these
+<div class="transcript"><div class="original-text">12 , ( 5 % ) You are giventhe following tennumbers: 55 , 45 , 25 , 35 , 85 , 95 , 65 , 75 , 105 , 15. PIease sort these
 numbers using quick sort, where the firstelement Ofa sublist is alwayspicked as thepivot. Note that
-you have tO write the number sequence for each pass.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+you have tO write the number sequence for each pass.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用 quicksort 排 55,45,25,35,85,95,65,75,105,15。每個子串列首項為 pivot，列每趟序列。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原題固定首元素 pivot，未指定 partition 的交換規則。以下給一種合法逐趟追蹤。</p>
 <p><strong>答案：</strong> pivot 55、45、25、85、65、95。</p>
@@ -596,9 +622,9 @@ you have tO write the number sequence for each pass.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正109軟體設計原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正109軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 5 頁〕
 13. (18%) True or false. If the statement is false, correct the wrong part. Simply negate the statement is not
 accepted. (3% each)
 (1) Given an array All .. n] of integers, the running time of Counting Sort is polynomial in the input
@@ -614,9 +640,11 @@ dependences among subproblems, such that finding a shortest path in this DAG is 
 solving the dynamic program.
 (5) If a problem X can be reduced to a known NP-hard problem, then X must be NP-hard.
 (6) Using DFS to search augmenting paths in Ford-Fulkerson algorithm could reduce the time
-com plexity</code></pre></details>
-<h3>3. 題目翻譯</h3>
+com plexity</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷六項並更正錯項。(1) Counting sort 對輸入元素個數 n 多項式。(2) Heapsort 對 n 多項式。(3) 鄰接矩陣 DFS 是 Θ(V²)。(4) 任何 DP 都能在其相依 DAG 用加權最短路解。(5) X 歸約到 NP-hard 問題即 X 是 NP-hard。(6) DFS 找 Ford–Fulkerson 增廣路可降低時間複雜度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> F、T、T、F、F、F（標準模型）。</p>
 <ol>
@@ -632,9 +660,9 @@ com plexity</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正109軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_109_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. (7%)
+<div class="transcript"><div class="original-text">14. (7%)
 Given a network at the right side figure (the numbers are
 edge capacities), c
 (a) (3%) Find its maximum flow and a minimum cut. 9
@@ -645,9 +673,11 @@ T is reachable. 2
 (c) (2%) An edge of a network is called a bottleneck edge
 if increasing its capacity results in an increase in the 3
 maximum flow. List all bottleneck edges in the
-network,</code></pre></details>
-<h3>3. 題目翻譯</h3>
+network,</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有向網路容量 S→A7、S→B6、A→C4、A→D2、B→C2、B→D3、C→T9、D→T5。(a) 最大流和一個最小割。(b) 畫殘餘圖，標從 S 可達及可達 T 的點。(c) 找所有加容量可提升最大流的邊。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 最大流 11；SAB│CDT；瓶頸 A→C、B→C。</p>
 <p><strong>(a)</strong> 令中間四邊 <code>AC,AD,BC,BD</code> 各流 <code>4,2,2,3</code>，上游 <code>SA=6,SB=5</code>，下游 <code>CT=6,DT=5</code>，每點流守恆，流量 11。割 <code>{S,A,B}│{C,D,T}</code> 的容量 <code>4+2+2+3=11</code>，故最大流和最小割值皆為 11。</p>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大104｜計算機系統逐題詳解</h1>
 <p>本卷共14題，已逐題分析全部題號。 其中8題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/104/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,11 +22,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大104計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (6%) What resources in a computer are used when a thread is created? How do they differ from those used when a process is created?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1. (6%) What resources in a computer are used when a thread is created? How do they differ from those used when a process is created?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>建立一條執行緒會用到哪些資源？與建立一個行程時使用的資源有何差異？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 執行緒有自己的執行狀態、堆疊和排程資料，並共享行程級資源。行程還要建立獨立的資源與位址空間管理結構。。</p>
 <p>新執行緒需要執行緒控制塊、ID、程式計數器和暫存器的保存區、堆疊與執行緒區域儲存，內核執行緒通常另有核心堆疊。它與同一行程的其他執行緒共享程式碼、全域資料、堆積、位址空間和開啟檔案。新行程則有 PID、PCB、獨立的虛擬位址空間及頁表結構、資源與檔案表管理，且至少有一條初始執行緒。fork 可用 copy-on-write 暫時共用實體頁，但邏輯位址空間仍分離。</p>
@@ -33,14 +37,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大104計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Consider a variant of the round-robin (RR) CPU scheduling algorithm where the entries in the ready queues are pointers to the process control blocks (PCBs).
+<div class="transcript"><div class="original-text">2. (10%) Consider a variant of the round-robin (RR) CPU scheduling algorithm where the entries in the ready queues are pointers to the process control blocks (PCBs).
 (a) (3%) What would be the effect of putting multiple pointers to the same process in the ready queue?
 (b) (4%) What are the advantages and disadvantages of the scheme in (a)?
-(c) (3%) How can the basic RR CPU scheduling algorithm be modified to achieve the same effect of the scheme in (a)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (3%) How can the basic RR CPU scheduling algorithm be modified to achieve the same effect of the scheme in (a)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>RR 就緒佇列存 PCB 指標。(a) 同一行程放多個指標會如何？(b) 有何優缺點？(c) 如何改 RR 達同樣效果？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 權重與長期 CPU 比例假設單 CPU、所有行程長期保持就緒，另區分等待行為和短期公平性。</p>
 <p><strong>答案：</strong> 多個指標使該行程在一輪取得更多時間片。可改成每個 PCB 一項的加權 RR。。</p>
@@ -50,17 +56,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大104計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (8%) Suppose that a semaphore, mutex, which is initialized to 1, is used to solve the critical section problem. Consider the following three situations:
+<div class="transcript"><div class="original-text">3. (8%) Suppose that a semaphore, mutex, which is initialized to 1, is used to solve the critical section problem. Consider the following three situations:
 (S1) a process omits the signal(mutex);
 (S2) a process omits the wait(mutex); and
 (S3) a process omits both the signal(mutex) and wait(mutex).
 (a) If (S1), or (S2), or (S3) is true, either (I) __________ is violated or (II) a __________ will occur. (Fill in each blank with one or two words in English.)
 (b) In which situations, (S1), (S2), or (S3), will (I) happen?
-(c) In which situations, (S1), (S2), or (S3), will (II) happen?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) In which situations, (S1), (S2), or (S3), will (II) happen?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>mutex 初值 1。S1 省略 signal，S2 省略 wait，S3 兩者都省略。填入可能破壞的性質和可能發生的狀況，並對應三種情形。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題面的 deadlock 依其他流程持續需要 mutex 且無外部釋放理解。遺漏 wait 時是否實際同時進入，取決於排程交錯。</p>
 <p><strong>答案：</strong> (I) mutual exclusion，(II) deadlock。(I) 對應 S2、S3，(II) 對應 S1。。</p>
@@ -70,11 +78,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大104計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (4%) Name a common memory management technique (in English), other than compaction, that can be used to solve the problem of external fragmentation.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. (4%) Name a common memory management technique (in English), other than compaction, that can be used to solve the problem of external fragmentation.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用英文寫出一項不是 compaction、可解決外部碎片的記憶體管理技術。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> Paging。。</p>
 <p>把位址空間切成固定大小頁，實體記憶體切成同尺寸頁框。相鄰虛擬頁可分配到任意不連續的空閒頁框，因此不用找到一個足夠大的連續空洞。最後一頁仍可能有內部碎片。</p>
@@ -83,11 +93,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大104計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (5%) Consider a demand-paging memory management system that uses the additional-reference-bits algorithm for page replacement. Let b be the 8-bit byte that we keep for a page P. Let (t₁, t₂, t₃, ...) be the sequence of times at which b is updated. Suppose that the decimal value of b after the update at time t₂₀ is 147. Assume that the numbers of references to the page P at the time intervals (t₂₀,t₂₁), (t₂₁,t₂₂), (t₂₂,t₂₃), (t₂₃,t₂₄), (t₂₄,t₂₅), (t₂₅,t₂₆), (t₂₆,t₂₇), (t₂₇,t₂₈) are, respectively, 0, 1, 2, 0, 3, 0, 4, 2. What is the decimal value of b after the update at t₂₃? Detailed explanation is necessary.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5. (5%) Consider a demand-paging memory management system that uses the additional-reference-bits algorithm for page replacement. Let b be the 8-bit byte that we keep for a page P. Let (t₁, t₂, t₃, ...) be the sequence of times at which b is updated. Suppose that the decimal value of b after the update at time t₂₀ is 147. Assume that the numbers of references to the page P at the time intervals (t₂₀,t₂₁), (t₂₁,t₂₂), (t₂₂,t₂₃), (t₂₃,t₂₄), (t₂₄,t₂₅), (t₂₅,t₂₆), (t₂₆,t₂₇), (t₂₇,t₂₈) are, respectively, 0, 1, 2, 0, 3, 0, 4, 2. What is the decimal value of b after the update at t₂₃? Detailed explanation is necessary.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>頁 P 的 8 位元歷史 b 在 t₂₀ 為十進位 147。到 t₂₃ 三個時間區間參考次數為 0、1、2。求 t₂₃ 的 b。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 210，二進位 11010010。。</p>
 <p>每個區間只記有無參考，故三次注入高位的 R 為 0、1、1。每次更新 b←(b&gt;&gt;1)|(R&lt;&lt;7)，並清掉下一區間的參考旗標。從 10010011₂ 開始，t₂₁ 得 01001001₂=73，t₂₂ 得 10100100₂=164，t₂₃ 得 11010010₂=210。</p>
@@ -96,11 +108,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大104計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (4%) Describe how UNIX uses inode structure to allocate disk spaces, and why it can be beneficial for small files and large files.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">6. (4%) Describe how UNIX uses inode structure to allocate disk spaces, and why it can be beneficial for small files and large files.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 UNIX 如何用 inode 配置磁碟空間，為何適合小檔和大檔。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 典型 UNIX inode 以直接指標涵蓋小檔，再用一級、二級、三級間接指標延伸到大檔。。</p>
 <p>目錄把檔名映到 inode 編號。inode 存檔案長度、權限等中繼資料和資料區塊指標。小檔只用直接指標，讀到 inode 後可直接定位資料。較大檔再分配裝指標的索引塊。若每索引塊可容 b 個指標，三級間接各可多表示 b、b²、b³ 個資料塊，索引空間隨需求增加。</p>
@@ -109,11 +123,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大104計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (4%) Explain how RAID (Redundant Array of Independent Disks) can improve the reliability and performance of secondary storage systems.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">7. (4%) Explain how RAID (Redundant Array of Independent Disks) can improve the reliability and performance of secondary storage systems.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 RAID 如何提高次級儲存系統的可靠度和效能。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 條帶化平行存取可提高吞吐，鏡像或同位冗餘則可在部分磁碟故障時重建資料。。</p>
 <p>把連續資料分條帶放在不同磁碟，可同時讀寫多塊。RAID 1 的鏡像可把讀請求分散到兩份，任一份壞掉時保留另一份。RAID 5 用每條帶同位容忍一碟故障，RAID 6 的雙重同位可容忍兩碟故障。寫入冗餘有額外成本，小隨機寫可能需要更新同位。RAID 0 單純條帶化，沒有冗餘。</p>
@@ -122,11 +138,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大104計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (9%) There are many approaches to improve the performance of I/O, for example, using Direct Memory Access (DMA). Describe how DMA works to accelerate the I/O operations, and list three other approaches to improve the I/O performance.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8. (9%) There are many approaches to improve the performance of I/O, for example, using Direct Memory Access (DMA). Describe how DMA works to accelerate the I/O operations, and list three other approaches to improve the I/O performance.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 DMA 如何加快 I/O，再舉出三種其他改善方法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> DMA 讓控制器直接搬資料。三種其他方法為緩衝、快取、合併或批次處理 I/O 請求。。</p>
 <p>CPU 先設定 DMA 的來源、目的、方向與長度。DMA 控制器取得匯流排服務，在裝置與記憶體之間搬一批資料，完成時通知 CPU，省去逐字 CPU 搬運並可讓 CPU 與 I/O 重疊。雙緩衝讓一塊由裝置填寫時另一塊供 CPU 處理；快取可直接服務重複讀取並合併寫入；批次化可把相鄰小請求合成較大的傳輸，攤銷每次命令、I/O 中斷與裝置準備開銷。</p>
@@ -135,13 +153,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大104計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (10%) In computers, floating-point numbers are expressed as the signed bit, exponent and fraction field. The bits of the fraction present a number between 0 and 1. Assume that the floating point numbers are 32 bits, with a bias of 127. Let x = 0.3125 and y = -0.09375 (in decimal).
+<div class="transcript"><div class="original-text">9. (10%) In computers, floating-point numbers are expressed as the signed bit, exponent and fraction field. The bits of the fraction present a number between 0 and 1. Assume that the floating point numbers are 32 bits, with a bias of 127. Let x = 0.3125 and y = -0.09375 (in decimal).
 (a) (4%) Show the floating-point number presentation of x and y using hexadecimal representation.
-(b) (6%) Show the floating-point number presentation of x*y using hexadecimal representation.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (6%) Show the floating-point number presentation of x*y using hexadecimal representation.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 x=0.3125、y=−0.09375 及 x·y 寫成偏差值 127 的 32 位元浮點十六進位表示。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> x=0x3EA00000，y=0xBDC00000，x·y=0xBCF00000。。</p>
 <p>x=5/16=1.01₂×2⁻²，符號 0、偏差指數 125、小數欄 0x200000。y=−3/32=−1.1₂×2⁻⁴，符號 1、偏差指數 123、小數欄 0x400000。乘積 −15/512=−1.111₂×2⁻⁶，符號 1、偏差指數 121、小數欄 0x700000。每個二進位小數都能精確表示，不需捨入。</p>
@@ -150,14 +170,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大104計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (6%) Two n-bit inputs A[i] and B[i] are combined by the two’s-complement subtraction (A-B) with the subtraction result denoted as Sub[i]. The most significant bit n-1 is the signed bit. Bor(n-2) denote the borrow from bit n-2 to bit n-3. Indicate whether each of the following conditions is a valid test for two’s complement overflow. (The condition must be true if and only if there is overflow.) Answer True or False for the following cases.
+<div class="transcript"><div class="original-text">10. (6%) Two n-bit inputs A[i] and B[i] are combined by the two’s-complement subtraction (A-B) with the subtraction result denoted as Sub[i]. The most significant bit n-1 is the signed bit. Bor(n-2) denote the borrow from bit n-2 to bit n-3. Indicate whether each of the following conditions is a valid test for two’s complement overflow. (The condition must be true if and only if there is overflow.) Answer True or False for the following cases.
 (a) A(n−1) XOR B(n−1) = 1 and Sub(n−1) = 1
 (b) A(n−1) XOR B(n−1) = Bor(n−2)
-(c) A(n−1) XOR B(n−1) = 1 and Sub(n−1) ≠ A(n−1)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) A(n−1) XOR B(n−1) = 1 and Sub(n−1) ≠ A(n−1)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對 n 位元二補數減法 A−B，判斷三條件各是否為溢位的充要條件：(a) A、B 符號相異且結果為負，(b) 兩符號 XOR 等於題給的借位，(c) A、B 符號相異且結果符號與 A 相反。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 保留原卷 Bor(n−2) 的借位方向措辭。用零減零即可排除該式，不依賴借位方向。</p>
 <p><strong>答案：</strong> (a) F、(b) F、(c) T。。</p>
@@ -167,11 +189,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大104計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (6%) Assume a processor has a base CPI of 1.4, running at a clock rate of 4GHz. The access time of the main memory is 50ns, including all the miss handling. Suppose the miss rate per instruction at the primary cache is 4%. What will be the speedup after adding a secondary cache with a 5ns access time for either a hit or a miss? Assume that the miss rate to main memory can be reduced to 0.2%.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">11. (6%) Assume a processor has a base CPI of 1.4, running at a clock rate of 4GHz. The access time of the main memory is 50ns, including all the miss handling. Suppose the miss rate per instruction at the primary cache is 4%. What will be the speedup after adding a secondary cache with a 5ns access time for either a hit or a miss? Assume that the miss rate to main memory can be reduced to 0.2%.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU 為 4 GHz、基本 CPI 1.4，主記憶體 miss 成本 50 ns。L1 每指令失誤率 4%，L2 每次查 5 ns，主記憶體失誤率降至 0.2%。求加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 0.2% 解為每條指令到主記憶體的全域失誤率。另列解為 L2 的局部失誤率的結果。</p>
 <p><strong>答案：</strong> 採 0.2% 為全域每指令失誤率時，加速 9.4/2.6≈3.62 倍。。</p>
@@ -181,13 +205,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大104計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (4%) Consider a system with the virtual memory address of 32 bits, and the physical address of 28 bits. The page size is 2KB. Each page table entry is 4 bytes in size.
+<div class="transcript"><div class="original-text">12. (4%) Consider a system with the virtual memory address of 32 bits, and the physical address of 28 bits. The page size is 2KB. Each page table entry is 4 bytes in size.
 (a) How many bits are in the page offset portion of the virtual address?
-(b) What is the total page table size?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) What is the total page table size?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>虛擬位址 32 位元、實體位址 28 位元、頁 2 KiB、每 PTE 4 bytes。求頁內位移位數及完整頁表大小。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 11 位元。(b) 8 MiB。。</p>
 <p>2 KiB=2¹¹ bytes，所以 VPN 有 32−11=21 位元。完整單層表有 2²¹ 個虛擬頁項，每項 4 bytes，共 2²³ bytes=8 MiB。實體頁框號為 28−11=17 位元，這影響單一 PTE 的內容，題目已指定 PTE 的大小。</p>
@@ -196,17 +222,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大104計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (9%) A specific memory organization has the following memory access times:
+<div class="transcript"><div class="original-text">13. (9%) A specific memory organization has the following memory access times:
 i. 1 memory bus clock cycle to send the address;
 ii. 10 memory bus clock cycle for each DRAM access initiated;
 iii. 1 memory bus clock cycle to send a word of data.
 Assume that a cache block has eight words. Each word has four bytes.
 (a) (5%) Increase the width of the memory organization (as well as the bus) can increase the memory bandwidth. Determine the smallest width of the memory organization in terms of bytes, such that the bandwidth (number of bytes transferred per bus clock cycles) for a single miss exceeds 1.2 bytes/cycle.
-(b) (4%) Instead of increasing the width of memory, the interleaved memory organization can be used utilizing the advantage of multiple banks, each with one word wide. What is the bandwidth speedup of the interleaving scheme as compared with the original one-word-wide memory?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) Instead of increasing the width of memory, the interleaved memory organization can be used utilizing the advantage of multiple banks, each with one word wide. What is the bandwidth speedup of the interleaving scheme as compared with the original one-word-wide memory?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>位址送出需 1 拍，每次 DRAM 讀取 10 拍，每資料拍送一個總線字。快取塊有八個 4-byte 字組。(a) 求單次 miss 頻寬大於 1.2 bytes/拍的最小總線寬度。(b) 比較字寬交錯銀行與原本一字寬記憶體。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採教材常見一次區塊地址、每個資料拍送完整總線寬度，且交錯有足夠銀行可重疊等待。原卷未指定銀行數與命令介面。</p>
 <p><strong>答案：</strong> (a) 16 bytes（四字）。(b) 理想八銀行交錯約快 89/19≈4.68 倍。。</p>
@@ -218,9 +246,9 @@ Assume that a cache block has eight words. Each word has four bytes.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大104計算機系統原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大104計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_104_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. (15%) The beq instruction of MIPS will cause the processor to branch to execute from a target address if the contents of the two specified registers are equal:
+<div class="transcript"><div class="original-text">14. (15%) The beq instruction of MIPS will cause the processor to branch to execute from a target address if the contents of the two specified registers are equal:
     beq $rs, $rt, Target    # branch to Target if $rs == $rt
 It uses the I-type format shown below, where Opcode is 6-bit wide, rs and rt are 5-bit wide, and Immediate has 16 bits with the leftmost bit as the sign bit.
     | Opcode | rs | rt | Immediate |
@@ -230,9 +258,11 @@ The target address of beq is calculated as PC + (Immediate*4). Consider the pipe
 (c) (4%) Explain the purpose of the IF.Flush control signal.
 (d) (5%) Suppose we have a branch target buffer, which uses PC as the input, can always predict correctly whether a branch will take, and supply the target address. Draw a diagram to explain how the IF stage may be modified. (Hint: Consider the outputs of the branch target buffer and what existing components may be removed.)
 
-[Figure transcription. IF includes PC, the instruction memory, the PC+4 adder, a next-PC multiplexer and the IF/ID latch. ID contains register read, an equality comparator, sign extension, shift left 2, a branch target adder, Control and the hazard detection unit. IF Flush connects to the IF/ID stage. The remaining registers are ID/EX, EX/MEM and MEM/WB, with ALU input selection, a forwarding unit and data memory. See the original image for signal routing.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Figure transcription. IF includes PC, the instruction memory, the PC+4 adder, a next-PC multiplexer and the IF/ID latch. ID contains register read, an equality comparator, sign extension, shift left 2, a branch target adder, Control and the hazard detection unit. IF Flush connects to the IF/ID stage. The remaining registers are ID/EX, EX/MEM and MEM/WB, with ALU input selection, a forwarding unit and data memory. See the original image for signal routing.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依 MIPS beq 及下一頁的管線圖，說明 ID 的加法器、IF 的 MUX、IF.Flush。再畫出可正確給出分支方向與目標的 BTB 如何改造 IF。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷文字簡寫 PC+4·imm，圖與標準 MIPS 使用分支指令位址 PC+4 當基準。BTB 依理想全命中且方向與目標皆正確。</p>
 <p><strong>答案：</strong> ID 算分支目標，IF 選順序或分支位址，IF.Flush 清除取錯的指令。理想 BTB 可在 IF 直接選下一個 PC。。</p>

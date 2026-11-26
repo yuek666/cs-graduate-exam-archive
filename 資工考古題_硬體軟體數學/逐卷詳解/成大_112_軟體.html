@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大112｜軟體逐題詳解</h1>
 <p>本卷共15題，已逐題分析全部題號。 其中13題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/112/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,17 +21,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大112軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. [5%] Which of the following statements is (are) correct ?
+<div class="transcript"><div class="original-text">I. [5%] Which of the following statements is (are) correct ?
 (A) Searching a particular data item in a binary search tree with n nodes requires at most log(n+l)
 comparisons.
 (B)A full binary tree ofa given height h has 2h-1 nodes. (The root is at height ofl .)
 (C) Represent a binary tree in an one-dimensional array (say, a[]). Assume the root is stored in all]. Then,
 the index of node i&#x27;s parent is floor(i/2).
-(D) AVL, red-black tree and compressed trie are binary trees.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) AVL, red-black tree and compressed trie are binary trees.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>資料結構題可複選。何者正確？(A)n-node BST尋找指定資料最多log₂(n+1)次comparisons；(B)height h的full binary tree有2ʰ−1nodes，root位於height1；(C)binary tree以a[]表示、root存a[1]，則node i的parent index=floor(i/2)；(D)AVL、red-black tree、compressed trie都是binary trees。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：C在標準陣列表示下正確；B/D取決於full與compressed trie的課堂定義。</strong></p>
 <p>A錯：一般BST未保證balanced，可退化成長鏈，worst-case需要n次key comparisons，而不是至多log₂(n+1)。C採root index1、left child2i、right child2i+1的implicit array表示，非root節點的parent確為floor(i/2)；任意自行緊密打包的array則不保證此公式。</p>
@@ -41,9 +45,9 @@ the index of node i&#x27;s parent is floor(i/2).
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大112軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ,
+<div class="transcript"><div class="original-text">2 ,
 阝 % 〕 Which ofthe followingstatements is (are) correct ?
 (A)SearchingaparticuIardataitem in abinarysearchtreewithnnodesrequires atmos 0 ( + 1 )
 compansons.
@@ -63,9 +67,11 @@ followmgs is (are) true ?
 (B)Supposewe use array tO implementthe heap. The 5theIement inthearray is30.
 (C)Inthepost-ordertraversal, 55 is before42.
 ) 25 1S at same indexingpositioninthe array forthe post-orderand in-ordertraversals.
-(E) e complexlty ofremoval is 000gn ) , wherenis thenumberofdataitems inthe heap.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) e complexlty ofremoval is 000gn ) , wherenis thenumberofdataitems inthe heap.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原max heap移除最大元素後，何者正確？原heap level order=[85,55,25,11,42,17,19,3,1,35,30]。(A)30成leaf；(B)array第5個是30；(C)postorder中55在42前；(D)25在postorder與inorder兩array中的index相同；(E)刪除時間O(log n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、D、E。</strong>先取最後30補root，與較大child55交換，再與較大child42交換，最後與child35交換，得level-order：</p>
 <pre><code data-language="text">[55,42,25,11,35,17,19,3,1,30]</code></pre>
@@ -78,9 +84,9 @@ Inorder:   3,11,1,42,30,35,55,17,25,19</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [5%] Given a graph G as depicted as follows. T is minimum spanning tree (MST) of G. Which of the
+<div class="transcript"><div class="original-text">3. [5%] Given a graph G as depicted as follows. T is minimum spanning tree (MST) of G. Which of the
 following descriptions is (are) frue?
 17
 g
@@ -94,9 +100,11 @@ g
 is (A, B).
 (B) The minimum spanning tree for G is unique.
 (C) If let G2 be G by excluding the edge (M, E), then the G2&#x27;s MST is identical to G&#x27;s.
-(D)Let G3 be G2 removing the edge (B, F). The MSTs&#x27; of G2 and G3 are identical.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D)Let G3 be G2 removing the edge (B, F). The MSTs&#x27; of G2 and G3 are identical.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>T為原圖G的MST，何者正確？(A)Prim從L開始，最後選入AB；(B)G的MST唯一；(C)G₂由G刪ME，兩者MST相同；(D)G₃由G₂刪BF，G₂/G₃的MST相同。原圖無向邊：AL17、AB13、BG4、BF20、GF16、LF16、LD17、FD8、FH9、DH7、DM9、ME9、HE14。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、B、D。</strong>從L開始的Prim選邊依序為LF16、FD8、DH7、DM9、ME9、FG16、GB4、BA13，最後確為AB，A對。MST總重82。</p>
 <p>這棵MST唯一：L最便宜的incident edge為LF16；E最便宜為ME9；割{A,B,G}跨出去最小為GF16；該群內需BG4及AB13；在F/D/H/M的部分取DH7、FD8、DM9。也可逐一檢查非樹邊形成的cycle，其權重均嚴格大於原樹路徑的最大邊，故任何替換都變重。相等權重不自動表示有兩棵MST，B對。</p>
@@ -106,9 +114,9 @@ is (A, B).
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.
+<div class="transcript"><div class="original-text">4.
 阝 % 亅 Given a graph G as depicted as follows. T is minimum spanning tree (MST) ofG. Which ofthe
 followingdescriptions is (are)frue?
 17
@@ -134,9 +142,11 @@ h7
 (D)delete35
 (E)deIete 22
 35
-36</code></pre></details>
-<h3>3. 題目翻譯</h3>
+36</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原AVL root22，左17右35，17右子20、35右子36；各操作獨立從原樹做，哪些會不平衡而需restructure？(A)insert18；(B)insert33；(C)insert38；(D)delete35；(E)delete22。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、C。</strong>各操作都從原樹重新開始，不能把它們串接。</p>
 <div class="tablewrap"><table><thead><tr><th>操作</th><th>未修復時的情況</th><th>需旋轉？</th></tr></thead><tbody><tr><td>A insert18</td><td>18插在20.left，17的right subtree過高，為RL；先右轉20，再左轉17。</td><td>是</td></tr><tr><td>B insert33</td><td>33成為35.left，35兩側高度皆1，root兩邊高度仍相同。</td><td>否</td></tr><tr><td>C insert38</td><td>38成為36.right，35出現RR；左轉35。</td><td>是</td></tr><tr><td>D delete35</td><td>以唯一child36接回root右側，root左右高度差1。</td><td>否</td></tr><tr><td>E delete22</td><td>若取successor35，root35左為17→20、右36，差1；若取predecessor20，root20左17、右35→36，差1。</td><td>否</td></tr></tbody></table></div>
@@ -146,9 +156,9 @@ h7
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大112軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5, [5%] Suppose we have a Red-Black tree as shown below. Let us insert 6, 14 and 11 in order. Which of the
+<div class="transcript"><div class="original-text">5, [5%] Suppose we have a Red-Black tree as shown below. Let us insert 6, 14 and 11 in order. Which of the
 following statements is (are) correct?
 10
 8 15
@@ -158,9 +168,11 @@ following statements is (are) correct?
 (B) The color ofnode of value 8 is black.
 (C) The color ofnode of value 14 is red.
 (D) The parent&#x27;s value of node of value 7 is 3.
-(E) The children of node of value IO are red nodes.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) The children of node of value IO are red nodes.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原red-black tree方框black、圓形red，依序insert6,14,11。原樹10B，左8R、右15B；8的左右為3B/9B，3右7R；15左右13R/22R。何者正確？(A)結果6個red nodes；(B)8為black；(C)14為red；(D)7的parent value為3；(E)10的children皆red。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、C、E。</strong>原圖方框是black、圓形是red。插6時，落在7.left，形成3→7→6的RL型，旋轉後局部成6B，左右為3R/7R。插14落13.right，13與叔叔22皆紅，重著色13/22為黑、15為紅。再插11落13.left，parent13黑，不需修復。</p>
 <pre><code data-language="text">             10B
@@ -176,9 +188,9 @@ following statements is (are) correct?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大112軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+<div class="transcript"><div class="original-text">6.
 [5 % Supposewe haveaRed-BIacktreeas shownbelow. Letus insert6, 14 and 11 in order. Which ofthe
 f0110w g statements is (are) correct?
 15
@@ -198,9 +210,11 @@ tree.
 (B)An 2-3-4freeis aB-tree oforder5.
 (C)Any intemalnode (excludingtheroot)has ataleastcei1(m/2) children in anB-tree oforderm.
 (D)The extemal nodes onthe same level in anB-tree.
-(E)AnRed-Blacktreeis abinarytree form Ofan2-3 tree.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E)AnRed-Blacktreeis abinarytree form Ofan2-3 tree.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>何者正確？(A)height h的m-way search tree最多mʰ−1筆data；(B)2-3-4 tree是order5 B-tree；(C)order m的B-tree，每個非root internal node至少ceil(m/2)個children；(D)B-tree external nodes同一層；(E)red-black tree是2-3 tree的binary形式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、C、D，height h按本卷root位於第1層的慣例。</strong>m-way search tree每節點最多m−1筆，h層最多(1+m+…+mʰ⁻¹)(m−1)=mʰ−1，A對；若height改算edge數，指數須改h+1。</p>
 <p>2-3-4 tree每internal node最多4個children，是order4而非order5，B錯。Order m的非root internal node至少ceil(m/2)個children，C對；所有external nodes在同層，D對。一般red-black tree可表示2-3-4 tree；只有額外限制的left-leaning版本等才對應2-3 tree，不能把一般RB都當成2-3，E錯。</p>
@@ -209,9 +223,9 @@ tree.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p05.webp" alt="成大112軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. [5 % 1 A hash table in size of 10 adopts open addressmg with linear probing, where its hash fünction is
+<div class="transcript"><div class="original-text">7. [5 % 1 A hash table in size of 10 adopts open addressmg with linear probing, where its hash fünction is
 defined as h ) = k % 10 , ThetabIe is initially empty. We msert 6 data items intO thetable, resulting in the
 followingtable. Which ofthe following choices gives apossible order for insertlng the data items t0 the
 table?
@@ -219,9 +233,11 @@ table?
 ) 42 , 22 , 13 , 26 , 53 , 32
 (C) 22 , 43 , 14 , 32 , 53 , 26
 (D) 43 , 22 , 14 , 26 , 32 , 53
-(E) 14 , 43 , 22 , 32 , 26 , 53</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) 14 , 43 , 22 , 32 , 26 , 53</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Size10 hash table初始空，open addressing linear probing，h(k)=k%10；插6筆後slots2..7依次22,43,14,32,26,53，其餘空。哪些次序可能？(A)32,14,53,26,22,43；(B)42,22,13,26,53,32；(C)22,43,14,32,53,26；(D)43,22,14,26,32,53；(E)14,43,22,32,26,53。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D、E。</strong>目標slots2至7依次為22,43,14,32,26,53。32的home2要走到slot5，表示22、43、14先佔住2/3/4；53的home3要走到7，表示3/4/5/6已佔，故26也需先插。</p>
 <p>逐項實際插入後slots2至7：</p>
@@ -232,17 +248,19 @@ table?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p05.webp" alt="成大112軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 · 【 5 % 亅 Consider an Min-Max heap represented ” an array 20 , 13 , 6 , 5 , 4 8 , 10 , 15 , 12 , 9 , 刀 . lfwe
+<div class="transcript"><div class="original-text">8 · 【 5 % 亅 Consider an Min-Max heap represented ” an array 20 , 13 , 6 , 5 , 4 8 , 10 , 15 , 12 , 9 , 刀 . lfwe
 exchange any twovaluesX and Y inthe array, which Ofthe choices is (are)NOT Min-Maxhéap(s)?
 (A)5 and 7
 (B ) 4 d9
 (C)8 d9
 ( D ) 13 and9
-) 5 d10</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) 5 d10</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Min-max heap array=[3,20,13,6,5,4,8,10,15,12,9,7]，任意交換指定兩值後，哪些不是min-max heap？(A)5與7；(B)4與9；(C)8與9；(D)13與9；(E)5與10。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B、E。</strong>原陣列共12項，以3為root。Root在min level、下一層20/13為max level，再下一層6/5/4/8為min level。Min-level節點應≤全部descendants；max-level節點應≥全部descendants，不只檢查直接children。</p>
 <div class="tablewrap"><table><thead><tr><th>交換</th><th>結果</th></tr></thead><tbody><tr><td>A 5↔7</td><td>新min節點7的children12/9均≥7；原7位置改5仍≥其min ancestor4，合法。</td></tr><tr><td>B 4↔9</td><td>原4位置變9，但其child7仍是7，9&gt;7違反min條件，非法。</td></tr><tr><td>C 8↔9</td><td>8與9互換後的min leaves與20/13兩個max ancestors仍滿足大小，合法。</td></tr><tr><td>D 13↔9</td><td>右側max改9，其descendants4/8/7皆≤9；13移到左側20之下、min5之下，仍合法。</td></tr><tr><td>E 5↔10</td><td>原5位置變min節點10，其child9&lt;10；原10位置改5也小於min ancestor6，非法。</td></tr></tbody></table></div>
@@ -252,9 +270,9 @@ exchange any twovaluesX and Y inthe array, which Ofthe choices is (are)NOT Min-M
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大112軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 , [5 % 〕 Supposewehave aPatriciatrie as shown below.Letus insert 0110 to andthen delete 1100 from
+<div class="transcript"><div class="original-text">9 , [5 % 〕 Supposewehave aPatriciatrie as shown below.Letus insert 0110 to andthen delete 1100 from
 the trie. Mn1atdoesnode u01 pointto?
 0001
 1101
@@ -269,9 +287,11 @@ the trie. Mn1atdoesnode u01 pointto?
 ) 0110
 (C) 0011
 (D) 1001
-1000</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1000</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原圖Patricia trie先insert0110、再delete1100，node1101指向哪些nodes？(A)0001；(B)0110；(C)0011；(D)1001；(E)1000。原圖含位元index、下降及回指／自指箭頭，完整保留於原文，題目文字檔另有原pointer table。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B、D；1101的0-link指0110，1-link指1001。</strong>位元從左起編1，原1101節點測bit1；其左支原指0011(bit3)，右支指1001(bit2)。</p>
 <p>插0110時，沿bit1=0進左邊，與找到的0011相比，第一個不同bit為2；故插入bit2節點0110，放在1101與0011之間。新0110的0-link到0011、1-link回自身；1101的0-link改0110。</p>
@@ -282,16 +302,18 @@ the trie. Mn1atdoesnode u01 pointto?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大112軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. 阝 % 〕 Pleaseidentify which ofthe following statement(s) is (are)true.
+<div class="transcript"><div class="original-text">10. 阝 % 〕 Pleaseidentify which ofthe following statement(s) is (are)true.
 (A)Tries outperform digital searchtrees interms ofthenumber ofcomparisonoperationsperformed.
 (B)Compared withtries, compressedtries take less storage overheads.
 (C)Patricia outperfoms compressed tries interms ofstorage overheads
 (D)BothPatriciaanddig1taI searchtreestake the identical complexity ofstorageoverheads.
-(E)Patricia outperforms chgital searchtrees interms ofthenumber ofcomparison operationsperformed.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E)Patricia outperforms chgital searchtrees interms ofthenumber ofcomparison operationsperformed.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些正確？(A)Trie在comparison operations數優於digital search tree；(B)compressed trie較trie少storage overhead；(C)Patricia較compressed trie少storage overhead；(D)Patricia與digital search tree具有相同storage-overhead complexity；(E)Patricia在comparison operations數優於digital search tree。原文未明定comparison與overhead的計算口徑。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：以傳統分離節點、完整key comparison的教材模型可選ABCDE；一般定義下不能無條件宣稱都優於。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>選項</th><th>在指定教材模型下的理由及限制</th></tr></thead><tbody><tr><td>A</td><td>Trie先以bits/characters導引，到候選leaf才比完整key；DST在多個internal nodes比完整key。因此通常可省完整key comparisons。若把bit tests也算比較，或查詢key恰位於DST root，就不能聲稱每次strictly更少。</td></tr><tr><td>B</td><td>壓縮只有一個child的路徑，減少uncompressed trie的中間節點。原本沒有可壓路徑時可相等，屬空間上界／通常開銷比較。</td></tr><tr><td>C</td><td>若compressed binary trie把n個external keys與n−1個branch nodes分開存，而threaded Patricia把record與branch合一，Patricia約n個節點，較2n−1少。現代用語常直接把Patricia當compressed trie，此時不是兩種可嚴格比較的結構。</td></tr><tr><td>D</td><td>每key一record的Patricia與DST皆Θ(n)個節點，固定寬key或不含key payload時auxiliary pointer storage同階；不表示常數bytes完全相同。</td></tr><tr><td>E</td><td>Patricia跳過無分歧bits，抵達候選record只做一次完整key comparison；DST可能沿途比較多次。仍不能把bit tests等成本一律忽略後宣稱所有操作嚴格較快。</td></tr></tbody></table></div>
@@ -301,12 +323,14 @@ the trie. Mn1atdoesnode u01 pointto?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大112軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 10 % ) Use the master method to give tight asymptotic bounds for the following recursive T(n) 一
-27T / 3 ) 十 ( 3 / lg ). (Assumethat TCn) is aconstantfor sufficientlysmall )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">11. ( 10 % ) Use the master method to give tight asymptotic bounds for the following recursive T(n) 一
+27T / 3 ) 十 ( 3 / lg ). (Assumethat TCn) is aconstantfor sufficientlysmall )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>使用master method求T(n)=27T(n/3)+Θ(n³/lg n)的tight asymptotic bound；足夠小n時T(n)為constant。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：Θ(n³ log log n)。</strong>a=27、b=3，n^(log₃27)=n³，而f(n)=Θ(n³/lg n)只少一個log因子，並非比n³小一個固定多項式次方，所以不能誤套Master case1得Θ(n³)。傳統只列k≥0的三案也不能直接套case2；可用擴充版本或遞迴樹證明。</p>
 <p>設n=3ᵐ，除以n³後令Uₘ=T(3ᵐ)/27ᵐ。則Uₘ=Uₘ₋₁+Θ(1/m)，因lg(3ᵐ)=m lg3。累加得Uₘ=Θ(1+1/2+…+1/m)=Θ(log m)，所以T(n)=Θ(n³ log log n)。小到log分母為0的n交由題目允許的constant base case處理。</p>
@@ -315,9 +339,9 @@ the trie. Mn1atdoesnode u01 pointto?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大112軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (10%)Thefollowingprocedure is aboffom-upmethodformatrix chainorder. Thisprocedure assumesthat
+<div class="transcript"><div class="original-text">12. (10%)Thefollowingprocedure is aboffom-upmethodformatrix chainorder. Thisprocedure assumesthat
 matrix Ai hasdimensions Pi—1 &gt;&lt; Pi for i = 1 , 2 , … , 几 Ⅰ ts inputisasequence p = (po,pl,...,pn),where
 p.length = 十 Let m , 刀 be the minimum number Of scalar multiplications needed tO compute the
 matrix ~ Ai + 1 … · The procedure uses an auxiliary table m 1 … 1. , 司 for storing the 卩 , 刀 costs
@@ -333,9 +357,11 @@ For i 1 to 一 ~ 十 1
 For = i to 一 1
 (b) ( 4 % )
 If q &lt; m[i,j]
-(c) ( 3 % )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) ( 3 % )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Bottom-up matrix-chain order，Aᵢ維度pᵢ₋₁×pᵢ，m[i,j]存乘Aᵢ…Aⱼ的minimum scalar multiplications，s[i,j]存最佳split index。初始化m[i,i]=0；chain length l=2..n，i=1..n−l+1，j=(a)，m[i,j]=∞；k=i..j−1時q=(b)，若q&lt;m[i,j]則m[i,j]=q且s[i,j]=(c)。填三空。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)i+l−1；(b)m[i,k]+m[k+1,j]+pᵢ₋₁pₖpⱼ；(c)k。</strong>長度l、起點i的最後位置是j=i+l−1。若在k切開，左乘積維度pᵢ₋₁×pₖ、右乘積pₖ×pⱼ，最後合併需pᵢ₋₁pₖpⱼ次scalar multiplications；再加兩段已最佳化成本。</p>
 <p>完整內層為：</p>
@@ -354,11 +380,13 @@ If q &lt; m[i,j]
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大112軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. ( 10 % ) lllustratethe operationofHEAPSORT onthe arrayS=[5, 13 , 2 , 25 , 7 , 17 , 20 , 8 , 4 亅</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">13. ( 10 % ) lllustratethe operationofHEAPSORT onthe arrayS=[5, 13 , 2 , 25 , 7 , 17 , 20 , 8 , 4 亅</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對S=[5,13,2,25,7,17,20,8,4]示範HEAPSORT全部操作。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：最後為[2,4,5,7,8,13,17,20,25]。</strong>使用0-based array，先從最後internal node往root做max-heapify，再逐次交換root與heap最後元素、縮小heap、heapify root。</p>
 <p>建heap各步（原陣列[5,13,2,25,7,17,20,8,4]）：</p>
@@ -371,9 +399,9 @@ If q &lt; m[i,j]
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大112軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14 · (10%)We aregivenasequence K = (k1,k2, … , k ) of distinctkeys in sortedorder(sothat kl &lt; k2 &lt;
+<div class="transcript"><div class="original-text">14 · (10%)We aregivenasequence K = (k1,k2, … , k ) of distinctkeys in sortedorder(sothat kl &lt; k2 &lt;
 “ &lt; (n),andwewishtobuiIdabinarysearchtreefromthesekeys.Foreachkey ki,wehaveaprobability
 Pi that a search will be for ki. Some searches may be for values not R, and so we also have 十 1
 &quot;dummy keys ” do,dl, • … d 九 representing values not K. 玩 particular, do represents all values less
@@ -403,9 +431,11 @@ expected costofsearchtime forasetof = 7 keys withthefollowingprobabilities:
 0.05
 0.05
 0.05
-0.05</code></pre></details>
-<h3>3. 題目翻譯</h3>
+0.05</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>k₁&lt;…&lt;k₇為distinct keys，pᵢ為成功搜尋機率；dummy d₀..d₇代表小於k₁、相鄰keys間及大於k₇的失敗搜尋，機率qᵢ。求optimal BST的expected search cost與結構。p₁..p₇=(0.04,0.06,0.08,0.02,0.10,0.12,0.14)，q₀..q₇=(0.06,0.06,0.06,0.06,0.05,0.05,0.05,0.05)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：最優expected cost為3.12，root為k₅。</strong>採原題標準optimal-BST模型：成功key與dummy leaf均按depth+1計cost，root depth0。先定e(i,i−1)=qᵢ₋₁、w(i,i−1)=qᵢ₋₁，並用</p>
 <pre><code data-language="text">w(i,j)=w(i,j−1)+pⱼ+qⱼ
@@ -430,9 +460,9 @@ e(i,j)=min(r=i..j){e(i,r−1)+e(r+1,j)+w(i,j)}。</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大112軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_112_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. ( 10 % ) The following graph is aboutthe maximum flow problem. Each edge is labeled with its capacity.
+<div class="transcript"><div class="original-text">15. ( 10 % ) The following graph is aboutthe maximum flow problem. Each edge is labeled with its capacity.
 Whatisthemaximumflowfromvertexstovertext.
 16
 1
@@ -445,9 +475,11 @@ Whatisthemaximumflowfromvertexstovertext.
 22
 7
 8
-4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原圖各有向邊標capacity，求s到t的maximum flow。s→1:18、s→2:16、2→1:6、1→3:16、3→2:19、2→4:14、4→3:7、3→t:22、4→t:8。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：30。</strong>可將flow分為三條path：s→1→3→t送16，s→2→4→t送8，s→2→4→3→t送6，合計30。各邊最終flow/capacity為：</p>
 <div class="tablewrap"><table><thead><tr><th>邊</th><th>Flow/Capacity</th></tr></thead><tbody><tr><td>s→1</td><td>16/18</td></tr><tr><td>s→2</td><td>14/16</td></tr><tr><td>2→1</td><td>0/6</td></tr><tr><td>1→3</td><td>16/16</td></tr><tr><td>3→2</td><td>0/19</td></tr><tr><td>2→4</td><td>14/14</td></tr><tr><td>4→3</td><td>6/7</td></tr><tr><td>3→t</td><td>22/22</td></tr><tr><td>4→t</td><td>8/8</td></tr></tbody></table></div>

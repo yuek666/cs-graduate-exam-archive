@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大102｜計算機系統逐題詳解</h1>
 <p>本卷共13題，已逐題分析全部題號。 其中6題提供答案與詳解，7題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/102/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大102計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10%) Suppose that a disk drive has 1,000 cylinders, numbered 0 to 999. The drive is currently serving a request at cylinder 200. The queue of pending requests, in FIFO order, is
+<div class="transcript"><div class="original-text">1. (10%) Suppose that a disk drive has 1,000 cylinders, numbered 0 to 999. The drive is currently serving a request at cylinder 200. The queue of pending requests, in FIFO order, is
 
 80, 910, 190, 120, 10, 280, 900
 
@@ -31,9 +33,11 @@ Starting from the current head position, what is the reading order from each of 
 (b) SCAN (move to higher number first)
 (c) C-SCAN (move to higher number first)
 
-Note that SSTF stands for shortest-seek-time-first and C-SCAN stands for circular SCAN.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Note that SSTF stands for shortest-seek-time-first and C-SCAN stands for circular SCAN.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>磁碟共有 0 至 999 號磁柱，磁頭從 200 開始。依給定請求，列出 SSTF、先向高號的 SCAN、先向高號的 C-SCAN 的服務順序，無須計算總距離。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 190、120、80、10、280、900、910。(b) 280、900、910、190、120、80、10。(c) 280、900、910、10、80、120、190。。</p>
 <p>SSTF 逐步選擇距離目前磁頭最近的待處理請求。SCAN 朝高號服務到 910，抵達邊界 999 後折返，由大到小服務 200 以下的請求。C-SCAN 同樣走到 999，再返回 0 並由小到大服務餘下請求。0 和 999 無請求，因此只出現在磁頭路線。</p>
@@ -42,14 +46,16 @@ Note that SSTF stands for shortest-seek-time-first and C-SCAN stands for circula
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大102計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (4%) Figures (a) and (b) below depict two different RAID designs where Xp is the parity bit of data X. Explain what is the main advantage of the RAID in Fig.(b) over the RAID in Fig.(a).
+<div class="transcript"><div class="original-text">2. (4%) Figures (a) and (b) below depict two different RAID designs where Xp is the parity bit of data X. Explain what is the main advantage of the RAID in Fig.(b) over the RAID in Fig.(a).
 [Figure transcription by stripe, Disk 0 through Disk 3:
 (a) (A1,A2,A3,Ap), (B1,B2,B3,Bp), (C1,C2,C3,Cp), (D1,D2,D3,Dp).
-(b) (A1,A2,A3,Ap), (B1,B2,Bp,B3), (C1,Cp,C2,C3), (Dp,D1,D2,D3).]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (A1,A2,A3,Ap), (B1,B2,Bp,B3), (C1,Cp,C2,C3), (Dp,D1,D2,D3).]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>圖 (a)、(b) 是兩種 RAID 配置，Xp 是 X 條帶的同位資訊。說明圖 (b) 相較圖 (a) 的主要優點。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 圖 (b) 分散同位區塊到不同磁碟，使多個條帶的同位更新可分流，改善並行小寫入的吞吐。。</p>
 <p>圖 (a) 的所有同位寫入都集中到 Disk 3，相當於專用同位磁碟的 RAID 4。圖 (b) 的 A、B、C、D 同位分別在 Disk 3、2、1、0，是 RAID 5 的分散同位佈局。若寫入位於不同條帶，更新的同位區塊可落到不同實體磁碟，仍可從資料與同位資訊復原任一單碟故障。</p>
@@ -60,18 +66,20 @@ Note that SSTF stands for shortest-seek-time-first and C-SCAN stands for circula
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大102計算機系統原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大102計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Suppose we have a demand paged memory. In the system, we try to reduce the page faults with LRU and FIFO replacement schemes, respectively. Consider the following two C programs: program A and program B. Assume that the number N in the program is sufficiently large.
+<div class="transcript"><div class="original-text">3. (10%) Suppose we have a demand paged memory. In the system, we try to reduce the page faults with LRU and FIFO replacement schemes, respectively. Consider the following two C programs: program A and program B. Assume that the number N in the program is sufficiently large.
 
-Program A:</code></pre>
+Program A:</div>
 <p>#include &lt;stdio.h&gt; double A[N][N]; double Anew[N][N]; Compute() {    int i,j; for (i=1; i&lt;(N-1); i++) for (j=1; j&lt;(N-1); j++) Anew[j][i]= 0.25*(A[j][i+1]+A[j][i+2]+A[j][i-1]); }</p>
 <pre><code data-language="">Program B:</code></pre>
 <p>#include &lt;stdio.h&gt; double A[N][N]; double Anew[N][N]; Compute() {    int i,j; for (j=1; j&lt;(N-1); j++) for (i=1; i&lt;(N-1); i++) Anew[j][i]= 0.25*(A[j][i+1]+A[j][i+2]+A[j][i-1]); }</p>
 <pre><code data-language="">(a) Assume LRU replacement algorithm is used. Which program will be likely with less page faults? Please explain the reason.
-(b) Assume FIFO replacement scheme is used. Which program will be likely with less page faults? Please explain the reason.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Assume FIFO replacement scheme is used. Which program will be likely with less page faults? Please explain the reason.</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在需求分頁且 N 很大的條件下，分別以 LRU、FIFO 置換，判斷兩段 C 程式何者較可能有較少缺頁並解釋。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷兩段程式均有越界，且函式型別寫法不符合現代 C。答案比較修正迴圈邊界後的局部性，實際缺頁數仍取決於頁框數及頁大小。</p>
 <p><strong>答案：</strong> (a) LRU 通常是 B。(b) FIFO 通常也是 B。比較以題意中的記憶體存取模式為準。。</p>
@@ -81,15 +89,17 @@ Program A:</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大102計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (4%) Which of the following programming techniques and structures are good for a demand-paged environment? Which are “not good”? Explain your answers.
+<div class="transcript"><div class="original-text">4. (4%) Which of the following programming techniques and structures are good for a demand-paged environment? Which are “not good”? Explain your answers.
 a. Stack
 b. Sequential Search
 c. Vector operations
-d. Indirection</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d. Indirection</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷堆疊、循序搜尋、向量運算、間接定址哪些適合需求分頁，並解釋。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 通常 a、b、c 適合，d 較不利。。</p>
 <p>堆疊反覆碰近期棧頂且 push/pop 走相鄰位址。循序搜尋在連續陣列中每頁載入後可掃完許多元素。向量連續存放並按單位步幅運算時有類似空間局部性。間接定址須先取指標再取目標，若目標散在大量頁面可能多一次頁存取且重用距離長。連續配置的指標目標仍可能有良好局部性。</p>
@@ -98,14 +108,16 @@ d. Indirection</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大102計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (9%) Consider a system running two I/O-bound processes, P1 and P2, and one CPU-bound process, P3. Assume that each I/O-bound process issues an I/O operation after 0.9 millisecond of CPU computing and that each I/O operation takes 8.9 milliseconds to complete. Assume multiple I/O operations can be executed simultaneously without causing any delay. Also assume that the context switching takes 0.1 millisecond and that all processes are long running tasks. Suppose the Round-Robin scheduler is used and the time quantum is 3.9 millisecond.
+<div class="transcript"><div class="original-text">5. (9%) Consider a system running two I/O-bound processes, P1 and P2, and one CPU-bound process, P3. Assume that each I/O-bound process issues an I/O operation after 0.9 millisecond of CPU computing and that each I/O operation takes 8.9 milliseconds to complete. Assume multiple I/O operations can be executed simultaneously without causing any delay. Also assume that the context switching takes 0.1 millisecond and that all processes are long running tasks. Suppose the Round-Robin scheduler is used and the time quantum is 3.9 millisecond.
 (a) Suppose initially the processes in the waiting queue are P1, P2, and P3. Draw the Gantt chart for the first 20 milliseconds.
 (b) What is the CPU utilization in the long run?
-(c) What is the throughput of I/O operations (per second) in the long run?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) What is the throughput of I/O operations (per second) in the long run?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以 RR 排程 P1、P2、P3。兩個 I/O 密集行程各執行 0.9 ms 後進行可並行的 8.9 ms I/O，P3 為 CPU 密集。切換耗時 0.1 ms，量子 3.9 ms。畫前 20 ms 時程，求長期有效 CPU 利用率與每秒 I/O 完成數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 首段時程採 t=0 立即執行 P1、相同進程續跑無實際切換、同時到達時 I/O 完成先入隊。另列每次重排程皆有 0.1 ms 開銷的時程。</p>
 <p><strong>答案：</strong> (a) 若同一行程獨占時連跑兩量子，各段時程見推導。(b) 96% 有效利用率。(c) 200 次/秒。。</p>
@@ -118,9 +130,9 @@ d. Indirection</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大102計算機系統原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大102計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (8%) Synchronization barrier is a common paradigm in many parallel applications. A barrier is supposed to block the calling thread until all N threads have reached the barrier. The following code uses semaphores to implement the barrier function. The initial values of variables are</code></pre>
+<div class="transcript"><div class="original-text">6. (8%) Synchronization barrier is a common paradigm in many parallel applications. A barrier is supposed to block the calling thread until all N threads have reached the barrier. The following code uses semaphores to implement the barrier function. The initial values of variables are</div>
 <p>N = 2 (which means there are two processes, P1 and P2.) count = 0 R1 = Semaphore(1) R2 = Semaphore(0)</p>
 <ol>
 <li>R1.wait()</li>
@@ -133,9 +145,11 @@ d. Indirection</code></pre></details>
 <pre><code data-language="">(a) Show that the execution sequence P1(1), P1(2), P1(3), P1(4), P2(1) causes a deadlock, where Pi(j) means process i executes line j.
 (b) Draw the Resource-Allocation Graph for the system after the execution sequence.
 (c) Does your Resource-Allocation Graph have a cycle? If yes, label each edge with an execution code Pi(j) that creates the edge. If no, explain why your Resource-Allocation Graph cannot detect the deadlock.
-(d) Rearrange the above code to produce a correct implementation of synchronization barrier without any deadlock for arbitrary execution order of P1 and P2. Give your answer in a permutation of number 1 to 6.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Rearrange the above code to produce a correct implementation of synchronization barrier without any deadlock for arbitrary execution order of P1 and P2. Give your answer in a permutation of number 1 to 6.</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>分析兩個行程的 semaphore 屏障。證明指定次序會死結，畫資源配置圖，說明有無環，並重排 1 至 6 行使任意行程序列都可正確通過一次屏障。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) P1 持 R1 等 R2，P2 等 R1。(b) P2 ─P2(1)→ R1 ─P1(1)→ P1 ─P1(4)→ R2。(c) 標準配置圖無環。(d) 1,2,3,6,4,5。。</p>
 <p>P1 取得 R1，將 count 增至 1，因 1≠2 跳過 signal，隨後卡在 R2.wait。P2 卡在 R1.wait，兩人都無法再執行。R2 初值為零，沒有被配置給任何行程的資源實例，所以傳統圖中沒有 R2 的配置邊。若畫事件相依，P1 等待 P2 到第 3 行發 signal，而 P2 等待 P1 釋放 R1，形成相依環。修正版在等 R2 前釋放 R1，count 與條件檢查仍受保護。最後到達者開啟 R2，先通過者在第 5 行將通行權交給下一位。若要重用屏障，需另外管理各輪計數與通行權。</p>
@@ -144,9 +158,9 @@ d. Indirection</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大102計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (8%) Given the table of latencies of individual stages of a MIPS instruction, please answer the following questions:
+<div class="transcript"><div class="original-text">7. (8%) Given the table of latencies of individual stages of a MIPS instruction, please answer the following questions:
 
 | Instruction fetch | Register read | ALU operation | Data Access | Register write |
 | --- | --- | --- | --- | --- |
@@ -155,9 +169,11 @@ d. Indirection</code></pre></details>
 A. What is the clock cycle time in a nonpipelined and pipelined processor?
 B. What is the total latency of a lw instruction in a nonpipelined and pipelined processor?
 C. If the time for an ALU operation can be shortened/increased by 25%, how much speedup/slowdown will it be from pipelining? Explain the reason.
-D. If you can split one stage into two, each with half the original latency, to improve the pipelining performance. Which stage would you split and what is the new clock cycle time in a pipelined processor?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+D. If you can split one stage into two, each with half the original latency, to improve the pipelining performance. Which stage would you split and what is the new clock cycle time in a pipelined processor?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依表中五階段延遲，求單週期與管線的週期、lw 延遲、ALU 增減 25% 的影響，以及最佳拆分階段與新週期。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以單週期實作及理想管線計算，忽略階段暫存器開銷、資料冒險和起末填充對穩態吞吐的影響。C 的比較基準有兩種可能，均列出。</p>
 <p><strong>答案：</strong> A. 1050、400 ps。B. 1050、2000 ps。C. 管線本身維持 400 ps，吞吐倍率為 1；相對各自修改後的單週期版，管線穩態加速比分別為 2.46875、2.78125。D. 拆 Data Access，週期 250 ps。。</p>
@@ -169,9 +185,9 @@ D. If you can split one stage into two, each with half the original latency, to 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大102計算機系統原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大102計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (8%) Please answer the following questions about interfacing I/O devices to the processor and memory:
+<div class="transcript"><div class="original-text">8. (8%) Please answer the following questions about interfacing I/O devices to the processor and memory:
 A. (4%) Describe the following terminologies:
 - Memory-mapped I/O.
 - I/O instruction.
@@ -182,9 +198,11 @@ B. (2%) Which communication pattern is most appropriate for a “Video Game Cont
 C. (2%) Prioritize the following interrupts caused by different devices:
 - Mouse Controller.
 - Reboot.
-- Overheat.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+- Overheat.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明四個 I/O 介面術語，為遊戲控制器選擇通訊模式，並安排滑鼠、重啟、過熱的中斷優先順序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 將原卷 Device pooling 依同組術語解作 Device polling。控制器通訊與中斷優先權取決於硬體及系統策略。</p>
 <p><strong>答案：</strong> A. 依次為記憶體對映 I/O、專用 I/O 指令、裝置輪詢（原卷疑誤寫 pooling）、中斷驅動。B. 按固定短週期輪詢控制器狀態是合理方案。C. 一種合理優先順序是過熱 &gt; 重啟 &gt; 滑鼠。。</p>
@@ -194,11 +212,13 @@ C. (2%) Prioritize the following interrupts caused by different devices:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大102計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (5%) In general, a fully associative cache is better than a direct-mapped cache in term of miss rate. However, it is not always the case for a cache, especially for a small cache. Please design an example to demonstrate that a direct-mapped cache outperforms a fully associative cache in term of miss rate under the replacement policy, Least Recently Used (LRU).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">9. (5%) In general, a fully associative cache is better than a direct-mapped cache in term of miss rate. However, it is not always the case for a cache, especially for a small cache. Please design an example to demonstrate that a direct-mapped cache outperforms a fully associative cache in term of miss rate under the replacement policy, Least Recently Used (LRU).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以相同容量構造一個例子，顯示直接映射快取缺失率比使用 LRU 的全相聯快取低。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 兩者容量 2 個區塊且初始空，存取區塊 0,1,2,0,1,2。直接映射 5/6 缺失，全相聯 LRU 6/6。。</p>
 <p>直接映射使用區塊號 mod 2，0 與 2 在索引 0 互逐，1 固定留在索引 1，因此第二次 1 命中。全相聯 LRU 下 3 塊循環而容量僅 2，每次重訪一塊時，後面兩塊已在前兩次存取將它擠掉。若無限循環，穩態缺失率分別為 2/3 與 1。</p>
@@ -207,16 +227,18 @@ C. (2%) Prioritize the following interrupts caused by different devices:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大102計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (10%) Consider adding a new index addressing mode to the machine A such that the following code sequence</code></pre>
+<div class="transcript"><div class="original-text">10. (10%) Consider adding a new index addressing mode to the machine A such that the following code sequence</div>
 <p>ADD  R1, R1, R2   // R1 = R1+R2 LW   Rd, 0(R1)    //load</p>
 <pre><code data-language="">can be combined as</code></pre>
 <p>LW   Rd, 0(R1+R2)</p>
 <pre><code data-language="">(a) Assume that the load and store instructions are 10% and 20% of all the benchmarks considered, respectively, and this new addressing mode can be used for 5% of both of them. Determine the ratio of instruction count on the machine A before adding the new addressing mode and after adding the new addressing mode.
-(b) Assume that adding this new addressing mode also increases the clock cycle by 3%, which machine (either machine A before adding the new addressing mode or machine A after adding the new addressing mode) will be faster and by how much?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Assume that adding this new addressing mode also increases the clock cycle by 3%, which machine (either machine A before adding the new addressing mode or machine A after adding the new addressing mode) will be faster and by how much?</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>加入索引定址模式，可將適用的 ADD 與 load/store 合併。原本 load 與 store 占 10%、20%，各有 5% 可合併。求指令數前後比。若週期延長 3%，比較執行速度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目沒給改動後的 CPI。合併還要求 ADD 的 R1 更新及其他副作用在程式中可安全略去，題目的 5% 以已符合此條件解讀。</p>
 <p><strong>答案：</strong> (a) 200:197。(b) 平均 CPI 相同時，原機效能是新機的 1.01455 倍，約快 1.455%。。</p>
@@ -226,16 +248,18 @@ C. (2%) Prioritize the following interrupts caused by different devices:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大102計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (8%) The following Boolean equation describes a 3-output logic function.
+<div class="transcript"><div class="original-text">11. (8%) The following Boolean equation describes a 3-output logic function.
 O1 = A′BC′D′ + AB′C + FGH + E′
 O2 = BCD + CDE′H + FGH′
 O3 = AB′CD + ABEF + F′G′
 (a) Draw a circuit diagram for O1 using only 4-input NAND gates.
-(b) If the 3-output function is implemented with a read-only memory, what size of ROM is needed?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) If the 3-output function is implemented with a read-only memory, what size of ROM is needed?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 只用四輸入 NAND 實作 O1，畫電路。(b) 用 ROM 實作三輸出函數，需要多大？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 以四輸入 NAND 實作三個乘積反相，與 E 一起輸入最後一個四輸入 NAND。(b) 256×3，即 768 bits。。</p>
 <p>下列接線表中的 NAND4 是四輸入反及閘。補數 A′、B′、C′、D′ 分別以 NAND4(X,X,X,X) 取得。三個乘積閘與輸出閘的接線如下。</p>
@@ -249,15 +273,17 @@ E             ──────────────┘</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大102計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (8%) Assume the floating point is stored in a 32 bits wide format. The leftmost bit is the sign bit, the exponent of 16 in excess-64 format is 7 bits wide, and the mantissa is 24 bits long and a hidden 1 is assumed.
+<div class="transcript"><div class="original-text">12. (8%) Assume the floating point is stored in a 32 bits wide format. The leftmost bit is the sign bit, the exponent of 16 in excess-64 format is 7 bits wide, and the mantissa is 24 bits long and a hidden 1 is assumed.
 (a) (2%) What is the smallest positive number representable in this format (write the answer in hex and decimal)?
 (b) (2%) What is the largest positive number representable (write the answer in hex and decimal)?
 (c) (2%) Assume A=2.34375×10⁻² and B=2.9015625×10². Write down the bit pattern using this format for A and B.
-(d) (2%) Using the format presented in (c), calculate the A − B.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) (2%) Using the format presented in (c), calculate the A − B.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32 位元浮點數有一個符號位、7 位 excess-64 的 16 底指數和 24 位尾數，題稱另有隱藏 1。求最小、最大正數的十六進位表示和十進位值、A、B 的位元樣式及 A−B。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目未定義保留指數碼或捨入規則。字面格式無法精確編碼 A，因此另列兩種有一致表示範圍的修正方案。</p>
 <p><strong>答案：</strong> 依 1.f₂×16ᵉ 的字面解讀，(a) 0x00000000，約 8.63617×10⁻⁷⁸。(b) 0x7FFFFFFF，約 1.44740×10⁷⁶。(c) B 為 0x42222800，A 無精確編碼。(d) 真值為 −290.1328125，編碼需先指定格式修正與捨入。。</p>
@@ -269,11 +295,13 @@ E             ──────────────┘</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大102計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_102_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (8%) Assume garage collection comprises 30% of the cycles of a program. There are two methods used to speed up the program. The first one would be automatically handle garbage collection in hardware. This causes an increase in cycle time by a factor of 1.4. The second one provides new hardware instructions that could be used during garbage collection. This would use only one-third of instructions needed for garbage collections but increase the cycle time by 1.2. Compute the program execution time for both methods and show which one is better.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">13. (8%) Assume garage collection comprises 30% of the cycles of a program. There are two methods used to speed up the program. The first one would be automatically handle garbage collection in hardware. This causes an increase in cycle time by a factor of 1.4. The second one provides new hardware instructions that could be used during garbage collection. This would use only one-third of instructions needed for garbage collections but increase the cycle time by 1.2. Compute the program execution time for both methods and show which one is better.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>垃圾回收占原程式週期的 30%。方法一交由硬體自動回收，週期時間變 1.4 倍。方法二用新指令將垃圾回收指令數減為三分之一，週期時間變 1.2 倍。計算兩法執行時間並比較。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原文首句 garage collection 按後文解作 garbage collection。題目未量化方法一剩餘週期，也沒給方法二的 CPI，主答案採常見考題假設。</p>
 <p><strong>答案：</strong> 若方法一完全消除原回收週期，且方法二回收 CPI 相同，兩者耗時為 0.98T 與 0.96T，方法二較快。。</p>

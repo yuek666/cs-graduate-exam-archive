@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山114｜硬體逐題詳解</h1>
 <p>本卷共18題，已逐題分析全部題號。 其中15題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/114/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 1.
 rowrefreshis initiated by acommand fromthe memory controller, and it refreshes a single rowin a smgle
 DRAM bank. Each refresh command keeps the command bus busy for 5ns. We define command bus
@@ -30,9 +32,11 @@ utilization as the fraction Of tOtal execution time durmg which the command bus 
 
 〔PDF 第 2 頁〕
 1.1 ( 6 % ) Given that the refresh interval is 64ms, calculate the command bus utilization 0f refresh
-commands. Showyour work step-by-step.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+commands. Showyour work step-by-step.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>記憶體有8個banks，每bank有2¹⁶ rows。每道refresh command只刷新單一bank的一個row，占用command bus 5ns；bus utilization定義為command bus忙碌時間占總時間的比例。若所有rows每64ms刷新一次，逐步求refresh的bus utilization。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：4.096%。</strong>8 banks共8·2¹⁶=524,288 rows；每64ms每row都要一個command，bus忙碌時間524,288·5ns=2,621,440ns=2.62144ms。</p>
 <p>utilization=2.62144/64=0.04096=4.096%。題目明定一道command只刷新一個bank的一個row，因此不能把八個banks當成一次command同時完成刷新；也不是以row資料量估算data bus占用。</p>
@@ -41,9 +45,9 @@ commands. Showyour work step-by-step.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 1.
 rowrefreshis initiated by acommand fromthe memory controller, and it refreshes a single rowin a smgle
 DRAM bank. Each refresh command keeps the command bus busy for 5ns. We define command bus
@@ -54,9 +58,11 @@ utilization as the fraction Of tOtal execution time durmg which the command bus 
 neW
 utilization 0f refresh command change? Calculate the reduction ( 1 一一一 ) in bus utilization• Sh0W your
 OI
-work step-by-step.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+work step-by-step.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用Q1.1，若70%的rows可每256ms才刷新一次，其餘仍每64ms刷新，求新bus utilization，並計算相對降低比例1−new/old。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：新utilization為1.9456%，相對降低52.5%。</strong>30%的rows仍64ms一次、70%改256ms一次，後者頻率變原來1/4。</p>
 <p>新／舊=0.3+0.7·(64/256)=0.475，因此新占用率4.096%·0.475=1.9456%。相對降低1−0.475=0.525=52.5%。</p>
@@ -66,9 +72,9 @@ work step-by-step.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (14%) Assume we have a virtual memory detailed as follows:
 256 MiB Physical Address Space
 4 GiB Virtual Address Space
@@ -77,9 +83,11 @@ A TLB with 4 sets that is 8-way associative with LRU replacement
 
 〔PDF 第 2 頁〕
 2.1 (10%) How many bits will be used for page offset, Virtual Page Number (VPN), Physical Page
-Number (PPN), TLB index, and TLB tag?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Number (PPN), TLB index, and TLB tag?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>實體位址空間256MiB、虛擬位址空間4GiB、page 1KiB；TLB有4 sets、每set 8-way，採LRU。求page offset、VPN、PPN、TLB index及TLB tag各幾bits。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案依序：offset10、VPN22、PPN18、TLB index2、TLB tag20 bits。</strong>MiB、GiB採二進位定義。</p>
 <p>1KiB=2¹⁰ bytes，所以offset10。4GiB=2³² virtual bytes，VPN=32−10=22；256MiB=2²⁸ physical bytes，PPN=28−10=18。</p>
@@ -89,9 +97,9 @@ Number (PPN), TLB index, and TLB tag?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (14%) Assume we have a virtual memory detailed as follows:
 256 MiB Physical Address Space
 4 GiB Virtual Address Space
@@ -99,9 +107,11 @@ Number (PPN), TLB index, and TLB tag?</code></pre></details>
 A TLB with 4 sets that is 8-way associative with LRU replacement
 
 〔PDF 第 2 頁〕
-2.2 (4%) How many entries are in this page table?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+2.2 (4%) How many entries are in this page table?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用Q2.1的虛擬記憶體配置，page table中有多少entries？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：2²²=4,194,304 entries，按每virtual page一筆的完整page table。</strong>虛擬page數=4GiB/1KiB=2³²/2¹⁰。</p>
 <p>實體frame數2¹⁸與TLB entries數4·8=32是另外兩個量，不能拿來當一般virtual-page-indexed page table筆數。若另改用多層且只配置已用分支，實際配置的PTE storage可能較少，但原題問完整virtual-page表的對應筆數。</p>
@@ -110,16 +120,18 @@ A TLB with 4 sets that is 8-way associative with LRU replacement
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q3-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3. (18%)Assume amachine with a7-stage pipeline. Assume thatbranches are resolved inthe sixth stage•
 Assume that 20 % ofinstructions are branches.
 
 〔PDF 第 2 頁〕
-3.1 ( 4 % ) Howmany lnstructlons ofwastedwork arethere perbranchmispredlction on this machine?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3.1 ( 4 % ) Howmany lnstructlons ofwastedwork arethere perbranchmispredlction on this machine?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>處理器為7-stage pipeline，branch在第6 stage解析，20%指令為branch。每次branch misprediction會浪費多少條指令的工作？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：每次misprediction浪費5條較年輕指令，按每cycle fetch一條的通常模型。</strong>branch位於stage6末才確定正確方向，此時stage1至5各可能有一條沿錯誤路徑的指令，共5條，必須squash。</p>
 <p>stage7在branch之後的完成階段，不再增加已在它後面fetch的錯路指令數。若取指寬度w，或能在stage6的更早時點重導fetch，數量會隨模型改變；本解將單寬、末端解析的前提列清楚。</p>
@@ -128,18 +140,20 @@ Assume that 20 % ofinstructions are branches.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q3-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3. (18%)Assume amachine with a7-stage pipeline. Assume thatbranches are resolved inthe sixth stage•
 Assume that 20 % ofinstructions are branches.
 
 〔PDF 第 2 頁〕
 3 , 2 ( 4 % ) Assume N instructions are on the conect path Of a program and assume a branch predictor
 accuracy OfA. write the equation forthe number ofinstructions that are fetched onthis machine i11 terms
-ofN and A. (Showyour work step by step)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+ofN and A. (Showyour work step by step)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用Q3.1，程式正確路徑有N條指令，branch predictor準確率為A，請以N、A推導總fetch指令數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：N+0.2N(1−A)·5=N(2−A)。</strong>正確路徑N條中0.2N條是branch，其中比例1−A誤判；每次多fetch5條最終被丟棄的指令。</p>
 <p>已將所有正確路徑指令算在N內，所以只額外加錯路工作。A=1時回N，A=0時為2N，兩個端點符合此單寬、五條squash模型。忽略程式頭尾未填滿pipeline等有限邊界效應。</p>
@@ -148,9 +162,9 @@ ofN and A. (Showyour work step by step)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q3-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3. (18%)Assume amachine with a7-stage pipeline. Assume thatbranches are resolved inthe sixth stage•
 Assume that 20 % ofinstructions are branches.
 
@@ -158,9 +172,11 @@ Assume that 20 % ofinstructions are branches.
 3 , 3 ( 4 % ) Let&#x27;s say we modify the machine SO that it uses dual path execution (where an equal number 0
 mstructions are fetched 丘 om each Of the two branch paths)• Assume branches are resolved before new
 branches arefetched. Writehowmany instructionswouldbefetchedinthis case&#x27; as afunctionofN• (ShOW
-yo work step by step)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+yo work step by step)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>改採dual-path execution，兩條branch paths各fetch相同數量指令；假定前一branch解析後才fetch新branch。請以N表示總fetch指令數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：須先定兩路是否共享原本fetch頻寬。</strong>設每個branch尚未解析時，兩路合計fetch K條，且平均各K/2條。正確路徑已含於N，額外丟棄K/2條，所以總數為<strong>N+0.2N·K/2</strong>。</p>
 <p>若兩路共享每cycle一條的總fetch預算，五個等待cycles合計K=5，平均浪費2.5條，總<strong>1.5N</strong>（以長期平均處理兩路交替及奇數slot）。若改成每cycle每一路各fetch一條，總頻寬加倍，K=10、浪費5條，總<strong>2N</strong>。</p>
@@ -170,9 +186,9 @@ yo work step by step)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q3-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3. (18%)Assume amachine with a7-stage pipeline. Assume thatbranches are resolved inthe sixth stage•
 Assume that 20 % ofinstructions are branches.
 
@@ -184,9 +200,11 @@ used tO fetch the next instruction; when confidence in a prediction is 10w , dua
 instead. Assume that the confldence estimator estimates a fraction C Of the branch predictions have high
 confldence, and that the probability that the confidence estimator is wrong in its high confidence estimation
 is M. write how many instructions would be fetched in this case, as a function 0f N, A, C, and M• (Show
-your work step by step)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+your work step by step)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>結合branch prediction及dual-path：信心高則沿prediction fetch，信心低則兩路都fetch。confidence estimator將比例C的predictions判為高信心，且在其高信心判斷中估錯的機率為M。請以N、A、C、M表示總fetch指令數；A仍是原predictor準確率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：M的條件事件及dual-path寬度不夠明確，先給可套用的通式。</strong>令E為branch predictor誤判、H為被標高信心，q=P(E∩H)，並令w為每個低信心branch採dual-path時多fetch的錯路指令數。</p>
 <p><strong>總fetch=N+0.2N[5q+w(1−C)]。</strong>高信心且預測錯才有5條squash；低信心必有兩路其中一路的額外工作。w=2.5或5分別對應Q3.3的兩種總頻寬模型。</p>
@@ -198,18 +216,20 @@ your work step by step)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 14 % ) Supposethat (after optimization) atypical n-instructionprogramrequires an additional 4*n NOP
 instructions tO correctly handle data hazards.
 
 〔PDF 第 2 頁〕
 4.1 ( 4 % ) Supposethatthe cycletime ofthispipelinewithoutforwardingis 250ps. Supposealsothatadding
 forwarding hardware will reduce the number ofNOPs from 4 * n tO 0 』 5 * n but increase the cycle time
-to 300 ps. What is the speedup Ofthis newpipeline comparedto the one without forwarding?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+to 300 ps. What is the speedup Ofthis newpipeline comparedto the one without forwarding?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>共用題首說n條程式指令另需4*n條NOP以處理data hazards。Q4.1卻另寫：無forwarding的cycle為250ps，加入forwarding將NOP由0.4*n降至0.05*n，但cycle增至300ps。求speedup。兩處不同數字依原文保留。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：共用題幹的4n與小題的0.4n不一致。</strong>依Q4.1明寫「0.4n降至0.05n」，忽略pipeline fill/drain，<strong>speedup=10/9≈1.111倍</strong>。</p>
 <p>無forwarding時間T_old=(n+0.4n)·250ps=350n ps；有forwarding T_new=(n+0.05n)·300ps=315n ps。speedup=T_old/T_new=350/315=10/9。</p>
@@ -219,17 +239,19 @@ to 300 ps. What is the speedup Ofthis newpipeline comparedto the one without for
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q4-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 14 % ) Supposethat (after optimization) atypical n-instructionprogramrequires an additional 4*n NOP
 instructions tO correctly handle data hazards.
 
 〔PDF 第 2 頁〕
 4.2 ( 4 % ) Can a program with 0111y 0 』 75 * n NOPS possibly run faster on the pipeline W1th forwarding?
-Explain 、 orwhy 110t</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Explain 、 orwhy 110t</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原程式只有0.075*n條NOP，它是否可能在含forwarding的pipeline上跑得更快？解釋原因；時脈條件沿用Q4.1。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：不可能，按原cycle250ps與新cycle300ps。</strong>給forwarding最有利的情況：將全部0.075n NOP都消掉。</p>
 <p>舊時間1.075n·250=268.75n ps；新時間仍至少n·300=300n ps。即使沒有任何新NOP，新pipeline也比舊者慢，所以更不可能在還保留部分NOP時更快。</p>
@@ -239,18 +261,20 @@ Explain 、 orwhy 110t</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山114硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q4-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 14 % ) Supposethat (after optimization) atypical n-instructionprogramrequires an additional 4*n NOP
 instructions tO correctly handle data hazards.
 
 〔PDF 第 2 頁〕
 4 , 3. ( 6 % ) Atminimum,howmanyNOPs ()s apercentageofcode instructions) mustaprogramhavebefore
 it can ossibl run faster on the i eline withforwardin ?
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以程式本來的n條指令為分母，原程式至少需多少比例的NOP，才「有可能」在含forwarding的pipeline上更快？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：原NOP比例必須嚴格超過20%，在可全部消除的最有利情況。</strong>令舊NOP數rn，則舊時間250(1+r)n。新時間最少300n，要更快須250(1+r)&gt;300，即r&gt;0.2。</p>
 <p>20%時只打平，若題目以「至少多少」描述門檻，應寫20%是臨界值、真正speedup需大於20%。離散指令下最小整數NOP數為floor(0.2n)+1。</p>
@@ -260,9 +284,9 @@ it can ossibl run faster on the i eline withforwardin ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 5. (18%) Consider a single-issue in-order multithreading processor. Each cycle, the processor can fetch
 and issue one instruction that performs any of the following operations:
 load/store, 13-cycle latency (fully pipelined)
@@ -285,11 +309,13 @@ BNE n, loop # continue iff2 f4
 
 〔PDF 第 3 頁〕
 5. I (8%) What is the minimum number of threads that we need to fully utilize the processor for each thread-
-switching implementation? Explain your reasoning.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+switching implementation? Explain your reasoning.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>single-issue、in-order多執行緒處理器每cycle可fetch並issue一條指令。load/store latency13 cycles且fully pipelined，integer add1 cycle、FP add6 cycles且fully pipelined、branch1 cycle且無delay slot。無cache，資料相依阻擋issue就stall，branch predictor完美且taken／not-taken皆無penalty。</p>
 <p>每thread循環：LD f2,0(x1)；ADDI x1,x1,4；FADD f3,f3,f2；BNE f2,f4,loop。RISC-V指令名稱與operands依原文保留。</p>
 <p>Fixed Switching每cycle固定round-robin換thread，每thread每N cycles執行一次；Data-dependent Switching只在目前指令因data dependency無法執行時換thread。分別求完全利用處理器所需最少threads並說明。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：steady state下Fixed Switching最少7 threads；Data-dependent Switching最少4 threads。</strong>前提：issue於cycle t、latency L的結果在t+L可讀，切thread零額外成本、in-order issue、忽略啟動期。把題給LD/BNE浮點operands當作抽象相依操作；真RISC-V組語須使用相應合法的load／比較指令，本題按所列依賴圖分析。</p>
 <p>Fixed：同thread的LD至FADD間有兩個輪轉間隔，需2N≥13，所以N≥7。FADD對下一輪FADD的f3 recurrence相距4N，亦須4N≥6，N=7已滿足；LD至BNE的3N也足夠。因此7充足且6不足。</p>
@@ -301,13 +327,15 @@ switching implementation? Explain your reasoning.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.2 ( 10 % ) What is the minimum number ofthreads that we need tO fully utilize the processor for each
+<div class="transcript"><div class="original-text">5.2 ( 10 % ) What is the minimum number ofthreads that we need tO fully utilize the processor for each
 thread-switching implementation if we change the load/store latency tO l-cycle (but keep the 6-cycle
-floating-point add)? Explain your reasomng.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+floating-point add)? Explain your reasomng.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用Q5.1的程式與兩種thread switching，僅把load/store latency改為1 cycle，FP add仍6 cycles；各需最少多少threads才能完全利用處理器？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：兩種switching皆最少2 threads，採與Q5.1相同時序前提。</strong>load至FADD已無主要瓶頸，剩下f3累加的FP recurrence：本次FADD的結果在6 cycles後才能讓下一次FADD讀。</p>
 <p>Fixed每thread兩次FADD相距4N cycles，4N≥6需N≥2；N=2每隔8 cycles使用同thread的f3，足夠。</p>
@@ -317,15 +345,17 @@ floating-point add)? Explain your reasomng.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q6-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. (18%) Processor microarchitecture : VLIW vs. Superscalar vs. Array Processor
 
 〔PDF 第 3 頁〕
-6.1 (3%) What do VLIW, superscalar execution, and array processing concepts have in common?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6.1 (3%) What do VLIW, superscalar execution, and array processing concepts have in common?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>VLIW、superscalar execution與array processing概念的共同點為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：利用多個運算單元，同時處理多個操作，提高平行吞吐。</strong>VLIW將compiler排好的不同operations放入一個長指令；superscalar由硬體在同cycle發出多條指令；array processor常以一個控制指令驅動多個processing elements處理多份資料。</p>
 <p>共同點是硬體平行執行多個operations，不代表它們都是SIMD，也不代表任意有資料相依的程式都可線性加速。</p>
@@ -334,16 +364,18 @@ floating-point add)? Explain your reasomng.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q6-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. (18%) Processor microarchitecture : VLIW vs. Superscalar vs. Array Processor
 
 〔PDF 第 3 頁〕
 6.2 (6%) Provide two reasons why a VLIW microarchitecture is simpler than a &quot;same-width&quot; superscalar
-microarchitecture.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+microarchitecture.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給兩個理由，說明VLIW microarchitecture何以比同width的superscalar microarchitecture簡單。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：減少動態相依檢查／選發硬體，以及減少動態資源分派複雜度。</strong>第一，compiler已選好同bundle內可平行的operations，通常不須像動態superscalar同時比較一個window內大量source/destination，再選可issue者。</p>
 <p>第二，operation slots常對應特定functional unit或受固定規則限制，compiler負責排程與填slot，硬體可減少複雜的wakeup/select、rename／reorder等結構。這些是典型設計的對比，不表示所有VLIW完全沒有interlock或所有superscalar一定out-of-order。</p>
@@ -352,16 +384,18 @@ microarchitecture.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q6-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. (18%) Processor microarchitecture : VLIW vs. Superscalar vs. Array Processor
 
 〔PDF 第 3 頁〕
 6.3 (3%) Provide a reason why a superscalar microarchitecture could provide higher performance than a
-&quot;same-width&quot; VLIW microarchitecture.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+&quot;same-width&quot; VLIW microarchitecture.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給一個理由，說明superscalar何以可能比同width的VLIW效能高。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：可依執行時實際latency動態調整issue，填補靜態排程留下的空洞。</strong>例如某load cache miss比compiler預計久，具動態排程的superscalar可從window挑不相依的後續指令先做；固定bundle的VLIW可能整包等待或保留空slots。</p>
 <p>同width只是每cycle最多operations數相同，實際可用平行度、排程彈性、分支處理與memory latency都影響利用率，因此superscalar「可能」較快，不是保證每個程式都勝過VLIW。</p>
@@ -370,15 +404,17 @@ microarchitecture.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q6-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. ( 18 % ) Processormicroarchitecture : VLlWvs. Superscalar vs. Array Processor
 
 〔PDF 第 3 頁〕
-6.4 ( 3 % ) Provide areason why aVLIW processor IS more flexible than an array processor•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6.4 ( 3 % ) Provide areason why aVLIW processor IS more flexible than an array processor•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給一個理由，說明VLIW何以比array processor更有彈性。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：同一bundle可指定不同operation types及operands。</strong>例如一個slot作integer add、另一個作FP multiply、另一個作load。典型array／SIMD processor同一時刻向多個processing elements廣播相同operation，較適合規則資料平行。</p>
 <p>所以面對不同operations可並行的指令層級平行工作，VLIW可表達較不一致的組合。array仍可有mask或局部控制等擴充，但不改變題目所比較的基本模型。</p>
@@ -387,16 +423,18 @@ microarchitecture.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山114硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_114_%E7%A1%AC%E9%AB%94/q6-5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. ( 18 % ) Processormicroarchitecture : VLlWvs. Superscalar vs. Array Processor
 
 〔PDF 第 3 頁〕
 6.5 ( 3 % ) provide areason why an arrayprocessor is smplerthan a &quot;same width&quot; VLlWprocessor•
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給一個理由，說明array processor何以比同width的VLIW簡單。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：共用一套取指、解碼及控制訊號，向多個PE廣播同一operation。</strong>不必為每個VLIW slot分別解碼不同opcode、安排異質operation組合及個別控制，控制路徑與instruction encoding較規則。</p>
 <p>資料仍可由不同PE處理，各PE可能有獨立暫存器／局部記憶體；簡單的是控制與operation分派，不表示完全沒有memory bandwidth、互連或同步成本。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

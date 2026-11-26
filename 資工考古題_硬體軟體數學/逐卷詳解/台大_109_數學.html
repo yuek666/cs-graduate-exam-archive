@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大109｜數學逐題詳解</h1>
 <p>本卷共11題，已逐題分析全部題號。 其中11題提供答案與詳解，0題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E5%8F%B0%E5%A4%A7/109/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大109數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. ( 5 % ) Consider
+<div class="transcript"><div class="original-text">l. ( 5 % ) Consider
 十十 … • 十 = r ,
 where a&lt;Xi for 1 What is the generating function for the number
 ofinteger solutions tOthe above equation (where the desired count appears as the
 coefficientof , where r = 0 , ”
-, 矿 to 2 ,</code></pre></details>
-<h3>3. 題目翻譯</h3>
+, 矿 to 2 ,</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x₁+…+xₙ=r，a≤xᵢ≤b，求整數解數的generating function，使答案為xʳ係數，r=0,1,…。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：G(x)=(xᵃ+xᵃ⁺¹+…+xᵇ)ⁿ=x^(an)(1−x^(b−a+1))ⁿ/(1−x)ⁿ。</strong>假設a,b為整數且a≤b；每個變數xᵢ選一個合法整數k便貢獻一項xᵏ，相乘後指數為Σxᵢ，所以所求為[xʳ]G(x)。</p>
 <p>若a≥0，這是普通generating polynomial；若a&lt;0，原題未禁止負下界，應理解為有限Laurent polynomial，係數法仍成立，不能無條件說只有非負powers。r&lt;an或r&gt;bn時係數為0；a=b時只有r=an有1解。分式在此表示同一有限多項式，不需要在x1代入0/0求值。</p>
@@ -38,11 +42,13 @@ coefficientof , where r = 0 , ”
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大109數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. ( 5 % ) What is the numberoffunctions from {1&#x27;2&#x27;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. ( 5 % ) What is the numberoffunctions from {1&#x27;2&#x27;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求從Cartesian power {1,2,…,n}ᵐ到{1,2,…,i}ʲ的functions數量。原上標m/j已放大核對。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(iʲ)^(nᵐ)=i^(j·nᵐ)。</strong>原圖上標為集合的Cartesian power：domain {1,…,n}ᵐ含nᵐ個ordered m-tuples，codomain {1,…,i}ʲ含iʲ個ordered j-tuples。</p>
 <p>每個domain element可獨立映到codomain的任一element，故乘法原理得到(iʲ)^(nᵐ)。不要求injective或surjective；也不能把m誤讀成nᵐ而多升一次冪。採題目一般正整數參數，空集合／0次Cartesian power需另外依定義處理。</p>
@@ -51,13 +57,15 @@ coefficientof , where r = 0 , ”
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大109數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 · 00 % ) Consider
+<div class="transcript"><div class="original-text">3 · 00 % ) Consider
 where x ~ 0 for 1 SiSn. What is its number ofnonnegative integer solufions
-when = 4 and r = 8 ?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+when = 4 and r = 8 ?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x₁+…+xₙ&lt;r且xᵢ≥0，當n4、r8時有多少nonnegative integer solutions？注意原式嚴格小於。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：330。</strong>原式x₁+x₂+x₃+x₄&lt;8且各xᵢ為非負整數，等價總和≤7。</p>
 <p>新增非負slack x₅=7−Σ₁⁴xᵢ，形成5變數總和恰7，與原解一一對應。Stars and bars為C(7+5−1,5−1)=C(11,4)=330；也可Σₛ₌₀⁷C(s+3,3)=C(11,4)。若誤把原式當≤8會算成495；本題已逐字核原圖並枚舉8⁴種候選驗330。</p>
@@ -66,12 +74,14 @@ when = 4 and r = 8 ?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大109數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( % ) Derivethe solution for , thatsatisfiesthe recurrence equation
-g , , = 3 一 , + &quot; with ao=l•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. ( % ) Derivethe solution for , thatsatisfiesthe recurrence equation
+g , , = 3 一 , + &quot; with ao=l•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>推導aₙ=3aₙ₋₁+n、a₀=1的解。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：aₙ=(7·3ⁿ−2n−3)/4，n≥0。</strong>齊次解C·3ⁿ；試特解αn+β，代回αn+β=3[α(n−1)+β]+n。</p>
 <p>比較係數得α=3α+1，故α=−1/2；β=−3α+3β，得β=−3/4。由a₀=1得到C=7/4，因此通式如上。檢查a₁=4、a₂=14、a₃=45，皆符合原式。這個分數表示式在整數n的結果仍是整數；不能把非齊次項n誤作n·aₙ₋₁。</p>
@@ -80,16 +90,18 @@ g , , = 3 一 , + &quot; with ao=l•</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大109數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 , ( 10 % ) The generating function fraction decomposition for the above
+<div class="transcript"><div class="original-text">5 , ( 10 % ) The generating function fraction decomposition for the above
 (Notethatexpressions like
 recurrence equation iS
 9
 ( x 一 3 ) 2
-are Ot partial fraction decompositions•)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+are Ot partial fraction decompositions•)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>寫出上一遞迴的generating function之partial fraction decomposition；題目特別說重根因子的二次分母上仍留一次分子不算完全分解。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A(x)=7/[4(1−3x)]−1/[4(1−x)]−1/[2(1−x)²]。</strong>令A(x)=Σₙ≥₀aₙxⁿ，n≥1遞迴相加得A−1=3xA+x/(1−x)²。</p>
 <p>所以A=(1−x+x²)/[(1−3x)(1−x)²]。設A=P/(1−3x)+Q/(1−x)+R/(1−x)²，通分比較常數／一次／二次係數得P7/4、Q−1/4、R−1/2。每個不可約一次因子的各次方分子都是常數，符合題目要求的partial fraction decomposition。</p>
@@ -99,14 +111,16 @@ are Ot partial fraction decompositions•)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大109數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 10 % ) provethe following inequality:
+<div class="transcript"><div class="original-text">6. ( 10 % ) provethe following inequality:
 2
 2 」
-where 2</code></pre></details>
-<h3>3. 題目翻譯</h3>
+where 2</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對整數n≥2，證C(n,floor(n/2))≥2ⁿ/n。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：對整數n≥2，C(n,floor(n/2))≥2ⁿ/n成立。</strong>令M=C(n,floor(n/2))。由相鄰項比C(n,k+1)/C(n,k)=(n−k)/(k+1)，central term為最大，每個內部項皆≤M。</p>
 <p>Binomial theorem給2ⁿ=Σₖ₌₀ⁿC(n,k)≤2+(n−1)M。又n≥2時M≥2，所以2+(n−1)M≤nM。兩式合併即2ⁿ≤nM，除n完成。</p>
@@ -116,9 +130,9 @@ where 2</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 , ( 10 % ) lfthe polynomalfunction f@)
+<div class="transcript"><div class="original-text">7 , ( 10 % ) lfthe polynomalfunction f@)
 = ac4+bx3+cc2+dX+e satisfies
 一 2 )
 150
@@ -131,9 +145,11 @@ where 2</code></pre></details>
 2 )
 166 ,
 then a, b,c,d,e are
-, respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+, respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>f(x)=ax⁴+bx³+cx²+dx+e，f(−2)=150、f(−1)=16、f(0)=2、f(1)=18、f(2)=166，求a,b,c,d,e。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a,b,c,d,e)=(8,1,7,0,2)。</strong>f(0)=2先得e2；f(1)+f(−1)=34給2a+2c+4=34，故a+c15；f(2)+f(−2)=316給32a+8c+4=316，故4a+c39。</p>
 <p>相減得a8、c7。奇次部分由f(1)−f(−1)=2給b+d1；f(2)−f(−2)=16給4b+d4，所以b1、d0。帶回f(x)=8x⁴+x³+7x²+2可重現150,16,2,18,166；五個distinct x值使degree≤4的多項式唯一。</p>
@@ -142,9 +158,9 @@ then a, b,c,d,e are
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , ( 10 % ) The nullities ofthe matrices 召 T 一 /\I for 入 = 0 , 1 , 2 , 3 , 4
+<div class="transcript"><div class="original-text">8 , ( 10 % ) The nullities ofthe matrices 召 T 一 /\I for 入 = 0 , 1 , 2 , 3 , 4
 0
 0
 1
@@ -160,9 +176,11 @@ then a, b,c,d,e are
 0
 0
 0
-, respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+, respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>B五列為(0,0,1,0)、(−2,0,0,0)、(0,0,0,0)、(0,0,0,−1)、(0,0,−1,0)，依λ0/1/2/3/4求BBᵀ−λI的nullity。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：依λ=0,1,2,3,4為2,1,1,0,1。</strong>B是5×4，所以BBᵀ是5×5，不能改成4×4的BᵀB而漏掉一個zero eigenvalue。</p>
 <pre><code data-language="text">BBᵀ = [ 1  0  0  0 -1
@@ -176,9 +194,9 @@ then a, b,c,d,e are
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大109數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 • ( 10 % ) Let
+<div class="transcript"><div class="original-text">9 • ( 10 % ) Let
 0 0 0- 0
 0 91
 1
@@ -192,9 +210,11 @@ The numbers of elements 一 2 , 一 1 , 0 , 1 , 2 in a matrix B with
 if
 0 if e UI
 respectively.
-接次頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+接次頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A四列(2,0,0,2)、(0,0,0,0)、(0,0,0,0)、(2,0,0,2)；U=span{(1,0,1,0),(0,1,0,1),(−1,0,1,0)}。B在U上滿足Bx=Ax、在U⊥上Bx0，求B中−2/−1/0/1/2的個數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B中−2,−1,0,1,2的個數依序0,0,10,4,2。</strong>U可簡化成span{e₁,e₃,e₂+e₄}，故U⊥=span{e₂−e₄}。令P_U為orthogonal projection，題意唯一確定B=AP_U。</p>
 <pre><code data-language="text">P_U = [1   0   0   0       B = [2 1 0 1
@@ -207,9 +227,9 @@ respectively.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p03.webp" alt="台大109數學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10 · ( 10 % ) If
+<div class="transcript"><div class="original-text">10 · ( 10 % ) If
 0
 -0 0 0 0
 0
@@ -218,9 +238,11 @@ respectively.
 then the numbers of elements 一 2 , 一 1 , 0 ,
 1 , 2 a matrix with
 A 召
-, respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+, respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A四列(0,−.5,0,0,0)、(0,0,0,0,0)、(.5,0,0,0,−.5)、(0,0,0,−1,0)。B滿足ABA=A、BAB=B、(AB)ᵀ=AB、(BA)ᵀ=BA，求B中−2/−1/0/1/2個數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B中−2,−1,0,1,2依序1,2,16,1,0。</strong>四個原等式恰定義唯一Moore–Penrose pseudoinverse。A是4×5，B須5×4；可直接從A各非零row彼此orthogonal求最小長度逆像。</p>
 <pre><code data-language="text">B = [ 0  0  1  0
@@ -235,9 +257,9 @@ A 召
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8_p03.webp" alt="台大109數學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_109_%E6%95%B8%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 , ( 10 % ) The numbers ofelements 0 , 1 , 2 , 3 , 4 in a Jordan normal form ofthe matrix
+<div class="transcript"><div class="original-text">11 , ( 10 % ) The numbers ofelements 0 , 1 , 2 , 3 , 4 in a Jordan normal form ofthe matrix
 4 4 2
 1
 0
@@ -248,9 +270,11 @@ A 召
 1
 1
 , respectively.
-試題隨卷回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題隨卷回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A=[[4,4,2,1],[0,0,−1,−1],[−1,−1,2,0],[1,1,−1,1]]，求其Jordan normal form中0/1/2/3/4的個數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：0,1,2,3,4的個數依序12,2,0,2,0。</strong>精確characteristic polynomial為λ⁴−7λ³+15λ²−9λ=λ(λ−1)(λ−3)²。</p>
 <p>λ3 algebraic multiplicity2，但nullity(A−3I)=1，所以它只有一個size2 Jordan block；λ0與λ1各一個size1 block。一個可能Jordan form為：</p>

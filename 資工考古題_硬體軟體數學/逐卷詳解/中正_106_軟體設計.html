@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正106｜軟體設計逐題詳解</h1>
 <p>本卷共13題，已逐題分析全部題號。 其中7題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/106/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,17 +22,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正106軟體設計原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (5%) Which of the following C statements will generate a random number within the integral range: 10,
+<div class="transcript"><div class="original-text">1. (5%) Which of the following C statements will generate a random number within the integral range: 10,
 11, . 14, 15?
 a. (rand() % 15)+11;
 b. (rand( ) % 16)+10;
 c. (rand( ) % 5) + II;
 d. (rand( ) % 6) + 10;
-e. None of the above statements.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+e. None of the above statements.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選擇能生成 10、11、…、15 這六個整數的 C 運算式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依通常出題意圖，輸出值域要涵蓋 10 至 15 六個值。</p>
 <p><strong>答案：</strong> (d) (rand() % 6) + 10。</p>
@@ -40,9 +44,9 @@ e. None of the above statements.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正106軟體設計原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (5%) Write down the output of the following C program
+<div class="transcript"><div class="original-text">2. (5%) Write down the output of the following C program
 #include
 int main()
 int i, count=0,
@@ -50,9 +54,11 @@ int i, count=0,
 continue;
 coun
 count);
-return O;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+return O;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>追蹤 i=0 到 32，跳過 3 倍數後印出的 count。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 22。</p>
 <p>共執行 33 次迴圈，其中 i=0、3、…、30 共 11 個會 continue。其餘 22 次執行 count++，最後印 22 換行。</p>
@@ -61,9 +67,9 @@ return O;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正106軟體設計原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3.
+<div class="transcript"><div class="original-text">3.
 ( 5 % ) Which ofthe followlng C statements WIII generate a random number withinthe integral range: 10 ,
 C.
 e.
@@ -90,9 +96,11 @@ return x++;
 int mam(void){
 printf(&quot;%d\n&quot;, func(x));
 printf(&quot;%d\n&quot;, x);
-retum 0 ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+retum 0 ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>全域 x=1，func(int x) 執行 return x++。依序印 func(x)、全域 x。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 兩行各為 1。</p>
 <p>func 的參數 x 是值傳遞的區域副本，遮蔽全域 x。後置 ++ 先提供舊值 1 作為回傳，再增加副本。回到 main 時全域 x 仍為 1。</p>
@@ -101,16 +109,18 @@ retum 0 ;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正106軟體設計原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (5%) Write down the output of the following C program
+<div class="transcript"><div class="original-text">4. (5%) Write down the output of the following C program
 void main()
 int *p=s , *ptr=s+2 ;
 printf(&quot;A:%d\n&quot;
 printf(&quot;B:%d\n&quot;
-*p++);</code></pre></details>
-<h3>3. 題目翻譯</h3>
+*p++);</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依序算 *p+2、*ptr、s[0]、*p++、*p，p 初指向 s[0]，ptr 指 s[2]。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按原題陳述式追蹤；標準 hosted C 應宣告 int main(void) 並包含 stdio.h。</p>
 <p><strong>答案：</strong> A:7、B:3、C:5、D:5、E:4，各一行。</p>
@@ -120,9 +130,9 @@ printf(&quot;B:%d\n&quot;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正106軟體設計原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 ,
+<div class="transcript"><div class="original-text">5 ,
 ( 5 % ) Wr1te downthe output ofthe followmg C program
 void main()
 ints[5]={5,4, 3 , 2 , 刂 ;
@@ -144,9 +154,11 @@ hanoi()- 1 , using, tO, from);
 return count;
 rnt mam (VOid)
 printf(&quot;%d\n&quot;, hanoi(), A, C, B));
-return 0 ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+return 0 ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>追蹤 hanoi(5,A,C,B) 的回傳值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 31。</p>
 <p>static count 為所有遞迴呼叫共享的單一物件。N=0 不增加；N&gt;0 在兩個 N−1 呼叫之間加 1。新增計數 H(N)=2H(N−1)+1、H(0)=0，故 H(5)=2⁵−1=31。原題只呼叫最外層一次。</p>
@@ -155,9 +167,9 @@ return 0 ;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正106軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , ( 5 % ) We want to write aC program that exchanges the values oftwo integers. The mainbody is given
+<div class="transcript"><div class="original-text">6 , ( 5 % ) We want to write aC program that exchanges the values oftwo integers. The mainbody is given
 below:
 #include &lt;stdio .h&gt;
 intmain(int argc, char **argv) ~
@@ -177,9 +189,11 @@ int a, b;
 Cin &gt; &gt; a&gt;&gt; b;
 swap(), b);
 return 04
-Write a short C*+ function swap that 伈 Ⅱ s the sametask as (a).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Write a short C*+ function swap that 伈 Ⅱ s the sametask as (a).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 為 swap(&amp;a,&amp;b) 寫 C 函式。(b) 為 swap(a,b) 寫 C++ 函式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) void swap(int *a,int *b)；(b) void swap(int &amp;a,int &amp;b)。</p>
 <p>在各版本的 main 前定義函式。C 可寫 <code>void swap(int *a, int *b) { int t = *a; *a = *b; *b = t; }</code>。C++ 可寫 <code>void swap(int &amp;a, int &amp;b) { int t = a; a = b; b = t; }</code>。指標的解參照或參考參數都可改到呼叫者物件。</p>
@@ -188,18 +202,20 @@ Write a short C*+ function swap that 伈 Ⅱ s the sametask as (a).</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正106軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 5 % ) LetA = [aij], 1 &lt; = i,j &lt;=nbe annx nmatrix, then its transpose B =A is so annx nmatrix that
+<div class="transcript"><div class="original-text">7. ( 5 % ) LetA = [aij], 1 &lt; = i,j &lt;=nbe annx nmatrix, then its transpose B =A is so annx nmatrix that
 is defined by: B = [bij], 1 &lt; = i, j &lt;= n and bij = a•i, for all i, Now we wrlte a CH+ style function to
 compute the transpose Ofan 10 x 10 matrrxA, store it in the same double array:
 voidtranspose(double A 卩 0 Ⅱ 10D {
 for(inti=1;i&lt;10;i+){
 / / FiIl the code here
 return;
-FilI the missing part in the program above. You should not mtroduce any new blocks</code></pre></details>
-<h3>3. 題目翻譯</h3>
+FilI the missing part in the program above. You should not mtroduce any new blocks</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>補齊 10×10 double 矩陣的原地轉置內圈，沿用題給的兩個迴圈。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 用 double 暫存後交換 A[i][j]、A[j][i]。</p>
 <p>內圈放 <code>double t = A[i][j]; A[i][j] = A[j][i]; A[j][i] = t;</code>。j&lt;i 使每一對非對角位置恰處理一次，主對角保留，無需新增區塊或第二矩陣。</p>
@@ -210,9 +226,9 @@ FilI the missing part in the program above. You should not mtroduce any new bloc
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正106軟體設計原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正106軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 8.
 ( 5 % ) We want to write aC program that exchanges the values oftwo integers. The mainbody is given
 below:
@@ -255,9 +271,11 @@ arguments, dO not need tO be called explicitly in C+):
 學年度碩士班招生考試試題
 科目 : 軟體設計
 第亻頁 , 共頁
-第 2 節</code></pre></details>
-<h3>3. 題目翻譯</h3>
+第 2 節</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>解釋菱形繼承失敗、只改類別宣告修正、求輸出，再於 Y 加程式保證 assertion。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) A 子物件有兩份；(b) B、C 改 public virtual A；(c) 9；(d) 在 Y 覆寫 get 並經 B 讀 a。</p>
 <p>(a) D 的 B 路與 C 路各帶 A，d-&gt;a 不知所指。(b) 令 <code>class B : public virtual A</code>、<code>class C : public virtual A</code>，保留 D 的順序。(c) 最衍生的 D 只建一份虛擬 A，a=1；B 先使其成 3，C 後乘 3 得 9。(d) Y 還有經 X 的非虛擬 A，因此直接 y-&gt;get() 有歧義。在 Y 的 public 區加入 <code>int get() override { return static_cast&lt;B&amp;&gt;(*this).a; }</code>。這個轉型明確取 B 路徑的 a，與 b-&gt;a 是同一物件，不論 rand 結果 assertion 都成立。</p>
@@ -268,9 +286,9 @@ arguments, dO not need tO be called explicitly in C+):
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正106軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正106軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 9.
 系所別 : 資訊工程學系 - 甲組
 class A
@@ -316,9 +334,11 @@ equation (including base case) ( 7 % ) ; and (b) solving it W1th @-notation ( 5 
 系所別 : 資訊工程學系一甲組
 科目 : 軟體設計
 第頁 , 共頁
-第 2 節</code></pre></details>
-<h3>3. 題目翻譯</h3>
+第 2 節</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為 SEGMENT(n,k) 列含基底的遞迴並給 Θ 階，RDG(k) 成本固定。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原程式使用上取整且 n=1 未終止，詳解另算修正後的遞迴。</p>
 <p><strong>答案：</strong> 原碼對正 n 不終止；若修正為 n≤1 終止，時間 Θ(n²)。</p>
@@ -328,14 +348,16 @@ equation (including base case) ( 7 % ) ; and (b) solving it W1th @-notation ( 5 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正106軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (8%) Determine which of (I) Dijkstra&#x27;s algorithm; (2) Depth first search; (3) greedy algorithm; (4)
+<div class="transcript"><div class="original-text">10. (8%) Determine which of (I) Dijkstra&#x27;s algorithm; (2) Depth first search; (3) greedy algorithm; (4)
 Bellman-Ford algorithm; (5) dynamic programming could be the best fit to solve the following problems:
 (a) Single-source shortest-paths problem with negative-weight edges (2%); (b) topological sort (2%); (c)
-fractional Knapsack problem (2%); (d) construct Huffman coding (2%).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+fractional Knapsack problem (2%); (d) construct Huffman coding (2%).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>從 Dijkstra、DFS、貪婪、Bellman–Ford、DP 配對負邊最短路、拓撲、分數背包、Huffman。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 4；(b) 2；(c) 3；(d) 3。</p>
 <p>Bellman–Ford 可以處理負邊，並偵測可達負環。DAG 可逆轉 DFS 完成順序作拓撲序。分數背包按價值重量比遞減取貨，最後可切分。Huffman 每輪把兩個最小頻率子樹合併，是貪婪演算法。</p>
@@ -344,12 +366,14 @@ fractional Knapsack problem (2%); (d) construct Huffman coding (2%).</code></pre
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正106軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11 (5%) To disprove (by providing counter example) or prove the argument: Given n distinct numbers, any
-comparison based sorting algorithm needs at least nlogn comparisons in the worst case.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">11 (5%) To disprove (by providing counter example) or prove the argument: Given n distinct numbers, any
+comparison based sorting algorithm needs at least nlogn comparisons in the worst case.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>證明或反駁任一比較排序最壞至少 n log n 次比較。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原文是精確的比較次數下限，和漸近 Ω(n log n) 有別。</p>
 <p><strong>答案：</strong> 精確字面為假；漸近下界 Ω(n log n) 為真。</p>
@@ -359,16 +383,18 @@ comparison based sorting algorithm needs at least nlogn comparisons in the worst
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正106軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (10%) Briefly answer the following questions.
+<div class="transcript"><div class="original-text">12. (10%) Briefly answer the following questions.
 a. What is the worst case time complexity of quicksort algorithm? (2pts)
 b. What is the average case time complexity of heapsort algorithm? (2pts)
 c. What is the best case time complexity of selection-sort algorithm? (2pts)
 d. What is the average case time complexity of searching in a sorted linked list? (2pts)
-e. What is the worst case time complexity of searching in a 2-3 tree? (2pts)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+e. What is the worst case time complexity of searching in a 2-3 tree? (2pts)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求 quicksort 最壞、heapsort 平均、selection sort 最佳、排序鏈結串列搜尋平均、2–3 tree 搜尋最壞。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 平均鏈結串列搜尋假設成功鍵均勻分布，且從頭循序搜尋。</p>
 <p><strong>答案：</strong> (a) Θ(n²)；(b) Θ(n log n)；(c) Θ(n²)；(d) Θ(n)；(e) Θ(log n)。</p>
@@ -378,9 +404,9 @@ e. What is the worst case time complexity of searching in a 2-3 tree? (2pts)</co
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正106軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_106_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13 ,
+<div class="transcript"><div class="original-text">13 ,
 SEGMENT ( &quot; ,
 l.
 2.
@@ -426,9 +452,11 @@ apple
 banana
 candy
 Hmt: You need declare the data structure for the BST node and your program may contain three
-functions: main(), BST lnsert(), and InorderTraversal().</code></pre></details>
-<h3>3. 題目翻譯</h3>
+functions: main(), BST lnsert(), and InorderTraversal().</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用 C 從 stdin 逐行讀關鍵字，建立 BST，再以中序輸出排序結果。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 程式假設每行一個文字鍵，容許重複，單行至多 1023 bytes。</p>
 <p><strong>答案：</strong> 依 strcmp 插入，最後以左、根、右走訪。</p>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山106｜數學逐題詳解</h1>
 <p>本卷共7題，已逐題分析全部題號。 其中7題提供答案與詳解，0題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E4%B8%AD%E5%B1%B1/106/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,13 +22,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (IO) Let $1, c2, ... , cn be a sequence of n integers. A consecutive subsequence of
+<div class="transcript"><div class="original-text">1. (IO) Let $1, c2, ... , cn be a sequence of n integers. A consecutive subsequence of
 is a subsequence Zi, Zi-Fl, ... for some i, j, I S i S j n. Show that
-for any k, 1 k n, there is a consecutive subsequence whose sum is divisible by k.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+for any k, 1 k n, there is a consecutive subsequence whose sum is divisible by k.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給 n 個整數，證對任意 1≤k≤n 都有一段非空連續子序列的總和可被 k 整除。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 在前 k 項的 k+1 個前綴和中取兩個同餘者。</p>
 <p>令 S₀=0、Sⱼ=x₁+…+xⱼ，j=1,…,k。這 k+1 個和模 k 只有 k 個可能餘數，因此有 a&lt;b 使 Sₐ≡Sᵦ mod k。差 Sᵦ−Sₐ=xₐ₊₁+…+xᵦ 是 k 的倍數，因 a&lt;b 而非空。對每個 k 各自套用即可，整數可為負。</p>
@@ -35,13 +39,15 @@ for any k, 1 k n, there is a consecutive subsequence whose sum is divisible by k
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. ( 10 ) Assume that a sequence of numbers is defined by .co = 0 , = 1 , and
+<div class="transcript"><div class="original-text">2. ( 10 ) Assume that a sequence of numbers is defined by .co = 0 , = 1 , and
 十 2 一 1 = 15 n 一 2 for &gt; l. Find generating function for the sequence, and then
-伍 ld an explicit expression for cn</code></pre></details>
-<h3>3. 題目翻譯</h3>
+伍 ld an explicit expression for cn</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x₀=0、x₁=1，xₙ+2xₙ₋₁=15xₙ₋₂，求生成函數和 xₙ 閉式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> X(z)=z/((1−3z)(1+5z))，xₙ=(3ⁿ−(−5)ⁿ)/8。</p>
 <p>設 X=∑ₙ≥₀xₙzⁿ。把遞迴乘 zⁿ 從 n=2 起加總，得 X−z+2zX=15z²X。故 X=z/(1+2z−15z²)。部分分式 X=(1/8)[1/(1−3z)−1/(1+5z)]，展開幾何級數取 zⁿ 的係數。代 n=0、1 可核對初值。</p>
@@ -50,13 +56,15 @@ for any k, 1 k n, there is a consecutive subsequence whose sum is divisible by k
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 10 ) Show that
+<div class="transcript"><div class="original-text">3. ( 10 ) Show that
 equation.
-, Give combinatorial explanation to the</code></pre></details>
-<h3>3. 題目翻譯</h3>
+, Give combinatorial explanation to the</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以組合方式證明 C(n,k)=C(n−1,k)+C(n−1,k−1)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 按是否選中一個預先指定的元素分成兩類。</p>
 <p>從 n 個相異元素挑 k 個，任取一個特別元素 x。未挑 x 的情形是由其餘 n−1 個挑 k 個；挑 x 的情形再由其餘 n−1 個挑 k−1 個。兩類互斥且窮盡。對 k=0 或 k=n，可用不合法索引的二項係數為 0 的慣例。</p>
@@ -65,9 +73,9 @@ equation.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( 30 ) A b r graph is a graph whose vertices can be partitioned i 0 two subsets X
+<div class="transcript"><div class="original-text">4. ( 30 ) A b r graph is a graph whose vertices can be partitioned i 0 two subsets X
 and Y so that each edge has one end in X and the Other end in Y. A cycle of G is a
 sequence Of vertices 0 , 1 ,
 , such•that each&#x27;vertex is distinct, except = ,
@@ -79,9 +87,11 @@ Two vertices are adjacent if and 0 y if they differ in exactly 0 e bit.
 then show that every edge connects some vertex in X and another vertex in Y.
 ( 10 )
 (b) Show that a bipartite graph has no cycles of odd length. ( 10 )
-(c) Show that if a graph has no cycles of odd length then it is bipartite. ( 10 )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) Show that if a graph has no cycles of odd length then it is bipartite. ( 10 )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 證 k-cube 是二分圖。(b) 證二分圖無奇環。(c) 證無奇環的無向圖必二分。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 用 1 的個數奇偶分組；(b) 環每步換組；(c) 用 BFS 層的奇偶染色。</p>
 <p>(a) k 位元串翻恰一位時，1 的個數奇偶互換，所有邊跨組。(b) 任一環必交替走兩組，回到起點需要偶數步。(c) 每個連通分量取 BFS 樹，以距根深度奇偶分組。若同色頂點 u,v 相鄰，兩者深度差至多 1 且同奇偶，故深度相等。沿樹從 u 到 v 經最近共同祖先，形成偶數長的簡單路徑；加上非樹邊 uv 就成奇環，矛盾。每個分量各自染色即可。</p>
@@ -90,13 +100,15 @@ then show that every edge connects some vertex in X and another vertex in Y.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (IO) Suppose that 5 points are chosen in a square whose sides have length 2. Show
+<div class="transcript"><div class="original-text">5. (IO) Suppose that 5 points are chosen in a square whose sides have length 2. Show
 that there must be at least two poipts p and q such that the distance between them is
-no more than N&quot;.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+no more than N&quot;.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在邊長 2 的正方形選 5 點，證有兩點距離 ≤√2。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 切成四個邊長 1 的小正方形，再用鴿籠原理。</p>
 <p>以兩條中線分四區。對落在分界的點固定分派到任一包含它的小正方形，讓每點只計一次。五點落四區，至少兩點在同一區。其水平和垂直座標差各至多 1，歐式距離至多 √(1²+1²)=√2。</p>
@@ -105,13 +117,15 @@ no more than N&quot;.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (IO). Fibonacci numbers are defined as fo = O, f1 = I and fn = fn_l -4- fn_2 for n 1.
+<div class="transcript"><div class="original-text">6. (IO). Fibonacci numbers are defined as fo = O, f1 = I and fn = fn_l -4- fn_2 for n 1.
 Show that, is even, for every positive integer k.
-n!</code></pre></details>
-<h3>3. 題目翻譯</h3>
+n!</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以 f₀=0、f₁=1 和 Fibonacci 遞迴證明對每個正整數 k，f₃ₖ 為偶數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> fₙ₊₃=fₙ+2fₙ₊₁，故 fₙ₊₃≡fₙ mod 2。</p>
 <p>利用 fₙ₊₂=fₙ₊₁+fₙ，得 fₙ₊₃=fₙ₊₂+fₙ₊₁=fₙ+2fₙ₊₁。從 f₀=0 沿索引每次加三仍為偶數。</p>
@@ -120,16 +134,18 @@ n!</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8_p01.webp" alt="中山106數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 20 ) Let and be two positive integers, m S&#x27;n. Define
+<div class="transcript"><div class="original-text">7. ( 20 ) Let and be two positive integers, m S&#x27;n. Define
 (a) Show that if is prime, then divides . for every 1 i &lt; ( 10 )
 (b) Show that if is composite, then does Ot divide
 for some , 1 &lt;
 ( 10 )
-1</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) n 質數時證 n 整除所有 1≤i&lt;n 的 C(n,i)。(b) n 合成時證至少一項不被 n 整除。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 用 i·C(n,i)=n·C(n−1,i−1)；(b) 取 n 的真質因數 p，令 i=p。</p>
 <p>(a) n 質時 gcd(i,n)=1，n 整除等式左方便必整除 C(n,i)。(b) 假設 n 整除 C(n,p)，令 C(n,p)=nt，代入同一恆等式得 C(n−1,p−1)=pt。但 (p−1)!·C(n−1,p−1)=(n−1)(n−2)…(n−p+1) 在模 p 下等於 (−1)^(p−1)(p−1)!，因 p∣n 且 (p−1)! 可逆，得 C(n−1,p−1)≡(−1)^(p−1)≠0 mod p，矛盾。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

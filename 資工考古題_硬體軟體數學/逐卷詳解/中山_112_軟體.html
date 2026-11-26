@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山112｜軟體逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中9題提供答案與詳解，0題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山112軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">| : bitwise OR
+<div class="transcript"><div class="original-text">| : bitwise OR
 37 , 3 8 , 3 9 4 0 ,
 41 ,
 b / 2 〕
@@ -32,9 +34,11 @@ b[i+l]
 int main ( )
 h ( 9 ) ;
 十 = i/2;
-十十 ,</code></pre></details>
-<h3>3. 題目翻譯</h3>
+十十 ,</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>各段C程式印出什麼？(a)int a=40,b=24; printf(&quot;%d \n&quot;,(a&amp;(~b))|((~a)&amp;b)); 其中~為位元NOT，&amp;為位元AND，|為位元OR。(b)全域陣列b[]={30,31,32,33,34,35,36,37,38,39,40,41,42}。h(i)在i==1時印b[i]後return b[1]；否則若i%2==0，先印b[i]，做b[i/2]+=i/2，再return h(i/2)；其餘情況先b[i+1]++，再return h(i+1)。main只呼叫h(9)。完整原碼另附原文影像與題目文字。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)48；(b)41 37 35 34 32。</strong>a&amp;~b與~a&amp;b是bitwise XOR的兩種互斥情況，OR後為a^b。40=101000₂、24=011000₂，XOR=110000₂=48。</p>
 <p>(b) Array為0-based，呼叫過程與修改如下：</p>
@@ -45,9 +49,9 @@ h ( 9 ) ;
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山112軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ,
+<div class="transcript"><div class="original-text">2 ,
 a 〔 2
 4 2 ),
 a 丨 n 1
@@ -67,9 +71,11 @@ Swap ( ) be executed the least times? How many times?
 (c) ( 5 % ) Suppose that the input is a permutation of 卩 , 2 , 3 ”
 , , · What permutation will make
 Swap ( ) be executed the most tlmes? How many times?
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Insertion sort先讀入a[1..n]；對i=2..n，令j=i，當j≥2且a[j]&lt;a[j−1]時，交換a[j]與a[j−1]，再j--。(a)輸入3,9,6,5,8,2時，Swap共執行幾次？(b)輸入為1..n的一個排列，哪個排列使Swap最少？幾次？(c)哪個排列使Swap最多？幾次？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)9次；(b)1,2,…,n，0次；(c)n,n−1,…,1，n(n−1)/2次。</strong>相鄰逆序a[j]&lt;a[j−1]交換一次，恰減一個inversion，最後排序完無inversions，所以總Swap數恰為原inversion數。</p>
 <p>對3,9,6,5,8,2，各輪i=2至6的交換數為0,1,2,1,5，共9。中間結果依序為[3,9,6,5,8,2]、[3,6,9,5,8,2]、[3,5,6,9,8,2]、[3,5,6,8,9,2]、[2,3,5,6,8,9]。</p>
@@ -79,13 +85,15 @@ Swap ( ) be executed the most tlmes? How many times?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Suppose that there are 6 data elements A, B, C, D, E, F with their searching frequencies 4, 9, l,
+<div class="transcript"><div class="original-text">3. (10%) Suppose that there are 6 data elements A, B, C, D, E, F with their searching frequencies 4, 9, l,
 6, 8, 7, respectively, where A &lt; B &lt; C &lt; D &lt; E &lt; F. Please present the optimal binary search tree built
-with these 6 elements such that the searching cost is minimized.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+with these 6 elements such that the searching cost is minimized.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>六個資料A&lt;B&lt;C&lt;D&lt;E&lt;F，搜尋頻率依序4,9,1,6,8,7。畫出使搜尋成本最小的optimal binary search tree。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：root E，weighted search cost74，平均74/35。</strong>令C(i,j)為keys i至j的最小加權成本，root比較計1次；空區間0。則C(i,j)=Σ(k=i..j)fₖ+min(r=i..j)[C(i,r−1)+C(r+1,j)]。</p>
 <p>六個root候選A/B/C/D/E/F的總成本為97/76/86/76/<strong>74</strong>/90，最佳唯一E。結構為</p>
@@ -102,9 +110,9 @@ with these 6 elements such that the searching cost is minimized.</code></pre></d
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) The stamp cost problem (SCP) is to stick the exact cost of stamps on an envelope. In the post
+<div class="transcript"><div class="original-text">4. (10%) The stamp cost problem (SCP) is to stick the exact cost of stamps on an envelope. In the post
 office, there are five types of stamps:l, 2, 3, 4, 5 dollars. You are asked to calculate all possible
 combination ways for getting j dollars. Let g(iJ) denote the number of combination ways forj dollars,
 where only stamps with I, 2, ...,i dollars are used. Note that i and j are both positive integers, 1 i 5
@@ -113,9 +121,11 @@ and I j n (an integer constant). For example, g(2, 3)=2, since there are two way
 ways can be used to get 4 dollars with I-dollar, 2-dollar and 3-dollar stamps: 1+1+1+1, 1+1+2, 2+2
 and 1+3. However, the stamps with 3-dollar and 4-dollar have been sold out (no such stamps) today.
 Other stamps are assumed to be unlimited. Please give the recursive formula to calculate g(ij). You
-can assume that g(ij)=0 for 1 i 5 and j S -l.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+can assume that g(ij)=0 for 1 i 5 and j S -l.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>郵票面額原有1、2、3、4、5元，需組成恰j元。g(i,j)表示只用1..i元面額時的組合數，1≤i≤5、1≤j≤n。例如g(2,3)=2（1+1+1或1+2），g(3,4)=4（1+1+1+1、1+1+2、2+2、1+3）。但今天3元與4元郵票已售完，其他面額無限供應。請給計算g(i,j)的遞迴公式。可假設g(i,0)=1；1≤i≤5且j≤−1時g(i,j)=0。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：對i=1,2,5，g(i,j)=g(i−1,j)+g(i,j−i)；對i=3,4，g(i,j)=g(i−1,j)。</strong>前者分「不使用i元」與「至少用一張i元、移除一張後仍可再用i元」，所以第二項不是g(i−1,j−i)。缺貨面額不能使用，直接跳過。</p>
 <p>Base：g(i,0)=1；j&lt;0時0；另補g(0,j)=0（j&gt;0）及g(0,0)=1使公式完整。所求為g(5,j)。j=0至10依序1,1,2,2,3,4,5,6,7,8,10，可直接用x₁+2x₂+5x₅=j的非負整數解核驗。</p>
@@ -125,12 +135,14 @@ can assume that g(ij)=0 for 1 i 5 and j S -l.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 , (a) ( 7 % ) What are the seven common components in a process control block?
-(b) ( 3 % ) What are the purposes of mutex, semaphore, and condition variable?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5 , (a) ( 7 % ) What are the seven common components in a process control block?
+(b) ( 3 % ) What are the purposes of mutex, semaphore, and condition variable?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)Process control block中七個常見組成項目是什麼？(b)Mutex、semaphore、condition variable各有什麼用途？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)七個常見PCB欄位如下；(b)mutex做互斥、semaphore管理計數／通知、condition variable等待條件。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>PCB常見項目</th><th>內容與用途</th></tr></thead><tbody><tr><td>Process state</td><td>new/ready/running/waiting等狀態。</td></tr><tr><td>Program counter</td><td>恢復執行時下一條instruction位址。</td></tr><tr><td>CPU registers</td><td>general registers、stack pointer、flags等context。</td></tr><tr><td>CPU scheduling information</td><td>priority、queue links與排程參數。</td></tr><tr><td>Memory-management information</td><td>page/segment table pointers、address-space資訊。</td></tr><tr><td>Accounting information</td><td>CPU用量、時間限制、帳號及資源統計。</td></tr><tr><td>I/O status information</td><td>open files、I/O requests及已配置devices等。</td></tr></tbody></table></div>
@@ -141,13 +153,15 @@ can assume that g(ij)=0 for 1 i 5 and j S -l.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , (a) ( 6 % ) What is the difference ofthe binding of mstructions and data to memory, addresses in compile
+<div class="transcript"><div class="original-text">6 , (a) ( 6 % ) What is the difference ofthe binding of mstructions and data to memory, addresses in compile
 time, load time, and execution time?
-(b) ( 4 % ) How to solve the thrashing problem by using the working_set model?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) ( 4 % ) How to solve the thrashing problem by using the working_set model?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)指令與資料綁定位址的時機在compile time、load time、execution time有何差異？(b)如何利用working-set model處理thrashing？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)差在位址何時固定；(b)配置足夠working-set frames，超額時降低multiprogramming。</strong></p>
 <p>Compile time已知最終位置，可產生absolute code；起點改變通常須重新編譯或重新連結。Load time先產生relocatable code，由loader載入時依實際起點relocate；一般載入後不再任意搬動。Execution time以logical/virtual address執行，由MMU等在每次存取轉成physical address，支援page relocation、swap與保護。</p>
@@ -158,12 +172,14 @@ time, load time, and execution time?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (a) (6%) Explain sequential, direct, and index accesses for a file.
-(b) (4%) What are consistency semantics for a file system?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">7. (a) (6%) Explain sequential, direct, and index accesses for a file.
+(b) (4%) What are consistency semantics for a file system?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)解釋檔案的sequential、direct、index access。(b)檔案系統的consistency semantics是什麼？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)依序、按位置、透過索引定位；(b)規定多個使用者何時看見彼此讀寫。</strong>Sequential access維持current position，read-next/write-next並向前移；direct access以record/block number或byte offset定位；indexed access先查key→位置的index，再direct access該record，適合按內容尋找。</p>
 <p>常見consistency semantics：UNIX semantics要求依規則立即可見的共享更新；session semantics把修改在close後對後續open/session可見，既有session可能仍見舊版；immutable-file semantics檔案一旦建立就不修改，更新以新物件／版本表達；transaction semantics把一組操作以原子交易提供一致的可見結果。</p>
@@ -173,13 +189,15 @@ time, load time, and execution time?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (a) (4%) Explain how the deadlock prevention scheme works.
+<div class="transcript"><div class="original-text">8. (a) (4%) Explain how the deadlock prevention scheme works.
 (b) (3%) Explain three latencies concerned by a real-time system.
-(c) (3%) Give three reasons not to use caching in a distributed file system.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (3%) Give three reasons not to use caching in a distributed file system.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)解釋deadlock prevention如何運作。(b)解釋即時系統關注的三種latencies。(c)提出三個在distributed file system中不使用caching的理由。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)破壞至少一個Coffman必要條件；(b)區分event、interrupt與dispatch latency；(c)一致性、低效重用與持久性風險可使cache不合適。</strong></p>
 <p>(a) 讓原本獨佔資源可共享以破壞mutual exclusion（有些資源無法做）；要求一次取齊或先釋放再要求以破壞hold-and-wait；必要時preempt可回復狀態的資源以破壞no-preemption；對所有locks/resources編全序、只能依序申請以破壞circular wait。Prevention是事先結構性排除，與Banker avoidance或事後detection不同，各策略有利用率、starvation及rollback成本。</p>
@@ -190,17 +208,19 @@ time, load time, and execution time?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山112軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 10 % ) Explain the following terms:
+<div class="transcript"><div class="original-text">9. ( 10 % ) Explain the following terms:
 (a) vectored I/O
 (b) safety-criücal system
 (c) logic bomb
 (d) turnaround time
 (e) race condition
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>解釋以下名詞：(a)vectored I/O；(b)safety-critical system；(c)logic bomb；(d)turnaround time；(e)race condition。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong></p>
 <div class="tablewrap"><table><thead><tr><th>名詞</th><th>解釋</th></tr></thead><tbody><tr><td>Vectored I/O</td><td>一次call描述多個非連續buffers；scatter input把串流分散讀到多buffers，gather output將多buffers接續寫出，例如readv/writev；可少做system calls或中間拼接copy。</td></tr><tr><td>Safety-critical system</td><td>故障或未及時正確回應可能危害人命、環境或重大財產，須按風險設計可靠性與驗證；不僅是「重要的程式」。</td></tr><tr><td>Logic bomb</td><td>被特定條件如日期、事件觸發的隱藏惡意邏輯；重點是條件觸發，不必自行複製。</td></tr><tr><td>Turnaround time</td><td>工作從arrival/submission到completion的總時間，等於完成時刻減到達時刻，包含等待、CPU及I/O等。</td></tr><tr><td>Race condition</td><td>共享狀態的結果受未受控的並行interleaving影響，造成規格不允許結果；可用適當互斥、atomic操作或同步協定處理。</td></tr></tbody></table></div>

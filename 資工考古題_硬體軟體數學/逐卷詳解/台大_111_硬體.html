@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大111｜硬體逐題詳解</h1>
 <p>本卷共19題，已逐題分析全部題號。 其中15題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E5%8F%B0%E5%A4%A7/111/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大111硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 5 pts) Given the logical address of a memory and its page tables where the
+<div class="transcript"><div class="original-text">1. ( 5 pts) Given the logical address of a memory and its page tables where the
 page size is 4 bytes, the number of entries on each page is 4 , and the size
 Of physical memory is 32 bytes. Please provide the physical address of
 variable &quot;g&quot; and &quot; 0 &quot; shown in | ow figure
@@ -32,9 +34,11 @@ paøutublo
 (B) 26 and 7
 ( C ) 22 and 10
 (D) IO and 26
-(E)7and 10</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E)7and 10</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Page size4bytes，每page4entries，physical memory32bytes。Logical address0..15依序存a..p；page table映射page0→frame4、1→6、2→5、3→2。g與o的physical addresses為何？(A)26與10；(B)26與7；(C)22與10；(D)10與26；(E)7與10。原table亦附影像。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，g為26、o為10。</strong>每page4B，logical g=6，所以page=floor(6/4)=1、offset2；page1映到frame6，physical=6×4+2=<strong>26</strong>。o的logical14，page3、offset2，page3映到frame2，所以physical=2×4+2=<strong>10</strong>。</p>
 <p>Table entry是frame number，不是已乘page size的byte address。Physical memory32B可放8frames，frame0至7，兩結果都在範圍內。</p>
@@ -43,18 +47,20 @@ paøutublo
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大111硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 · ( 5 pts) Please provide the page offset and the size of page table according
+<div class="transcript"><div class="original-text">2 · ( 5 pts) Please provide the page offset and the size of page table according
 tO the following parameters. Consider a system wjth a 24-bit logical address,
 each entry is 1 byte, and each page is 4 KiB
 (A)9 and 32 KiB
 (B) 10 and 16 KiB
 ( C ) 11 and8 KiB
 (D)12and4 KiB
-( E ) 13 and 1 KiB</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( E ) 13 and 1 KiB</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>24-bit logical address，每PTE1byte、page4KiB。Page offset bits與page-table size為何？(A)9與32KiB；(B)10與16KiB；(C)11與8KiB；(D)12與4KiB；(E)13與1KiB。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，12bits、4KiB。</strong>Page size4KiB=2¹²B，所以page offset12bits；logical address24bits留下12-bit page number，共2¹²pages。每PTE1B，single-level page table size=2¹²×1B=4096B=4KiB。</p>
 <p>不要把每PTE1B當成page size，也不能由24-bit virtual space直接推physical-address bits，本題未提供後者。</p>
@@ -65,9 +71,9 @@ each entry is 1 byte, and each page is 4 KiB
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p02.webp" alt="台大111硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大111硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 3. ( 5 pts) The following line opens a file for write only.
 int fd , open(file name, O_CREAT | O_E)(CL | O_WRONLY,
 new fite_mode) :
@@ -87,9 +93,11 @@ using the symbolin the circle.
 Opening
 file
 Kerret Mernoty
-userspace</code></pre></details>
-<h3>3. 題目翻譯</h3>
+userspace</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>C程式int fd=open(file_name,O_CREAT|O_EXCL|O_WRONLY,new_filemode)，之後若fd==−1便處理error。原圖含user space、system-wide與per-process open-file tables、directory structures及disk file-control blocks。若fd=−1，依circle symbols選execution sequence：(A)A→B→C→D；(B)E→B；(C)A→D；(D)A→E；(E)B→C→A。原圖網點及circle字母依影像保留。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：預期是D的A→E路徑，但原圖圓圈嚴重網點化，且fd=−1本身不足區分所有失敗路徑，保留待確認。</strong></p>
 <p>O_CREAT|O_EXCL要求「只在名字原先不存在時新建」；若檔案已存在，open失敗而不是成功打開既有檔案。按圖所要表達的查找／新建失敗流程，可將A→E當作其預期選項D，但不能宣稱掃描中所有circle字母均已清楚辨讀。</p>
@@ -100,9 +108,9 @@ userspace</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大111硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ( 5 pts) Compilers could affect program execution efficiency. We have two
+<div class="transcript"><div class="original-text">4. ( 5 pts) Compilers could affect program execution efficiency. We have two
 compiler options, CI and C2 、 Given a program A, compiler CI results in a
 dynamic instruction count Of 1 · OX 109 and has an execuüon time of 1 · 1
 second, whilecompiler C2 results in a dynamic instruction countof 1 2 x 109
@@ -113,9 +121,11 @@ CI and C2, respectively?
 (B)CI= 1.2 ; C2 1.30
 (C)CI= 1.1 ; C2 · 25
 (D)CI= 1.0 C2 .20
-(E) None Of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None Of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>同program A，compiler C1產生dynamic IC1.0×10⁹、執行1.1s；C2產生IC1.2×10⁹、執行1.5s；clock cycle1ns。各CPI為何？(A)1.3/1.35；(B)1.2/1.30；(C)1.1/1.25；(D)1.0/1.20；(E)皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，C1=1.1、C2=1.25。</strong>CPI=execution time/(dynamic instruction count×clock cycle time)。C1=1.1/(10⁹×10⁻⁹)=1.1；C2=1.5/(1.2×10⁹×10⁻⁹)=1.25。</p>
 <p>兩個compiler的IC不同，不能直接用1.5/1.1作CPI比；這個比值是相同clock下的總執行時間比。</p>
@@ -126,9 +136,9 @@ CI and C2, respectively?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p03.webp" alt="台大111硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大111硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 5. ( 5 pts) Considerthe fragment of R ISC-V assembly codes below.
 # 1
 sd × 29 , 12 ( x16 )
@@ -163,9 +173,11 @@ instruction # 3 and instruction # 4 complete assuming a perfect cache?
 (B) 8 ; 9
 ( C ) 8 ; 10
 ( D ) 9 ; 11
-( E ) 9 ; 12</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( E ) 9 ; 12</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>RISC-V依序#1 sd x29,12(x16)；#2 ld x29,8(x16)；#3 sub x17,x29,x14；#4 add x15,x17,x14；#5 sub x15,x30,x14。標準IF/ID/EX/MEM/WB，無data forwarding，register可同cycle先寫再讀、無額外hazard，perfect cache。#3與#4各在哪cycle完成？(A)7/9；(B)8/9；(C)8/10；(D)9/11；(E)9/12。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：E，#3在cycle9、#4在cycle12完成。</strong>把第一條IF編cycle1，completion以WB為準。Register可在同cycle先寫後讀，但EX的結果沒有forwarding，consumer仍須等producer的WB。</p>
 <div class="tablewrap"><table><thead><tr><th>Instruction</th><th>IF</th><th>ID（含等待）</th><th>EX</th><th>MEM</th><th>WB</th></tr></thead><tbody><tr><td>#1 sd x29,12(x16)</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5（無register write）</td></tr><tr><td>#2 ld x29,8(x16)</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><td>#3 sub x17,x29,x14</td><td>3</td><td>4–6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>#4 add x15,x17,x14</td><td>4–6</td><td>7–9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>#5 sub x15,x30,x14</td><td>7–9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr></tbody></table></div>
@@ -175,9 +187,9 @@ instruction # 3 and instruction # 4 complete assuming a perfect cache?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p04.webp" alt="台大111硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 5 pts) BeIow is the RISC-V assembly program generated for the body of
+<div class="transcript"><div class="original-text">6. ( 5 pts) BeIow is the RISC-V assembly program generated for the body of
 function f: &quot; (i a b , / c, 丿 &quot;. The program follows RlSC-V&#x27;s convention
 and uses registersx10-x18 tO pass parameters and return values in function
 calls.
@@ -208,8 +220,9 @@ instructlon in RISC-V is sign-extended for immediate values.
 (C)return g(m(a, b), 0x11232334 , c &#x27; 32 )
 (D) return g(m(a, c) , b * 32 , 0 × 1 1232334 )
 (E) return g(m(a, b), c · 32 , 0x11232334 )
-接次頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+接次頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>f(int a,int b,int c)的assembly body如下。原題稱x10–x18傳parameters/return；addi immediate sign-extended。</p>
 <pre><code data-language="asm">addi x2,x2,-16
 sd x1,0(x2)
@@ -223,6 +236,7 @@ ld x1,0(x2)
 addi x2,x2,16
 jal x0,g</code></pre>
 <p>原two-operand addi依印刷照錄。何者對應C？(A)return g(m(a,b*5),0x11232334)；(B)return g(m(a,b),c*32,0x33411232)；(C)return g(m(a,b),0x11232334,c*32)；(D)return g(m(a,c),b*32,0x11232334)；(E)return g(m(a,b),c*32,0x11232334)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：按缺漏operand的通常修法，答案E；原印addi x12,0x334並非標準三operand指令。</strong>將該行明確補為addi x12,x12,0x334，再解碼，得到</p>
 <pre><code data-language="c">return g(m(a,b), c*32, 0x11232334);</code></pre>
@@ -233,9 +247,9 @@ jal x0,g</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p05.webp" alt="台大111硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( 5 pts) Considerthe RISC-Vcode below were executed concurrently on tWO
+<div class="transcript"><div class="original-text">7. ( 5 pts) Considerthe RISC-Vcode below were executed concurrently on tWO
 cores.
 ld
 addi
@@ -266,9 +280,11 @@ execution has completed?
 (B) 丨 × 2 亅 2 or 3 , 【 x31 = 3 0 「 4 or 5 0 「 6
 ( C ) x2 亅 = 20r3 , 【 x3 = 30r40 「 50r60r7
 (D) 〔 x2 〕 = 1 or 2 or 3 , 【 x3 〕 = 2 or 3 or 4 0 「 5
-(E)[x21 = 3 , 【 x3 40 「 5 0 「 60 「 7</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E)[x21 = 3 , 【 x3 40 「 5 0 「 60 「 7</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>兩cores執行同段RISC-V：ld x1,0(x2); addi x1,x1,1; sd x1,0(x2); ld x4,0(x3); add x4,x1,x4; sd x4,0(x3)。Memory共享，兩cores的x2相同、x3也相同，但x2≠x3；初始[x2]=[x3]=1，不可instruction reordering。最後兩位置的所有possible values？(A)[x2]=2，[x3]=3/4/5；(B)[x2]=2/3，[x3]=3/4/5/6；(C)[x2]=2/3，[x3]=3/4/5/6/7；(D)[x2]=1/2/3，[x3]=2/3/4/5；(E)[x2]=3，[x3]=4/5/6/7。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B；在題目通常的依序一致、逐instruction交錯模型，完整結果pairs為(2,3),(2,5),(3,3),(3,4),(3,6)。</strong>以下pair依序是最終[x2]、[x3]。</p>
 <p>各core先讀A=[x2]、加1後寫A，再讀B=[x3]、加上自己的x1後寫B。兩者都先讀A=1會都寫2，造成lost update；若第二個core在第一個寫2後才讀，則自己的x1=3，最終A可3。A不會1，也不會4，因只有兩次各加1。</p>
@@ -280,9 +296,9 @@ execution has completed?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大111硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 、 ( 4 pts) The IJNIX system call waitO returns the process identifier of a
+<div class="transcript"><div class="original-text">8 、 ( 4 pts) The IJNIX system call waitO returns the process identifier of a
 terminated child process. SeIect correct descnption(s)
 (A)Cascading termination means that l&#x27;if a process terminates, then all
 its children must also be terminated
@@ -291,9 +307,11 @@ parent has not yet invoked wait().
 (C)lf there is no child process when wait() is invoked, then it is as if no
 wait() is there.
 (D)lf there is an orphan process, the system can assign a process as
-the new parent which periodically invokes waitO.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+the new parent which periodically invokes waitO.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>複選。UNIX wait回terminated child PID。(A)cascading termination指parent終止時其children也都必須終止；(B)zombie PID即使parent尚未wait也會釋放；(C)無child時call wait如同沒call；(D)orphan可由系統指定新parent定期wait。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、D。</strong>A是cascading termination的定義，並不是說每個UNIX都無條件自動如此。D可由init或subreaper接手orphans並reap已終止children。</p>
 <p>B錯：仍為zombie的process保留PID、exit status等，直到被wait/reap才釋放相應record；若設定不產生zombie，則不是本選項描述的zombie情況。C錯：無未等待child時，wait回−1並設errno=ECHILD，是可觀察的error結果，不能等同「根本沒call」。行為可對照<a href="https://man7.org/linux/man-pages/man2/wait.2.html">Linux wait官方man-pages</a>。</p>
@@ -302,9 +320,9 @@ the new parent which periodically invokes waitO.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大111硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 4 pts) Regarding threads, select correct description(s).
+<div class="transcript"><div class="original-text">9. ( 4 pts) Regarding threads, select correct description(s).
 (A) lmplicit threading transfers the creation and management of
 threading om application developers to compilers and run-time
 libraries.
@@ -313,9 +331,11 @@ WhiCh iS advantageous tO resource-constrained systems.
 (C)A system with a single computlng core cannot support concurrent
 computation.
 (D)POSIX thread (Pthread) canceltation occurs only when a thread
-reaches a cancellation point, WhiCh iS an asynchronous cancellat10 n</code></pre></details>
-<h3>3. 題目翻譯</h3>
+reaches a cancellation point, WhiCh iS an asynchronous cancellat10 n</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Threads複選：(A)implicit threading把creation/management由application developers交給compiler/runtime；(B)thread pools限制同時存在的threads，適合resource-constrained systems；(C)single core不能concurrent computation；(D)Pthread只在cancellation point取消，這稱asynchronous cancellation。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、B。</strong>Implicit threading把建立、分派與管理交給compiler／runtime；有上限的thread pool可控制同時threads與stack等資源數，B對。</p>
 <p>C把concurrent與parallel混淆：單core可藉interleaving支援concurrency，不能同時在該core跑多條獨立instruction streams。D描述等待cancellation point才處理，是<strong>deferred cancellation</strong>；asynchronous cancellation則可在允許狀態下任意時點發生，名稱剛好相反。</p>
@@ -326,9 +346,9 @@ reaches a cancellation point, WhiCh iS an asynchronous cancellat10 n</code></pre
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p06.webp" alt="台大111硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大111硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 10. ( 4 pts) Given a set Of 3 periodic processes as shown below.
 題 · 360
 共 10 之第 6 頁
@@ -356,9 +376,11 @@ the completion Of a process) Of P2 is 10.
 (C)lf we increase the burst time Of P3 by X time units, the worst-case
 turnaround time Of P3 will alSO be increased by X time units.
 (D) If we change the arrival time Of a process, the worst-case
-turnaround times Of all processes wili be the same.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+turnaround times Of all processes wili be the same.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>三個periodic processes，(arrival,period,burst)：P1(0,30,10)、P2(10,70,10)、P3(20,100,20)。採rate-monotonic scheduling，選正確敘述。(A)P2的worst-case turnaround10；(B)P3的worst-case turnaround30；(C)P3 burst增加X，其worst turnaround也恰增加X；(D)若改一個process的arrival time，各process的worst-case turnaround times會the same。原D句的same用語照原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，在本題無blocking、無overhead、preemptive periodic-task模型下，各task最壞turnaround為10、20、50。</strong>Priority按period由短至長為P1&gt;P2&gt;P3；hyperperiod=lcm(30,70,100)=2100。</p>
 <p>只看第一批會得到P1的0–10、P2的10–20、P3的20–30及40–50，turnaround是10、10、30；但後面會有更差的jobs：P2在150 release與P1碰上，到170才完成，turn20；P3在420 release，到470才完成，turn50。故A/B不是worst-case。</p>
@@ -370,16 +392,18 @@ turnaround times Of all processes wili be the same.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大111硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11.(5 pts) Which Of the following are correctfor Virtual Memory?
+<div class="transcript"><div class="original-text">11.(5 pts) Which Of the following are correctfor Virtual Memory?
 (A) Each process has its own virtual space
 (B)AIIOW more processes tO run concurrently
 (C) AIIOW address spaces tO shared by several processes
 (D)Use SEVERAL bases
-(E) Use ON E base</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Use ON E base</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Virtual memory複選：(A)每process有自己的virtual space；(B)允許更多processes concurrent；(C)允許several processes共享address spaces；(D)使用SEVERAL bases；(E)使用ONE base。原文沒有另定義bases。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：一般教學預期A/B/C，若D的bases指非連續pages／segments之實體基址則可再選D；原題未定義bases，無法無條件指定D/E。</strong></p>
 <p>A表達每個process具有自己的virtual-address view，B可藉只載入需要的pages提高multiprogramming，C允許shared mappings／共享address space，均是VM常見能力；「自己的view」不等於每個byte都禁止分享。</p>
@@ -390,9 +414,9 @@ turnaround times Of all processes wili be the same.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大111硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. ( 5 pts) Which Of the following are correct for consistency semantics for file
+<div class="transcript"><div class="original-text">12. ( 5 pts) Which Of the following are correct for consistency semantics for file
 systems?
 (A) Consistent semantic specify when the ownersh ip Of a lock will be
 transferred tO another process.
@@ -402,9 +426,11 @@ process will be observable by Other processes.
 (D)Session semantic requires one file tO be associated with a single
 physicalimage that iS accessed as an exclusive resource.
 (E)Consistentsemanücspecifyhow multiple processes Ofa system are
-tO access a shared file.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+tO access a shared file.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>File-system consistency semantics複選：(A)規定lock ownership何時轉移給別的process；(B)規定一process修改資料何時對其他processes可見；(C)modern distributed file systems支援UNIX semantic；(D)session semantic要求一file只有single physical image並exclusive access；(E)規定多processes如何access共享file。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B、C、E；C解作現代DFS中有實作支援此類共享更新語意，並非所有DFS都相同。</strong>Consistency semantics規定多process共享file的access／更新可見性，B/E正確；A只說lock ownership transfer，太窄且不是其定義。</p>
 <p>C不能以「distributed」便直接判不可能：例如CephFS官方說明跨clients的strong cache coherency，目標使跨host程序如同同host分享file；但也列出mmap等POSIX例外，不能擴張成每項行為完全等同本機UNIX。參見<a href="https://docs.ceph.com/en/latest/cephfs/posix/">CephFS的POSIX語意說明</a>。</p>
@@ -414,9 +440,9 @@ tO access a shared file.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p07.webp" alt="台大111硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. ( 5 pts) Regarding the critical-section problem and synchronization, select
+<div class="transcript"><div class="original-text">13. ( 5 pts) Regarding the critical-section problem and synchronization, select
 correct description(s).
 (A)A resource-allocation graph has a cycle if and only if there is a
 deadlock.
@@ -430,9 +456,11 @@ starvation&quot; property.
 deadIocWt property.
 見背面
 題 : 360
-共頁之第 7 頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+共頁之第 7 頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Critical-section/synchronization複選：(A)resource-allocation graph有cycle iff deadlock；(B)progress implies bounded waiting；(C)bounded waiting implies progress；(D)deadlock freedom implies starvation freedom；(E)starvation freedom implies deadlock freedom。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：E確定成立；C若採「等待者必在有限界內進入」的較強liveness定義則成立，若只採他人進入次數上限則不足，需先明定。</strong></p>
 <p>A錯：resource types若有多個instances，cycle是deadlock必要但不充分；只有每type單一instance等限制下才可說iff。B錯：系統持續讓別人進CS可有progress，但某一個process仍可能starve。D錯：deadlock freedom只保證某些工作能向前，不保每個等待者公平；E對，若有人永遠因deadlock不能進，便不可能同時保證freedom from starvation。</p>
@@ -443,9 +471,9 @@ deadIocWt property.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p08.webp" alt="台大111硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. ( 5 pts) Assume a virtual memory system with an 4KiB page size. The
+<div class="transcript"><div class="original-text">14. ( 5 pts) Assume a virtual memory system with an 4KiB page size. The
 cache capacity is 16KiB, and the block size is 8-word ( 1 word 4 bytes).
 Which cache architecture could be implemented as a virtually-indexed
 physically tagged cache:
@@ -453,9 +481,11 @@ physically tagged cache:
 (B)2-way assoaative cache
 (C)4-way associative cache
 (D) 8-way associative cache
-(E) 16-way associative cache</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) 16-way associative cache</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>VM page4KiB，cache capacity16KiB，block8words、每word4B。何種cache architecture可作virtually indexed physically tagged？(A)direct-mapped；(B)2-way；(C)4-way；(D)8-way；(E)16-way。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：在不另靠page coloring／synonym處理、index全在page offset內的標準VIPT模型，C、D、E。</strong>Page offset12bits；block8words×4B=32B，block offset5bits，所以set index最多7bits，即最多128sets。</p>
 <p>Cache共有16KiB/32B=512lines，ways為a時sets=512/a，需512/a≤128，得a≥4。故4/8/16-way可用；direct與2-way的index分別9/8bits，連同block offset需要14/13bits，超過不經translation即可知的12-bit page offset。</p>
@@ -465,9 +495,9 @@ physically tagged cache:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p08.webp" alt="台大111硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. ( 5 pts) Assumethe CPI fo 「 lNTinstructions, FP instructions, L/S instructions,
+<div class="transcript"><div class="original-text">15. ( 5 pts) Assumethe CPI fo 「 lNTinstructions, FP instructions, L/S instructions,
 and branch instructionsfor a given processor P is 1 , 2 , 4 , and 2 , respectively.
 Consider a program F that includes 12 x 106 INT instrucüons, 15 x 106 FP
 instructions, 50 x 106 L/S instructions, and 13 x 106 branch instructions.
@@ -491,9 +521,11 @@ program F will run faster on processor P.
 addition.
 接次頁
 題號 360
-共頁之第 8 頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+共頁之第 8 頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Processor P的INT/FP/L-S/branch CPI依序1/2/4/2；program F各類IC依序12/15/50/13×10⁶，clock3.2GHz。複選：(A)移除80%INT可縮短超過3%time；(B)只降FP CPI可使F快2倍；(C)L/S CPI降到1.2可快超過2倍；(D)新增INTI取代原INT、使INT count少50%但clock cycle長10%，則F更快；(E)再加30×10⁶個CPI10的system-call instructions，則F慢超過2倍。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、C、E。</strong>以million cycles計，原總數12×1+15×2+50×4+13×2=<strong>268</strong>，time=268×10⁶/(3.2×10⁹)=0.08375s。</p>
 <div class="tablewrap"><table><thead><tr><th>選項</th><th>核算</th><th>真偽</th></tr></thead><tbody><tr><td>A</td><td>移除80%INT省9.6million cycles，占9.6/268≈3.582%&gt;3%。</td><td>T</td></tr><tr><td>B</td><td>就算FP CPI降至0，也只由268變238，speedup≤268/238≈1.126&lt;2。</td><td>F</td></tr><tr><td>C</td><td>L/S CPI1.2後cycles12+30+60+26=128，speedup268/128=67/32≈2.094。</td><td>T</td></tr><tr><td>D</td><td>INT減半後cycles262，但cycle time×1.1，time ratio262×1.1/268≈1.075&gt;1，反而慢。</td><td>F</td></tr><tr><td>E</td><td>額外system calls需300million cycles，time ratio568/268=142/67≈2.119&gt;2。</td><td>T</td></tr></tbody></table></div>
@@ -503,9 +535,9 @@ addition.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p09.webp" alt="台大111硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. ( 5 pts) Recent hardware architectural extensions include the support for
+<div class="transcript"><div class="original-text">16. ( 5 pts) Recent hardware architectural extensions include the support for
 Trusted Execution E nvironment (TEE). H ardware isolates the software
 running in the TEE from the outside attackers.lntel provides the hardware
 support called Software Guard Extensions (SGX) that allows programs tO
@@ -528,9 +560,11 @@ page tables tO affect the enclave&#x27;s execution.
 the SGX enclave could use a persistent hardware-based encryption
 key tO securely encrypt and store its sensitive data in a way that
 ensures the data can be retrieved only when the trusted
-environment IS restored.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+environment IS restored.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>TEE由硬體隔離內部software。題幹敘述Intel SGX讓user-space program在enclave執行，並稱CPU registers/RAM內的code/data皆encrypted，控制OS的attacker只能讀寫encrypted內容；此原敘述保留，精確限制於詳解說明。選正確項：(A)SGX保證TEE內software永不crash；(B)因OS參與loading，SGX以remote attestation認證binary確保safety；(C)可能把Linux等entire OS kernel放SGX enclave；(D)OS attacker仍可改enclave page tables影響execution；(E)enclave可用persistent hardware-based key加密持久化secrets，使trusted environment恢復時才能取回。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B、C、D、E；按TEE的量測／隔離模型解讀，不把安全性誇成不會出錯。</strong></p>
 <p>A錯：SGX不修復軟體bugs，也不保證availability，程式仍可crash。B的remote attestation可讓remote verifier驗證量測的enclave identity與平台狀態，防止只憑不可信OS宣稱binary正確；這驗證identity／integrity，不是證明application沒有漏洞。</p>
@@ -542,9 +576,9 @@ environment IS restored.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p09.webp" alt="台大111硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. ( 5 pts) Which Of the following are true about R ISC-V instructions about the
+<div class="transcript"><div class="original-text">17. ( 5 pts) Which Of the following are true about R ISC-V instructions about the
 registers in the register file and instruction size?
 (A) If the registers were halved, l-type instructions could have 2 more
 immediate bits
@@ -555,9 +589,11 @@ potentially makes each instruction longer.
 (E) lncreasing the number Of registers must increase the code Slze Of a
 RISC-V assembly program.
 見背面
-題 : 360</code></pre></details>
-<h3>3. 題目翻譯</h3>
+題 : 360</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>RISC-V registers與instruction size複選：(A)register數減半，I-type immediate可多2bits；(B)register數減半，I-type instructions必更少；(C)register數減半，shift amounts變0..63；(D)擴大register fields以支援更多registers，可能使instruction較長；(E)增加registers必增加assembly program code size。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、D。</strong>32registers需5bits編號，減至16只需4bits。I-type含rd與rs1兩個register fields，各省1bit，在保持其他欄位及instruction長度的假設下可把immediate多配2bits，故A的「could」成立。</p>
 <p>B不必：register數減少不會必然減少opcode／funct所能定義的operation種類。C錯：shift amount的合法範圍取決於operand width XLEN及shift encoding，不由register數目決定。D對：更多registers需更寬編號，可能迫使instruction變長；E的must則太強，多registers也可能減少spill/reload、總instruction count下降，程式總bytes未必增加。</p>
@@ -566,9 +602,9 @@ RISC-V assembly program.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p10.webp" alt="台大111硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. ( 8 pts) Given a set of n processes, the arrival time 0f the i-th process is (i-
+<div class="transcript"><div class="original-text">18. ( 8 pts) Given a set of n processes, the arrival time 0f the i-th process is (i-
 1 ) , and the burst time of the i-th process is ( 2n -2i + 2 ) , as shown below.
 題號 : 360
 共 10 頁之第 10
@@ -589,9 +625,11 @@ processes. Assume that the minimized average turnaround time of all
 processes is Wn3+Xn2+Yn+Z. Select correct description(s).
 (A) W + X + Y + Z 1.
 (C) 2XY 1 ·
-(D) W2 + 3Z = 2.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) W2 + 3Z = 2.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>n個processes的arrivalᵢ=i−1、burstᵢ=2n−2i+2。採preemptive scheduling最小化平均turnaround，若最小值為Wn³+Xn²+Yn+Z，複選：(A)W+X+Y+Z=1；(B)X−Y+Z=−1；(C)2XY=1；(D)W²+3Z=2。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D；W=0、X=1/3、Y=1、Z=2/3。</strong>Single-core、preemption無成本且已知CPU burst的模型，Shortest Remaining Processing Time最小化完成時間總和，也最小化扣固定arrivals後的turnaround總和。</p>
 <p>每個新到process的burst比上一個少2，而上一個只執行1，故新到者仍較短，持續preempt直到最後Pₙ在t=n−1到達。先前各process已跑1cycle；Pₙ餘2，Pₙ₋₁餘3，Pₙ₋₂餘5，依序完成。</p>
@@ -605,9 +643,9 @@ processes is Wn3+Xn2+Yn+Z. Select correct description(s).
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第10頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94_p10.webp" alt="台大111硬體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_111_%E7%A1%AC%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. ( 10 pts) Which of the following statements are correct?
+<div class="transcript"><div class="original-text">19. ( 10 pts) Which of the following statements are correct?
 (A)ARM big.L11TLE is a multi-core architecture designed for energy-
 efficiency.
 (B) You are asked to deliver 90x speedup from a 100-processor system.
@@ -619,9 +657,11 @@ CISC processor.
 misses.
 (E) A larger block size could potentially help reduce compu lsory misses.
 ( 以下空白 )
-試題隨卷回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題隨卷回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>複選：(A)ARM big.LITTLE是為energy efficiency設計的multicore architecture；(B)100processors要求90倍speedup，application最多可有5%code can&#x27;t be serialized，原字照錄；(C)RISC processor always比CISC快；(D)較大block可能造成更多false-sharing misses；(E)較大block可能減少compulsory misses。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、D、E。</strong>big.LITTLE結合不同效能／功耗取向cores來安排工作，A對；不等於每個負載都能同時用全部cores達線性speedup。</p>
 <p>B錯：100processors要speedup至少90，標準Amdahl需serial fraction s滿足1/[s+(1−s)/100]≥90，得s≤<strong>1/891≈0.1122%</strong>，不是5%；s5%時最多約16.81倍。原文寫can&#x27;t be serialized，若其實想寫can&#x27;t be parallelized，仍不會讓5%成為正確門檻；保留原字與條件解釋。</p>

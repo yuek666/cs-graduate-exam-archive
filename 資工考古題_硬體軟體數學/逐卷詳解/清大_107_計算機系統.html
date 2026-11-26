@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大107｜計算機系統逐題詳解</h1>
 <p>本卷共11題，已逐題分析全部題號。 其中6題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/107/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大107計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. (3%) Consider a system running ten I/O-bound tasks and one CPU-bound task.
+<div class="transcript"><div class="original-text">I. (3%) Consider a system running ten I/O-bound tasks and one CPU-bound task.
 Assume that the I/O-bound tasks issue an I/O operation once for every millisecond
 of CPU computing and that each I/O operation takes 10 milliseconds to complete .
 Also assume that the context switching overhead is 0.1 millisecond and that all
 processes are long-running tasks. What is the CPU utilization for a RR
-(Round-Robin) scheduler when the time quantum is 5 milliseconds?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(Round-Robin) scheduler when the time quantum is 5 milliseconds?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>十個 I/O-bound 行程、一個 CPU-bound，RR quantum=5 ms，求扣除切換後的有效 CPU 利用率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採 I/O 可彼此重疊且 10 ms 已是每次 I/O 的完成時間。</p>
 <p><strong>答案：</strong> 15/(15+1.1)≈93.17%。</p>
@@ -39,9 +43,9 @@ processes are long-running tasks. What is the CPU utilization for a RR
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p01.webp" alt="清大107計算機系統原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (12%) Consider the following set of processes, with the length of the CPU-burst
+<div class="transcript"><div class="original-text">2. (12%) Consider the following set of processes, with the length of the CPU-burst
 time given in milliseconds:
 Process Burst Time Priority
 P1 12 2
@@ -56,9 +60,11 @@ the following scheduling algorithms: SJF (Shortest Job First), nonpreemptive
 priority (a smaller priority number implies a higher priority), and RR
 (quantum= 5 milliseconds).
 b. (6%) What is the waiting time of each process for each of the scheduling
-algorithms in Part a ?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+algorithms in Part a ?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>畫 SJF、非搶佔優先權及 RR(5 ms) 三個時間軸，依 P1–P5 列等待時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> SJF：(30,12,0,20,5)。Priority：(8,0,27,32,20)。RR：(30,25,10,28,33)，單位 ms。</p>
 <p>全在 t=0 到達，不另計切換成本。時間軸如下。</p>
@@ -71,9 +77,9 @@ RR        0 P1 5 P2 10 P3 15 P4 20 P5 25 P1 30 P2 33 P4 38 P5 40 P1 42</code></p
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大107計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Consider the Banker&#x27;s algorithm for deadlock avoidance. The following is a
+<div class="transcript"><div class="original-text">3. (10%) Consider the Banker&#x27;s algorithm for deadlock avoidance. The following is a
 snapshot of a system with four types ofresources A, B, C, and D.
 Allocation Max
 ABCD ABCD
@@ -97,9 +103,11 @@ available.
 Suppose that the algorithm checks the processes in the order of Po, Pi, P2, P3, P4.
 Give the nwnber of available resources of each type after each iteration of the
 banker&#x27;s algorithm.
-2</code></pre></details>
-<h3>3. 題目翻譯</h3>
+2</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>按 P0 到 P4 檢查能否完成，列每次 Work 向量。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> P0,P3,P1,P2,P4。最終 Work=(3,14,12,12)。</p>
 <p>Need=Max−Allocation，依 P0..P4 是 (0,0,2,0)、(2,0,2,0)、(2,6,4,2)、(0,7,5,0)、(1,0,0,3)。開始 Work=(1,5,2,0)。P0 可完成並歸還 Allocation，Work=(1,11,5,2)。P1、P2 缺 A，先跳過；P3 完成變 (2,11,5,2)，P4 缺 D。下一輪 P1→(2,11,6,4)，P2→(2,11,7,8)，P4→(3,14,12,12)。每步皆逐分量檢查 Need≤Work，故原狀態安全。</p>
@@ -108,9 +116,9 @@ banker&#x27;s algorithm.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大107計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (11 %) Consider a two-level page table memory management scheme that translates
+<div class="transcript"><div class="original-text">4. (11 %) Consider a two-level page table memory management scheme that translates
 22-bit virtual addresses to 16-bit physical addresses using page tables with 16-bit
 table entries. All the address formats are shown below:
 Outer virtual page number Inner virtual page number Page offset
@@ -133,9 +141,11 @@ table used in this translation is at the physical address location: A 700. Which
 of the outer table is used for this address translation? What is the physical page
 number stored in that outer table entry? Which entry of the inner table is used for
 this address translation? What is the physical page number stored in that inner
-table entry?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+table entry?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>解釋 dirty bit、7+7 設計，算六個位址的平均 EAT，並列最後一地址用到的外內表項和 PFN。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採冷 TLB 與 LRU。題面未給替換法，另列合法的不同結果。</p>
 <p><strong>答案：</strong> （c）LRU 下約 476.67 ns。（d）外索引 0x45，外 PFN A7，內索引 0x2F，內 PFN 7B。</p>
@@ -147,16 +157,18 @@ table entry?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大107計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (8%) Answer the following questions related to 1/0 methods.
+<div class="transcript"><div class="original-text">5. (8%) Answer the following questions related to 1/0 methods.
 a. (3%) Compare 1/0 based on polling with interrupt-driven 1/0. In what situation
 would you favor one technique over the other?
 b. (5%) Use an example to illustrate the steps of DMA (Direct Memory Access) 1/0.
 Explain why DMA can improve overall system performance.
-3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較 polling 及 interrupt-driven I/O，並以例子說明 DMA 流程和效益。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 高頻或極短等待可輪詢，稀疏或長等待用中斷。大量資料讓 DMA 搬移。</p>
 <p>輪詢由 CPU 按週期讀狀態，簡單且反應可預測，但空等會耗週期。中斷在完成時通知 CPU，可讓其他工作重疊，但每次有 handler 與狀態切換成本。以讀磁碟一批資料為例，驅動準備緩衝區及 DMA 位址映射，設定裝置、記憶體地址、方向與長度，裝置或 DMA 控制器在匯流排上把資料搬到 RAM，完成後以中斷或完成佇列回報。CPU 不逐字搬移，能並行做別的事。需處理一致性、記憶體保護和匯流排競爭。</p>
@@ -165,15 +177,17 @@ Explain why DMA can improve overall system performance.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大107計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (6%) Which of contiguous, linked, indexed file allocation method would you use in
+<div class="transcript"><div class="original-text">6. (6%) Which of contiguous, linked, indexed file allocation method would you use in
 the following scenario and why?
 a. (2%) A swap space manager that stores pages in a limited amount of disk space.
 b. (2%) A database that serves record insertion, deletion, and search operations.
-c. (2%) A logging system that periodically appends new messages to log files.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+c. (2%) A logging system that periodically appends new messages to log files.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為 swap 空間、資料庫、只追加 log 分別選 contiguous、linked 或 indexed，說明理由。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> （a）預留連續 swap 區並切固定 slot。（b）indexed。（c）linked。</p>
 <p>swap 頁固定大小，可預留連續範圍，直接由 slot 編號算地址，無每頁鏈接開銷。資料庫需要反覆隨機存取與擴充，索引配置可直接找檔案區塊且允許磁碟區塊分散。追加 log 通常依序寫讀，linked 只需接上空閒區塊，保留尾端指標即可有效追加。若 log 經常隨機定位，indexed 也可成立。</p>
@@ -182,9 +196,9 @@ c. (2%) A logging system that periodically appends new messages to log files.</c
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大107計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (12%) In computer architectures, an operation can have several instructions for
+<div class="transcript"><div class="original-text">7. (12%) In computer architectures, an operation can have several instructions for
 different addressing modes. For instance, Figure 1 shows four Add instructions of
 different addressing modes.
 Addressing mode Example instruction
@@ -211,9 +225,11 @@ c. (4%) Why do all the instructions in Figure 1 have at least one addend stored 
 registers? What would be the problems if an architecture has an instruction like
 Add (Rl ), (R2)
 which performs Mem[Regs[Rl ]] ~ Mem[Regs[Rl ]] + Mem[Regs[R2]]?
-4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明四種 Add 的高階使用時機、多定址模式利弊，以及兩個運算元都在記憶體的問題。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 立即數對常值，位移對欄位，暫存器間接對指標，縮放對陣列索引。</p>
 <p>（a）Immediate 可表示 x+=3。Displacement 以 base+100 讀結構欄位或 stack slot。Register indirect 對應 x+=*p。Scaled 用 base+100+i×element_size，可對應結構內某個陣列的 a[i]。（b）豐富模式可少發指令、提高碼密度，卻增加編碼、解碼、地址生成、時序驗證與編譯器選擇成本。（c）<code>Add (R1),(R2)</code> 要兩次讀及一次寫，記憶體延遲可能變動，且會遇到埠衝突、位址別名、途中例外和精確退休等問題。用暫存器承載至少一個值，可將 ALU 執行與部分存取解耦。</p>
@@ -222,9 +238,9 @@ which performs Mem[Regs[Rl ]] ~ Mem[Regs[Rl ]] + Mem[Regs[R2]]?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大107計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (13%) Pipeline is often used in computer architecture to accelerate the system
+<div class="transcript"><div class="original-text">8. (13%) Pipeline is often used in computer architecture to accelerate the system
 performance. However, its effectiveness is influenced by many factors.
 a. (4%) What are pipeline hazards? Explain what three major types of pipeline
 hazards are.
@@ -259,9 +275,11 @@ instance, Intel Prescott (2004) has 31 pipeline stages. But recent architectures
 have relatively short pipelines. For example, Intel Kaby Lake (2016) has
 only 14 stages. Explain the possible reasons of this trend of architecture
 design.
-5</code></pre></details>
-<h3>3. 題目翻譯</h3>
+5</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明三類 pipeline hazards，依實際與預測結果的罰時求 CPI，並討論較短流水線的原因。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依題給兩顆處理器當作歷史例子，流水級數須視各實作和計數邊界。</p>
 <p><strong>答案：</strong> （b）1.28 CPI。</p>
@@ -271,16 +289,18 @@ design.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大107計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (6%) In general, a fully associative cache is better than a direct-mapped cache in
+<div class="transcript"><div class="original-text">9. (6%) In general, a fully associative cache is better than a direct-mapped cache in
 terms of miss rate. However, it is not always the case for a cache, especially for a
 small cache. Give an example with 10 times memory references and use it to
 demonstrate that a direct-mapped cache outperforms a fully associative cache in
 terms of miss rate in detail under the replacement policy, LRU (Least Recently
-Used).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Used).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>構造恰十次參考，證明相同容量直接映射 miss rate 可低於全相連 LRU。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 兩條快取線，參考區塊 0,1,3,0,1,3,0,1,3,0。DM 7/10，FA LRU 10/10。</p>
 <p>直接映射以區塊號 mod 2 作索引，0 永遠占偶數線，1、3 交替擠掉對方。依序 M,M,M,H,M,M,H,M,M,H。全相連容量也為 2，任一區塊重用之前總先參考另外兩個不同區塊，LRU 必已淘汰它，所以十次都 miss。可用任意相同 block size，把區塊號乘 block size 當地址。</p>
@@ -289,9 +309,9 @@ Used).</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大107計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (14%) Given a unified cache consisting of instruction cache and data cache with
+<div class="transcript"><div class="original-text">10. (14%) Given a unified cache consisting of instruction cache and data cache with
 NO write-buffer in a memory system. It uses the write through mechanism when a
 write-miss occurs. Given the following measurements:
 • The base CPI with a perfect memory system = 1.5
@@ -303,9 +323,11 @@ write-miss occurs. Given the following measurements:
 a. (2%) Explain &quot;write-buffer&quot;.
 b. (2%) Explain &quot;write through&quot;.
 c. (10%) Determine the effective CPI for this memory system without considering the
-TLB.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+TLB.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>定義 write buffer 和 write-through，再由統一快取及記憶體參數求有效 CPI。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> store 比例、寫入命中／未命中政策及是否取入區塊未完整指定，列可重算模型。</p>
 <p><strong>答案：</strong> 全 miss 皆作一次整塊補入、且不另計寫穿停頓時為 8.52。真實 write-through 無 buffer 時缺少 store 資料，CPI 不唯一。</p>
@@ -316,15 +338,17 @@ TLB.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大107計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_107_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. (5%) For a typical disk without considering queuing delay, the average seek time
+<div class="transcript"><div class="original-text">11. (5%) For a typical disk without considering queuing delay, the average seek time
 is 5 milliseconds, and the transfer rate is 2M-bytes per second. The disk rotates at
 600 RPM (Revolution Per Minute), and the controller overhead is 0.5 millisecond.
 Determine the average time to read a 1792-bytes sector.
-6</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>無排隊時，求以題給 seek、轉速、傳輸率及控制器成本讀 1792 B 的平均時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 主解採十進位 MB，另給 MiB 讀法。</p>
 <p><strong>答案：</strong> 約 56.396 ms（十進位 MB/s）。</p>

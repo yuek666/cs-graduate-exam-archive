@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>陽明交大108｜數學逐題詳解</h1>
 <p>本卷共11題，已逐題分析全部題號。 其中10題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7/108/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,15 +22,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 8 points) Let be the vector space 0f2 × 2 matrices with real entries, and P3 the vector space ofreal
+<div class="transcript"><div class="original-text">( 8 points) Let be the vector space 0f2 × 2 matrices with real entries, and P3 the vector space ofreal
 polynomials of degree 3 or less. Define the linear transformation T : V P3 by
 = 2a 十 (b 一 d)c 一 (a 十 c)c2 十 (a 十 b 一 c 一 d)c3.
 c d
-Find the rank and nullity ofT.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Find the rank and nullity ofT.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>T([[a,b],[c,d]])=2a+(b−d)x−(a+c)x²+(a+b−c−d)x³。求 T 的 rank 與 nullity。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> rank 3，nullity 1。</p>
 <p>T(A)=0 時依次有 <code>2a=0</code>、<code>b−d=0</code>、<code>−a−c=0</code>，故 a=c=0、b=d。最後係數也自動為零。核是 <code>span{[[0,1],[0,1]]}</code>，維度 1。定義域四維，由秩零度定理得秩 3。亦可觀察第三次係數是前面三個係數的和。</p>
@@ -37,13 +41,15 @@ Find the rank and nullity ofT.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ·
+<div class="transcript"><div class="original-text">2 ·
 ( 5 points) Let A be &quot; , matrix with real entries and &quot; is odd. Show that it is not possible for
-A2 十 Ⅰ = 0 , in which Ⅰ is the identity matrix and O is the zero matrix.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+A2 十 Ⅰ = 0 , in which Ⅰ is the identity matrix and O is the zero matrix.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>實 n×n 矩陣 A，n 為奇數。證明 A²+I=0 不可能。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 取行列式得非負等於 −1 的矛盾。</p>
 <p>若 <code>A²=−I</code>，則 <code>det(A²)=det(A)²≥0</code>，因 A 為實矩陣。但 <code>det(−I)=(−1)^n=−1</code>，矛盾。偶數維可用成對平面旋轉形成平方 −I 的矩陣，奇數條件確有用。</p>
@@ -52,9 +58,9 @@ A2 十 Ⅰ = 0 , in which Ⅰ is the identity matrix and O is the zero matrix.</
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3.
+<div class="transcript"><div class="original-text">3.
 Let C 卜 1 , be thevector space over ofall continuous functions defined onthe interval 卜 1 , Let
 V:{f@)eC[—1.1]lf@)=aeX+be2X+ce3X.a.b.ceR}.
 a. ( 2 points) Prove that 、 / is a subspace of C 卜 1 , 1 〕 .
@@ -64,9 +70,11 @@ C.
 1
 1
 1
-1</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>V 是 C[−1,1] 中由 eˣ,e²ˣ,e³ˣ 的實係數組合。(a) 證 V 為子空間。(b) 證 B={eˣ,e²ˣ,e³ˣ} 是基底。(c) 證 B′={eˣ−2e³ˣ,eˣ+e²ˣ+2e³ˣ,3e²ˣ+e³ˣ} 是基底。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B、B′ 均為基底；B′ 的座標行列式 −11。</p>
 <p>(a) 三指數函數在閉區間皆連續，線性組合仍連續，且 V 按定義是三向量的 span，含 0 且封閉。(b) 若 <code>a eˣ+b e²ˣ+c e³ˣ=0</code> 對每個 x 成立，除以 <code>eˣ&gt;0</code>，置 <code>t=eˣ</code> 得 <code>a+bt+ct²=0</code> 對整個 <code>[e⁻¹,e]</code> 成立。二次多項式有無限根必為零，三係數皆 0，故獨立且張成。(c) B′ 在 B 下的欄座標矩陣 <code>[[1,1,0],[0,1,3],[−2,2,1]]</code> 行列式 <code>1(1−6)−1(0+6)=−11</code>，可逆，所以三欄獨立並張成 V。</p>
@@ -75,9 +83,9 @@ C.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.
+<div class="transcript"><div class="original-text">4.
 Given A =
 and b =
 1
@@ -96,9 +104,11 @@ and R = 0 2 r23
 ( 5 points) Finish above process and determine qz and q3, and fill inthe columns of Q.
 ( 5 points) Finish above process and determine R.
 ( 5 points) Use the QR factorizationto find the least squares solution to Ax = b.
-3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A=[[1,−3,−5],[1,1,−2],[1,−3,1],[1,1,4]]，b=(−6,1,1,6)ᵀ。已知 q₁=(0.5,0.5,0.5,0.5)ᵀ、r₁₁=2。(a) 求 q₂,q₃ 和 Q。(b) 求 R。(c) 求 Ax=b 的最小平方解。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> r₁₂=−2,r₁₃=−1,r₂₂=4,r₂₃=3,r₃₃=6；x̂=(7/4,3/4,1)ᵀ。</p>
 <p><strong>(a)</strong> <code>r₁₂=q₁ᵀa₂=−2</code>，扣除投影得 <code>u₂=(−2,2,−2,2)ᵀ</code>，其長 4，故 <code>q₂=(−1,1,−1,1)ᵀ/2</code>。第三欄 <code>r₁₃=q₁ᵀa₃=−1</code>、<code>r₂₃=q₂ᵀa₃=3</code>。扣兩投影得 <code>u₃=(−3,−3,3,3)ᵀ</code>，長 6，故 <code>q₃=(−1,−1,1,1)ᵀ/2</code>。Q 依序放這三欄，原圖欄標重複寫 q₂，按小問使用 q₃。</p>
@@ -109,15 +119,17 @@ and R = 0 2 r23
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 ·
+<div class="transcript"><div class="original-text">5 ·
 Let C = 2 0
 一 2 is a 3x3 matrix.
 ( 5 points) Find thevalue of Iimn.mCn
-( 5 points) Compute the value of e</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 5 points) Compute the value of e</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>C=[[3,−1,−2],[2,0,−2],[2,−1,−1]]。(a) 求 lim Cⁿ。(b) 求 e^C。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> lim Cⁿ=C；e^C=I+(e−1)C。</p>
 <p>寫 <code>C=I+uvᵀ</code>，其中 <code>u=(1,1,1)ᵀ,v=(2,−1,−2)ᵀ</code>。因 <code>vᵀu=−1</code>，<code>(uvᵀ)²=−uvᵀ</code>，故 <code>C²=I+2uvᵀ−uvᵀ=C</code>。每個 <code>n≥1</code> 的冪都是 C，極限即 C。矩陣指數 <code>I+Σₖ≥1 C^k/k!</code> 化成 <code>I+(e−1)C</code>。</p>
@@ -126,16 +138,18 @@ Let C = 2 0
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 ,
+<div class="transcript"><div class="original-text">6 ,
 Let Q(x) be the statement &quot;x + 1 &gt; 2x. ” lfthe domain consists ofall integers, whatare these truthvalues?
 a. ( 2 points) Q(x)
 b. ( 2 points) Q(x)
 c. ( 2 points) 乛 ( x )
-( 2 points) 乛 ( x )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 2 points) 乛 ( x )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Q(x) 為 x+1&gt;2x，x 取整數。判 ∃xQ(x)、∀xQ(x)、∃x¬Q(x)、∀x¬Q(x)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 真、假、真、假。</p>
 <p><code>x+1&gt;2x</code> 等價於 <code>x&lt;1</code>，對整數即 <code>x≤0</code>。0 是 Q 的見證，也是「所有 x 都不滿足 Q」的反例。1 是 ¬Q 的見證，也是「所有 x 都滿足 Q」的反例。</p>
@@ -144,16 +158,18 @@ c. ( 2 points) 乛 ( x )
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7.
+<div class="transcript"><div class="original-text">7.
 Determine whether each ofthe following conditional statements is a tautology or not.lf yes, provide a
 proof. lfno, provide a counter example.
 a• ( 3 points)p ( v r)
 b. ( 3 points) 乛 p r)
-(3points)(p—q)V ( 乛 p—•r)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3points)(p—q)V ( 乛 p—•r)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判定 (a) p→(¬q∨r)、(b) ¬p→(q→r)、(c) (p→q)∨(¬p→r) 是否永真，證明或反例。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 假、假、真。</p>
 <p>(a) 取 p=T,q=T,r=F，前件真後件假。(b) 取 p=F,q=T,r=F，外層前件 <code>¬p</code> 真而內層 <code>q→r</code> 假。(c) 展開為 <code>(¬p∨q)∨(p∨r)</code>，含 <code>¬p∨p</code> 恆真；不論 q、r 都為真。</p>
@@ -162,16 +178,18 @@ b. ( 3 points) 乛 p r)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p01.webp" alt="陽明交大108數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8.
+<div class="transcript"><div class="original-text">8.
 Determine whether each ofthese ftnctions is abijection 丘 om R to
 ( 2 points)f(x) = —3x + 4
 b. ( 2 points)f(x) = 一 3 ~ + 7
 ( 2 points)f(x) = ()+ 1 ) + 2 )
-( 2 points)f(x) =x5 + 1</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 2 points)f(x) =x5 + 1</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判定 f:R→R 是否雙射。(a) −3x+4。(b) −3x²+7。(c) (x+1)/(x+2)。(d) x⁵+1。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 是、否、否、是。</p>
 <p>(a) 對任意 y，唯一原像 <code>(4−y)/3</code>。(b) <code>f(1)=f(−1)</code>，且值域至多 7，非單射亦非滿射。(c) <code>x=−2</code> 未定義，原式連全域 R→R 函數都未形成。即使改定義域排除 −2，仍無輸出 1；在 R∖{−2}→R∖{1} 才是雙射，反函數 <code>(1−2y)/(y−1)</code>。(d) 唯一實五次方根 <code>x=⁵√(y−1)</code>。</p>
@@ -180,15 +198,17 @@ b. ( 2 points)f(x) = 一 3 ~ + 7
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大108數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 , Let and 召 be sets ofred and blue balls, respectively, with = 因 d = | 卜 Suppose that &lt; Let G
+<div class="transcript"><div class="original-text">9 , Let and 召 be sets ofred and blue balls, respectively, with = 因 d = | 卜 Suppose that &lt; Let G
 = ( , be a undirected graph with vertex set d edge set such that u and ={(), ) lueR
 and e LetE&#x27; be an edge cut ofG withthe minimum number ofedges.
 ( 4 points) What is the value Ofl 1 ?
-b. ( 6 points) Let G&#x27; = G— 五 What is the value of G , deg(v) , where deg(v) is the node degree of</code></pre></details>
-<h3>3. 題目翻譯</h3>
+b. ( 6 points) Let G&#x27; = G— 五 What is the value of G , deg(v) , where deg(v) is the node degree of</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>紅球 m 個、藍球 n 個，m&lt;n。任一紅藍對都連一無向邊，E′ 是最少邊的 edge cut。(a) |E′|。(b) 刪 E′ 後全體頂點度數和。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> m；2m(n−1)。</p>
 <p>假設兩側球數正。隔離任一藍點需刪 m 條，故上界 m。對任一非平凡割，一邊有 a 紅、b 藍，跨邊數 <code>a(n−b)+(m−a)b</code>。若 <code>0&lt;a&lt;m</code>，兩係數至少 1，至少 <code>n−b+b=n&gt;m</code>。若 a=0，非空要求 b≥1，至少 <code>mb≥m</code>。若 a=m，另一側非空要求 n−b≥1，至少 <code>m(n−b)≥m</code>。因此最小確為 m。圖原有 mn 條，刪後剩 <code>mn−m</code>，握手定理使總度數是 <code>2m(n−1)</code>。</p>
@@ -197,13 +217,15 @@ b. ( 6 points) Let G&#x27; = G— 五 What is the value of G , deg(v) , where de
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大108數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 5 points) LetSbe the set 0fa11 bit strings oflengthn. Let Z be abinary relation definedonSsuchthat a
+<div class="transcript"><div class="original-text">10. ( 5 points) LetSbe the set 0fa11 bit strings oflengthn. Let Z be abinary relation definedonSsuchthat a
 Z b ifand only ifa and b differ in exactly bit positions for any b e S. Let R = 巜 b) | a L b, b e
-S}.Ifwe represent R using azero-one matrix, howmany l&#x27;s are there inthe matrix?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+S}.Ifwe represent R using azero-one matrix, howmany l&#x27;s are there inthe matrix?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>S 是所有長 n bit strings，a 與 b 恰有 k 位不同時才有關係。其 0–1 矩陣有幾個 1？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 2ⁿ C(n,k)。</p>
 <p>每一 row 固定一個 a，任選 k 個位置翻位即可唯一得到一個 b，故每 row 恰 <code>C(n,k)</code> 個 1。row 共 <code>2^n</code>。矩陣是有序對，不因對稱除以 2。<code>k=0</code> 時只填對角線，超出 0..n 則為 0。</p>
@@ -212,9 +234,9 @@ S}.Ifwe represent R using azero-one matrix, howmany l&#x27;s are there inthe mat
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8_p02.webp" alt="陽明交大108數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7_108_%E6%95%B8%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ADNA sequence oflength is a sequence of molecules, where each molecule is represented by either
+<div class="transcript"><div class="original-text">11. ADNA sequence oflength is a sequence of molecules, where each molecule is represented by either
 &#x27;C&#x27;, &#x27;G&#x27;, &#x27;A&#x27;, or &#x27;T&#x27;. Consider a sequence , 2 , … ,amwhere , 1 i , denotes the number ofDNA
 sequences oflength ithat containt 、 VO consecutive &#x27;G&#x27;S. We may express an as arecurrence relation
 = s × a 1 十 / × a 小 2 十 ) ,
@@ -222,9 +244,11 @@ wheres and tare positlve integers andf(n) is a functionofn.
 C.
 ( 3 points) = ?
 ( 3 points) What is the value ofs+
-( 4 points) What is the definition of &quot; ) ?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 4 points) What is the definition of &quot; ) ?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四字母 DNA 串中 aᵢ 是長 i 且含 GG 的串數。依 aₙ=s aₙ₋₁+t aₙ₋₂+f(n) 求 (a) a₄，(b) s+t，(c) f(n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 若 f(n) 可為完全任意函數，原題的係數並非形式上唯一。以下以自然組合分解作答。</p>
 <p><strong>答案：</strong> a₄=40；s+t=6；f(n)=4ⁿ⁻²（自然避 GG 分解）。</p>

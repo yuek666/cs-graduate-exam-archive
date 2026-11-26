@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央109｜軟體逐題詳解</h1>
 <p>本卷共15題，已逐題分析全部題號。 其中14題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/109/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央109軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. Consider the graph below. Which of the following is a DFS traversal sequence
+<div class="transcript"><div class="original-text">I. Consider the graph below. Which of the following is a DFS traversal sequence
 starting from node I ?
 7
 (A)12674085310
@@ -30,9 +32,11 @@ starting from node I ?
 (B) 18047563 102
 3
 (C) 126745083 10
-(D) 14087631025 8</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) 14087631025 8</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原無向圖從節點 1 走 DFS。哪些順序可出現？A 1 2 6 7 4 0 8 5 3 10；B 1 8 0 4 7 5 6 3 10 2；C 1 2 6 7 4 5 0 8 3 10；D 1 4 0 8 7 6 3 10 2 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、B、D。</p>
 <p>以下用方括號表示從同一 DFS 節點依序展開的子分支。A 的 DFS 樹可取 <code>1→2→6[7[4→0→8,5],3→10]</code>。B 可取 <code>1→8→0→4→7[5,6→3→10→2]</code>。D 可取 <code>1→4[0→8,7[6→3→10→2,5]]</code>。C 走到 4 時鄰點 0 尚未探索，且 4 沒有連到 5，須先探索 0，不能先退到 7 選 5。</p>
@@ -41,9 +45,9 @@ starting from node I ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央109軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 ·
+<div class="transcript"><div class="original-text">2 ·
 lfanumber 9 is mserted to the end ofthe Min-Heap below, andthe heap is being
 reconstnlcted, whichpositionwill the 9 go?
 lndex:
@@ -55,9 +59,11 @@ Content:
 16 23 20
 22
 18
-40</code></pre></details>
-<h3>3. 題目翻譯</h3>
+40</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>索引從 0 起，最小堆為 [6,8,15,10,17,16,23,20,22,18,40]。尾端插入 9 後會到哪？A A[0]、B A[1]、C A[2]、D A[5]。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C：A[2]。</p>
 <p>先在索引 11 放 9。0 起算的父索引為 <code>⌊(i−1)/2⌋</code>。9 比索引 5 的 16 小，先交換，再比索引 2 的 15 小，再交換。此時父節點索引 0 的值為 6，已滿足 min-heap 性質，停止於索引 2。</p>
@@ -66,9 +72,9 @@ Content:
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央109軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 · Given the following binary tree.
+<div class="transcript"><div class="original-text">3 · Given the following binary tree.
 7
 4
 6
@@ -79,9 +85,11 @@ Content:
 lfwe make this binary tree a threaded binary tree, what nodes are pointed by
 threads ofnode 3 ?
 (A)node 6 (B) node 2
-(C) node 7 (D) node 9</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(C) node 7 (D) node 9</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原二元樹根 7 的左右子為 6、4。6 的子為 3、9，3 只有左子 2。4 的子為 1、0，1 的子為 5、8。改成線索二元樹後，節點 3 的線索指誰？A 6、B 2、C 7、D 9。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A：6。</p>
 <p>採通常的中序線索定義，中序序列為 <code>2,3,6,9,7,5,1,8,4,0</code>。3 的前驅確是 2，但左指標已指向真正的左子 2，故不是線索。其右指標原空，才會補成指向後繼 6 的線索。</p>
@@ -90,9 +98,9 @@ threads ofnode 3 ?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央109軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4.
+<div class="transcript"><div class="original-text">4.
 What orderings are topological sortings ofthe graph below?
 5
 4
@@ -100,9 +108,11 @@ What orderings are topological sortings ofthe graph below?
 0
 (A) 0 4 2 1 3 5 (B) 0 4 2 3 1 5 (C) 2 0 4 1 3 5 (D) 2 0 4 3 1 5
 面
-試題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原 DAG 判斷哪些是拓樸序。A 0 4 2 1 3 5；B 0 4 2 3 1 5；C 2 0 4 1 3 5；D 2 0 4 3 1 5。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A、B、C、D。</p>
 <p>原圖要求 <code>0&lt;4,0&lt;1,2&lt;1,2&lt;3,4&lt;1,4&lt;3,4&lt;5,3&lt;5</code>，<code>&lt;</code> 表示出現得早。四個選項都把 <code>0,4,2</code> 按合規順序置於 <code>1,3,5</code> 之前，且 3 在 5 前。1 與 3 彼此無先後限制，所以兩種次序均可。</p>
@@ -111,17 +121,19 @@ What orderings are topological sortings ofthe graph below?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央109軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 , Suppose thattheresult 0fthe first partition step in quick so is follows•
+<div class="transcript"><div class="original-text">5 , Suppose thattheresult 0fthe first partition step in quick so is follows•
 3 9 1 14 20 24 22 21
 Whichofthe following statements is tme?
 (A) The pivot is either 14 0r20.
 (B) Thep1vot is 20.
 (C) BO 14 and 20 arepivots in the firstpaflition.
-(D) Thepivot is 14 ·</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) Thepivot is 14 ·</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Quicksort 第一趟 partition 得 [3,9,1,14,20,24,22,21]。A pivot 可能是 14 或 20、B 一定是 20、C 同時以 14 和 20 為 pivot、D 一定是 14。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A。</p>
 <p>採單 pivot 且該元素落在兩區之間的標準 partition。14 左側 <code>3,9,1</code> 都小，右側 <code>20,24,22,21</code> 都大。20 左側 <code>3,9,1,14</code> 都小，右側 <code>24,22,21</code> 都大。其餘值都至少違反一側條件，故無法辨認究竟是 14 還是 20。C 要求同一次用了兩個 pivot，與此模型不同。</p>
@@ -130,9 +142,9 @@ Whichofthe following statements is tme?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央109軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 · Consider emptyhashtable with ll buckets and eachbuckethas 2 slots•
+<div class="transcript"><div class="original-text">6 · Consider emptyhashtable with ll buckets and eachbuckethas 2 slots•
 Suppose thatlinearprobingis used t0 handle overflow, and the hash åmction•h(n)
 Now we sequentiallyinsertthe followmg numbers into the hash table:
 6 16 22 44 53 24 45 7 74 4 109 78 12
@@ -141,9 +153,11 @@ Whatisthe summation ofthenumbers in the 伍 11 buckets ofthe hash table?
 ( B ) 216
 ( C ) 225
 ( D ) 201
-是非題 ( 5 % , 每一題答對給 1 分 、 答錯倒扣 0 · 5 分 ) 倒扣到該大題 0 分為止 。</code></pre></details>
-<h3>3. 題目翻譯</h3>
+是非題 ( 5 % , 每一題答對給 1 分 、 答錯倒扣 0 · 5 分 ) 倒扣到該大題 0 分為止 。</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>空表有 11 桶，每桶兩槽，h(n)=n%11，滿桶時線性探查。依序插入 6 16 22 44 53 24 45 7 74 4 109 78 12。求滿桶所有鍵的總和。A 294、B 216、C 225、D 201。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> C：225。</p>
 <p>先在 hash 桶內找空槽，只有兩槽都滿才移下一桶。桶 0 放 22、44，桶 1 放 45、78，桶 2 原有 24，最後插入 12 時原桶 1 已滿，故補進 2。其餘非空桶 4、5、6、7、8、9、10 依序各有 <code>4,16,6,7,74,53,109</code>，桶 3 空。只加滿桶得 <code>(22+44)+(45+78)+(24+12)=225</code>。</p>
@@ -152,11 +166,13 @@ Whatisthe summation ofthenumbers in the 伍 11 buckets ofthe hash table?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央109軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Thepostfix expression, bcd+*/aefg*+*, is valid. (A) True• (B) False•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">7. Thepostfix expression, bcd+*/aefg*+*, is valid. (A) True• (B) False•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷 bcd+*/aefg*+* 是否為有效後序式。A 真，B 假。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B 假。</p>
 <p>掃描 <code>b c d</code> 後堆疊深度為 3，<code>+</code> 將 <code>c,d</code> 合成一個，深度為 2，<code>*</code> 再把 <code>b</code> 與該結果合成一個，深度為 1。緊接的 <code>/</code> 需要兩個運算元，此時下溢，故整式無效。</p>
@@ -165,13 +181,15 @@ Whatisthe summation ofthenumbers in the 伍 11 buckets ofthe hash table?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央109軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. Consider adjacencymatrix on a directed graph, the row sum is the in-degree&#x27;
+<div class="transcript"><div class="original-text">8. Consider adjacencymatrix on a directed graph, the row sum is the in-degree&#x27;
 考用 “
-while the column sum is the out-degree• (A) True• (B) False•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+while the column sum is the out-degree• (A) True• (B) False•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有向圖鄰接矩陣的 row sum 是入度，column sum 是出度。A 真，B 假。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B 假。</p>
 <p>常規 <code>A[i,j]=1</code> 代表由 i 到 j。固定 i 加總第 i 橫列會計算離開 i 的邊，所以是出度。固定 j 加總第 j 直欄計算進入 j 的邊，所以是入度。若將矩陣定義轉置，兩者會對調。</p>
@@ -180,12 +198,14 @@ while the column sum is the out-degree• (A) True• (B) False•</code></pre><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央109軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. An arbitrary graphwith G(); E), with 丨 = | V 卜 1 edges is abinarytree•
-(A) True. (B) False.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">9. An arbitrary graphwith G(); E), with 丨 = | V 卜 1 edges is abinarytree•
+(A) True. (B) False.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>任意圖若 |E|=|V|−1，便是二元樹。A 真，B 假。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B 假。</p>
 <p>三角形加孤立點有 4 個頂點與 3 條邊，卻不連通且有環。即使補上連通使它成為樹，原命題也未指定根及每點至多兩個子節點的條件。</p>
@@ -194,12 +214,14 @@ while the column sum is the out-degree• (A) True• (B) False•</code></pre><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央109軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. Depth-first search can be implementedby a stack. (A) True• (B) False•
-注 , : 面</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">10. Depth-first search can be implementedby a stack. (A) True• (B) False•
+注 , : 面</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>深度優先搜尋可以用堆疊實作。A 真，B 假。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> A 真。</p>
 <p>顯式 stack frame 記錄頂點及下一個鄰點索引。遇到未訪問的鄰點，就標記並推入其 frame；本頂點鄰點掃完時彈出。這等同於遞迴 DFS 的呼叫堆疊，鄰接串列上時間 <code>O(V+E)</code>。</p>
@@ -208,13 +230,15 @@ while the column sum is the out-degree• (A) True• (B) False•</code></pre><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央109軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. If V(G&#x27;) C V(G) and E(G&#x27;) E(G), a graph G&#x27; is G&#x27;s connected component.
+<div class="transcript"><div class="original-text">11. If V(G&#x27;) C V(G) and E(G&#x27;) E(G), a graph G&#x27; is G&#x27;s connected component.
 (A) (B) False.
-申論題 ( 65 % )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+申論題 ( 65 % )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>若 V(G′)⊆V(G)、E(G′)⊆E(G)，則 G′ 是 G 的連通分量。A 真，B 假。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B 假。</p>
 <p>包含條件只使 G′ 是子圖。連通分量須是極大連通子圖。以路徑 <code>1—2—3</code> 的子圖 <code>1—2</code> 為例，子圖雖連通，但還可以加入 3，故不是連通分量。</p>
@@ -223,18 +247,20 @@ while the column sum is the out-degree• (A) True• (B) False•</code></pre><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QP1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央109軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/qp1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. ( 10 % ) Suppose that two stacks, stack 0 and stack 1 , are both mapped to ar-ray
+<div class="transcript"><div class="original-text">1. ( 10 % ) Suppose that two stacks, stack 0 and stack 1 , are both mapped to ar-ray
 mem[MEMORY SIZE]. Algorithm PUSH adds an item i 0 stacki, where 2 ,
 as long as the tOtal number of items in these two stacks is less than
 MEMORY SIZE— 1. Please complete algorithm PUSH.
 int mem[MEMORY SIZE]; /*global variable * /
 int top 2 亅 ;
 / * glob variable * /
-void PUSH (lntegeritem, mteger i)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+void PUSH (lntegeritem, mteger i)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>兩個堆疊共用 mem[MEMORY_SIZE] 與 top[2]。若目前元素總數小於 MEMORY_SIZE−1，將 item 放入 stack i，0≤i&lt;2。補完 PUSH。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 從兩端向內長；保留 1 格。</p>
 <p>將空的兩頂端設為 <code>top[0]=-1</code>、<code>top[1]=MEMORY_SIZE</code>。左堆疊從索引 0 增長，右堆疊從最後索引往左長。兩頂端間未用格數為 <code>top[1]−top[0]−1</code>。題目要求 push <strong>前</strong>總數小於 <code>MEMORY_SIZE−1</code>，等同有至少 2 個空格，故頂端差須大於 2。</p>
@@ -257,9 +283,9 @@ void PUSH(int item, int i) {
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央109軟體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號QP2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央109軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/qp2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 2. ( 5 % ) Belowis thealgorithmthatproducesallpermutationsofa setwithnelements.
 Suppose the i-th elementofthe set is stored in list[i]. PIease 1 thetwoblankets to
 complete the algorithm.
@@ -277,9 +303,11 @@ SWAP(list[i], list[j], temp);
 所別 : 資工類
 科目 : 資料結構演法
 * 請在答案 ( 卡 ) 內作答
-本科考試禁用計算器</code></pre></details>
-<h3>3. 題目翻譯</h3>
+本科考試禁用計算器</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原程式用索引 1 到 n，i=n 時印出全部。else 內有迴圈空格及兩次 SWAP 中間的指令空格，請填入以列舉集合的所有排列。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> <code>j=i; j&lt;=n; ++j</code> 與 <code>perm(list,i+1,n);</code>。</p>
 <p>完整的遞迴迴圈如下。呼叫 <code>perm(list,1,n)</code>，假設 <code>n≥1</code> 且 <code>list[1..n]</code> 互異。</p>
@@ -294,9 +322,9 @@ SWAP(list[i], list[j], temp);
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QP3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央109軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/qp3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 · considertheproblem offindingmmmum spanning tree (MST): Given a weighted
+<div class="transcript"><div class="original-text">3 · considertheproblem offindingmmmum spanning tree (MST): Given a weighted
 undirectedgraph, findaspanningtree wlththebest (mimmum) cost&#x27; wherethe cost
 Ofa spanning tree is the sum Ofthe weights Ofits edges•
 a) ( 15 % ) DescHbe an effcient algorithm for solvmg this problem• Youshould also
@@ -309,9 +337,11 @@ each tliple , w) represents there is an edge wlthend verticesx&#x27;Y&#x27; andw
 Then thebest and second best costs ofspanning trees Ofthis graph areboth 2. For
 another graph with the same vertex set and edge set 1 , 2 , l)&#x27; ( 1 , 3 , 2 ) ( 2 , 3 , 3)}&#x27;
 thebestand secondbestcostsofspanningtreesofthis graph are3 and4respectively.
-Design an algorithmto solvethls problem•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Design an algorithmto solvethls problem•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>加權無向圖的生成樹成本為邊權總和。(a) 給有效 MST 演算法、時間與資料結構。(b) 找另一棵成本次佳的樹，容許與最佳相同。原例三角形權 1,1,1 得 2、2，權 1,2,3 得 3、4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> Kruskal；非樹邊換掉路徑最重邊。</p>
 <p><strong>(a)</strong> 將邊依權重排序。並查集每個頂點起初各一集合，依序考慮邊，端點在不同集合時接受該邊並合併。第一條跨當前分量的最輕邊可由 cut property 安全加入。接受 <code>V−1</code> 邊即得到 MST；掃完仍不足代表原圖不連通。並查集用依大小或秩合併及路徑壓縮，總時間 <code>O(V+E log E+E α(V))</code>。</p>
@@ -323,9 +353,9 @@ Design an algorithmto solvethls problem•</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QP4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央109軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_109_%E8%BB%9F%E9%AB%94/qp4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 · Given a set S of real numbers, and another real numberM, we want tO detennine
+<div class="transcript"><div class="original-text">4 · Given a set S of real numbers, and another real numberM, we want tO detennine
 whether ornot there exist 3 numbers in Swhose sum is exactlyM• The algorithm
 oftestmg all possible 3 numbers in swill take O(n3) time and it is unacceptable•
 ( 10 % ) Designamore effrcient algorithm t0 solve this problem•Analyze thetime
@@ -335,9 +365,11 @@ anotherreal numberM, and anintegerk, wewantto determinewhetherornotthere
 exist numbers in S whose sum is exactly M• Sh0W that th1S problem is NP-
 Complete.
 ( 10 % ) If M is small enough, then it is possible t0 solve the above probl
-effcientlyin O ( &quot; time. Design such an algonthm.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+effcientlyin O ( &quot; time. Design such an algonthm.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給 n 個實數及目標 M。(a) 找三個相異元素恰和為 M，須優於 O(n³)。(b) k 也作輸入，證明是否有恰 k 個元素加總為 M 是 NP-Complete。(c) M 小時設計 O(nkM) 解法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 第 (b) 小題的 NP 完全性採有限二進位編碼；第 (c) 的 O(nkM) 需要原卷未寫出的非負整數條件。</p>
 <p><strong>答案：</strong> O(n²)；整數編碼下 NP 完全；非負整數 DP。</p>

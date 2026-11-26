@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大108｜計算機系統逐題詳解</h1>
 <p>本卷共16題，已逐題分析全部題號。 其中8題提供答案與詳解，8題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大108計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (7%) Consider the mechanisms needed to support a system call.
+<div class="transcript"><div class="original-text">1. (7%) Consider the mechanisms needed to support a system call.
 a. (3%) Normally, a TRAP instruction is used to make a system call.
 Explain the steps involved in making a system call.
 b. (2%) How does the OS know which system call is being made?
 c. (2%) Explain why a subroutine CALL/RETURN _instruction can not
-be used to make/return from a system call.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+be used to make/return from a system call.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（a）說明 TRAP 系統呼叫過程。（b）OS 怎麼辨別呼叫類型？（c）一般 CALL/RETURN 為何不能代替？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 使用 ABI 傳號碼與參數，經同步例外進核心，再用例外返回指令恢復。</p>
 <p>使用者包裝函式依 ABI 設定參數與系統呼叫號，執行 trap/syscall。硬體保存返回位址與必要狀態，切入允許的核心權限及指定入口；入口程式保存其餘暫存器，依號碼查分派表，檢查參數與權限，再呼叫對應服務。結果放 ABI 約定位置，核心用特權返回機制還原使用者狀態。CALL/RETURN 只改控制流和返回位址，不具受控升降權、特權入口及保存例外狀態的語意。</p>
@@ -38,9 +42,9 @@ be used to make/return from a system call.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大108計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (6%) Consider process scheduling algorithms FCFS (first-come
+<div class="transcript"><div class="original-text">2. (6%) Consider process scheduling algorithms FCFS (first-come
 first-serve), SJF (shortest-job first), and Round-Robin (RR). Each one
 may be preemptive or nonpreemptive.
 a. (3%) Which algorithm(s) can potentially cause starvation?
@@ -48,9 +52,11 @@ a. (3%) Which algorithm(s) can potentially cause starvation?
 preemptive or nonpreemptive.
 b. {3%) Which two of the six algorithms · (preemptive or
 nonpreemptive FCFS, SFJ, and RR) are essentially the same?
-Why?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Why?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>FCFS、SJF、RR 分搶占與非搶占。（a）哪些可能造成飢餓？給情境。（b）哪兩個本質相同？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 非搶占 RR、搶占 FCFS 並非常見獨立定義；以下依是否在時間片末強制讓出及 FCFS 到達順序的自然解讀。</p>
 <p><strong>答案：</strong> SJF 及 SRTF 可飢餓；按到達順序的非搶占 RR 退化為非搶占 FCFS。</p>
@@ -60,9 +66,9 @@ Why?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p02.webp" alt="清大108計算機系統原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (6%) Consider a semaphore API where
+<div class="transcript"><div class="original-text">3. (6%) Consider a semaphore API where
 semaphore S{n)
 declares a semaphore named S initialized to the integer n, and
 functions wait(S) and signal(S) can be invoked on the semaphore.
@@ -74,9 +80,11 @@ b. (3%) Show how a semaphore can be used to ensure precedence
 process P2). Your pseudocode should declare a semaphore x
 · and add the appropriate signal(x) or wait(x) call before or after
 statement 51 of Pl or S2 of P2.
-- 1 -</code></pre></details>
-<h3>3. 題目翻譯</h3>
+- 1 -</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>號誌API以semaphore S(n)宣告初值n，提供wait(S)、signal(S)。(a)宣告號誌L使其如互斥鎖，如何實作acquire(L)、release(L)？(b)以號誌確保P1的S1先於P2的S2執行；偽碼須宣告x，並在S1/S2前後適當加入signal(x)/wait(x)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p>原題：<a href="../01_%E7%A1%AC%E9%AB%94/%E6%B8%85%E5%A4%A7/108/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf#page=2">PDF第2頁</a>。</p>
 <p><strong>(a) mutex答案：L初始化1，acquire呼叫wait，release呼叫signal。</strong></p>
@@ -94,17 +102,19 @@ P2: wait(x); S2</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大108計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (6%) Consider virtual memory support by OS.
+<div class="transcript"><div class="original-text">4. (6%) Consider virtual memory support by OS.
 a. (3%) Does paging have internal fragmentation? External
 fragmentation? Explain.
 b. (3%) Virtual memory does not have to be implemented by
 paging. Describe one alternative way to implement virtual
 memory and give one advantage and one disadvantage
-compared to paging.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+compared to paging.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（a）paging 會造成哪種碎片？（b）說明不用 paging 的虛擬記憶體方案，給一優一缺。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 固定頁有內部碎片；純分段能按邏輯單位保護與共享，但有外部碎片。</p>
 <p>最後一頁若只用部分，頁框內沒用的容量是內部碎片。一般固定同大小頁框可各自映射，不需連續，所以此配置模型沒有外部碎片。替代方案為 demand segmentation：地址由段號與 offset 組成，段表存 base、limit、present、保護，未駐留時載入。可對程式碼或資料段採獨立權限與共享，且段大小可貼合實際需要；不等長段需連續空間，可能發生外部碎片並需要壓縮。</p>
@@ -113,9 +123,9 @@ compared to paging.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大108計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (8%) Coroutines are subroutines or tasks executing in turn. They are
+<div class="transcript"><div class="original-text">5. (8%) Coroutines are subroutines or tasks executing in turn. They are
 suitable for cooperative tasks, exceptions, event loops, and pipes.
 Design a coroutine in C with setjmp and longjmp functions. Try to use
 setjmp·and longjmp to support the context-switching of a coroutine.
@@ -125,9 +135,11 @@ in env.
 • LongjmpUmp_buf env, int val) function restores the environment
 saved by the most recent invocation of the respective setjmp()
 function. The parameter uval&quot; is the value for the continuation of
-the program.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+the program.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用 C 的 setjmp、longjmp 設計 coroutine 的合作式切換。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 純 ISO C 的 setjmp/longjmp 不能安全恢復已離開的 coroutine 堆疊。提供可執行的無獨立堆疊版本。</p>
 <p><strong>答案：</strong> 分派器保留有效 jump buffer，coroutine 將續行狀態寫入物件後 longjmp 讓出。</p>
@@ -166,14 +178,16 @@ int main(void)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大108計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. ( 4 % ) Grand CentraI Dispatch (GCD) is a technology for AppIe Mac OS ×
+<div class="transcript"><div class="original-text">6. ( 4 % ) Grand CentraI Dispatch (GCD) is a technology for AppIe Mac OS ×
 and iOS. GCD identified extensions tO the C and C++ language known
 as blocks. Explain hOW the GCD scheme works and the benefits 0fthe
-GCD scheme.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+GCD scheme.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 Apple GCD 如何利用 blocks 與佇列，以及它的好處。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 提交捕捉必要資料的工作至 dispatch queue，由系統排程執行緒。</p>
 <p>可同步或非同步提交 block。序列佇列同一時間只跑一項，可用來保護共享資源；並行佇列可讓多個工作重疊，完成順序可不同。主佇列在主執行緒服務 UI 工作。系統管理 worker 與排程，可依可用核心及負載調節併發，減少應用自行維護執行緒及同步的負擔。<a href="https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationQueues/OperationQueues.html">Apple Dispatch Queues</a></p>
@@ -184,9 +198,9 @@ GCD scheme.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="清大108計算機系統原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大108計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 7 · ( 8 % ) Consider the OpenMP approach for process synchronization.
 COde fragments in Fig. 1 and Fig. 2 are examples used. Assume
 &quot;result&quot; is a shared variable by all threads and already properly
@@ -217,9 +231,11 @@ for (i=0; i&lt; 1000; i++) {
 {
 result+= (2* value *value + 5) *i;
 }
-Fig 2: Code fragment with Open MP critical linguistics</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Fig 2: Code fragment with Open MP critical linguistics</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（a）找圖一共享 result 的競爭，解釋圖二的 critical。（b）減少臨界區的次數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> result += 有 read-modify-write 競爭；使用 reduction(+:result)。</p>
 <p>兩條執行緒可讀到同一舊 result 並各寫回，造成遺失更新。圖二每輪進同一互斥臨界區，能避免競爭但序列化 1000 次。把共同係數移出，使用私有加總與收尾合併，可去除每輪 critical。若手動寫，讓各執行緒有局部 sum，各自只進臨界區合併一次。result 必須在進平行區前正確初始化，且整數結果須在型別範圍。<a href="https://www.openmp.org/spec-html/5.2/openmpsu52.html">OpenMP reduction</a></p>
@@ -234,12 +250,14 @@ for (int i = 0; i &lt; 1000; ++i)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大108計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. {5%) Explain Amdahl&#x27;s law and describe how it guides the process of
-system performance improvement.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8. {5%) Explain Amdahl&#x27;s law and describe how it guides the process of
+system performance improvement.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 Amdahl 定律及其對效能改善的指引。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 總加速 = 1/[(1−f)+f/s]，f 是改進部分的原始時間占比。</p>
 <p>將原總時間規一為 1，未改進仍用 1−f，改進部分原 f、變成 f/s。即使 s 無限大，總加速至多 1/(1−f)。例如只改占 10% 的部分，即使瞬間完成也只有約 1.11 倍；先量測時間分布，優先處理占比大且可加速的部分。</p>
@@ -250,9 +268,9 @@ system performance improvement.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="清大108計算機系統原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大108計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 9. {6%) Assume the required number of parameters and required
 number of FP multiplication {FP MUL) computation in a convolution
 are expressed as below.
@@ -277,9 +295,11 @@ Define CPO as the cycles per operation.
 FP FP fP CPO CPO CPO
 Convolution MUL ADD LIS (FP (FP (FP r1:1-tio ratio ratio MUL) ADD) LIS)
 L 80% 15 % 5% I 0.8 0.75
-How much is the computation time of this convolution?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+How much is the computation time of this convolution?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>kernel=5、輸入/輸出通道 3/100、x=y=200。MUL/ADD/L-S 占比 80/15/5%，CPO 1/0.8/0.75，時脈 2 GHz。求計算時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 0.17953125 秒。</p>
 <p>參數=25×3×100=7500，MUL=7500×200×200=300,000,000。這是全部操作的 80%，故總操作 375,000,000；ADD 56,250,000、L/S 18,750,000。週期合計 300,000,000+45,000,000+14,062,500=359,062,500，除以 2×10⁹ cycles/s。</p>
@@ -288,9 +308,9 @@ How much is the computation time of this convolution?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="清大108計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. a. (4%} What is the function for the following circuit diagram?
+<div class="transcript"><div class="original-text">10. a. (4%} What is the function for the following circuit diagram?
 Xi------------
 Sta rt 1-------1
 ~-------t------,~. Out
@@ -300,9 +320,11 @@ b. (4%} What is the shortest operation time for the circuit if you
 designed for a 64-bit operation? Assume the delay time for D
 Flip-Flops, NOT, AND, OR, and XOR gates are 180ps; ,;~ps, 120ps,
 l00ps, 140ps, respectively. You may ignore the flip;.flop· setup time.
--4-</code></pre></details>
-<h3>3. 題目翻譯</h3>
+-4-</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（a）依電路求功能。（b）FF/NOT/AND/OR/XOR 延遲為 180/4/120/100/140 ps，求 64 位最短操作時間，忽略 setup。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按原圖閘數與同步每位一拍計。若准許先化簡回授電路，臨界路徑會變短。</p>
 <p><strong>答案：</strong> LSB 先輸入的 64 位減一；原圖 520 ps/bit，共 33.28 ns。</p>
@@ -312,9 +334,9 @@ l00ps, 140ps, respectively. You may ignore the flip;.flop· setup time.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大108計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11.{6%) Given an assembly code as below,
+<div class="transcript"><div class="original-text">11.{6%) Given an assembly code as below,
 · { find: move $to, Sao
 sll $t1, $al, 2
 add $t1, $t1, $a0
@@ -328,9 +350,11 @@ done: jr $ra·
 a. {4%} Write the function of the above MIPS assembly code into a
 pointer-based C code.
 b. {2%} What is the number of temporary registers used in the above
-MIPS code?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+MIPS code?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將題給 MIPS 寫為指標式 C，並數 $t 暫存器。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依教材無延遲槽語意，或假定組譯器補安全 delay slot。輸入陣列須含 n+1 個元素。</p>
 <p><strong>答案：</strong> 將前 n 個元素各覆寫為右鄰；用 $t0、$t1、$t2 三個。</p>
@@ -347,18 +371,20 @@ MIPS code?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大108計算機系統原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12.{6%} Let x = 1.9760 x 104, y = -4.052734375 x 10-2•
+<div class="transcript"><div class="original-text">12.{6%} Let x = 1.9760 x 104, y = -4.052734375 x 10-2•
 Calculate x*y.
 Assuming x, and y are stored in the 16-bit format with sign,
 exponent and mantissa. The leftmost bit is the sign bit, the
 exponent is 5 bits wide with a bias of 31, and the mantissa is 10
 bits long. A hidden 1 is assumed. Assume 1 guard, 1 round bit and
 1 sticky bit, and round to the nearest even. Write the answer in
-16-bit floating point format in hexadecimal representation.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+16-bit floating point format in hexadecimal representation.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x=1.9760×10⁴、y=−4.052734375×10⁻²。16 位、5 位指數、bias 31、10 位 fraction、hidden 1，使用 G/R/S 與最近偶數，求 x*y 的十六進位表示。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原印偏移量 31 無法表示 x 或有限乘積；另給標準 binary16 偏移量 15 下的條件答案。</p>
 <p><strong>答案：</strong> 原題無有限表示；若改為標準 binary16 偏移量 15，為 0xE242。</p>
@@ -370,9 +396,9 @@ bits long. A hidden 1 is assumed. Assume 1 guard, 1 round bit and
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p06.webp" alt="清大108計算機系統原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="清大108計算機系統原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 13.{6%} Consider a direct-mapped cache design with a 64-bit
 byte-address of the following format:
 63 16 15 6 5 0
@@ -391,9 +417,11 @@ storc1ge size in (a)?
 c. (2%) Given the cache size in (a) as the fixed design parameter, you
 want to explbre the different combination of Index and Offset
 widths. With a larger block size, will the ratio in (b) be larger or
-smaller? You should state a brief reason.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+smaller? You should state a brief reason.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>64-bit 位址，tag 63:16、index 15:6、offset 5:0。（a）資料 KiB？（b）實作總位元與資料位元比？（c）固定資料容量時放大區塊會怎樣？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 假定 actual memory size 指資料加 tag、valid；若另計 dirty 或 ECC，結果不同。</p>
 <p><strong>答案：</strong> 64 KiB；561/512≈1.0957；放大區塊比值下降。</p>
@@ -403,9 +431,9 @@ smaller? You should state a brief reason.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="清大108計算機系統原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14.(6%) Consider the target application with the following statistics for
+<div class="transcript"><div class="original-text">14.(6%) Consider the target application with the following statistics for
 your team to design a cache:
 230 data reads per 1000 instructions;
 120 data writes per 1000 instructions.
@@ -420,9 +448,11 @@ b. (3%) Your team wants to improve the CPI to less than 1.5 by
 increasing the read and write bandwidth between RAM and the
 cache. However, the bandwidth is restricted to zk bytes/cycle,
 where k is an integer and k &gt; 0. What is the smallest k to
-achieve the goal? What is the resultant CPI?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+achieve the goal? What is the resultant CPI?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>每千指令 230 讀、120 寫，128 B/block、I miss 0.4%、D miss 2%。write-through 加 write-allocate，最低 CPI=1。（a）帶寬 1 B/cycle。（b）帶寬 2ᵏ 時使 CPI&lt;1.5 的最小 k 與 CPI？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷未提供 store 大小、寫緩衝與傳輸重疊資訊。列一般式，並以 4-byte store 且無重疊算數值。</p>
 <p><strong>答案：</strong> 以 4-byte store、無重疊計，(a) 2.888；(b) k=2、CPI=1.472。</p>
@@ -434,9 +464,9 @@ achieve the goal? What is the resultant CPI?</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p07.webp" alt="清大108計算機系統原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p08.webp" alt="清大108計算機系統原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 7 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 7 頁〕
 15.(6%) For one specific computation load, the execution time of the
 parallelizable part is 6t 2 , and that of the sequential part is 3t,
 where t denotes the problem size. Assume that the parallelizable
@@ -457,9 +487,11 @@ l@.:rr.m-.f.;k* 108 *lj=-J.tkj±-JJI:tt~A*W~~
 single processor implementation?
 b. (3%) For (a), assume that the load is not well balanced. Two of the
 processors equally share 20% of the parallelizable load while all
-the others share the rest. What is the speedup?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+the others share the rest. What is the speedup?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>平行工作 6t²、序列工作 3t，t=10。（a）15 顆平均分配。（b）兩顆共分 20%，其餘分 80%。各求相對單顆加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 假定其餘 13 顆平均分配 80%，或至少沒有任何一顆超過 10%。</p>
 <p><strong>答案：</strong> (a) 9 倍；(b) 7 倍。</p>
@@ -469,9 +501,9 @@ the others share the rest. What is the speedup?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p08.webp" alt="清大108計算機系統原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_108_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. (6%) For popular multistage network topologies of multiprocessor
+<div class="transcript"><div class="original-text">16. (6%) For popular multistage network topologies of multiprocessor
 nodes, a fully connected network (or crossbar network) allows any
 processor node to communicate with any other node in one pass
 through the network. For a crossbar network of eight processor
@@ -492,9 +524,11 @@ switches ignores important practical considerations in the
 construction of a network. List two practical considerations that·
 will affect the realistic implementation due to the differ~nt
 distance of each link in a network.
--7-</code></pre></details>
-<h3>3. 題目翻譯</h3>
+-7-</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（a）用 2×2 switch boxes 畫 8-node Omega。（b）比較 switch 數及功能。（c）列連結長度造成的兩個實作問題。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 三層各四個 2×2，12 boxes 或 48 crosspoints；有內部阻塞。</p>
 <p>(a) 由輸入到輸出為 [shuffle→第 1 層]→[shuffle→第 2 層]→[shuffle→第 3 層]。每一層四盒分別成對連接 (0,1)、(2,3)、(4,5)、(6,7) 的線。每次 shuffle 把來源線 0,1,2,3,4,5,6,7 依序接到 0,2,4,6,1,3,5,7（3-bit 編號循環左移）。選出口的低位依序用目的地址最高至最低位，三步後線號是目的地址。</p>

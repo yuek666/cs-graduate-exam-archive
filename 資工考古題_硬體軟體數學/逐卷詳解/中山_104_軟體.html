@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山104｜軟體逐題詳解</h1>
 <p>本卷共8題，已逐題分析全部題號。 其中3題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/104/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,12 +22,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. [Sorting: 10%]
-Please prove that any comparison-based sorting algorithm requires O(n lg n) computation time in the worst case, where n is the number of objects to be sorted.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1. [Sorting: 10%]
+Please prove that any comparison-based sorting algorithm requires O(n lg n) computation time in the worst case, where n is the number of objects to be sorted.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>證明 n 個元素的任一比較排序需要至少 n lg n 階的最壞情況計算時間。原卷符號印 O。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題面印成 O(n lg n)。對任何比較排序的普遍必要下界是 Ω(n lg n)；存在達此上界的排序演算法。</p>
 <p><strong>答案：</strong> 比較排序的普遍下界為 Ω(n log n)，且有可達 Θ(n log n) 的方法。。</p>
@@ -35,15 +39,17 @@ Please prove that any comparison-based sorting algorithm requires O(n lg n) comp
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. [Basic Data Structures: 10%]
+<div class="transcript"><div class="original-text">2. [Basic Data Structures: 10%]
 (1) From the viewpoint of an operating system, please give practical applications of using a stack, queue, and linked list. (3%)
 (2) Given a prefix expression “+ + (2) × (3) (4) × + × (5) (6) (7) (8)”, please convert it to the infix expression and calculate the result. (2%)
 (3) What is the assumption of simple uniform hashing? Under this assumption, given a hash table with m slots that stores n elements, what is the expected time taken by an unsuccessful search when the hash collisions are resolved by chaining? (3%)
-(4) Please explain the property of a binary search tree. (2%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4) Please explain the property of a binary search tree. (2%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>從 OS 舉出堆疊、佇列、鏈結串列用途。把題列前序式改成中序並算值。說明簡單均勻雜湊及串鍊式雜湊查無鍵的期望時間。說明 BST 性質。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 核心呼叫堆疊、就緒佇列、空閒記憶體鏈結串列。(2) 310。(3) Θ(1+n/m)。(4) 每節點左子樹鍵較小、右子樹鍵較大（互異鍵）。。</p>
 <p>(1) 堆疊儲存呼叫框架與返回位址；佇列可保存 RR 就緒工作；鏈結串列可管理可變長度的空閒區塊。(2) 完整括號為 (2+(3×4))+(((5×6)+7)×8)=14+296=310。(3) 假定每鍵等機率落入 m 個槽，且新查詢鍵的槽與已儲存鍵的槽獨立。每個已存鍵與未命中查詢落在同槽的機率 1/m，期望掃到 n/m 個節點，加一次雜湊和查槽為 Θ(1+n/m)。(4) 左右子樹也遞迴滿足條件，中序遍歷可輸出遞增鍵。若允許重複鍵須固定處理規則。</p>
@@ -52,9 +58,9 @@ Please prove that any comparison-based sorting algorithm requires O(n lg n) comp
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [Graph: 15%]
+<div class="transcript"><div class="original-text">3. [Graph: 15%]
 You are given the adjacency matrix of an undirected graph:
 
     A B C  D E  F S
@@ -70,9 +76,11 @@ Starting from node S, please answer the following questions.
 (1) Draw the corresponding graph. (3%)
 (2) Write down the sequence of nodes that you visit by using breadth-first search. If there are multiple choices to select nodes, just follow the alphabetical order. (4%)
 (3) Write down the sequence of nodes that you visit by using depth-first search. If there are multiple choices to select nodes, just follow the alphabetical order. (4%)
-(4) Show the sequence of edges added to the minimum spanning tree based on the Prim’s algorithm. Please use the edge weight to represent each edge in your answer. (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4) Show the sequence of edges added to the minimum spanning tree based on the Prim’s algorithm. Please use the edge weight to represent each edge in your answer. (4%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原卷的鄰接矩陣畫圖。從 S 以字母順序破同分，列出 BFS、DFS 訪問序。再列出 Prim 加入的邊權順序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> BFS：S,E,F,C,D,A,B。DFS：S,E,C,A,B,D,F。Prim：2,1,3,7,4,8，總權重 25。。</p>
 <p><a class="original-page" href="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1104_%E5%8A%A0%E6%AC%8A%E7%84%A1%E5%90%91%E5%9C%96.svg" target="_blank" rel="noopener"><img src="../%E8%A7%A3%E9%A1%8C%E5%9C%96/%E4%B8%AD%E5%B1%B1104_%E5%8A%A0%E6%AC%8A%E7%84%A1%E5%90%91%E5%9C%96.svg" alt="依鄰接矩陣繪出的加權無向圖" loading="lazy"></a></p>
@@ -82,16 +90,18 @@ Starting from node S, please answer the following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. [Advanced Data Structures: 15%]
+<div class="transcript"><div class="original-text">4. [Advanced Data Structures: 15%]
 (1) Please give the five properties of a binomial tree. (5%)
 (2) Consider a Fibonacci heap as follows:
 [Figure transcription: The roots, connected by a dashed line, are 9, 20, 40. A node followed by its children is 9: 26,19,25; 26: 28,48; 28: 37; 19: 32; 20: 23,41; 23: 54; 40: 43. No node is shown as marked.]
 The number in each node indicates its key value. Suppose that we decrease key 48 to 17 and then decrease key 37 to 7. Please show the final result of the revised heap. (5%)
-(3) Why does a B-tree can help reduce the cost of disk access? (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Why does a B-tree can help reduce the cost of disk access? (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>列出二項樹五個性質。依原圖的 Fibonacci heap 依序把鍵 48 降為 17、37 降為 7，畫出最終 heap。說明 B-tree 為何節省磁碟 I/O。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> Fibonacci heap 原圖無標記，依所有節點初始未標記作答。不同初始標記會改變 cascading cut。</p>
 <p><strong>答案：</strong> (1) Bₖ 有 2ᵏ 節點、高度 k、第 i 層 C(k,i) 個、根度數 k、根的孩子依序為 Bₖ₋₁,…,B₀。(2) 根 9、20、40、17、7，最小值 7。(3) 一個節點容納多鍵，高分支度降低需讀的頁數。。</p>
@@ -111,14 +121,16 @@ The number in each node indicates its key value. Suppose that we decrease key 48
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. [Process: 10%]
+<div class="transcript"><div class="original-text">5. [Process: 10%]
 (1) Please explain the five states of a process. (5%)
 (2) What is the risk of terminating a single thread by calling the exit() procedure in a multi-threading program? (2%)
-(3) Except for CPU utilization and throughput, please explain the three criteria to measure the performance of a process scheduling algorithm. (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Except for CPU utilization and throughput, please explain the three criteria to measure the performance of a process scheduling algorithm. (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>解釋五種行程狀態、以 exit() 結束單一執行緒的風險，以及 CPU 利用率與吞吐量以外三項排程評估指標。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 狀態為新建、就緒、執行、等待、終止。exit() 會終止整個行程。三項指標是周轉、等待、回應時間。。</p>
 <p>新建是 OS 正建立控制資訊；就緒是可執行但等 CPU；執行是正在用 CPU；等待是等 I/O 或事件；終止是執行已完成或已被結束。多執行緒行程若由某執行緒呼叫 exit()，其他執行緒的工作也會被終止。POSIX 若只退出呼叫者可用 pthread_exit，但需按共享資源約定做清理。周轉時間=完成−抵達，等待時間是留在就緒佇列的累積時間，回應時間是首次回應（排程題常用第一次取得 CPU）減抵達。</p>
@@ -127,14 +139,16 @@ The number in each node indicates its key value. Suppose that we decrease key 48
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. [File System and Disk: 10%]
+<div class="transcript"><div class="original-text">6. [File System and Disk: 10%]
 (1) Except for single-level and two-level directories, what are the three popular schemes to define the logical structure of directories? (3%)
 (2) Suppose that the range of a disk’s cylinders is [1, 200] and the disk head currently stops at cylinder 55. Let the disk queue contain the requests of blocks on cylinders {99, 187, 39, 124, 14, 131, 65, 70}. Please show how the disk head moves in the SSTF, SCAN, C-SCAN, and C-LOOK disk scheduling schemes. (6%)
-(3) What is a component unit of the distributed file system? (1%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) What is a component unit of the distributed file system? (1%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>列出單層與兩層以外三種目錄邏輯結構。磁柱範圍 [1,200]，起始 55，請求為 99,187,39,124,14,131,65,70，列出 SSTF、SCAN、C-SCAN、C-LOOK 的移動。解釋分散式檔案系統的 component unit。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷未給磁頭方向，因此 SCAN、C-SCAN、C-LOOK 均列往大及往小兩種。</p>
 <p><strong>答案：</strong> 目錄型態：樹狀、有向無環圖、一般圖。SSTF 路徑自 55 經 65、70、99、124、131、187、39、14。DFS 組件是可獨立放在一台主機的最小檔案集合。。</p>
@@ -153,16 +167,18 @@ CLOOK↓ 55→39→14→187→131→124→99→70→65           336</code></pre
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. [Memory: 15%]
+<div class="transcript"><div class="original-text">7. [Memory: 15%]
 (1) Let the time to search the TLB and to access memory is 25 ns and 95 ns, respectively. Supposing that the TLB has 80% hit ratio, what is the effective memory-access time? Notice that you have to give the calculation. (3%)
 (2) Please explain both external and internal fragmentation in memory allocation. (4%)
 (3) From the viewpoint of a process, what is thrashing? (2%)
 (4) What is memory-mapped I/O? Why do we need it? (3%)
-(5) Why can virtual memory speed up process creation? (3%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(5) Why can virtual memory speed up process creation? (3%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>算 TLB 查詢 25 ns、記憶體 95 ns、命中率 80% 的有效存取時間。說明外部與內部碎片、thrashing、memory-mapped I/O，以及虛擬記憶體如何縮短行程建立。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以串行 TLB 探查、單層頁表、無缺頁及命中後一次資料存取計算。</p>
 <p><strong>答案：</strong> 有效存取 139 ns。另以空間位置辨認兩種碎片，並說明缺頁、裝置映射、延遲載入和寫入時複製。。</p>
@@ -172,14 +188,16 @@ CLOOK↓ 55→39→14→187→131→124→99→70→65           336</code></pre
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. [Synchronization: 15%]
+<div class="transcript"><div class="original-text">8. [Synchronization: 15%]
 (1) Please explain the three synchronization mechanisms for threads to access a shared data item in UNIX systems. (6%)
 (2) Suppose that three processes P1, P2, and P3 respectively have timestamps 17, 25, and 30, and P2 currently holds a resource requested by both P1 and P3. Please give the results of wait-die and wound-wait schemes used to handle deadlocks. (4%)
-(3) Please explain how the two-phase locking protocol works to check the correctness of a non-serial schedule for atomic transactions. (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(3) Please explain how the two-phase locking protocol works to check the correctness of a non-serial schedule for atomic transactions. (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明 UNIX 執行緒存取共享資料的三種同步機制。P1、P2、P3 時戳為 17、25、30，P2 持有 P1、P3 要的資源，給出 wait-die 與 wound-wait 結果。說明 two-phase locking 如何保證非序列排程正確。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題面未指定 UNIX 版本或三種原語的範圍。詳解列三種共享資料存取工具，也說明常搭配的條件變數。</p>
 <p><strong>答案：</strong> 可用 mutex、read/write lock、semaphore。Wait-die：P1 等，P3 回滾。Wound-wait：P1 使 P2 回滾，P3 等。合法 2PL 排程具衝突可序列化性。。</p>

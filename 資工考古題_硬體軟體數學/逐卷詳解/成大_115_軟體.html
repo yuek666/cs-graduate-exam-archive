@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大115｜軟體逐題詳解</h1>
 <p>本卷共24題，已逐題分析全部題號。 其中22題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,15 +22,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QDSW1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大115軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qdsw1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. 卩 % 〕 A campus system stores device IDs. Each ID is a 6-bitbinary string. Giventhe following
+<div class="transcript"><div class="original-text">1. 卩 % 〕 A campus system stores device IDs. Each ID is a 6-bitbinary string. Giventhe following
 seven 6-bitkeys: 000001 , 000010 , 000011 , 001111 , 100000 , 1010u , 111110 一 Pleaseinsertthe 7
 keys intO an empty digital search tree intheorder givenabove. When searchmg forkey 001111 ,
 list thekeys visited onthe search path, in order.
-sw 止 keyl-&gt; y2 .</code></pre></details>
-<h3>3. 題目翻譯</h3>
+sw 止 keyl-&gt; y2 .</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>七個6位元鍵000001、000010、000011、001111、100000、101011、111110依序插入空的數位搜尋樹。搜尋001111時，依序列出經過的鍵，格式key1→key2→…。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：000001→000010→000011→001111。</strong>DST在內部節點直接儲存完整key；從根比較目前key，不同才依當層位元選左0或右1。這與所有key放葉端的trie不同。</p>
 <p>第一個key 000001放根。000010依第一位0放根的左子；000011先沿第一位0，再依第二位0放下一層；001111也先沿0、0，到第三層後第三位為1，放000011的右子。搜尋001111會按這條路徑訪問上述四個完整key，最後比對成功。不能將trie上的bit index當成本題要求輸出的key。</p>
@@ -37,16 +41,18 @@ sw 止 keyl-&gt; y2 .</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QDSW2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大115軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qdsw2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 、 [4 % 〕 (Continue Question 1 ) Buildthe compressed binarytrieforthe same seven 6-bitkeys. For
+<div class="transcript"><div class="original-text">2 、 [4 % 〕 (Continue Question 1 ) Buildthe compressed binarytrieforthe same seven 6-bitkeys. For
 each branchnode, define its t. Ⅳ &quot; r as thebit index used atthatnodeto choosethe le or right
 child. Theleftmostbit is index 1 and therightmostbit is index 6.Perform BFS starting fromthe
 root. Whenvisiting abranchnode, enqueuethe leftchildbefore the rightchild. Listthe t. Ⅳ &quot; r
 ofeachvisited branchnode inBFS order.
-Answerformat: bitNum1%1tNum2</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Answerformat: bitNum1%1tNum2</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用前題七鍵建立壓縮二元trie。每個分支節點bitNum為判斷左右的位元索引，最左1、最右6。從根BFS，左子先於右子入列，列各分支節點bitNum的BFS順序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：1,3,2,5,3,6。</strong>分支節點只保留該子集合下一個真正會分裂的bit，最左位編號1。</p>
 <div class="tablewrap"><table><thead><tr><th>BFS層</th><th>分支bitNumber（左先右後）</th><th>原因</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>將0開頭四把key與1開頭三把key分開。</td></tr><tr><td>2</td><td>3,2</td><td>左側以bit3分000xxx與001111；右側以bit2分10xxxx與111110。</td></tr><tr><td>3</td><td>5,3</td><td>000群以bit5分000001與00001x；10群以bit3分100000與101011。</td></tr><tr><td>4</td><td>6</td><td>剩下000010與000011以最後一位分開。</td></tr></tbody></table></div>
@@ -56,15 +62,17 @@ Answerformat: bitNum1%1tNum2</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QDSW3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大115軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qdsw3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. 卩 % 〕 A binary tree stores distinctkeys. Basedonthe followingpostorder and inordersequences,
+<div class="transcript"><div class="original-text">3. 卩 % 〕 A binary tree stores distinctkeys. Basedonthe followingpostorder and inordersequences,
 please listthe keys ofnodes at level 3 ofthe tree 丘 om le to right. Note thatthe root is at level l.
 · Postordersequence: AB C KD I GJH F E
 · Lnordersequence:ACBDKEIGFHJ
-A r fonnat: key y?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+A r fonnat: key y?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>互異鍵二元樹的後序為A B C K D I G J H F E，中序為A C B D K E I G F H J。根為第1層，列出第3層由左至右的鍵。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C,K,G,H。</strong>根位於level1，後序最後一個是E。中序在E左右分成ACBDK與IGFHJ，對應左、右子樹。</p>
 <p>左子樹的後序為ABCKD，根D；右子樹後序為IGJHF，根F。再由中序切割可得D的左右子為C、K，F的左右子為G、H，這四個節點即level3。完整結構可寫為：</p>
@@ -81,9 +89,9 @@ A r fonnat: key y?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號QDSW4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大115軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qdsw4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. 〔 4 % 亅 Forthenumber ofnodes = 15 , whatisthe maximumpossibleheight ofanAVLtree, and
+<div class="transcript"><div class="original-text">4. 〔 4 % 亅 Forthenumber ofnodes = 15 , whatisthe maximumpossibleheight ofanAVLtree, and
 what isthe maximumpossible height ofared-blacktree? Note thatthe rootis atlevel 1.
 Answerformat: Å 、 工 maxpösßibleheight=? Red-blacktree maxnossibleheight=t?
 、 單選題 ( 24 分 , 每題 3 分 ) : 本大題之答案請劃記於答案土 。 共有題組 A 和題
@@ -91,9 +99,11 @@ Answerformat: Å 、 工 maxpösßibleheight=? Red-blacktree maxnossibleheight=t
 A. Afirewall uses afastpre-checkbefore runmng an exact check. AII input mtegers arenon-negative.
 Youmustanswer Questions l*4basedon the programbelow.
 static n 工主 e u 主 n 廿 32 七 f1 (int x) { return ( u 主 nt32 一七 ) (x 8 ) ;
--static inline 主 t32 t f2 ( 丄 t x) ( return (uint32 t) ( (x / 2 )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+-static inline 主 t32 t f2 ( 丄 t x) ( return (uint32 t) ( (x / 2 )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>n=15節點，根在第1層，求AVL及紅黑樹各自可能的最大高度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：AVL最大5層；red-black tree最大6層。</strong>原卷以根為level1，答案是層數，若採根深度0會少1。</p>
 <p>AVL令N(h)為h層的最少節點數，N(0)=0、N(1)=1，N(h)=1＋N(h−1)＋N(h−2)，依序為0,1,2,4,7,12,20。15≥12但15&lt;20，因此最高5層；從12點最小5層AVL補上適當葉節點可達15點且維持5層。</p>
@@ -106,10 +116,10 @@ static n 工主 e u 主 n 廿 32 七 f1 (int x) { return ( u 主 nt32 一七 ) (
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QDS1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大115軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">編號 :
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">編號 :
 139
 第 2 頁 , 共 11 頁
 static inline 主 n 七 getl ( u 土 n 七 32 主 nt32 P) ( return (b &gt; &gt; p)
@@ -149,9 +159,11 @@ ifthe countis atleast2.
 10 14
 22
 6
-30</code></pre></details>
-<h3>3. 題目翻譯</h3>
+30</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>防火牆先以兩雜湊位元預篩再精確檢查，輸入非負。precheck(bits,x)主要用途為何？(A)兩位元避免碰撞所以是精確集合判斷；(B)可能誤判存在的機率式集合測試；(C)兩位元任一1即通過的OR規則；(D)把兩位元當計數且至少2才通過；(E)每值對應兩個獨特位元的直接索引。原C程式保持原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B。</strong>這是類似Bloom filter的成員預篩：將黑名單各key的f1、f2位置設成1，查詢時兩位皆為1才做exact_check。已加入的key不會被此位元表漏掉，但不同key可能碰撞而產生false positive。</p>
 <p>f1=x mod8、f2=floor(x/2) mod8，base={10,22}將bit2、3、5、6設1，bits=108=0x6C。precheck使用AND，不是任一bit為1即可；位元位置不唯一，兩個hash甚至可能落在同一位。預篩通過不代表必須封鎖，仍由exact_check精確判斷。</p>
@@ -162,9 +174,9 @@ ifthe countis atleast2.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大115軟體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號QDS2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大115軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qds2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 2. [3%] What is the program output for the following input?
 5
 10 14 22 6 30
@@ -176,9 +188,11 @@ e : 139
 1
 2
 1
-(E) None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用預篩C程式，base={10,22}，輸入n=5及10,14,22,6,30。問印出的精確檢查次數及封鎖次數；各數字選項依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：C，輸出3 2。</strong></p>
 <div class="tablewrap"><table><thead><tr><th>x</th><th>f1</th><th>f2</th><th>預篩</th><th>exact_check封鎖</th></tr></thead><tbody><tr><td>10</td><td>2</td><td>5</td><td>通過</td><td>是</td></tr><tr><td>14</td><td>6</td><td>7</td><td>不通過，bit7=0</td><td>不執行</td></tr><tr><td>22</td><td>6</td><td>3</td><td>通過</td><td>是</td></tr><tr><td>6</td><td>6</td><td>3</td><td>通過</td><td>否</td></tr><tr><td>30</td><td>6</td><td>7</td><td>不通過</td><td>不執行</td></tr></tbody></table></div>
@@ -188,13 +202,15 @@ e : 139
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QDS3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大115軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qds3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. [3%] For the current program (base = {IO, 22}), what is the smallest integer x such that
+<div class="transcript"><div class="original-text">3. [3%] For the current program (base = {IO, 22}), what is the smallest integer x such that
 precheck (bits n x) returns I and exact check (x) returns O?
-(E) 11</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) 11</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用base={10,22}的程式，找使precheck=1但exact_check=0的最小非負整數x。(A)4；(B)5；(C)6；(D)7；(E)其餘原列值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，x=5。</strong>當x=5時f1=5、f2=2，兩個bit都已設1，但5不是10或22，因此預篩通過、精確檢查失敗。</p>
 <p>證明最小還要排除0到4：0與1的f1未設；2、3的f2=1未設；4的f1=4未設。故5之前都無法通過預篩。不能只在選項中挑一個能碰撞的值而不檢查更小值。</p>
@@ -203,9 +219,9 @@ precheck (bits n x) returns I and exact check (x) returns O?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QDS4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大115軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qds4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. [3%] Assume the blacklist policy of the firewall changes and the blacklist becomes {10 , 14, 22}.
+<div class="transcript"><div class="original-text">4. [3%] Assume the blacklist policy of the firewall changes and the blacklist becomes {10 , 14, 22}.
 To correctly apply the new policy, which parts of the program must be updated?
 (A) base and exact_check
 (B) exact_check only
@@ -228,9 +244,11 @@ static int f1 (int x) {
 while (P [x] ! { P[x]
 return x;
 static int f2 (int x, int
-x=fI (x); y—f1 (Y) ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+x=fI (x); y—f1 (Y) ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>黑名單改成{10,14,22}，為正確實現新政策須更新哪些？(A)base與exact_check；(B)僅exact_check；(C)僅precheck；(D)precheck與base；(E)不必改。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，同時更新base與exact_check。</strong>base改成{10,14,22}，重建位元表後加入14需要的bit7；exact_check也必須加入x==14，才能實際封鎖它。</p>
 <p>若只改exact_check，14仍因bit7=0被precheck攔下，根本不會呼叫精確判斷；若只改base，雖然14能進精確檢查，但仍不會被認定在黑名單內。通用的precheck邏輯不需改。</p>
@@ -239,17 +257,19 @@ x=fI (x); y—f1 (Y) ;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QDS5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大115軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qds5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. [3%] Which description best matches what the program does to build the backbone?
+<div class="transcript"><div class="original-text">5. [3%] Which description best matches what the program does to build the backbone?
 (A) It starts from one vertex and repeatedly adds the cheapest edge that leaves the visited vertices.
 (B) It sorts all edges by cost, scans them in that order, and adds an edge only if it connects two
 different groups.
 (C) It visits vertices level by level using a queue and records a tree of visits.
 (D)lt repeatedly selects the closest vertex based on a distance array and updates distances.
-(E) It computes shortest paths between every pair of vertices, then selects edges from those paths.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) It computes shortest paths between every pair of vertices, then selects edges from those paths.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>校園建築為0至n−1節點、無向候選光纖邊(a,b)成本整數0≤w≤10⁹；同成本依(a,b)遞增。原C程式如何建骨幹？(A)由一點不斷加跨出已訪集合最便宜邊；(B)全邊按成本排序、僅連接不同群組才加；(C)佇列逐層訪問建樹；(D)依距離陣列反覆選最近點並更新；(E)先算全點對最短路再選邊。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B。</strong>程式以成本w排序全部邊，同成本再按(a,b)排序，掃描時用disjoint-set檢查兩端是否位於不同分量；只有合併成功才收邊。這正是Kruskal最小生成森林算法。</p>
 <p>A是從目前已訪頂點擴展的Prim特徵；C是BFS；D是Dijkstra；E是all-pairs shortest path。若原圖不連通，這份程式給最小生成森林而非能連起全圖的單棵樹，k會小於n−1。</p>
@@ -258,10 +278,10 @@ different groups.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QDS6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大115軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">編號 : 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">編號 : 139
 8 .
 第 5 頁 , 共 11 頁
 5 , 卩 % Which description bestmatches whatthe program does tO build the backbone?
@@ -325,9 +345,11 @@ removing it (and its incident backbone edges) disconnects the backbone• For th
 connected components inthe inputgraph (using all m edges)• Printthree integers in 0 e line:
 七 0 七 a 工 k c
 where c is thenumberofconnected components. Whichmodification is correct?
-(A)Addthe fo Ⅱ 0 g code rightbefore printf( … ), and change the printffomat:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A)Addthe fo Ⅱ 0 g code rightbefore printf( … ), and change the printffomat:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用光纖骨幹C程式，給定原文6節點11邊輸入，問輸出的總成本total及所選邊數k。完整邊表與數字選項保留於原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，16 5。</strong>依原圖數值，接受邊如下。</p>
 <div class="tablewrap"><table><thead><tr><th>掃描成本</th><th>邊</th><th>是否接受</th><th>累計成本</th></tr></thead><tbody><tr><td>1</td><td>3–5</td><td>是</td><td>1</td></tr><tr><td>2</td><td>1–4</td><td>是</td><td>3</td></tr><tr><td>3</td><td>0–2</td><td>是</td><td>6</td></tr><tr><td>4</td><td>0–1</td><td>是，合併{0,2}與{1,4}</td><td>10</td></tr><tr><td>5</td><td>1–2</td><td>否，兩端已同組</td><td>10</td></tr><tr><td>6</td><td>0–3</td><td>是，連入{3,5}</td><td>16</td></tr></tbody></table></div>
@@ -337,10 +359,10 @@ where c is thenumberofconnected components. Whichmodification is correct?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QDS7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大115軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">編號 : 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">編號 : 139
 8 .
 第 5 頁 , 共 11 頁
 5 , 卩 % Which description bestmatches whatthe program does tO build the backbone?
@@ -404,9 +426,11 @@ removing it (and its incident backbone edges) disconnects the backbone• For th
 connected components inthe inputgraph (using all m edges)• Printthree integers in 0 e line:
 七 0 七 a 工 k c
 where c is thenumberofconnected components. Whichmodification is correct?
-(A)Addthe fo Ⅱ 0 g code rightbefore printf( … ), and change the printffomat:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A)Addthe fo Ⅱ 0 g code rightbefore printf( … ), and change the printffomat:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用前題選出的骨幹，刪去某節點及其邊若使骨幹不連通，稱割點。前題資料的割點集合為何？各集合選項保留於原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，{0,1,3}。</strong>由前題MST得到邊{3–5,1–4,0–2,0–1,0–3}，是以0連向1、2、3，且1再連4、3再連5的樹。</p>
 <p>連通樹的非葉頂點恰為articulation points：移除0分成三塊；移除1會孤立4；移除3會孤立5。2、4、5是葉，移除後剩下部分仍連通。題目指定的是被選的backbone，不是原來有11條邊的完整輸入圖。</p>
@@ -417,10 +441,10 @@ where c is thenumberofconnected components. Whichmodification is correct?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p06.webp" alt="成大115軟體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號QDS8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大115軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
-<pre><code data-language="text">編號 : 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-6">PDF 第 6 頁的文字</a></p>
+<div class="original-text">編號 : 139
 8 .
 第 5 頁 , 共 11 頁
 5 , 卩 % Which description bestmatches whatthe program does tO build the backbone?
@@ -484,9 +508,9 @@ removing it (and its incident backbone edges) disconnects the backbone• For th
 connected components inthe inputgraph (using all m edges)• Printthree integers in 0 e line:
 七 0 七 a 工 k c
 where c is thenumberofconnected components. Whichmodification is correct?
-(A)Addthe fo Ⅱ 0 g code rightbefore printf( … ), and change the printffomat:</code></pre>
+(A)Addthe fo Ⅱ 0 g code rightbefore printf( … ), and change the printffomat:</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">編號 :
+<div class="original-text">編號 :
 139
 for(int 丄 = 0 , 1 &lt; n ; 主十十 ) {
 if ( fl ( 土 )
@@ -523,9 +547,11 @@ occasional find—max. Please select all that are c01Tect.
 (B)Aleftistheap is a good match forfrequentmeld anddelete-min•
 (C)An SMMHdirectly supports find-maxandfind-min efficiently.
 (D)AFibonacciheap supportsfind-maxin O(l)withoutany extrasfructure•
-) A leftistheap supportsfind-max in O(l)withoutexfra structure•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) A leftistheap supportsfind-max in O(l)withoutexfra structure•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>希望光纖程式再印原輸入圖（全部m條邊）的連通分量數c，輸出total k c。何項程式修改正確？(A)計算find(i)==i的根數；(B)原列以P[i]==−1計數的程式；(C)原列依S[i]計數的程式；(D)用n−k；(E)以上皆非。逐行程式條件照原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：單選選項待確認；A與D都正確。</strong>A計算f1(i)==i的數量，D計算P[i]==i的數量。原程式初始化P[i]=i，以根自指表示集合；union只把某根接到另一根，所以兩者都恰好計數根節點。</p>
 <p>對根i，f1(i)=i且P[i]=i；對非根i，f1只會回傳其真正根，不會回到i，P[i]也不等於i。因此兩個條件等價；path compression只縮短非根路徑，不改變哪些節點為根。原卷標示單選，不能合理地只取A而排除D。</p>
@@ -536,10 +562,10 @@ occasional find—max. Please select all that are c01Tect.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號QDS9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大115軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">編號 :
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<div class="original-text">編號 :
 139
 for(int 丄 = 0 , 1 &lt; n ; 主十十 ) {
 if ( fl ( 土 )
@@ -576,9 +602,11 @@ occasional find—max. Please select all that are c01Tect.
 (B)Aleftistheap is a good match forfrequentmeld anddelete-min•
 (C)An SMMHdirectly supports find-maxandfind-min efficiently.
 (D)AFibonacciheap supportsfind-maxin O(l)withoutany extrasfructure•
-) A leftistheap supportsfind-max in O(l)withoutexfra structure•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) A leftistheap supportsfind-max in O(l)withoutexfra structure•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>系統需插入、刪除、搜尋及找鍵x的前驅/後繼，選所有正確者。(A)紅黑樹最壞O(log n)；(B)二元堆最壞O(log n)；(C)B+樹平均O(1)；(D)AVL最壞O(log n)；(E)雜湊平均O(1)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、D。</strong>red-black tree及AVL都是平衡BST，依key搜尋時同時保存最後一個較小／較大候選即可求predecessor或successor，最壞O(log n)，key不在樹內也可處理。</p>
 <p>binary heap只提供父子heap順序，沒有左右子樹的key範圍，不能一般性以O(log n)由任意key找其前後鍵。B+tree也需先定位葉節點，並不是任意key平均O(1)；hashing的平均O(1)是精確key查找，不包含有序的前驅／後繼操作。</p>
@@ -587,17 +615,19 @@ occasional find—max. Please select all that are c01Tect.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號QDS10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p07.webp" alt="成大115軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qds10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">IO. [4%] A system needs apriority queue with: frequent meld (A, B) , frequent delete—min, and
+<div class="transcript"><div class="original-text">IO. [4%] A system needs apriority queue with: frequent meld (A, B) , frequent delete—min, and
 occasional find—max. Please select all that are correct.
 (A)A Fibonacci heap is a good match for frequent meld and delete-min.
 (B) A leftist heap is a good match for frequent meld and delete-min.
 (C) An SMMH directly supports find-max and find-min efficiently.
 (D)A Fibonacci heap supports find-max in 0(1) without any extra sfructure.
-(E) A leftist heap supports find-max in 0(1) without extra structure.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) A leftist heap supports find-max in 0(1) without extra structure.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>優先佇列常合併meld(A,B)、常刪最小、偶爾找最大，選正確者。(A)Fibonacci堆適合常合併及刪最小；(B)左式堆適合；(C)SMMH可直接有效找最大/最小；(D)Fibonacci堆無額外結構也可O(1)找最大；(E)左式堆無額外結構也可O(1)找最大。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、B、C。</strong>Fibonacci min-heap的meld為O(1)、delete-min為攤銷O(log n)；leftist min-heap的meld與delete-min皆為最壞O(log n)，因此兩者都適合題目列出的頻繁合併及刪最小。</p>
 <p>SMMH是symmetric min-max heap，直接維護兩端極值，可O(1)取得最小／最大，故C正確；這不表示C保證其meld也與Fibonacci heap一樣快。一般單端Fibonacci或leftist min-heap只保證最小值在根，最大值可能分散於許多葉端，沒有額外結構時不能O(1)找最大，故D、E錯。</p>
@@ -607,9 +637,9 @@ occasional find—max. Please select all that are correct.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QDS11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大115軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qds11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">II . [4%] A database index is stored on disk. Minimizing disk 1/0 is important. Fan-out means the
+<div class="transcript"><div class="original-text">II . [4%] A database index is stored on disk. Minimizing disk 1/0 is important. Fan-out means the
 maximum number of children of a node. Please select all that are correct.
 (A) A B-tree is suitable for disk because a node can store many keys and child pointers in one disk
 page/block. This gives high fan-out and small height (few page reads).
@@ -621,9 +651,11 @@ sequential scan on disk.
 (E) For disk-based indexes, a red-black tree usually needs more page reads than a B-tree[B+ tree when
 searching for a key, because the tree is taller.
 Part 11. (50%)
-(10 h , , 1 h): &#x27; o</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(10 h , , 1 h): &#x27; o</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>磁碟索引須降低I/O，fan-out是每節點最多子女數，選所有正確者。(A)B樹單頁多鍵與子指標，高分支低樹高、少讀頁；(B)紅黑樹分支2所以少讀頁；(C)B+樹同樣因高分支低樹高適合磁碟；(D)B+樹葉可串接以快速範圍掃描；(E)紅黑樹通常較高，查鍵比B/B+樹多讀頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、C、D、E。</strong>B-tree/B+tree將許多key與child pointers放在一個page，fan-out大，樹較矮，可減少一次查找需讀的磁碟page數。B+tree的葉端鏈結適合從定位到的起點順序做range scan。</p>
 <p>red-black tree的fan-out只有2，相同key數通常較高；若節點各散落磁碟，需更多page reads，故B所說「fan-out2降低讀頁數」正好相反，E的比較才對。這是磁碟索引的典型配置比較，不是說把整棵RB樹全部放記憶體後仍一定每節點都要讀磁碟。</p>
@@ -632,10 +664,10 @@ Part 11. (50%)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QALG12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大115軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 · 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<div class="original-text">編號 · 139
 第 7 頁 , 共 11 頁
 ll. [4 % 〕 Adatabase mdex is stored on disk• MmimizingdiskI/O is important• Fan-outmeansthe
 maximumnumber ofchildren ofanode. Please select allthat are
@@ -668,9 +700,11 @@ the itemwiththehighestvalue-to-weightratio first•
 J6&#x27;. 【 2 % 亅 Supposeaproblemcalled &#x27;Robot-Path-Planning&quot; is aknownNP-Completeproblem• Toprovethata
 relatednewproblem &quot;3-SAT&quot; is alsoNP-Complete, we must demonstrate that &quot;3-SAT&quot; is inNP&#x27; andwe must
 construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Path-Planning&#x27;
-(A) True (B)False</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) True (B)False</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>是非：T(n)=50n²+200n log n+10⁶，稱T(n)=O(n²)在數學上是否正確？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，True。</strong>T(n)=50n²＋200nlog n＋10⁶，因log n=O(n)、固定常數也為O(n²)，所以T(n)=O(n²)，甚至Θ(n²)。</p>
 <p>例如對log底2且n≥2，log₂n≤n，T(n)≤250n²＋10⁶≤1,000,250n²，符合存在固定c、n₀的大O定義。常數10⁶可能主導小輸入，卻不改變n趨近無限時的階數。</p>
@@ -679,10 +713,10 @@ construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Pa
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QALG13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大115軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 · 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<div class="original-text">編號 · 139
 第 7 頁 , 共 11 頁
 ll. [4 % 〕 Adatabase mdex is stored on disk• MmimizingdiskI/O is important• Fan-outmeansthe
 maximumnumber ofchildren ofanode. Please select allthat are
@@ -715,9 +749,11 @@ the itemwiththehighestvalue-to-weightratio first•
 J6&#x27;. 【 2 % 亅 Supposeaproblemcalled &#x27;Robot-Path-Planning&quot; is aknownNP-Completeproblem• Toprovethata
 relatednewproblem &quot;3-SAT&quot; is alsoNP-Complete, we must demonstrate that &quot;3-SAT&quot; is inNP&#x27; andwe must
 construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Path-Planning&#x27;
-(A) True (B)False</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) True (B)False</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>是非：停機問題不可判定，比NP中問題更難且為NP-hard，所以可正確分類為NP-complete。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，False。</strong>NP-complete需要同時屬於NP與NP-hard。Halting problem不可判定，因此不在NP；NP問題可枚舉有限長度的多項式證書並檢查，總能在有限時間作出決定，儘管枚舉可能是指數時間。</p>
 <p>Halting problem可以是NP-hard：例如把SAT實例映射到一個搜尋所有assignment、找到滿足者才停機的程式，映射產生程式的大小與時間為多項式，有解才停機。但NP-hard本身不保證在NP，故原敘述最後推成NPC是錯的。判斷NP-hard要靠歸約，不可只說口語上的「比較難」便當證明。</p>
@@ -726,10 +762,10 @@ construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Pa
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QALG14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大115軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 · 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<div class="original-text">編號 · 139
 第 7 頁 , 共 11 頁
 ll. [4 % 〕 Adatabase mdex is stored on disk• MmimizingdiskI/O is important• Fan-outmeansthe
 maximumnumber ofchildren ofanode. Please select allthat are
@@ -762,9 +798,11 @@ the itemwiththehighestvalue-to-weightratio first•
 J6&#x27;. 【 2 % 亅 Supposeaproblemcalled &#x27;Robot-Path-Planning&quot; is aknownNP-Completeproblem• Toprovethata
 relatednewproblem &quot;3-SAT&quot; is alsoNP-Complete, we must demonstrate that &quot;3-SAT&quot; is inNP&#x27; andwe must
 construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Path-Planning&#x27;
-(A) True (B)False</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) True (B)False</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>是非：判定問題在NP，表示給定特定候選解，可用確定性多項式時間演算法驗證其正確性。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，True。</strong>若決定問題L∈NP，存在確定性多項式時間verifier V及多項式p，使x∈L當且僅當存在長度≤p(‖x‖)的證書y，令V(x,y)接受。</p>
 <p>因此在給定合適編碼的候選證書時，可在輸入長度的多項式時間驗證。這不表示能在多項式時間自己找出證書，也不表示每個任意長度的物件都能忽略讀取長度地立刻驗證；題目的candidate solution依NP定義解讀為多項式長度證書。</p>
@@ -773,10 +811,10 @@ construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Pa
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QALG15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大115軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 · 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<div class="original-text">編號 · 139
 第 7 頁 , 共 11 頁
 ll. [4 % 〕 Adatabase mdex is stored on disk• MmimizingdiskI/O is important• Fan-outmeansthe
 maximumnumber ofchildren ofanode. Please select allthat are
@@ -809,9 +847,11 @@ the itemwiththehighestvalue-to-weightratio first•
 J6&#x27;. 【 2 % 亅 Supposeaproblemcalled &#x27;Robot-Path-Planning&quot; is aknownNP-Completeproblem• Toprovethata
 relatednewproblem &quot;3-SAT&quot; is alsoNP-Complete, we must demonstrate that &quot;3-SAT&quot; is inNP&#x27; andwe must
 construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Path-Planning&#x27;
-(A) True (B)False</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) True (B)False</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>是非：0/1背包可用每次先選價值/重量比最高項目的貪婪法得到最優解。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，False。</strong>反例：容量50，三物品(重量,價值)分別為(10,60)、(20,100)、(30,120)，價重比6、5、4。</p>
 <p>依比例先取10再取20，剩容量20放不下30，總值160；但取20與30，總重50、總值220，更佳。因此該貪婪不保證0/1背包最優。可分割物品的fractional knapsack才可用此比例策略保證最佳，兩者的限制不同。</p>
@@ -820,10 +860,10 @@ construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Pa
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QALG16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p08.webp" alt="成大115軟體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 · 139
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<div class="original-text">編號 · 139
 第 7 頁 , 共 11 頁
 ll. [4 % 〕 Adatabase mdex is stored on disk• MmimizingdiskI/O is important• Fan-outmeansthe
 maximumnumber ofchildren ofanode. Please select allthat are
@@ -856,9 +896,11 @@ the itemwiththehighestvalue-to-weightratio first•
 J6&#x27;. 【 2 % 亅 Supposeaproblemcalled &#x27;Robot-Path-Planning&quot; is aknownNP-Completeproblem• Toprovethata
 relatednewproblem &quot;3-SAT&quot; is alsoNP-Complete, we must demonstrate that &quot;3-SAT&quot; is inNP&#x27; andwe must
 construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Path-Planning&#x27;
-(A) True (B)False</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) True (B)False</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>是非：已知Robot-Path-Planning為NP完全，為證新問題3-SAT為NP完全，應證3-SAT∈NP並構造3-SAT至Robot-Path-Planning的多項式歸約。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，False。</strong>已知Robot-Path-Planning為NP-complete，要以它證明3-SAT為NP-hard，所需方向是Robot-Path-Planning≤p3-SAT，並另外證明3-SAT∈NP。</p>
 <p>理由：若新問題3-SAT能解，沿這個歸約就能解已知困難的Robot問題，才可把困難性傳過去。原題3-SAT≤pRobot只說Robot至少和3-SAT一樣難，不能用已知Robot困難來反推3-SAT困難。雖然3-SAT本來確實是NPC，原敘述提出的證明方向仍錯。</p>
@@ -867,17 +909,19 @@ construct a polynomial-time reduction 丘 om &quot;3-SAT&quot; tO &quot;Robot-Pa
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第9頁，請依本節題號QALGW1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p09.webp" alt="成大115軟體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qalgw1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 1 ) 〔 3 % 〕 Analyze the Surface Scan(n) function and determine itstime complexityusing @-notation•
+<div class="transcript"><div class="original-text">( 1 ) 〔 3 % 〕 Analyze the Surface Scan(n) function and determine itstime complexityusing @-notation•
 Time complexity:
 ( 2 ) 卩 % 1 Write downtherecurrencerelation forthe runningt1meT(n) Of R Ⅰ Voxel—Process(n).
 ( 3 ) 卩 % 21a1 ) ze theasymptotic 0 h rate Ofthe algorithm, and determinethe overall asymptotictight
 bound(@) fortherunning time OfMRl Voxel Process(n). Please write downyour calculationprocess•
 CaIculation process :
-Overall asymptotictightbound:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Overall asymptotictightbound:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>MRI立方資料邊長n、n為2冪。原偽碼SurfaceScan外迴圈n次、內迴圈100次，Read_Pixel為常數時間；MRI_Voxel_Process在n≤1結束，否則先呼叫SurfaceScan n次，再遞迴8個n/2子問題。(1)求SurfaceScan的Θ時間；(2)寫主程序T(n)遞迴；(3)推導主程序緊確Θ界並寫計算。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(1)Θ(n)；(2)T(n)=8T(n/2)＋Θ(n²)，T(1)=Θ(1)；(3)Θ(n³)。</strong></p>
 <p>SurfaceScan的i跑n次，j只跑固定100次，Read_Pixel耗時常數，故100n次操作為Θ(n)，不能把j的100誤看成n。MRI非遞迴部分再用k跑n次SurfaceScan，工作為Θ(n²)；x,y,z各有2值，合計2³=8次n/2的遞迴。</p>
@@ -889,9 +933,9 @@ Overall asymptotictightbound:</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p09.webp" alt="成大115軟體原卷第9頁" loading="lazy"></a></p>
 <p>原卷PDF第10頁，請依本節題號QALGW2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p10.webp" alt="成大115軟體原卷第10頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qalgw2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 9 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 9 頁〕
 2. 卩 0 % 〕 You are aprocess engineermanagmga criticalLithographY Machine, Themachinehas astrict
 Thermal Constraint:
 Constraint: Youcannot scheduleproduction fortwo consecutive shifts• lfShiR i is active Shift i
@@ -942,9 +986,11 @@ TotalValuewithS7:
 performancemachine. This machine generates significantlymoreheat, SO the safety constraintisupdated:
 New Constraint: After anyactive shift, themachine mustcooldownforTWO consecutive shifts
 Let 丆 bethemaximum value achievable considering shiftsup t0 andlet bethe value 0fShift
-Pleasewrite dO 、 Ⅵ 〕 止 e complete Recurrence Relation (Mathemaücal Equation) for</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Pleasewrite dO 、 Ⅵ 〕 止 e complete Recurrence Relation (Mathemaücal Equation) for</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>微影機不能連續兩班生產，選班後相鄰兩班須閒置。13班價值依序45,95,45,35,85,45,40,85,65,65,40,35,90。(1)選最大總價值的班次並求總值；(2)S7（40）必選時再求最大排程及總值；(3)新機選一班後須冷卻兩班，令Fᵢ為前i班最大值、vᵢ為班價值，寫完整遞迴。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(1){S2,S5,S8,S10,S13}，420；(2)強制S7時取{S2,S5,S7,S9,S11,S13}，415；(3)兩班冷卻改為Tᵢ=max(Tᵢ₋₁,Vᵢ＋Tᵢ₋₃)。</strong></p>
 <p>原限制每次工作後要空一班。令Dᵢ為前i班的最大值，Dᵢ=max(Dᵢ₋₁,Vᵢ＋Dᵢ₋₂)，對i≤0定Dᵢ=0。前者不選i，後者選i並排除i−1。</p>
@@ -959,9 +1005,9 @@ Pleasewrite dO 、 Ⅵ 〕 止 e complete Recurrence Relation (Mathemaücal Equa
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p10.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p10.webp" alt="成大115軟體原卷第10頁" loading="lazy"></a></p>
 <p>原卷PDF第11頁，請依本節題號QALGW3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p11.webp" alt="成大115軟體原卷第11頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qalgw3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 10 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 10 頁〕
 3. 卩 0 % 亅 You are analyzingthe routmg latencies foraconstellationof4 satellites (NOdes A, B, C,D). BelOW
 isthe adjacency listwiththe latency between specificnodes:
 AdjacencyList:
@@ -993,9 +1039,11 @@ D 今 … 今 B).
 FinaI shortestpath cost:
 FinaI path logic:
 (b) 〔 2 % 〕 statethe asymptotic Time Complexity Ofthis algorithm•
-· Time Comp1exity:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+· Time Comp1exity:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有向衛星網路A→B:10、A→C:−5、C→B:4、B→D:5、D→C:2、D→A:3，需分析網路供後續有效查最短路。(1)選最適合的標準演算法並指出圖特性，至少解釋另一常見算法為何失敗/不合適；(2)依A/B/C/D順序寫初始4×4距離矩陣，無邊∞、自身0；(3)求D至B最後成本並追路徑，寫演算法時間複雜度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：Floyd–Warshall；D到B最短成本2，路徑D→A→C→B；時間Θ(V³)。</strong>題目要求4×4初始距離矩陣與網路查詢前處理，故全點對算法最貼合；有A→C的負邊，不能直接用標準Dijkstra的已定案不再更新規則。</p>
 <p>順序A,B,C,D，初始與最後矩陣如下：</p>
@@ -1013,9 +1061,9 @@ FinaI path logic:
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p11.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p11.webp" alt="成大115軟體原卷第11頁" loading="lazy"></a></p>
 <p>原卷PDF第12頁，請依本節題號QALGW4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p12.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94_p12.webp" alt="成大115軟體原卷第12頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E8%BB%9F%E9%AB%94/qalgw4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 11 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 11 頁〕
 4. 卩 0 % 亅 Youare optimizing the core engine ofanimageeditingtool called &quot;SmartLasso&#x27;i• Thetoolhe1ps
 users extract objectsbyautomatically findingthe bestboundarybetween a StartPixel (S) and aTarget Pixel
 Theimage is represented as a grldofpixels• Eachpixelhas an associated &quot;Energy COSt&quot; (representinghigh-
@@ -1059,9 +1107,11 @@ operation in bOth cases :
 Case 1 : Youuse asimple Unsorted Arrayto storethe candidatepixels, thetime complexity for
 Extract-Min is:
 Case2: Youswitchto a BinaryMin-Heap to storethe candidatepixels,thetime complexity 「 for
-Extract-Min is:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Extract-Min is:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Smart Lasso像素格只許上下左右，成本為路徑經過像素能量總和（不含S、含T，T=0），座標左上(0,0)，同價優先右→下→上→左；完整能量矩陣依原文。(1)每步不預看、選立即相鄰最低能量而朝目標移動，追其S至T路徑及總成本；(2)改為保證累積總成本絕對最小，追最優路徑及總成本；(3)4K圖有N像素，Open Set反覆取出累積成本最小者成瓶頸，比較未排序陣列與二元最小堆的Extract-Min大O時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：第(1)小題的貪婪移動限制待確認。</strong>若把「get closer」定為每步嚴格減少到T的Manhattan距離，答案為27；第(2)四方向最佳路徑成本22；第(3)Extract-Min分別為O(N)、O(log N)。</p>
 <p>(1)T在右下(3,4)，嚴格接近只容許向右或向下，每步選下一格能量較小者；同值依Right優先。可得</p>

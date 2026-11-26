@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正103｜軟體設計逐題詳解</h1>
 <p>本卷共12題，已逐題分析全部題號。 其中10題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/103/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -22,12 +24,12 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p01.webp" alt="中正103軟體設計原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正103軟體設計原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(20%) Multiple-choice questions (單選題).
+<div class="transcript"><div class="original-text">(20%) Multiple-choice questions (單選題).
  
 1.1. (5%) Consider the following C++ code.
- </code></pre>
+ </div>
 <p>#include &lt;iostream&gt; using namespace std;</p>
 <p>class Copied { public: int* num; int len;</p>
 <p>Copied (int length) { num = new int[100]; for (int i = 0; i &lt; 100; i++) num[i] = i; len = 100; }</p>
@@ -66,9 +68,11 @@ What is printed by the cout statements in main?
 (d) declare the class as polymorphic
 (e) (a) and (b)
 (f) (a) and (c)
-(g) (a) and (e)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(g) (a) and (e)</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四小題。(1.1) 使用原版 C++ 拷貝建構式，問修改 n2.num[0] 後印出的兩個值。(1.2) 改成逐元素複製版本後，再問輸出。(1.3) 函式原型可省略什麼？(1.4) C++ 透過基底類別表現執行期多型需要哪些條件？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 1.2 的「Continue the problem 1.3」依上文實際指 1.1；1.4 選項 (e)、(g) 重疊，且泛稱 polymorphism 時也包含靜態多型。</p>
 <p><strong>答案：</strong> 1.1 (a) 50,50；1.2 (b) 50,0；1.3 (a)；1.4 命題預期 (e)，(g) 字面上等價。。</p>
@@ -78,19 +82,21 @@ What is printed by the cout statements in main?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p02.webp" alt="中正103軟體設計原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) The GNU C compiler supports an extension to ANSI C called “statement expressions,” which allows any compound statement to be treated an expression by enclosing it in parentheses. For example, we can write
- </code></pre>
+<div class="transcript"><div class="original-text">(10%) The GNU C compiler supports an extension to ANSI C called “statement expressions,” which allows any compound statement to be treated an expression by enclosing it in parentheses. For example, we can write
+ </div>
 <p>#define maxint (a, b) ({int a1 = (a), b1 = (b); a1&gt;b1 ? a1 : b1;})</p>
 <pre><code data-language=""> 
 Compare this to the more usual C definition
  </code></pre>
 <p>#define max (a, b) ((a) &gt; (b) ? (a) : (b))</p>
 <pre><code data-language=""> 
-Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two macros behave differently, which one is probably a better definition, and explain why.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two macros behave differently, which one is probably a better definition, and explain why.</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>GNU C 的 statement expression 可把區塊當運算式。比較傳統條件運算式巨集 max 與先存暫存變數的 maxint。傳入 i++、j++ 時有何差異，何者較好？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷在巨集名與參數括號間有空白，照抄時是物件式巨集。以上比較依題意修正。</p>
 <p><strong>答案：</strong> 對此例，修正巨集空白後的 maxint 較佳，每個實參只求值一次。。</p>
@@ -100,14 +106,16 @@ Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正103軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) The following C function converts a string of lowercase characters into uppercase characters. For example, it will convert “abc” into “ABC”. The parameter str is the string. Fill in the missing expressions in (1) and (2).
- </code></pre>
+<div class="transcript"><div class="original-text">(6%) The following C function converts a string of lowercase characters into uppercase characters. For example, it will convert “abc” into “ABC”. The parameter str is the string. Fill in the missing expressions in (1) and (2).
+ </div>
 <p>void lower2upper(char str[]) { int i = 0; while (____(1)____) { str[i] = str[i] + ____(2)____; i++; } }</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>函式將小寫字串改成大寫，像 abc → ABC。填兩個運算式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) str[i] != &#x27;\0&#x27;；(2) (&#x27;A&#x27; - &#x27;a&#x27;)。。</p>
 <p>對 ASCII 或大小寫字母差固定的字元集，每個小寫字母加同一差值就成對應大寫。遇 &#x27;\0&#x27; 停止，終止字元不被改寫。輸入若不限小寫字母或需支援其他字元集，可改用 toupper((unsigned char)str[i])。</p>
@@ -116,14 +124,16 @@ Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正103軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) The following C function transposes a 3 × 3 array of integers. For example, it will trnaspose {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}} into {{1, 4, 7}, {2, 5, 8}, {3, 6, 9}}. The parameter m is the array. Fill in the missing expressions in (1) ~ (8).
- </code></pre>
+<div class="transcript"><div class="original-text">(8%) The following C function transposes a 3 × 3 array of integers. For example, it will trnaspose {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}} into {{1, 4, 7}, {2, 5, 8}, {3, 6, 9}}. The parameter m is the array. Fill in the missing expressions in (1) ~ (8).
+ </div>
 <p>void transpose(int (*m)[3]) { int i, j, t; for (i = ___(1)___; i &lt; ___(2)___; i++) { for (j = ___(3)___; j &lt; ___(4)___; j++) { t = m[i][j]; m[(5)][(6)] = m[(7)][(8)]; m[j][i] = t; } } }</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 3×3 整數陣列原地轉置，補完八個空格。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1) 0、(2) 3、(3) i+1、(4) 3、(5) i、(6) j、(7) j、(8) i。。</p>
 <p>只走 i&lt;j，對每對對稱元素先保留 m[i][j]，把 m[j][i] 移進去，再將保留值放到 m[j][i]。每對只交換一次，對角線不必動；若兩個迴圈都走整張表會交換兩次而還原。</p>
@@ -132,14 +142,16 @@ Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正103軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(6%) Complete the following C function that sums the elements of a one-dimensional array of integers. The parameter m is the array and the parameter n is the size of the array. You need to use the pointer notation to access the array.
- </code></pre>
+<div class="transcript"><div class="original-text">(6%) Complete the following C function that sums the elements of a one-dimensional array of integers. The parameter m is the array and the parameter n is the size of the array. You need to use the pointer notation to access the array.
+ </div>
 <p>int sum(int *m, int n) { ... }</p>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>完成一維整數陣列加總，m 指向陣列，n 是長度，必須用指標語法存取。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 以 *(m+i) 讀第 i 個元素。。</p>
 <p>假設 n≥0、陣列有效、每次累加都可用 int 表示：</p>
@@ -156,15 +168,17 @@ Consider passing expressions max(i++, j++) and maxint(i++, j++), where these two
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正103軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Suppose that the postorder traversal of a binary tree T is
+<div class="transcript"><div class="original-text">(5%) Suppose that the postorder traversal of a binary tree T is
 A D B C F E
 and the inorder traversal of T is
 A D B E F C
-What is the preorder traversal of T?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+What is the preorder traversal of T?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>二元樹後序是 A D B C F E、中序是 A D B E F C，求前序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> E B D A F C。。</p>
 <p>後序末尾 E 是根。中序把它切成左 A,D,B 和右 F,C。左子樹後序 A,D,B，根 B；B 的左子樹根 D，且 D 的左孩子為 A。右子樹後序 C,F，根 F，C 在中序的右側。由根、左、右依序列出即為答案。</p>
@@ -173,14 +187,16 @@ What is the preorder traversal of T?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正103軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(7%) Quicksort:
+<div class="transcript"><div class="original-text">(7%) Quicksort:
 (a) (5%) Please write a C function to do quicksort on an array of integers.
 (b) (1%) What is the worst case time complexity of quicksort algorithm?
-(c) (1%) Please describe a method to avoid the worst case.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (1%) Please describe a method to avoid the worst case.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 用 C 寫整數陣列快速排序。(b) 最壞時間。(c) 說明避免最壞情況的一種方法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 普通快速排序最壞 Θ(n²)；可採 introsort 保證 O(n log n)。。</p>
 <p>下例以閉區間 [lo,hi] 排序，空陣列用 hi=-1：</p>
@@ -210,11 +226,13 @@ void quicksort(int a[], int lo, int hi) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正103軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Please write a C function to search on a Binary Search Tree. Each node of the tree has a field named &#x27;key&#x27; which is a string with at most 32 bytes. The return value is a pointer to the matched node if there is a match. The return value is NULL if there is no match.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(8%) Please write a C function to search on a Binary Search Tree. Each node of the tree has a field named &#x27;key&#x27; which is a string with at most 32 bytes. The return value is a pointer to the matched node if there is a match. The return value is NULL if there is no match.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以 C 對 BST 搜尋至多 32 位元組的字串鍵。命中回傳節點指標，未命中回傳 NULL。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 以 strcmp 決定往左或往右。。</p>
 <p>用 33 個 char 保留最多 32 個內容位元組與終止字元，且樹的排序也用 strcmp：</p>
@@ -240,14 +258,16 @@ Node *search(Node *node, const char *key) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正103軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(7%) Bellman-Ford and Dijkstra algorithms have been well-known for finding the Single-Source Shortest paths in a graph. Briefly answer the following questions.
+<div class="transcript"><div class="original-text">(7%) Bellman-Ford and Dijkstra algorithms have been well-known for finding the Single-Source Shortest paths in a graph. Briefly answer the following questions.
 (a) (2%) Which algorithm(s) can be applied on graphs with negative edge?
 (b) (2%) Which algorithm(s) is able to detect negative cycle?
-(c) (3%) Given a directed acyclic graph, is there any way to run faster than the above two algorithms?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (3%) Given a directed acyclic graph, is there any way to run faster than the above two algorithms?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較 Bellman–Ford 和 Dijkstra：(a) 哪個支援負邊？(b) 哪個能偵測負環？(c) DAG 上有沒有更快的方法？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a)、(b) Bellman–Ford；(c) 拓樸排序加一次鬆弛，O(V+E)。。</p>
 <p>Bellman–Ford 可處理負邊，沒有可達負環時得到有限的最短距離。做 |V|−1 輪鬆弛後，如果還有從有限距離的頂點發出的邊可鬆弛，表示從源點可達的負環。要偵測全圖可接一個零邊超源。Dijkstra 的已定案距離依賴非負邊。DAG 按拓樸順序走，每一條邊只需從前驅向後繼鬆弛一次，負權也可以。</p>
@@ -256,16 +276,18 @@ Node *search(Node *node, const char *key) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正103軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) All-Pairs Shortest Paths
+<div class="transcript"><div class="original-text">(8%) All-Pairs Shortest Paths
  
 [Edges read from the original graph: 1→2 (2), 1→3 (3), 2→4 (1), 3→2 (−2), 3→4 (1), 4→1 (2).]
  
 (a) (4%) Compute the lengths of all-pairs shortest paths in this graph using the Floyd-Warshall algorithm.
-(b) (4%) Briefly describe the transformation process in the Johnson’s algorithm which converts the negative edge weights into positive weights without affecting the shortest path solution between any two nodes.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) Briefly describe the transformation process in the Johnson’s algorithm which converts the negative edge weights into positive weights without affecting the shortest path solution between any two nodes.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 用 Floyd–Warshall 求圖上所有有序點對的最短路長。(b) 說明 Johnson 如何調整負邊權重而保持任兩點的最短路徑。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 最終四列為 [0,1,3,2]、[3,0,6,1]、[1,−2,0,−1]、[2,3,5,0]。。</p>
 <p>以對角 0、無邊 ∞ 初始化。對 k=1 到 4 更新 d[i,j]←min(d[i,j],d[i,k]+d[k,j])。例如 k=2 給 d[3,4]=−1，k=3 給 d[1,2]=1、d[1,4]=2，k=4 給 d[2,1]=3、d[2,3]=6、d[3,1]=1。Johnson 加零邊超源，Bellman–Ford 得 h=(0,−2,0,−1)。每邊改為 w′(u,v)=w(u,v)+h(u)−h(v)≥0，因 h(v)≤h(u)+w(u,v)。沿任一路徑中間 h 抵銷，只差 h(s)−h(t)，所以保留最短路徑。Dijkstra 算出的 d′ 減 h(s) 加 h(t) 可還原原距離；原題的 positive 應理解為允許 0 的非負。</p>
@@ -274,10 +296,10 @@ Node *search(Node *node, const char *key) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正103軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Consider the following procedure for sorting an array of numbers. Give a loop invariant which can be used to prove its correctness.
- </code></pre>
+<div class="transcript"><div class="original-text">(5%) Consider the following procedure for sorting an array of numbers. Give a loop invariant which can be used to prove its correctness.
+ </div>
 <p>procedure Sort(A)</p>
 <ol>
 <li>for j=2 to length(A)</li>
@@ -289,9 +311,11 @@ Node *search(Node *node, const char *key) {
 <li>        A[i+1]=key</li>
 <li>return</li>
 </ol>
-<pre><code data-language=""></code></pre></details>
-<h3>3. 題目翻譯</h3>
+<pre><code data-language=""></code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給出插入排序的迴圈不變量，並用它證明題示程式正確。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 每次外迴圈開始時，A[1..j−1] 已排序，且是原始前 j−1 項的排列。。</p>
 <p>初始化 j=2 時單元素前綴已排序。每輪把 key 先取出，將比它大的既有前綴元素由右向左順次右移，再把 key 放進空位，得到原前 j 項的有序排列，維持不變量。j 到 n+1 時，已排序前綴就是整個陣列。</p>
@@ -300,9 +324,9 @@ Node *search(Node *node, const char *key) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正103軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_103_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Consider a chain of n matrix A₁, A₂, ⋯, Aₙ, where the dimension of Aᵢ is dᵢ₋₁ × dᵢ.
+<div class="transcript"><div class="original-text">(10%) Consider a chain of n matrix A₁, A₂, ⋯, Aₙ, where the dimension of Aᵢ is dᵢ₋₁ × dᵢ.
 Assume the number of multiplications to compute Aᵢ × Aᵢ₊₁ is dᵢ₋₁ · dᵢ · dᵢ₊₁. Let m[i,j] denote the minimum number of multiplications to compute the product of the subchain Aᵢ × Aᵢ₊₁ × ⋯ Aⱼ.
 (a) (5%) Give the recursive formula for m[i,j].
 (b) (5%) Show, step by step, how to use your recursive formula to compute m[1,6] from the following tables for computing m[i,j].
@@ -318,9 +342,11 @@ Assume the number of multiplications to compute Aᵢ × Aᵢ₊₁ is dᵢ₋₁
 | 3 | — | — | 0 | 750 | 2,500 | 5,375 |
 | 4 | — | — | — | 0 | 1,000 | 3,500 |
 | 5 | — | — | — | — | 0 | 5,000 |
-| 6 | — | — | — | — | — | 0 |</code></pre></details>
-<h3>3. 題目翻譯</h3>
+| 6 | — | — | — | — | — | 0 |</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Aᵢ 的維度是 dᵢ₋₁×dᵢ。m[i,j] 是相乘 Aᵢ 到 Aⱼ 所需最少純量乘法次數。(a) 寫遞迴式。(b) 利用表內資料逐個分割點算 m[1,6]。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> m[1,6]=15,125，最後在 A₃ 與 A₄ 之間分割。。</p>
 <p>m[i,i]=0；i&lt;j 時，m[i,j]=minᵢ≤ₖ&lt;ⱼ(m[i,k]+m[k+1,j]+dᵢ₋₁dₖdⱼ)。最後一次相乘的左右結果維度是 dᵢ₋₁×dₖ 和 dₖ×dⱼ，最後加上相乘代價。代入 k=1 到 5：</p>

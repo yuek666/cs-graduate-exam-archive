@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山103｜硬體逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中7題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/103/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(12%) Consider two different implementations of the same instruction set architecture. There are four classes of instructions, A, B, C, and D. The clock rate and CPI of each implementation are given in the following table.
+<div class="transcript"><div class="original-text">(12%) Consider two different implementations of the same instruction set architecture. There are four classes of instructions, A, B, C, and D. The clock rate and CPI of each implementation are given in the following table.
  
 | Part | Processor | Clock Rate | CPI Class A | CPI Class B | CPI Class C | CPI Class D |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -32,9 +34,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 | (b) | P2 | 3 GHz | 1 | 2 | 1 | 1 |
  
 (a) Given a program with 10⁶ instructions divided into classes as follows: 10% class A, 20% class B, 50% class C, and 20% class D, which implementation is faster? (7%)
-(b) What is the global CPI for each implementation? (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) What is the global CPI for each implementation? (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>同一 ISA 的兩種實作，各類 CPI 和頻率如表。程式有 10⁶ 條指令，A、B、C、D 類分別占 10%、20%、50%、20%。(a) 使用表的 (a) 區比較執行時間；(b) 用 (b) 區求兩個全體平均 CPI。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) P2 較快，約 0.667 ms，相對 P1 加速 1.56 倍。(b) P1=1.70，P2=1.20。。</p>
 <p>(a) P1 CPI=0.1·1+0.2·2+0.5·3+0.2·3=2.6；P2 每類都是 2。將 10⁶×CPI 除以時脈，分別得 1.04 ms 與 2/3 ms。(b) 沿用相同混合，P1=0.1·2+0.2·1.5+0.5·2+0.2·1=1.7；P2=0.1·1+0.2·2+0.5·1+0.2·1=1.2。</p>
@@ -43,15 +47,17 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(14%)
+<div class="transcript"><div class="original-text">(14%)
 (a) (520)₁₀ = (      )₈ = (      )₁₆. (4%)
 (b) Convert the decimal number −320 into signed 10-bit binary number in the 2’s complement representation. (2%)
 (c) Assume that signed numbers are stored in 10-bit words in 2’s complement representation. What is the result of (256)₁₀ + (257)₁₀? (4%)
-(d) Show the IEEE 754 binary representation of the number (−0.75)₁₀ in single precision. (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) Show the IEEE 754 binary representation of the number (−0.75)₁₀ in single precision. (4%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 520 轉八、十六進位。(b) −320 轉 10 位元二補數。(c) 10 位元二補數中算 256+257。(d) −0.75 的 IEEE 754 單精度表示。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 1010₈=208₁₆；(b) 1011000000₂；(c) 溢位，截斷位元 1000000001₂ 讀成 −511；(d) 0xBF400000。。</p>
 <p>(a) 520=8³+8=2·16²+8。(b) 2¹⁰−320=704=512+128+64。(c) 10 位元可表示 −512 至 511，真值 513 超界。保留低 10 位時 MSB 是 1，解碼為 513−1024=−511。(d) −0.75=−1.1₂·2⁻¹，sign=1、exp=126=01111110₂，fraction=10000000000000000000000，合成 1 | 01111110 | 10000000000000000000000。</p>
@@ -60,17 +66,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">True or False Questions: (12%)
+<div class="transcript"><div class="original-text">True or False Questions: (12%)
 (2%) (a) A multi-core processor consists of multiple chips, each containing a processor.
 (2%) (b) A server is a computer composed of hundreds to thousands of processors and terabytes of memory.
 (2%) (c) Access time to random access memory (RAM) is longer than access time to hard disk.
 (2%) (d) Assembly language consists of commands that processors understand.
 (2%) (e) The application software is software/programs developed by the users.
-(2%) (f) NaN in IEEE 754 can be the result of dividing 0 by 0 (0/0).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(2%) (f) NaN in IEEE 754 can be the result of dividing 0 by 0 (0/0).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷正誤。(a) 多核心處理器必由多晶片組成。(b) 伺服器由數百至數千處理器與數 TB 記憶體組成。(c) RAM 存取慢於硬碟。(d) 組合語言是處理器理解的指令。(e) 應用軟體由使用者開發。(f) IEEE 754 的 0/0 可以得到 NaN。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 錯；(b) 錯；(c) 錯；(d) 錯；(e) 錯；(f) 對。。</p>
 <p>(a) 同一晶片即可含多個核心。(b) 是否提供網路或其他服務決定伺服器角色，沒有最低處理器數量或 TB 容量門檻。(c) RAM 一般遠比機械硬碟快。(d) 處理器直接取出的是機器碼，組合語言的助記符要經組譯。(e) 應用軟體依用途分類，供應商與使用者都能開發。(f) IEEE 754 的浮點 0/0 屬 invalid operation，在預設非陷阱模式產生 quiet NaN。</p>
@@ -79,17 +87,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山103硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%)
+<div class="transcript"><div class="original-text">(10%)
 Consider the segment of MIPS assembler code below.
- </code></pre>
+ </div>
 <p>lw $v1, 0($a0) add $v2, $v2, $v1 sw $v2, 0($a1) addi $a0, $a0, 1</p>
 <pre><code data-language=""> 
 (a) How many times is instruction memory accessed? How many times is data memory accessed? (Count only accesses to memory, not registers.) (6%, 3% each for two subproblems)
-(b) What are the addressing modes used in the four instructions? (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) What are the addressing modes used in the four instructions? (4%)</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依 MIPS 指令片段計數 (a) 指令與資料記憶體各存取幾次，排除暫存器。(b) 四條各採何種定址模式？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷保留 $v2；在常見 MIPS ABI 中結果暫存器別名只有 $v0、$v1。</p>
 <p><strong>答案：</strong> (a) 指令 4 次，資料 2 次。(b) 基底位移、暫存器、基底位移、立即值。。</p>
@@ -101,9 +111,9 @@ Consider the segment of MIPS assembler code below.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山103硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(14%)
+<div class="transcript"><div class="original-text">(14%)
 The latency of a block of digital logic is the time needed to do the work in the block. Assume that logic blocks needed to implement a processor&#x27;s datapath have the following latencies:
  
 | I-Mem | Add | Mux | ALU | Reg’s | D-Mem | Sign-Extend | Shift-Left-2 |
@@ -117,9 +127,11 @@ Consider the following datapath using the above logic blocks.
 (a) What is the clock cycle time if the only types of instructions we need to support are ALU instructions (ADD, AND, etc.)? (5%)
 (b) What is the clock cycle time if we only have to support LW (load word) instructions? (5%)
 (c) What is the clock cycle time if we must support ALU, branch, load/store instructions? (4%)
-(Hint: You need to find the overall latencies of the blocks in the longest path required to execute an instruction.)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(Hint: You need to find the overall latencies of the blocks in the longest path required to execute an instruction.)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用圖中資料路徑和表列延遲，求 (a) 只支援 ALU、(b) 只支援 lw、(c) 支援 ALU、分支、載入與儲存的單周期時脈。各取所需最長路徑。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原表只有一格 Reg’s，未分別給讀延遲與寫入建立時間，列兩種課堂約定。</p>
 <p><strong>答案：</strong> 把 Reg’s 的 90 ps 同時計作讀取與寫入端延遲，(a) 510 ps、(b) 740 ps、(c) 740 ps。。</p>
@@ -129,9 +141,9 @@ Consider the following datapath using the above logic blocks.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%)
+<div class="transcript"><div class="original-text">(10%)
 Let the above datapath be implemented with pipelining. Assume that individual stages of the datapath (Instruction Fetch, Instruction Decode, Execution, Memory access, Write Back) have the following latencies:
  
 | IF | ID | EXE | MEM | WB |
@@ -139,9 +151,11 @@ Let the above datapath be implemented with pipelining. Assume that individual st
 | 250ps | 350ps | 150ps | 300ps | 200ps |
  
 (a) What is the clock cycle time in a pipelined and non-pipelined processor? (5%)
-(b) What is the total latency of an LW instruction in a pipelined and non-pipelined processor? (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) What is the total latency of an LW instruction in a pipelined and non-pipelined processor? (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>五個階段 IF、ID、EXE、MEM、WB 延遲為 250、350、150、300、200 ps。(a) 求管線與非管線時脈週期。(b) 求單條 lw 的總延遲。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 管線 350 ps、非管線 1250 ps。(b) 管線 1750 ps、非管線 1250 ps。。</p>
 <p>忽略管線暫存器額外延遲。管線的每級佔同一週期，由最慢 ID 的 350 ps 決定，lw 通過五級耗 5×350=1750 ps。非管線採單週期，比照題給五段相加為 1250 ps；一條 lw 用一個完整週期。</p>
@@ -150,17 +164,19 @@ Let the above datapath be implemented with pipelining. Assume that individual st
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山103硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%)
+<div class="transcript"><div class="original-text">(8%)
 Assume that you are using a standard 5-stage pipelined processor (as shown in Problem 6) to execute the following MIPS instructions:
- </code></pre>
+ </div>
 <p>lw $1,40($6) add $6,$2,$2 sw $6,50($1)</p>
 <pre><code data-language=""> 
 (a) Indicate dependences and their type. (4%)
-(b) Assume there is no forwarding in this pipelined processor. Indicate hazards and add NOP instructions to eliminate them. (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Assume there is no forwarding in this pipelined processor. Indicate hazards and add NOP instructions to eliminate them. (4%)</code></pre></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>標準五級 MIPS 管線執行題示指令。(a) 找相依與類型。(b) 沒有 forwarding 時，指出冒險並插入 NOP。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> lw→sw 是 $1 的 RAW，add→sw 是 $6 的 RAW，lw→add 有 $6 的 WAR。兩個 NOP 都放在 add 和 sw 之間。。</p>
 <p>順序管線中，lw 在第 2 週期已讀舊 $6，add 到第 6 週期才寫 $6，WAR 不會成為實際冒險。lw 的 $1 在第 5 週期寫回，add 的 $6 在第 6 週期寫回。sw 原本第 4 週期就會在 ID 讀兩個操作數，插兩個 NOP 後移到第 6 週期。採教科書的同週期先寫後讀暫存器，這時兩值都可讀；若沒有這項約定須第三個 NOP。題目未給有效位址，本題只分析管線相依。</p>
@@ -171,13 +187,15 @@ Assume that you are using a standard 5-stage pipelined processor (as shown in Pr
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山103硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山103硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(12%) Cache system
+<div class="transcript"><div class="original-text">(12%) Cache system
 (a) Consider a direct-mapped cache with 16KB of data and 16-byte blocks, assuming a 32-bit address. What is the length of the tag field? How many total bits are required, assuming a valid bit is used? (6%)
-(b) Assume an instruction cache miss rate for gcc of 2% and a data cache miss rate of 4%. If a machine has a CPI of 2 without any memory stalls and the miss penalty is 40 cycles for all misses, determine how much faster a machine would run with a perfect cache that never missed. Assume 36% of instructions are loads/stores. (6%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Assume an instruction cache miss rate for gcc of 2% and a data cache miss rate of 4%. If a machine has a CPI of 2 without any memory stalls and the miss penalty is 40 cycles for all misses, determine how much faster a machine would run with a perfect cache that never missed. Assume 36% of instructions are loads/stores. (6%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 32 位元位址，直接映射快取資料容量 16 KB、每塊 16 B，另有有效位元。求 tag 長度和總位元。(b) 指令快取 miss 2%，資料快取 miss 4%，基本 CPI=2、每次 miss 40 週期，36% 指令存取資料。理想快取可加速多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) tag 18 位元、總量 150,528 位元；(b) 1.688 倍。。</p>
 <p>(a) 16 KiB/16=1024 列，索引 10 位元，位移 4 位元，tag=32−10−4=18。每列 128+18+1=147 位元，共 150,528。(b) 每指令的 I-miss 停頓為 0.02×40=0.8，D-miss 停頓 0.36×0.04×40=0.576，原 CPI=3.376，理想 CPI=2，故速度比 3.376/2。</p>
@@ -186,13 +204,15 @@ Assume that you are using a standard 5-stage pipelined processor (as shown in Pr
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山103硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_103_%E7%A1%AC%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Briefly explain the following terms:
+<div class="transcript"><div class="original-text">(8%) Briefly explain the following terms:
 (a) Page fault (4%)
-(b) Direct memory access (DMA) (4%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) Direct memory access (DMA) (4%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>簡述 (a) 缺頁，(b) 直接記憶體存取。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 缺頁是虛擬頁存取引發的例外；DMA 由控制器搬移資料。。</p>
 <p>(a) 存取尚未駐留的有效虛擬頁時，處理器轉入核心。核心找到框、從後備儲存載入或清零，更新頁表後重啟指令。非法存取則按權限錯誤處置。(b) CPU 設定位址、長度和傳輸方向，DMA 控制器或裝置在記憶體和裝置間搬移，不需 CPU 每字搬運；完成後通常以中斷通知。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>清大103｜計算機科學逐題詳解</h1>
 <p>本卷共12題，已逐題分析全部題號。 其中8題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%B8%85%E5%A4%A7/103/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,11 +22,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大103計算機科學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Find the formula Sₙ which satisfies Sₙ = −Sₙ₋₁ + 6 Sₙ₋₂ for n≥2, so that S₀=7 and S₁=4.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(8%) Find the formula Sₙ which satisfies Sₙ = −Sₙ₋₁ + 6 Sₙ₋₂ for n≥2, so that S₀=7 and S₁=4.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給定 S₀=7、S₁=4 以及 n≥2 的遞迴 Sₙ=−Sₙ₋₁+6Sₙ₋₂，求通項。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> Sₙ=5·2ⁿ+2·(−3)ⁿ。。</p>
 <p>特徵多項式 r²+r−6=(r−2)(r+3)。一般解 A·2ⁿ+B·(−3)ⁿ。由 A+B=7、2A−3B=4，得 A=5、B=2。</p>
@@ -33,11 +37,13 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大103計算機科學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9%) Prove that every tree with a vertex of degree k has at least k leaves.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(9%) Prove that every tree with a vertex of degree k has at least k leaves.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>證明有一個度數為 k 的頂點的樹至少有 k 片葉。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 每條從該頂點出發的分支都能提供一片不同的葉。。</p>
 <p>設度 k 的頂點為 v。移除 v 後，每個鄰居落在不同連通分量，否則原圖有環；所有其餘頂點也都與某個鄰居同分量。每個分量取離 v 最遠的點 u。u 只有一個往 v 的鄰居，若再有其他鄰居，該點會更遠而矛盾。因此每個分量給一個原樹度 1 的葉，共至少 k 個。k=0 的情況下界平凡。</p>
@@ -46,9 +52,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p01.webp" alt="清大103計算機科學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(10%) Determine whether each of the following statements is true or false. Justify your answers.
+<div class="transcript"><div class="original-text">(10%) Determine whether each of the following statements is true or false. Justify your answers.
 (a) (2%) The propositions (p→q)→r and p→(q→r) are logically equivalent.
 (b) (2%) The proposition (p∧(q→¬p))→¬q is a tautology.
 (c) (2%) The argument form is valid:
@@ -57,9 +63,11 @@ p∨q
 ¬q
 ∴ r
 (d) (2%) If A={1,2,3} and B={1,3,4}, then (1,4)∈𝒫(A×B). (𝒫(S) is the power set of a set S; A×B is the Cartesian product of the two sets A and B.)
-(e) (2%) For all integers a,b,c with c≠0, if ac|bc, then a|b.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) (2%) For all integers a,b,c with c≠0, if ac|bc, then a|b.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷命題與推論的真偽並說明。(a) 兩種蘊涵的括號是否等價；(b) 題示式是否恆真；(c) 由三個前提能否得 r；(d) 有序對 (1,4) 是否在直積的冪集內；(e) c≠0 時，能否從 ac 整除 bc 消去 c？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 假；(b) 真；(c) 真；(d) 假；(e) 真。。</p>
 <p>(a) p 假、r 假時左式是假，右式是真。(b) 前件真表示 p 真，若 q 也真就會由 q→¬p 得 ¬p，矛盾，所以 ¬q。(c) p∨q 與 ¬q 推得 p，再由 p→r 推 r。(d) (1,4)∈A×B，而 {(1,4)}∈𝒫(A×B)。(e) bc=(ac)t，t 為整數，c≠0 可消去得 b=at。</p>
@@ -68,13 +76,15 @@ p∨q
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大103計算機科學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(7%) Answer the following questions.
+<div class="transcript"><div class="original-text">(7%) Answer the following questions.
 (a) (3%) Give a recursive definition with initial condition(s) to calculate the sequence aₙ=n! (mod m), where n,m are positive integers.
-(b) (4%) The Fibonacci numbers are defined by f₀=0, f₁=1, and fₙ=fₙ₋₁+fₙ₋₂ for n≥2. Show that f₁²+f₂²+⋯+fₙ²=fₙfₙ₊₁ when n is a positive integer.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) The Fibonacci numbers are defined by f₀=0, f₁=1, and fₙ=fₙ₋₁+fₙ₋₂ for n≥2. Show that f₁²+f₂²+⋯+fₙ²=fₙfₙ₊₁ when n is a positive integer.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) 以帶初值的遞迴算 n! 對 m 的餘數。(b) 證明 Fibonacci 前 n 項平方和等於 fₙfₙ₊₁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) a₀=1 mod m，aₙ=(n·aₙ₋₁) mod m；(b) 用相鄰乘積差做伸縮和。。</p>
 <p>(a) n! = n(n−1)!，先取餘數再乘不改同餘類；若只允許正索引，可設 a₁=1 mod m。(b) 由遞迴得 fₖfₖ₊₁−fₖ₋₁fₖ=fₖ(fₖ₊₁−fₖ₋₁)=fₖ²。對 k=1 至 n 相加，中間項消去，留下 fₙfₙ₊₁−f₀f₁=fₙfₙ₊₁。</p>
@@ -83,13 +93,15 @@ p∨q
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大103計算機科學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) Assume you are the system designer for the CS website and want to keep news records into the system. Please analyze the requirements and choose the most suitable storage mechanism and indexing structure from the following candidates.
+<div class="transcript"><div class="original-text">(5%) Assume you are the system designer for the CS website and want to keep news records into the system. Please analyze the requirements and choose the most suitable storage mechanism and indexing structure from the following candidates.
 Singly Linked Lists, Dynamically Linked Stacks, Dynamically Linked Queues, Doubly Linked Lists, Binary Trees, Heap, Dynamic Hashing, B-Trees
-You should specify the indexing keys for the selections and explain the reasons.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+You should specify the indexing keys for the selections and explain the reasons.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為資工系網站保存新聞，從單向串列、動態串接堆疊、動態串接佇列、雙向串列、二元樹、堆積、動態雜湊、B-tree 中選儲存和索引，列鍵及理由。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依日期瀏覽與持久化是解題假設，題目允許合理的其他需求模型。</p>
 <p><strong>答案：</strong> 若常依日期倒序瀏覽和找區間，主索引用 B-tree，鍵為 (發布時間,新聞 ID)。。</p>
@@ -99,13 +111,15 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p02.webp" alt="清大103計算機科學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(12%) Assume you are the system designer for Far Eastern Electronic Toll Collection System and want to keep the distance-based transportation records for customers to check. Please analyze the requirements and choose the most suitable storage mechanism and indexing structure from the following candidates.
+<div class="transcript"><div class="original-text">(12%) Assume you are the system designer for Far Eastern Electronic Toll Collection System and want to keep the distance-based transportation records for customers to check. Please analyze the requirements and choose the most suitable storage mechanism and indexing structure from the following candidates.
 Singly Linked Lists, Dynamically Linked Stacks, Dynamically Linked Queues, Doubly Linked Lists, Binary Trees, Heap, Dynamic Hashing, B-Trees
-You should specify the indexing keys for the selections and explain the reasons.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+You should specify the indexing keys for the selections and explain the reasons.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為電子收費系統保存里程計費記錄供客戶查詢，從題列結構選儲存與索引並說明鍵。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 以大量磁碟資料與客戶日期區間查詢為主要工作負載。</p>
 <p><strong>答案：</strong> 以 (客戶或車輛 ID, 通行時間, 交易 ID) 作 B-tree 複合鍵。。</p>
@@ -115,13 +129,15 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大103計算機科學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(9%) Answer the following questions.
+<div class="transcript"><div class="original-text">(9%) Answer the following questions.
 (a) (5%) A sorting algorithm is said to be stable if equal keys remain in the same relative order in the output as they are in the initial array. For quick sort, merge sort, bubble sort, insertion sort, selection sort, and heap sort, which sorting algorithms are stable?
-(b) (4%) For quick sort, merge sort, bubble sort, insertion sort, selection sort, and heap sort, which sorting algorithms have the best-case time complexity in O(n)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) For quick sort, merge sort, bubble sort, insertion sort, selection sort, and heap sort, which sorting algorithms have the best-case time complexity in O(n)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在快排、合併、氣泡、插入、選擇、堆積排序中，(a) 哪些穩定？(b) 哪些最佳時間為 O(n)？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採常見教材演算法版本；是否允許全相等鍵與提前停止會影響 (b)。</p>
 <p><strong>答案：</strong> 標準教材版本：(a) merge、bubble、insertion；(b) insertion 和可提早停止的 bubble。。</p>
@@ -131,13 +147,15 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大103計算機科學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Answer the following questions.
+<div class="transcript"><div class="original-text">(8%) Answer the following questions.
 (a) (4%) What is the number of hash functions that can be used to assign positions to n items in a table of m positions (for n≤m)?
-(b) (4%) Following (a), what is the number of perfect hash functions?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) Following (a), what is the number of perfect hash functions?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>n 個不同項目映到有 m 個位置的表且 n≤m。求 (a) 所有雜湊函式數，(b) 完美雜湊函式數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) mⁿ；(b) m!/(m−n)!。。</p>
 <p>限定定義域就是指定的 n 個鍵。(a) 每個鍵獨立選 m 個槽之一。(b) 完美雜湊要無碰撞，第一鍵 m 選、第二鍵 m−1 選，依此類推到 m−n+1；相乘得到答案。</p>
@@ -146,13 +164,15 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大103計算機科學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(7%) Answer the following questions, where multiple selections are allowed.
+<div class="transcript"><div class="original-text">(7%) Answer the following questions, where multiple selections are allowed.
 (a) (3%) Which one is the running time complexity for the fractional knapsack problem, where a store has n items? (A) O(n log n) (B) O(n²) (C) O(n² log n) (D) O(n³).
-(b) (4%) Which one is the running time complexity for the general 0-1 knapsack problem? (A) polynomial (B) exponential (C) NP-complete (D) none of above.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) (4%) Which one is the running time complexity for the general 0-1 knapsack problem? (A) polynomial (B) exponential (C) NP-complete (D) none of above.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a) n 個物品的分數背包時間？(b) 一般 0–1 背包的時間或複雜度分類？題目允許複選。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (a) 按傳統排序貪婪法取列出最緊上界；(b) 題幹將執行時間和決策問題的分類放入同一組選項。</p>
 <p><strong>答案：</strong> (a) 教材預期 (A)。(b) 窮舉時間 (B)，決策版的問題分類 (C)。。</p>
@@ -162,11 +182,13 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p03.webp" alt="清大103計算機科學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(8%) Let Bₙ denote the number of binary trees of n nodes and let Hₙ denote the number of different binary trees of height h. Write down the recurrence equations of Bₙ (4%) and Hₙ (4%) respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(8%) Let Bₙ denote the number of binary trees of n nodes and let Hₙ denote the number of different binary trees of height h. Write down the recurrence equations of Bₙ (4%) and Hₙ (4%) respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Bₙ 是 n 節點二元樹的數量，H 代表高度恰為 h 的不同二元樹數，分別寫遞迴。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> B₀=1，Bₙ=∑ᵢ₌₀ⁿ⁻¹BᵢBₙ₋₁₋ᵢ。F₋₁=1，Fₕ=1+Fₕ₋₁²；Hₕ=Fₕ−Fₕ₋₁。。</p>
 <p>按有序的左、右子樹計，Bₙ 對左邊 i 點與右邊 n−1−i 點相乘後加總。令 Fₕ 為高度至多 h 的樹數，空樹高 −1，單節點高 0。至多 h 有空樹一種，或加根後左右都各從 Fₕ₋₁ 中選；取與高度至多 h−1 的差得 Hₕ。若只用 H，令 H₋₁=1，Hₕ=Hₕ₋₁²+2Hₕ₋₁·∑ₖ₌₋₁ʰ⁻²Hₖ（空和為 0），因至少一邊要恰高 h−1。</p>
@@ -175,14 +197,16 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大103計算機科學原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(12%) Given a connected, undirected graph G=(V,E) with a weight function w:E→ℝ⁺, a bottleneck spanning tree T of G is defined to be a spanning tree of G whose largest edge weight is minimum over all spanning trees of G. Moreover, the weight of the maximum-weight edge of T is called the value of the bottleneck spanning tree.
+<div class="transcript"><div class="original-text">(12%) Given a connected, undirected graph G=(V,E) with a weight function w:E→ℝ⁺, a bottleneck spanning tree T of G is defined to be a spanning tree of G whose largest edge weight is minimum over all spanning trees of G. Moreover, the weight of the maximum-weight edge of T is called the value of the bottleneck spanning tree.
 (a) (4%) Either prove that the following statement is true or give a counterexample to show that it is false: Any bottleneck spanning tree is also a minimum spanning tree.
 (b) (4%) Either prove that the following statement is true or give a counterexample to show that it is false: Any minimum spanning tree is also a bottleneck spanning tree.
-(c) (4%) Give an O(|V|+|E|) time algorithm to solve the following problem: Given a graph G and a positive integer k, determine whether the value of the bottleneck spanning tree is at most k.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) (4%) Give an O(|V|+|E|) time algorithm to solve the following problem: Given a graph G and a positive integer k, determine whether the value of the bottleneck spanning tree is at most k.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在連通正權無向圖中，瓶頸生成樹最小化最大邊權。(a) 每棵瓶頸樹都是最小生成樹嗎？(b) 每棵最小生成樹都是瓶頸樹嗎？(c) 線性判斷最小瓶頸是否不超過 k。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 否；(b) 是；(c) 只走邊權 ≤k 的邊，測是否連通。。</p>
 <p>(a) 三角形的邊權是 1、2、2。任何樹的瓶頸都是 2，但選兩條 2 比選 1、2 的總重高。(b) 取 MST T 中一條最大權邊 e，刪掉它得割。若另有樹每條邊都比 e 輕，其跨割邊 f 能替換 e，得到總重更小的樹，矛盾。(c) 在原鄰接串列用 BFS/DFS 丟棄重於 k 的邊。連通時走訪樹即為見證；不連通則任何生成樹都須使用至少一條重於 k 的邊。每點每邊只需常數次處理。</p>
@@ -191,11 +215,13 @@ You should specify the indexing keys for the selections and explain the reasons.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8_p04.webp" alt="清大103計算機科學原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%B8%85%E5%A4%A7_103_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(5%) The degree-constrained spanning tree problem is defined as follows: Given a graph G=(V,E) and a positive integer k, does G contain a spanning tree T such that all vertices in T have degree at most k? Either give a polynomial time algorithm to solve the degree-constrained spanning tree problem, or prove that this problem is NP-hard.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">(5%) The degree-constrained spanning tree problem is defined as follows: Given a graph G=(V,E) and a positive integer k, does G contain a spanning tree T such that all vertices in T have degree at most k? Either give a polynomial time algorithm to solve the degree-constrained spanning tree problem, or prove that this problem is NP-hard.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給圖 G 與正整數 k，是否存在每點度數都至多 k 的生成樹？給多項式演算法或證明 NP 困難。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 已在 k=2 時 NP 困難，決策版屬 NP 完全。。</p>
 <p>對任一無向 Hamilton 路徑實例 G，輸出原圖與 k=2。若有 Hamilton 路徑，這條路徑涵蓋所有點，形成最大度數 2 的生成樹。反之，有連通、無環且最大度數 ≤2 的生成樹就只能是一條路徑（單點也視為路徑），且涵蓋全部點。歸約保留 yes/no 且多項式。可用邊集證書在多項式時間驗證連通、無環、跨全點與度限制，所以也屬 NP。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

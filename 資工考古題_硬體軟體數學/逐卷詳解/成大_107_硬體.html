@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大107｜硬體逐題詳解</h1>
 <p>本卷共7題，已逐題分析全部題號。 其中4題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/107/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大107硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">I. [10%] Consider a multi-cycle, MIPS-Iike processor with the following 5 types of instructions.
+<div class="transcript"><div class="original-text">I. [10%] Consider a multi-cycle, MIPS-Iike processor with the following 5 types of instructions.
 (i) Load (5 cycles)
 (ii) Store (3 cycles)
 (iii) R-type (3 cycles)
@@ -32,9 +34,11 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 and 5% of Load, Store, R-type, Branch and Jump instructions, respectively?
 (2) [5%] What is the major method for this kind of processor to give commands to an 1/0 device?
 (Hint: To give commands to an VO device, the processor should be able to address the device and
-to supply commands.)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+to supply commands.)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（1）用五類指令的週期數與占比求 CPI。（2）說明類 MIPS CPU 如何定址並命令 I/O。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> （1）3.8。（2）記憶體映射 I/O。</p>
 <p>（1）0.45×5+0.30×3+0.15×3+0.05×2+0.05×2=3.8。（2）在實體位址空間保留裝置控制、狀態與資料暫存器的位址。CPU 對指定地址 store 以寫命令、load 以讀狀態，匯流排依位址解碼把交易送給裝置。這些區域依平台採適當的存取屬性以維持 I/O 順序。</p>
@@ -45,9 +49,9 @@ to supply commands.)</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p01.webp" alt="成大107硬體原卷第1頁" loading="lazy"></a></p>
 <p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 1 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 1 頁〕
 2. [25%] While there are many advantages for adopting virtual machines in systems, running virtual machines
 on the systems could incur performance overhead. Please determine the system performance (CPI)
 with the performance parameters and application behavior listed below.
@@ -66,9 +70,11 @@ VO access time (includes time to trap to guest OS) 1200 cycles
 (2) [10%] What is the CPI of the virtualized system?
 (3) [5%] Based on the above results and the data listed in the table, please answer the question: &quot;do VO
 bound applications have. a smaller impact from virtualization and explain why?&quot;
-(Hint: Yes or No, because ...)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(Hint: Yes or No, because ...)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求非虛擬、虛擬系統 CPI，並解釋 I/O-bound 是否受虛擬化較小的相對影響。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 題目未明說 100 次特權存取是否含 I/O，也未明說哪些操作需額外陷入 VMM，列明計算模型。</p>
 <p><strong>答案：</strong> 典型模型下 CPI 為 4.6 與 6.4，相對時間增加約 39.1%。</p>
@@ -81,9 +87,9 @@ bound applications have. a smaller impact from virtualization and explain why?&q
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p02.webp" alt="成大107硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 15 % 亅 As VO accesses oftenhaVe alarge impactonoverall systemperformance, itis acommonpracticeto
+<div class="transcript"><div class="original-text">3 15 % 亅 As VO accesses oftenhaVe alarge impactonoverall systemperformance, itis acommonpracticeto
 reschedule the VO accesses to hard disks toobtainbetterperformance. Supposethe application
 generates three VO Read operations on 由 0 three different logicalblock address inthe sequence:
 ( 555 , 22 , 120 ) · The access sequence is listedinthe table and thephysicallocations ofthe logical
@@ -104,9 +110,11 @@ schedulegventhe logical block addresses?Why? (Hint: Yes orNo, because … )
 ( 2 丌 5 % 亅 What is thebestsequence forthe I/O accesseswhen the diskseektime is farlargerthan
 rotational delay?
 ( 3 ) 阝 % 亅 What isthe bestsequence forthe 1/0 accesses whenthediskrotationaldelayrs farlargerthan
-seektime?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+seektime?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>（1）LBA 排序是否保證最佳？（2）尋道遠慢於旋轉時如何排？（3）旋轉遠慢於尋道時如何排？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 圖足以判斷主導成本下的順序，未提供精確尋道與旋轉時間。</p>
 <p><strong>答案：</strong> （1）否。（2）120→555→22。（3）555→22→120。</p>
@@ -116,13 +124,15 @@ seektime?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. 卩 0 % 〕 Consideracomputerwith an address spaceof32 bits, anda 2Kbpagesize. Whatis the s , zeof 山 0
+<div class="transcript"><div class="original-text">4. 卩 0 % 〕 Consideracomputerwith an address spaceof32 bits, anda 2Kbpagesize. Whatis the s , zeof 山 0
 pagetable (singlelevel)? Whatis the maximalsize ofaprogram&#x27;s memory? Does it dependon the
-srze Of the pages?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+srze Of the pages?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32-bit 位址及 2Kb 頁，求單層頁表與程式最大可定址空間，是否依頁大小改變？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷印 2Kb，按教材常用 2 KiB 頁解，並附按位元的讀法。PTE 大小未給。</p>
 <p><strong>答案：</strong> 按 2 KiB 頁為 2²¹ 個 PTE，大小為 2²¹×每 PTE bytes。程式理論位址空間 4 GiB。</p>
@@ -132,17 +142,19 @@ srze Of the pages?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 20 % 亅 Supposethatthere are only3 frames ofphysicalmemory, and aprocess accesses itspage inthe
+<div class="transcript"><div class="original-text">5 20 % 亅 Supposethatthere are only3 frames ofphysicalmemory, and aprocess accesses itspage inthe
 Ⅱ OW g order: 1 , 2 , 3 , 4 , 2 , 1 , 5 , 6 , 2 , 1 , 2 , 3 , 7 , 6 , 3 , ㄥ Howmanypage faultswould 000 r 0 Ⅱ ow g
 tworeplacement algorithms? Please also showthe detailedprocedureto calculatethenumberof
 pagefaults. Rememberthatall frames are rmtiallyempty, so yourfirstuniquepageswill costone
 faultforeach.
 (a) FIFO
-(b)LRU</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b)LRU</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>三頁框初始空，按題給 16 次頁面存取列 FIFO、LRU 狀態及缺頁總數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> FIFO、LRU 都缺頁 13 次。</p>
 <p>下表 FIFO 狀態由最舊載入到最新載入。LRU 由最久未使用到最新使用。星號為缺頁，滿框時移除最左。</p>
@@ -155,13 +167,15 @@ LRU    1* 12* 123* 234* 342 421* 215* 156* 562* 621* 612 123* 237* 376* 763 632*
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. 卩 0 % 〕 ConsiderafiIesystem thatuses inodes torepresentfiles. Diskb10cks are4_KB in sizeand apointe 「
+<div class="transcript"><div class="original-text">6. 卩 0 % 〕 ConsiderafiIesystem thatuses inodes torepresentfiles. Diskb10cks are4_KB in sizeand apointe 「
 tO adiskbIockrequires4bytes. This file systemhas 12 direct diskblocks,plus single, double, and
-tripleindirectdiskblocks. Whatis themanmum sizeofa file that canbe stored inthis file system?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+tripleindirectdiskblocks. Whatis themanmum sizeofa file that canbe stored inthis file system?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>4 KiB 資料區塊、4 byte 指標，inode 有 12 direct 及 single/double/triple indirect 各一，求最大檔案。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 4,402,345,721,856 bytes，約 4 TiB。</p>
 <p>索引區塊可放 4096/4=1024 個指標。直接可定位 12 個資料區塊；三種間接分別定位 1024、1024²、1024³ 個。將合計乘 4096，得到 2⁴²+2³²+2²²+49152 bytes。此為指標拓撲上限，未把檔案長度欄位或磁碟規格的額外上限算入，也不把索引區塊本身當資料。</p>
@@ -170,18 +184,20 @@ tripleindirectdiskblocks. Whatis themanmum sizeofa file that canbe stored inthis
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大107硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_107_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. 卩 0 % 〕 Supposethatadiskdrivehas 5000 cylinders, numbered 0t0 4999. Thedrrve currentlyservmga
+<div class="transcript"><div class="original-text">7. 卩 0 % 〕 Supposethatadiskdrivehas 5000 cylinders, numbered 0t0 4999. Thedrrve currentlyservmga
 requestat cylinder 143 (assume thepreviousrequestwasatcylinder 125 ) · The queueofpending
 requests, inFIFO order, is
 76 , 1470 , 909 , 968 , 1509 , 1020 , 1750 , 130 ·
 Startingfromthe currentheadposition, whatisthetotal distance ()n cylinders) thatthe diskarm
 moves to satis$rall thependingrequests, foreach of 0 followingdlsk_scheduling algon•thms?
 (a) SSTF
-(b) C-SCAN</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) C-SCAN</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>磁柱 0–4999，目前在 143，先前 125。對原佇列求 SSTF、C-SCAN 實際總移動。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> SSTF 1741；C-SCAN 9985（包含回捲）。</p>
 <p>SSTF 每次找最近請求，次序 143→130→76→909→968→1020→1470→1509→1750，總距離 13+54+(1750−76)=1741。C-SCAN 由 125→143 得上行方向，依序服務 909、968、1020、1470、1509、1750，繼續到 4999，回 0，再服務 76、130。總距離 (4999−143)+4999+130=9985。若排程模型不計回捲時間，距離中扣 4999 得 4986；題問實際磁頭移動，應計入。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

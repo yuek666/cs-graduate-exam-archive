@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>台大112｜數學逐題詳解</h1>
 <p>本卷共11題，已逐題分析全部題號。 其中10題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E5%8F%B0%E5%A4%A7/112/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,12 +21,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10%) Which one of the following graphs has no Hamiltonian cycles?
-(A) (E)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1. (10%) Which one of the following graphs has no Hamiltonian cycles?
+(A) (E)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>第1–5題單選。原圖A–E中，哪一個沒有Hamiltonian cycles？所有黑點與連線完整保留上方原圖；沒有標點的線段交叉不另當頂點。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D。</strong>D圖左上與左下兩點的degree皆2，而且兩者鄰居都恰為左中點及中央點。若有Hamiltonian cycle，兩個degree2點的四條incident edges必全部採用，會先形成「左上→左中→左下→中央→左上」的四點cycle。左中與中央在cycle中都已用滿degree2，無法再接上右側其餘頂點，所以不可能。</p>
 <p>A可沿左端→上端→右上→右下→下端→中央→左端成六點cycle。B可沿左端→上端→右下內點→最右端→中央→下端→左端。C沿左上→上端→最右→下端→左下→中央→左上。E沿外側六點一圈即可。線段交叉但未標黑點處不另算頂點。</p>
@@ -33,13 +37,15 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Which solves an = —an—I + 6 an _2 for an in terms of ao = A and al = B:
+<div class="transcript"><div class="original-text">2. (10%) Which solves an = —an—I + 6 an _2 for an in terms of ao = A and al = B:
 (A) —B) + 271(3A + B)] (B) —B) + 2ti(3A (C) — B) +
-37L(2A + B)] (D) + B) + 37L(2A + B)] (E) - B) +</code></pre></details>
-<h3>3. 題目翻譯</h3>
+37L(2A + B)] (D) + B) + 37L(2A + B)] (E) - B) +</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>aₙ=−aₙ₋₁+6aₙ₋₂、a₀=A、a₁=B，求aₙ。各選項共同除5：(A)(−3)ⁿ(2A−B)+2ⁿ(3A+B)；(B)(−3)ⁿ(2A−B)+2ⁿ(3A−B)；(C)(−2)ⁿ(3A−B)+3ⁿ(2A+B)；(D)(−2)ⁿ(3A+B)+3ⁿ(2A+B)；(E)(−2)ⁿ(3A−B)+3ⁿ(2A−B)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，aₙ=[(2A−B)(−3)ⁿ+(3A+B)2ⁿ]/5。</strong>r²+r−6=(r+3)(r−2)，設aₙ=c(−3)ⁿ+d2ⁿ。由c+d=A、−3c+2d=B，得c=(2A−B)/5、d=(3A+B)/5。代入n=0、1即可確認初值；根不是3、−2，那是下一題的不同遞迴。</p>
 <h2 id="q03">Q3 正一次項遞迴的生成函數</h2>
@@ -47,9 +53,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3 · ( 10 % )
+<div class="transcript"><div class="original-text">3 · ( 10 % )
 a 一 1 十 6a4 一 2 for terms Of ao = and = B is:
 1 2A—B 3 -8
 1 3 一 B 2A—
@@ -61,9 +67,11 @@ a 一 1 十 6a4 一 2 for terms Of ao = and = B is:
 5 1 一 2X 1 十 3X
 S 1 一 3X 1 十 2X
 5 1 一 3X 1+2X
-Thenumberofnon-negativeintegersolutionsof 十 X2 十 … +X4 7 equaIs(A)210(B)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Thenumberofnon-negativeintegersolutionsof 十 X2 十 … +X4 7 equaIs(A)210(B)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>aₙ=aₙ₋₁+6aₙ₋₂、a₀=A、a₁=B，求生成函數的部分分式。各選項共同乘1/5：(A)(2A+B)/(1−3x)+(3A−B)/(1+2x)；(B)(2A+B)/(1−3x)+(3A+B)/(1+2x)；(C)(2A−B)/(1−3x)+(3A−B)/(1+2x)；(D)(3A−B)/(1−2x)+(2A−B)/(1+3x)；(E)(3A+B)/(1−2x)+(2A−B)/(1+3x)。本題一次項正號，與第2題不同。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，G(x)=(1/5)[(2A+B)/(1−3x)+(3A−B)/(1+2x)]。</strong>本題原式是aₙ=aₙ₋₁+6aₙ₋₂，與第2題的一次項負號不同。</p>
 <p>定G=Σaₙxⁿ，G−A−Bx=x(G−A)+6x²G，故G=[A+(B−A)x]/[(1−3x)(1+2x)]。設部分分式c/(1−3x)+d/(1+2x)，比較c+d=A、2c−3d=B−A，得c=(2A+B)/5、d=(3A−B)/5。</p>
@@ -72,12 +80,14 @@ Thenumberofnon-negativeintegersolutionsof 十 X2 十 … +X4 7 equaIs(A)210(B)</
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) The number ofnon-negativeintegersolutionsof x1 + xz + + x4 7 equals (A) 210 (B)
-330 (C) 35 (D) 7 (E) 120</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">4. (10%) The number ofnon-negativeintegersolutionsof x1 + xz + + x4 7 equals (A) 210 (B)
+330 (C) 35 (D) 7 (E) 120</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x₁+x₂+x₃+x₄≤7的非負整數解有幾個？(A)210、(B)330、(C)35、(D)7、(E)120。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，330。</strong>新增slack x₅=7−(x₁+x₂+x₃+x₄)≥0，原問題與x₁+…+x₅=7的非負整數解一一對應。數目C(7+5−1,5−1)=C(11,4)=330。若直接用四變數總和恰為7的C(10,3)=120，會漏掉和小於7的情形。</p>
 <h2 id="q05">Q5 函數總數的指數</h2>
@@ -85,15 +95,17 @@ Thenumberofnon-negativeintegersolutionsof 十 X2 十 … +X4 7 equaIs(A)210(B)</
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (10%) If IAI = 24 and IBl = 23, how manyfunctionsfromAtoBarethere?(A) 27 (B) 212 (C)
+<div class="transcript"><div class="original-text">5. (10%) If IAI = 24 and IBl = 23, how manyfunctionsfromAtoBarethere?(A) 27 (B) 212 (C)
 232 (D) 248 (E) 2316
 For problems 6-11, each problem may have multiple answers. Credits will be given only if all the answers are
 selected correctly.
-3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <div class="tablewrap"><table><thead><tr><th>A</th><th>=2⁴、</th><th>B</th><th>=2³，A到B有幾個函數？(A)2⁷、(B)2¹²、(C)2³²、(D)2⁴⁸、(E)2^(3¹⁶)。</th></tr></thead><tbody></tbody></table></div>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，2⁴⁸。</strong>A有2⁴=16個元素，各可獨立選B的2³=8個像，故函數數目8¹⁶=(2³)¹⁶=2⁴⁸。沒有要求單射或滿射。</p>
 <h2 id="q06">Q6 矩陣反覆作用的極限</h2>
@@ -101,13 +113,15 @@ selected correctly.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 · ( % ) Given =
+<div class="transcript"><div class="original-text">6 · ( % ) Given =
 and x =
-(A) 0 ) 1 (C) 2 ) 3 ) 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 ) 1 (C) 2 ) 3 ) 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>第6–11題可複選，須全部選對才得分。A=[[3/5,2/5],[2/5,3/5]]、x=(2,0)ᵀ，若limₙ→∞Aⁿx=(a,b)ᵀ，求2a+b。(A)0、(B)1、(C)2、(D)3、(E)4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：D，2a+b=3。</strong>A=[[3/5,2/5],[2/5,3/5]]的eigenvectors(1,1)與(1,−1)，對應eigenvalues1、1/5。x=(2,0)=(1,1)+(1,−1)，所以Aⁿx=(1,1)+(1/5)ⁿ(1,−1)→(1,1)。a=b=1，得3。</p>
 <h2 id="q07">Q7 微分線性轉換的行列式</h2>
@@ -115,14 +129,16 @@ and x =
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7 · ( 10 % ) Given alineartransformation T:P2(R) -* P2(R) definedby
+<div class="transcript"><div class="original-text">7 · ( 10 % ) Given alineartransformation T:P2(R) -* P2(R) definedby
 where P2(R) represents 由 0 re · v u ?d-orderpolynomials. Assume M is the matnx representation 0f
 T withrespecttotheorderedbasis.PIeasefindthedeterminantof(M-l 十 (1),where ~ istheidentitymaüix
-with the same dimensionas M. (A) 0 (B) 1 (C)2 (D) 3 (E)4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+with the same dimensionas M. (A) 0 (B) 1 (C)2 (D) 3 (E)4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>T:P₂(ℝ)→P₂(ℝ)，T(f(x))=f″(x)+2f′(x)−f(x)，P₂為實係數二次以下多項式。M是T在有序基底的矩陣，I同階identity，求det(M⁻¹+2I)。(A)0、(B)1、(C)2、(D)3、(E)4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：B，1。</strong>取basis(1,x,x²)，T(f)=f″+2f′−f的矩陣為</p>
 <pre><code data-language="text">M=[−1  2  2
@@ -134,17 +150,19 @@ with the same dimensionas M. (A) 0 (B) 1 (C)2 (D) 3 (E)4</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p01.webp" alt="台大112數學原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 10 % ) AssumethatA,B, andCare × n matnces.
+<div class="transcript"><div class="original-text">8. ( 10 % ) AssumethatA,B, andCare × n matnces.
 (A)trace((A+B)C)=trace(AC) +trace(BC)
 (B) trace(AB) =trace(A)trace(B)
 十 c
 withtrace zero has real eigenvaluesif 2 十 b2 ~ c2.
 (D) G1vena 2 × 2 matrix,
-) Suppose a 2 x 2 matrix otherthanthe identity matnx satisfies 3 = I. Then wehavetrace(A)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+) Suppose a 2 x 2 matrix otherthanthe identity matnx satisfies 3 = I. Then wehavetrace(A)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A,B,C皆n×n，選正確項：(A)tr((A+B)C)=tr(AC)+tr(BC)；(B)tr(AB)=tr(A)tr(B)；(C)tr(AB)=tr(BA)；(D)trace0的[[a,b+c],[b−c,−a]]若a²+b²≥c²有real eigenvalues；(E)非identity的2×2矩陣若A³=I，則trace(A)=1。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、C、D。</strong>A由矩陣分配律及trace線性得tr((A+B)C)=tr(AC)+tr(BC)。C由ΣᵢⱼAᵢⱼBⱼᵢ交換求和得tr(AB)=tr(BA)。B錯，例A=B=I₂，左2右4。</p>
 <p>D的2×2矩陣[[a,b+c],[b−c,−a]]其characteristic polynomial為λ²−(a²+b²−c²)，所以若a²+b²≥c²，兩根±√(a²+b²−c²)皆實數，包括0重根。</p>
@@ -154,13 +172,15 @@ withtrace zero has real eigenvaluesif 2 十 b2 ~ c2.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大112數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 · ( 5 % ) Let S, D,and Q E Mn(R) representa symmetric matnx, adiagonalmatrtxandanorthogonalmatrix.
+<div class="transcript"><div class="original-text">9 · ( 5 % ) Let S, D,and Q E Mn(R) representa symmetric matnx, adiagonalmatrtxandanorthogonalmatrix.
 Assume thattheirdegreeoffreedomare ds,dD and , respectively. Findthevalueof ds—dD 一 ·
-(A) 0 (B) 1 (C) 2 ) 3 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0 (B) 1 (C) 2 ) 3 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>S,D,Q∈Mₙ(ℝ)分別為symmetric、diagonal、orthogonal matrices，自由度dS,dD,dQ，求dS−dD−dQ。(A)0、(B)1、(C)2、(D)3、(E)4。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A，0。</strong>實對稱矩陣可選n個對角與n(n−1)/2個上三角，dS=n(n+1)/2；diagonal matrix dD=n；orthogonal group的連續自由度dQ=n(n−1)/2。故dS−dD−dQ=0。正交矩陣另有det±1的離散分支，但不增加連續自由度。</p>
 <h2 id="q10">Q10 Nullspace、Orthogonal與平方根</h2>
@@ -168,16 +188,18 @@ Assume thattheirdegreeoffreedomare ds,dD and , respectively. Findthevalueof ds�
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大112數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. ( 5 % ) Let e Mnxn, whichofthefollowingstatements are ue ?
+<div class="transcript"><div class="original-text">10. ( 5 % ) Let e Mnxn, whichofthefollowingstatements are ue ?
 (A) Thenu11space of is the same asthe nullspace of T .
 ) If A isorthogonal, 十一 ~ invertible.
 (C) has fewerthanndistincteigenvalues,then isnotdiagonalizable.
 (D) If = AT,then eigenvaluesare realandeigenvectorsareorthogonal
-(E) If is positivedefinite,we canalwaysfindanonsingular U suchthat = U2.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) If is positivedefinite,we canalwaysfindanonsingular U suchthat = U2.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A為n×n，何者true？(A)nullspace(A)=nullspace(AᵀA)；(B)A若orthogonal則A+I/2可逆；(C)若distinct eigenvalues少於n則不能對角化；(D)A=Aᵀ則eigenvalues皆real且eigenvectors orthogonal；(E)A positive definite則總可找nonsingular U使A=U²。原D未加「不同eigenvalues」或「可選」限定。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：實矩陣下A、B、E正確；D若指任意eigenvectors皆正交則錯，若指可選一組正交特徵基底則成立。</strong></p>
 <p>A：Ax=0⇒AᵀAx=0；反向由0=xᵀAᵀAx=‖Ax‖²得Ax=0，故nullspaces相同。B：若(A+I/2)x=0，則Ax=−x/2，但orthogonal A保持norm，得‖x‖=‖x‖/2，只能x=0，故可逆。C錯，Iₙ雖只有1種eigenvalue卻可對角化。</p>
@@ -188,18 +210,20 @@ Assume thattheirdegreeoffreedomare ds,dD and , respectively. Findthevalueof ds�
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8_p02.webp" alt="台大112數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E5%8F%B0%E5%A4%A7_112_%E6%95%B8%E5%AD%B8/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">ll. ( 10 % ) Let T be a self-adjomt operator on a finite-dimensional 加 r product space with distinct
+<div class="transcript"><div class="original-text">ll. ( 10 % ) Let T be a self-adjomt operator on a finite-dimensional 加 r product space with distinct
 eigenvalues AI 2 , … , . Let betheeigenspace 0f T correspondingto m,andlet be 00 hogonal
 projecnon Of Von Ei, 1 i k.
 V = O … OEk
 (C) Given anypolynomial 9 , g(T) = ( ) + ( 2 ) T2 + … + )
 (D) 1 , , … , areallrealnumbers.
 ) If T(x) = Ax,where x e CTL,then is diagonalizable.
-題隨卷回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+題隨卷回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>T為finite-dimensional inner product space V上的self-adjoint operator，distinct eigenvalues λ₁,…,λₖ，Eᵢ為對應eigenspace，Tᵢ為V至Eᵢ的orthogonal projection。選正確項：(A)ΣλᵢTᵢ=T；(B)V=E₁⊕…⊕Eₖ；(C)任意polynomial g有g(T)=Σg(λᵢ)Tᵢ；(D)各λᵢ皆real；(E)T(x)=Ax、x∈ℂⁿ時A可對角化。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A、B、C、D、E全對。</strong>Finite-dimensional self-adjoint operator的eigenvalues皆real，各distinct eigenspaces互相orthogonal，且V=E₁⊕…⊕Eₖ，因此B、D成立，並可選orthonormal eigenbasis，E可對角化。</p>
 <p>Projection Tᵢ滿足ΣTᵢ=I、TᵢTⱼ=0(i≠j)、Tᵢ²=Tᵢ。對每個Eᵢ，T都等於λᵢI，故T=ΣλᵢTᵢ（A）。任意多項式g(T)在Eᵢ上為g(λᵢ)I，得g(T)=Σg(λᵢ)Tᵢ（C）；常數項也由ΣTᵢ=I涵蓋。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

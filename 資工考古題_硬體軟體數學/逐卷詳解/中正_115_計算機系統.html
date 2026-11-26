@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正115｜計算機系統逐題詳解</h1>
 <p>本卷共7題，已逐題分析全部題號。 其中6題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E6%AD%A3/115/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,9 +21,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正115計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">( 1 ) direct-mapped, ( 2 ) 4-way set-associative, and ( 3 ) fully-associative. Assume the cache is initially
+<div class="transcript"><div class="original-text">( 1 ) direct-mapped, ( 2 ) 4-way set-associative, and ( 3 ) fully-associative. Assume the cache is initially
 empty (all | ines invalid). For the associative caches (4-way and fully-associative), assume LRU
 replacement. For writes, assume a write-back, write-allocate policy (i.e., on a write miss, the block is
 brought into the cache, and modified blocks are written back upon eviction).
@@ -30,9 +32,11 @@ NOW process the following 10 memory accesses in order, where each access is eith
 0x12346678 , ( 5 ) R 0x12347678 , ( 6 ) W 0x12348678 , ( 7 ) R ()x | 2345674 , ( 8 ) R 0x12349678 , ( 9 ) R
 0x 234667C , ( 10 ) W 0x 12348670 For each cache organization (d irect-mapped, 4-way set-associative,
 fully-associative), determine whether each of the 1 0 accesses is a cache hit or cache miss, and then
-report the total number Of hits and misses for that organization.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+report the total number Of hits and misses for that organization.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32位元位元組定址，快取4KB、區塊16B。比較直接對映、4路組相聯、全相聯，起初全空，相聯用LRU，寫回且寫入配置。依序10次存取：R12345678、R1234567C、W12345670、R12346678、R12347678、W12348678、R12345674、R12349678、R1234667C、W12348670（均十六進位）。逐種列每次命中/失誤與總數；髒塊逐出須寫回。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：direct-mapped為2 hits/8 misses；4-way為4 hits/6 misses；fully-associative為5 hits/5 misses。</strong>總行數4096/16=256；block offset為4 bits。DM有256 sets，index8 bits、tag20 bits；4-way有64 sets，index6 bits、tag22 bits；fully-associative只有1 set，tag28 bits。</p>
 <p>五個不同block依次記A=0x1234567、B=0x1234667、C=0x1234767、D=0x1234867、E=0x1234967。byte address除16才是block號，最後一個hex digit不同不一定是不同block。存取序列為A,A,A,B,C,D,A,E,B,D；五者在DM都映到index0x67，在4-way都映到set0x27。</p>
@@ -44,13 +48,15 @@ report the total number Of hits and misses for that organization.</code></pre></
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正115計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. ( 5 points) ln Problem 1 , ifthe main memory size is increased significantly (e.g., from 4 GB to 16 GB),
+<div class="transcript"><div class="original-text">2. ( 5 points) ln Problem 1 , ifthe main memory size is increased significantly (e.g., from 4 GB to 16 GB),
 iS it mandatory tO increase the tOtal cache size (currently 4 (B) for the system t0 function correctly?
-(lncrease, Decrease, or No Change Required)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(lncrease, Decrease, or No Change Required)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第1題，主記憶體由4GB大增至16GB時，系統正確運作是否強制要增加目前4KB快取？從增加、減少、不必改選一項。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：No Change Required。</strong>cache可只保存主記憶體的一小部分，容量不必與RAM成固定比例。從4GB增至16GB，不要求將4KB資料cache也放大，可能影響的是miss rate及效能。</p>
 <p>若16GB都要逐byte直接定址，physical address需34 bits，相關位址線與tag必須能表示新範圍。原32-bit實體位址不能直接涵蓋16GB；需擴充實體定址機制，例如32-bit虛擬位址搭配更寬的實體位址。資料區仍可4096B，tag等metadata則可能增加。保持正確的tag辨識與定址能力，和擴大資料cache容量是兩個問題。</p>
@@ -59,9 +65,9 @@ iS it mandatory tO increase the tOtal cache size (currently 4 (B) for the system
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正115計算機系統原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 5 points) Our favorite program runs on Computer A in 10 seconds. Computer A uses a 5-stage pipel ine,
+<div class="transcript"><div class="original-text">3. ( 5 points) Our favorite program runs on Computer A in 10 seconds. Computer A uses a 5-stage pipel ine,
 has an average CPI of I.O, and operates at a clock rate of 2 GHz. A computer designer is considering a
 new machine, Computer B , with the goal of reducing the execution time of this program to 6 seconds.
 The Computer B uses a deeper 10-stage pipeline. The increased pipeline depth al ows for a higher clock
@@ -70,9 +76,11 @@ penalties. As a result, the average CPI of Computer B increases to 1.2. The cloc
 not yet determ ined.
 Assume that the instruction count of the program is identical on Computer A and Computer B.
 l)etemline the clock rate that Computer B must ach ieve in order to meet the 6-second execuåon time
-target.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+target.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>同程式在A耗10秒，A五級管線、平均CPI1、2GHz。B十級管線雖可加時脈，額外管線/分支成本使CPI1.2。指令數相同，要B在6秒完成，時脈須多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：4GHz。</strong>用CPU time=IC×CPI/f。A的指令數IC=10s×(2×10⁹cycle/s)/1=20×10⁹ instructions。B執行相同指令數、平均CPI=1.2，若要6s完成，需f=(20×10⁹×1.2)/6=4×10⁹Hz。</p>
 <p>驗算B總cycle=24×10⁹，在4GHz下恰為6s。管線從5階改10階不保證時脈剛好加倍；本題已把額外stall等成本納入平均CPI，應由所需時間反推時脈。</p>
@@ -83,9 +91,9 @@ target.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p03.webp" alt="中正115計算機系統原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正115計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 4.
 ( 30 points) Consider a 32-bit, byte-addressable system with a s ingle cache that has the fol lowing
 specifications : tOtaI cache size = 4 KB ( 4096 bytes) and cache block size = 】 6 bytes. You will compare
@@ -133,9 +141,11 @@ The program is executed using the following strategy.
 a. The performance-critical portion runs on the big core.
 The remaining portion runs on the LITTLE core.
 What is the average power consumption ()n watts) of the program when executed using the ARM
-big.LITFLE strategy described above?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+big.LITFLE strategy described above?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>ARM big.LITTLE只有一核心同時活躍，LITTLE 2W、big 8W，停用功率忽略；全LITTLE跑10秒，其中30%關鍵部分可由big加速4倍，切換無成本。關鍵部分跑big、其餘跑LITTLE，求此策略程式平均功率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：80/31W≈2.581W。</strong>原全LITTLE執行10s，其中critical為3s、其餘7s。critical交給快4倍的big，只需0.75s；其餘仍在LITTLE執行7s，總時間7.75s。</p>
 <p>big耗能8W×0.75s=6J，LITTLE耗能2W×7s=14J，合計20J，因此平均功率=20J/7.75s=80/31W。也可寫(8×0.75+2×7)/(0.75+7)。</p>
@@ -145,17 +155,19 @@ big.LITFLE strategy described above?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正115計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5.
+<div class="transcript"><div class="original-text">5.
 ( 10 points) CPU ScheduIing &amp; | / 0 performance: CPU scheduling strategies significantly affect | / 0
 system throughput.
 a. Explainwhy itiscrucialto letl/()-bound processes acquire theCPU as early aspossibletomaximize
 Ⅰ / 0 throughput.
 b. Using the Multile 、 &#x27;el Feedback Queue algorithm as an example, explain how it dy,namically
-identifies l/O-bound processes and adjusts their priorities to achieve this goal.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+identifies l/O-bound processes and adjusts their priorities to achieve this goal.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU排程會影響I/O吞吐：(a)為何應讓I/O密集行程盡早取得CPU以最大化I/O吞吐？(b)以MLFQ說明如何動態辨識這類行程並調優先權。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a) 讓短CPU burst盡早發出I/O，可使裝置與其他CPU工作重疊；(b) MLFQ以實際CPU使用行為調整優先權。</strong></p>
 <p>I/O-bound程序通常只需一小段CPU時間來準備下一個I/O，接著阻塞等待。若長CPU-bound程序先占著CPU，I/O程序遲遲無法發請求，裝置可能閒置，形成convoy effect。先完成短CPU burst，裝置開始工作後，CPU再執行其他程序，可提高整體吞吐量。</p>
@@ -165,18 +177,20 @@ identifies l/O-bound processes and adjusts their priorities to achieve this goal
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正115計算機系統原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.
+<div class="transcript"><div class="original-text">6.
 ( 】 0 points) Copy-on-Write (COW) Mechanism : When using the Copy-on-Write mechanism to optimize
 the fork() system call:
 a. Explain how the page Table Entries (PTEs) for both the parent and the Chi1d should be configured
 immediately after fork() completes.
 b. When the ChiId process attempts to write to a shared page, a page Fault is triggered. l_low does the
 KerneI distinguish whether this page Fault is caused by the Copy-on-Write mechanism or by an
-invalid memory access?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+invalid memory access?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用COW最佳化fork：(a)fork後父子頁表項應如何設定？(b)子行程寫共享頁引發缺頁，核心如何區分COW故障與非法存取？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a) 可寫的private頁先由父子PTE共用同一physical frame，暫時取消硬體write權限並記錄COW；(b) Kernel綜合fault類型、VMA權限及COW狀態判斷。</strong></p>
 <p>fork時不立即複製這些資料頁；父子PTE均設present、read-only，保留讀／執行等合法權限，透過PTE軟體位元或其他metadata標記「原先可寫、目前因COW而唯讀」，並增加frame參考計數。父程序若曾有可寫TLB entry，亦須失效或更新，否則會繞過保護。真正唯讀的程式碼頁可直接共用，不應因讀唯讀便一律標COW。</p>
@@ -189,9 +203,9 @@ invalid memory access?</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p04.webp" alt="中正115計算機系統原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1_p05.webp" alt="中正115計算機系統原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_115_%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 7.
 ( 30 points) S i mple Reader-Writer Spin lock: consider the following s imple Reader_writer spinlock
 implemented using atomic operations. Assumption: atomic sub(addr, val) atomically subtracts val from
@@ -218,9 +232,11 @@ else atomic add(lock,l); / / Failed, rollback
 void reader unlock(int* lock)
 void writer un lock(int* lock)
 atomic add(lock, I);
-atomic_add(lock, MAXVAL);</code></pre></details>
-<h3>3. 題目翻譯</h3>
+atomic_add(lock, MAXVAL);</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原文讀寫自旋鎖以MAXVAL=0x40000000初始化；atomic_sub原子減且回傳舊值，atomic_add原子加。writer減MAXVAL、舊值等MAXVAL則成功否則加回；reader減1、舊值&gt;0則成功否則加回；解鎖加回對應量。(a)證明writer與reader互斥；(b)證明多reader可同時進入。精確C原碼依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：在原子操作且整數不溢位的模型下可證明；若為常見32-bit int，原碼缺少防溢位條件。</strong>令M=MAXVAL=2³⁰。atomic_sub回傳舊值，不能把判斷誤套到扣除後的值。</p>
 <p><strong>(a) 不溢位時的互斥。</strong>令W是已扣M且尚未rollback或unlock的writer嘗試數，R是已扣1且尚未rollback或unlock的reader嘗試數，包含成功持有者及暫停中的失敗嘗試。每一步均有L=M−MW−R，且W,R≥0。</p>

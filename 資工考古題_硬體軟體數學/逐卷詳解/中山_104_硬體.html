@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山104｜硬體逐題詳解</h1>
 <p>本卷共7題，已逐題分析全部題號。 其中3題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/104/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山104硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (14% total) The following table shows the percentage of MIPS instructions executed by category for average of SPEC2000 integer programs and SPEC2000 floating point programs.
+<div class="transcript"><div class="original-text">1. (14% total) The following table shows the percentage of MIPS instructions executed by category for average of SPEC2000 integer programs and SPEC2000 floating point programs.
 
 Instruction class   | MIPS examples           | Average CPI      | Integer | Floating point
 Arithmetic          | add, sub, addi          | 1.0 clock cycles | 24%     | 48%
@@ -33,9 +35,11 @@ Jump                | j, jr, jal              | 1.2 clock cycles | 4%      | 2%
 
 1.1 (4%) Using the average instruction mix information for the program SPEC2000fp, find the percentage of all memory accesses (both data and instruction) that are for reads. Assume that two-thirds of data transfers are loads.
 1.2 (4%) Compute the effective CPI for MIPS. Average the instruction frequencies for SPEC2000int and SPEC2000fp to obtain the instruction mix.
-1.3 (6%) Consider an architecture that is similar to MIPS except that it supports update addressing for data transfer instructions. If we run SPEC2000int using this architecture, some percentage of the data transfer instructions will be able to make use of the new instructions, and for each instruction changed, one arithmetic instruction can be eliminated. If 25% of the data transfer instructions can be changed, which will be faster for SPEC2000int, the modified MIPS architecture or the unmodified architecture? How much faster? (Assume that both architectures have CPI values as given in the above table and that the modified architecture has its cycle time increased by 20% in order to accommodate the new instructions.)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1.3 (6%) Consider an architecture that is similar to MIPS except that it supports update addressing for data transfer instructions. If we run SPEC2000int using this architecture, some percentage of the data transfer instructions will be able to make use of the new instructions, and for each instruction changed, one arithmetic instruction can be eliminated. If 25% of the data transfer instructions can be changed, which will be faster for SPEC2000int, the modified MIPS architecture or the unmodified architecture? How much faster? (Assume that both architectures have CPI values as given in the above table and that the modified architecture has its cycle time increased by 20% in order to accommodate the new instructions.)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依表求 SPEC2000fp 所有記憶體存取中的讀取比例，求兩套測試指令組合等權平均 CPI，並比較整數程式使用新定址後的總執行時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依題設將資料搬移類全視為 load/store，原表列舉的 lui 實際不讀寫資料記憶體。</p>
 <p><strong>答案：</strong> (1.1) 約 90.65% 讀取。(1.2) CPI=1.240。(1.3) 原架構較快，新架構時間是原本的約 1.1155 倍。。</p>
@@ -45,9 +49,9 @@ Jump                | j, jr, jal              | 1.2 clock cycles | 4%      | 2%
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山104硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (12% total) Consider two different implementations, I1 and I2, of the same instruction set. There are three classes of instructions (A, B, and C) in the instruction set. I1 has a clock rate of 4 GHz, and I2 has a clock rate of 2 GHz. The following table shows the average number of cycles for each instruction class on I1 and I2.
+<div class="transcript"><div class="original-text">2. (12% total) Consider two different implementations, I1 and I2, of the same instruction set. There are three classes of instructions (A, B, and C) in the instruction set. I1 has a clock rate of 4 GHz, and I2 has a clock rate of 2 GHz. The following table shows the average number of cycles for each instruction class on I1 and I2.
 
 Class | CPI on I1 | CPI on I2 | C1 Usage | C2 Usage | C3 Usage
 A     | 2         | 1         | 40%      | 40%      | 50%
@@ -56,9 +60,11 @@ C     | 5         | 2         | 20%      | 40%      | 25%
 
 The table also contains a summary of average proportion of instruction classes generated by three different compilers. C1 is a compiler produced by the makers of I1, C2 is produced by the makers of I2, and C3 is a third-party product. Assume that each compiler uses the same number of instructions for a given program but that the instruction mix is as described in the table.
 2.1 (6%) Using C1 on both I1 and I2, how much faster can the makers of I1 claim I1 is compared to I2?
-2.2 (6%) Which computer and compiler would you purchase if all other criteria are identical, including cost?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+2.2 (6%) Which computer and compiler would you purchase if all other criteria are identical, including cost?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>I1 為 4 GHz，I2 為 2 GHz，三個編譯器產生相同指令總數但各類比例不同。用 C1 比較兩部機器，並找出同成本下最快的機器和編譯器搭配。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (2.1) I1 的效能是 I2 的 16/15 倍，約快 6.67%。(2.2) I1+C1、I1+C3、I2+C3 並列。。</p>
 <p>依 C1、C2、C3 順序，I1 平均 CPI 是 3.0、3.4、3.0，I2 是 1.6、1.6、1.5。每條指令的平均時間是 CPI 除 GHz，I1 得 0.75、0.85、0.75 ns，I2 得 0.80、0.80、0.75 ns。用 C1 時加速 0.80/0.75=16/15。共同最小值為 0.75 ns，在題目各項其他條件相同時三組並列。</p>
@@ -67,13 +73,15 @@ The table also contains a summary of average proportion of instruction classes g
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p01.webp" alt="中山104硬體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10% total) You are going to enhance a computer, and there are two possible improvements: either make multiply instructions run four times faster than before, or make memory access instructions run two times faster than before. You repeatedly run a program that takes 100 seconds to execute. Of this time, 20% is used for multiplication, 50% for memory access instructions, and 30% for other tasks.
+<div class="transcript"><div class="original-text">3. (10% total) You are going to enhance a computer, and there are two possible improvements: either make multiply instructions run four times faster than before, or make memory access instructions run two times faster than before. You repeatedly run a program that takes 100 seconds to execute. Of this time, 20% is used for multiplication, 50% for memory access instructions, and 30% for other tasks.
 3.1 (4%) What will the speedup be if both improvements are made?
-3.2 (6%) You are going to change the program described in Problem 3 so that the percentages are not 20%, 50%, and 30% anymore. Assuming that none of the new percentages is 0, what sort of program would result in a tie with regard to speedup (i.e., the same speedup) between the two individual improvements? Provide both a formula and some examples.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3.2 (6%) You are going to change the program described in Problem 3 so that the percentages are not 20%, 50%, and 30% anymore. Assuming that none of the new percentages is 0, what sort of program would result in a tie with regard to speedup (i.e., the same speedup) between the two individual improvements? Provide both a formula and some examples.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>100 秒工作中乘法、存取、其他占 20%、50%、30%。乘法可快四倍、存取可快兩倍。求同時做兩個改善的加速，再找兩種單獨改善得到相同加速的比例，提供公式及例子。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (3.1) 5/3 倍。(3.2) 若乘法比例 p、存取比例 q，條件是 q=3p/2，0&lt;p&lt;0.4。。</p>
 <p>兩者都改時，新時間 20/4+50/2+30=60 秒，加速 100/60=5/3。只改乘法將時間乘上 1−3p/4，只改存取則乘 1−q/2。要相同便須 3p/4=q/2。因兩者與其他比例都須正，其他比例 1−5p/2&gt;0。例 (p,q,其他)=(0.20,0.30,0.50)，兩者皆把時間乘 0.85；(0.30,0.45,0.25) 則皆乘 0.775。</p>
@@ -84,9 +92,9 @@ The table also contains a summary of average proportion of instruction classes g
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山104硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山104硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (16% total) Figure 1 gives the datapath of a pipelined processor with forwarding and hazard detection.
+<div class="transcript"><div class="original-text">4. (16% total) Figure 1 gives the datapath of a pipelined processor with forwarding and hazard detection.
 4.1 (3%) We have a program of 1000 instructions in the format of “lw, add, lw, add, …” The add instruction depends (and only depends) on the lw instruction right before it. The lw instruction also depends (and only depends) on the add instruction right before it. If the program is executed on the pipelined datapath of Figure 1, what would be the actual CPI for this program?
 4.2 (3%) What would be the actual CPI for the program in Problem 4.1 without forwarding?
 4.3 (4%) Consider executing the following code on the pipelined datapath of Figure 1. How many cycles will it take to execute this code?
@@ -96,9 +104,11 @@ The table also contains a summary of average proportion of instruction classes g
     add  $7, $5, $2
 4.4 (6%) With regard to the code in Problem 4.3, explain what the forwarding unit is doing during the sixth cycle of execution. If any comparisons are being made, mention them.
 
-[Figure 1 transcription: IF/ID, ID/EX, EX/MEM and MEM/WB separate the five stages. The hazard detection unit receives ID/EX.MemRead, ID/EX.RegisterRt and the source-register fields from IF/ID. Its controls include PCWrite, IF/IDWrite and a multiplexer that can send zero control bits to ID/EX. The forwarding unit receives ID/EX source-register fields and later-stage register/control fields, and controls the two ALU-input multiplexers. Both EX/MEM and MEM/WB feed these multiplexers. The original figure shows the full signal routing.]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+[Figure 1 transcription: IF/ID, ID/EX, EX/MEM and MEM/WB separate the five stages. The hazard detection unit receives ID/EX.MemRead, ID/EX.RegisterRt and the source-register fields from IF/ID. Its controls include PCWrite, IF/IDWrite and a multiplexer that can send zero control bits to ID/EX. The forwarding unit receives ID/EX source-register fields and later-stage register/control fields, and controls the two ALU-input multiplexers. Both EX/MEM and MEM/WB feed these multiplexers. The original figure shows the full signal routing.]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在圖 1 的五級管線中求交替相依的 1000 條 lw, add 指令有無轉送的實際 CPI。求指定 lw、sub、add、add 序列的總週期，說明第六週期 forwarding unit 的比較與動作。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採五級管線、WB 先寫 ID 後讀，計入填排；同時列穩態 CPI。</p>
 <p><strong>答案：</strong> (4.1) 1.504。(4.2) 3.002。(4.3) 9 週期。(4.4) 轉送 sub 算得的 $6 給第三條 add 的第二輸入。。</p>
@@ -116,9 +126,9 @@ add $7,$5,$2                             IF  ID  EX  MEM WB</code></pre>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山104硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山104硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (16% total) We have a program core consisting of several conditional branches. The program core will be executed thousands of times. Below are the outcomes of each branch for one execution of the program core (T for taken, N for not taken).
+<div class="transcript"><div class="original-text">5. (16% total) We have a program core consisting of several conditional branches. The program core will be executed thousands of times. Below are the outcomes of each branch for one execution of the program core (T for taken, N for not taken).
 Branch 1: T-T-T-T, Branch 2: N-N-N-N-N, Branch 3: T-N-T-N-T-N, Branch 4: T-T-T-N-T
 Assume the behavior of each branch remains the same for each program core execution. For dynamic schemes, assume each branch has its own prediction buffer and each buffer initialized to the same state before each execution. List the predictions and calculate the prediction accuracy for the following branch prediction schemes:
 5.1 (5%) Always-taken
@@ -130,9 +140,11 @@ State                       | On Taken        | On Not taken
 Predict taken (top-left)    | top-left        | top-right
 Predict taken (weakly)      | top-left        | bottom-right
 Predict not taken (bottom-left)  | top-left   | bottom-right
-Predict not taken (bottom-right) | bottom-left | bottom-right</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Predict not taken (bottom-right) | bottom-left | bottom-right</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四個分支的實際序列為 TTTT、NNNNN、TNTNTN、TTTNT。各自獨立初始化，列出永遠預測 T、一位元初始 T、以及圖 2 初始弱 T 的二位元預測及準確率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 整體準確率依序 11/20=55%、12/20=60%、15/20=75%。。</p>
 <p>一位元在每次後直接記實際結果。圖 2 的二位元在強 T 遇 N 後成弱 T，弱 T 再遇 N 直接成強 N。強 N 遇 T 成弱 N，弱 N 再遇 T 直接成強 T。同側預測成功則維持或移回強狀態。依序在更新前先輸出目前預測。</p>
@@ -147,14 +159,16 @@ Predict not taken (bottom-right) | bottom-left | bottom-right</code></pre></deta
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山104硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (12% total) The average memory access time (AMAT) is possibly useful as a figure of merit for different cache systems.
+<div class="transcript"><div class="original-text">6. (12% total) The average memory access time (AMAT) is possibly useful as a figure of merit for different cache systems.
 6.1 (3%) Find the AMAT for a processor with a 2 ns clock, a miss penalty of 20 clock cycles, a miss rate of 0.06 misses per instruction, and a cache access time (including hit detection) of 1 clock cycle. Assume that the read and write miss penalties are the same and ignore other write stalls.
 6.2 (3%) Suppose we can improve the miss rate to 0.04 misses per reference by doubling the cache size. This causes the cache access time to increase to 1.2 clock cycles. Using the AMAT as a metric, determine if this is a good trade-off.
-6.3 (6%) If the cache access time determines the processor’s clock cycle time, which is often the case, AMAT may not correctly indicate whether one cache organization is better than another. If the processor’s clock cycle time must be changed to match that of a cache, is this a good trade-off? Assume the processors are identical except for the clock rate and the number of cache miss cycles; assume 1.5 references per instruction and a CPI without cache misses of 2. The miss penalty is 20 cycles for both processors.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6.3 (6%) If the cache access time determines the processor’s clock cycle time, which is often the case, AMAT may not correctly indicate whether one cache organization is better than another. If the processor’s clock cycle time must be changed to match that of a cache, is this a good trade-off? Assume the processors are identical except for the clock rate and the number of cache miss cycles; assume 1.5 references per instruction and a CPI without cache misses of 2. The miss penalty is 20 cycles for both processors.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>舊快取週期 2 ns、命中 1 拍、miss penalty 20 拍，原題寫 0.06 miss／指令。大快取為 0.04 miss／參考，命中 1.2 個舊週期。比較 AMAT，再用每指令 1.5 次參考和基本 CPI 2 比較更動時脈後的執行時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷 6.1 用 misses per instruction，6.2 用 misses per reference。詳解保留各自單位，再列兩者原意同為 per reference 的常見讀法。</p>
 <p><strong>答案：</strong> 字面下舊 AMAT 需每指令參考數 r，為 2+2.4/r ns，大快取 4.0 ns。取 r=1.5 時是 3.6 與 4.0 ns。調整時脈後是 6.4 與 7.68 ns／指令，原快取較快。。</p>
@@ -166,9 +180,9 @@ Predict not taken (bottom-right) | bottom-left | bottom-right</code></pre></deta
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山104硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山104硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_104_%E7%A1%AC%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (20% total) Consider three processors with different cache configurations:
+<div class="transcript"><div class="original-text">7. (20% total) Consider three processors with different cache configurations:
 Cache 1: Direct-mapped with two-word blocks
 Cache 2: Direct-mapped with four-word blocks
 Cache 3: Two-way set associative with four-word blocks
@@ -181,9 +195,11 @@ Cache 3: Instruction miss rate is 2%; data miss rate is 3%
 For these processors, one-half of the instructions contain a data reference. Assume that the cache miss penalty is 6 + Block size in words. The CPI for this workload was measured on a processor with Cache 1 and was found to be 2.0.
 7.1 (6%) Assuming a cache of 16K blocks and a 32-bit address, find the total number of sets and the total number of tag bits for Cache 1, Cache 2, and Cache 3.
 7.2 (6%) Determine which processor spends the most cycles on cache misses.
-7.3 (8%) The cycle times for the processors in Problem 7.2 are 400 ps for the first and second processors and 300 ps for the third processor. Determine which processor is the fastest and which is the slowest.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+7.3 (8%) The cycle times for the processors in Problem 7.2 are 400 ps for the first and second processors and 300 ps for the third processor. Determine which processor is the fastest and which is the slowest.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>三個快取皆有 16K 區塊、32 位址位元，配置依序是兩字直接對映、四字直接對映、四字二路。求組數和總標籤位元，比較 miss 花的週期，再以時脈週期 400、400、300 ps 比速度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 標籤位元採 32 位元的位元組位址、每字 4 bytes，且標籤位元不包含有效位元等中繼資訊。</p>
 <p><strong>答案：</strong> (7.1) 組數 16384、16384、8192，總標籤位元 245760、229376、245760。(7.2) Cache 1 最多。(7.3) Cache 3 最快，Cache 1 最慢。。</p>

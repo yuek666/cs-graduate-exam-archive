@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央104｜軟體逐題詳解</h1>
 <p>本卷共17題，已逐題分析全部題號。 其中10題提供答案與詳解，7題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/104/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. Which of the following statements is correct about recursive algorithms?
+<div class="transcript"><div class="original-text">1. Which of the following statements is correct about recursive algorithms?
 (A) Recursive algorithms always deal with math formulas.
 (B) Recursive algorithms tend to be shorter and easier to understand.
 (C) Recursive algorithms are easy to design and debug.
 (D) Many recursive algorithms cannot be converted into equivalent iterative ones.
-(E) Compilers can easily optimize recursive algorithms.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Compilers can easily optimize recursive algorithms.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷遞迴是否總處理公式、通常較短好懂、易設計除錯、不能改寫為迴圈，或易由編譯器最佳化。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (B)。。</p>
 <p>遞迴通常能直接表達樹、分治或歸納定義，因此可能較短、容易讀。(A) 的數學公式限制不存在。(C) 的基底條件和呼叫狀態可能難除錯。(D) 可用顯式堆疊模擬呼叫。(E) 尾呼叫有機會消除堆疊框架，但一般遞迴並無這種保證。</p>
@@ -38,18 +42,20 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. What is the running time of the following code fragment?
+<div class="transcript"><div class="original-text">2. What is the running time of the following code fragment?
 
 for (int i = 0; i &lt; 10; i++)
     for (int j = 0; j &lt; N; j++)
         for (int k = N-2; k &lt; N+2; k++)
             cout &lt;&lt; i &lt;&lt; &quot; &quot; &lt;&lt; j &lt;&lt; endl;
 
-(A) O(log N)  (B) O(N log N)  (C) O(N)  (D) O(N²)  (E) O(N³)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) O(log N)  (B) O(N log N)  (C) O(N)  (D) O(N²)  (E) O(N³)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求程式執行時間。i 迴圈從 0 到 9，j 從 0 到 N−1，k 從 N−2 到 N+1，每次輸出 i 和 j。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 考題以單位成本計每次輸出為常數。若按十進位輸出字元數計成本，輸出總量為 Θ(N log N)。</p>
 <p><strong>答案：</strong> 考題採單位成本選 (C)，Θ(N)。若逐個輸出字元計成本，則為 Θ(N log N)。。</p>
@@ -59,9 +65,9 @@ for (int i = 0; i &lt; 10; i++)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. A linear list is being maintained circularly in an array with front and rear set up as for circular queues, by the following functions (for adding and deleting an element from the queue).
+<div class="transcript"><div class="original-text">3. A linear list is being maintained circularly in an array with front and rear set up as for circular queues, by the following functions (for adding and deleting an element from the queue).
 
 template &lt;class KeyType&gt;
 void Queue&lt;KeyType&gt;::Add(const KeyType&amp; x)
@@ -83,9 +89,11 @@ KeyType* Queue&lt;KeyType&gt;::Delete(KeyType&amp; x)
 
 Assume that one such queue was created, and five elements were already added into the queue, as shown in Figure below. How many more elements can be added into the queue before the queue is full?
 [Figure transcription: The ring has eight cells. Five cells along the clockwise arc from top right to bottom left are shaded. The front arrow points near the first shaded cell, and the rear arrow points near the neighboring empty cell beyond the last shaded cell.]
-(A) 0  (B) 1  (C) 2  (D) 3  (E) 4</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) 0  (B) 1  (C) 2  (D) 3  (E) 4</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>環狀陣列圖有八格，已有五個元素。程式在下一個 rear 位置等於 front 時判為滿，問還能插入幾個？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 依程式的 front 和 rear 狀態判斷容量。圖中的指標箭頭位置與兩個變數在程式裡的精確定義有所不同。</p>
 <p><strong>答案：</strong> (C)，還能插入 2 個。。</p>
@@ -95,16 +103,18 @@ Assume that one such queue was created, and five elements were already added int
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央104軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. The height of a complete binary tree with n nodes, Hₙ, can be computed by
+<div class="transcript"><div class="original-text">4. The height of a complete binary tree with n nodes, Hₙ, can be computed by
 (A) Hₙ=n log₂ n
 (B) Hₙ=n log₂ n+1
 (C) Hₙ=log₂ n
 (D) Hₙ=log₂ n+1
-(E) Hₙ=log₂(n+1)−1</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Hₙ=log₂(n+1)−1</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>從五個對數公式中，選出有 n 個節點的完全二元樹高度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原印選項無取整符號。以邊數計高度的公式為 floor(log₂ n)，若以層數計則再加 1。</p>
 <p><strong>答案：</strong> 以邊數為高度，應為 ⌊log₂ n⌋，最接近 (C)。若高度以層數計，應為 ⌊log₂ n⌋+1，對應 (D) 補上取整。。</p>
@@ -114,13 +124,15 @@ Assume that one such queue was created, and five elements were already added int
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. Which of the following data structures cannot be used to represent a graph.
+<div class="transcript"><div class="original-text">5. Which of the following data structures cannot be used to represent a graph.
 (A) Adjacency Lists  (B) Adjacency Matrix  (C) Incident Matrix
-(D) Link List  (E) All of the above data structures can be used to represent a graph.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) Link List  (E) All of the above data structures can be used to represent a graph.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>鄰接串列、鄰接矩陣、關聯矩陣和鏈結串列，哪一種不能表示圖？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (E)，四種都能表示。。</p>
 <p>鄰接串列存每個頂點的鄰居，鄰接矩陣存每對頂點是否相鄰，關聯矩陣存頂點與邊的對應。單一鏈結串列也可以把每條邊存為一個 (u,v) 節點，若需要孤立點再另外列出頂點或加入頂點紀錄。</p>
@@ -129,16 +141,18 @@ Assume that one such queue was created, and five elements were already added int
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. What additional requirement is placed on an array, so that binary search may be used to locate an entry?
+<div class="transcript"><div class="original-text">6. What additional requirement is placed on an array, so that binary search may be used to locate an entry?
 (A) The array elements must form a heap.
 (B) The array must have at least 2 entries.
 (C) The array must be sorted.
 (D) The size of the array must be a power of two.
-(E) The array must contain the searched entry.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) The array must contain the searched entry.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>在陣列用二分搜尋定位資料時，選出陣列需要滿足的額外要求。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (C)，依搜尋鍵排序。。</p>
 <p>比較中間元素時，要能判定目標若存在必落在哪一側，故資料需依同一比較規則排序。單個元素或空陣列也能使用，長度無須為 2 的冪。搜尋可回報不存在，因此不要求目標已在陣列內。</p>
@@ -147,18 +161,20 @@ Assume that one such queue was created, and five elements were already added int
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Suppose we are debugging a quicksort implementation that is supposed to sort an array in ascending order. After the first partition step has been completed, the contents of the array are in the following order:
+<div class="transcript"><div class="original-text">7. Suppose we are debugging a quicksort implementation that is supposed to sort an array in ascending order. After the first partition step has been completed, the contents of the array are in the following order:
 3  9  1  14  17  24  22  20
 Which of the following statements is correct about the partition step?
 (A) The pivot could have been either 14 or 17.
 (B) The pivot could have been 14, but could not have been 17.
 (C) The pivot could have been 17, but could not have been 14.
 (D) Both 14 and 17 are pivots in the first partition.
-(E) Neither 14 nor 17 could have been the pivot.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(E) Neither 14 nor 17 could have been the pivot.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>遞增快速排序第一輪分割後為 3,9,1,14,17,24,22,20。判斷 14 和 17 是否可能是這輪樞紐。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (A)，14 或 17 都有可能。。</p>
 <p>把樞紐置於最終位置的分割法中，其左方皆不大於它、右方皆不小於它。以 14 檢查，左方 3,9,1 全較小，右方 17,24,22,20 全較大。以 17 檢查，左方 3,9,1,14 全較小，右方 24,22,20 全較大。觀察到的序列與任何一個候選均相容，單樞紐的一輪也不需同時選兩者。</p>
@@ -167,12 +183,14 @@ Which of the following statements is correct about the partition step?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. If we use MergeSort to sort an array with n elements, what is the worst case time required for the sort?
-(A) O(1)  (B) O(log n)  (C) O(n)  (D) O(n log n)  (E) O(n²)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8. If we use MergeSort to sort an array with n elements, what is the worst case time required for the sort?
+(A) O(1)  (B) O(log n)  (C) O(n)  (D) O(n log n)  (E) O(n²)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用 MergeSort 排序 n 個元素，最壞情況需要多少時間？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (D)，Θ(n log n)。。</p>
 <p>每次近乎平分陣列，遞迴深度 Θ(log n)。各層合併總共處理 n 個元素，每層 Θ(n)，故標準合併排序共 Θ(n log n)。</p>
@@ -181,12 +199,14 @@ Which of the following statements is correct about the partition step?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. Depth-first search is best implemented using
-(A) Recursion  (B) A queue  (C) A stack  (D) A tree  (E) A graph</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">9. Depth-first search is best implemented using
+(A) Recursion  (B) A queue  (C) A stack  (D) A tree  (E) A graph</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>深度優先搜尋最適合用遞迴、佇列、堆疊、樹還是圖實作？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> (C) 是抽象的 DFS 資料結構，(A) 遞迴也可正確實作，因為利用呼叫堆疊。</p>
 <p><strong>答案：</strong> 單選以 (C) 堆疊為結構答案。遞迴 (A) 透過呼叫堆疊也能實作。。</p>
@@ -196,14 +216,16 @@ Which of the following statements is correct about the partition step?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. If a 5 is inserted to the end of the Min-Heap below, and the heap condition is restored, which position will the 5 go?
+<div class="transcript"><div class="original-text">10. If a 5 is inserted to the end of the Min-Heap below, and the heap condition is restored, which position will the 5 go?
 Array index i:    0  1   2   3   4   5   6   7   8   9  10
 Array content A[i]: 3  9  15  10  17  16  23  19  22  30  33
-(A) A[0]  (B) A[1]  (C) A[2]  (D) A[5]  (E) A[11]</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) A[0]  (B) A[1]  (C) A[2]  (D) A[5]  (E) A[11]</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把 5 插到題給陣列表示的最小堆尾端並恢復堆序，求 5 最後的索引。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (C)，A[2]。。</p>
 <p>新元素先放 A[11]。0 起算時父索引是 ⌊(i−1)/2⌋。先與 A[5]=16 交換，再與 A[2]=15 交換。A[2] 的父是 A[0]=3，小於 5，因此停止於 2。</p>
@@ -212,9 +234,9 @@ Array content A[i]: 3  9  15  10  17  16  23  19  22  30  33
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. Consider the following recursive function:
+<div class="transcript"><div class="original-text">11. Consider the following recursive function:
 
 f(k){
     if (k &lt;= 2) return 1;
@@ -222,9 +244,11 @@ f(k){
 }
 
 If the function is called as f(n), where n is a positive integer, then the time complexity of this function is:
-(A) Θ(n)  (B) Θ(n²)  (C) Θ(((1+√5)/2)ⁿ)  (D) Θ(2ⁿ)  (E) Θ(3ⁿ).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) Θ(n)  (B) Θ(n²)  (C) Θ(((1+√5)/2)ⁿ)  (D) Θ(2ⁿ)  (E) Θ(3ⁿ).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>f(k) 在 k≤2 回傳 1，其餘回傳 f(k−1)+f(k−2)。求呼叫 f(n) 的時間複雜度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (C)，Θ(((1+√5)/2)ⁿ)。。</p>
 <p>以呼叫次數 C(n) 計，C(1)=C(2)=1，C(n)=1+C(n−1)+C(n−2)。將 1 加到各項得 C(n)+1=2Fₙ（取 F₁=F₂=1），故次數與黃金比例的 n 次方同階。每次呼叫除子呼叫外為常數工作。</p>
@@ -235,9 +259,9 @@ If the function is called as f(n), where n is a positive integer, then the time 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央104軟體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. Consider another recursive function:
+<div class="transcript"><div class="original-text">12. Consider another recursive function:
 
 g(p,i,j) {
     if (i == j) return 0;
@@ -249,9 +273,11 @@ g(p,i,j) {
 }
 
 If the function is called as g(p,1,n) where n is a positive integer and p is a given array of size n, then the time complexity of this function is:
-(A) Θ(n)  (B) Θ(n²)  (C) Θ(((1+√5)/2)ⁿ)  (D) Θ(2ⁿ)  (E) Θ(3ⁿ).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(A) Θ(n)  (B) Θ(n²)  (C) Θ(((1+√5)/2)ⁿ)  (D) Θ(2ⁿ)  (E) Θ(3ⁿ).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>g(p,i,j) 枚舉 k=i 到 j−1，每個分點都重算左右兩個子區間。求 g(p,1,n) 的時間複雜度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 把題面 p[i-1,k,j] 視為常數時間查值或計算，只分析遞迴結構。</p>
 <p><strong>答案：</strong> (E)，Θ(3ⁿ)。。</p>
@@ -261,17 +287,19 @@ If the function is called as g(p,1,n) where n is a positive integer and p is a g
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. The following statements about minimum spanning tree (MST) may not be correct. Assume that the weighted graph G = (V, E) is undirected and connected. Do not assume that edge weights are distinct unless this is specifically stated.
+<div class="transcript"><div class="original-text">13. The following statements about minimum spanning tree (MST) may not be correct. Assume that the weighted graph G = (V, E) is undirected and connected. Do not assume that edge weights are distinct unless this is specifically stated.
 S_A: If |E| ≥ |V|−1, and there is a unique heaviest edge, then this edge cannot be part of any MST of G.
 S_B: If G has a cycle with a unique heaviest edge e, then e cannot be part of any MST.
 (A) Both S_A and S_B are false.
 (B) Both S_A and S_B are true.
 (C) S_A is true and S_B is false.
-(D) S_A is false and S_B is true.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) S_A is false and S_B is true.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷：(S_A) 連通無向圖邊數至少 |V|−1 且有唯一全圖最重邊時，該邊不在任何 MST。(S_B) 一個環上唯一最重的邊不在任何 MST。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (D)，S_A 假，S_B 真。。</p>
 <p>S_A 的反例是三個點排成路徑，兩邊權重 1、2。唯一生成樹必包含權重 2 的邊。S_B 假設某 MST 含 e，把它移除後切成兩分量。原環餘下的路徑連接 e 的兩端，因此有較輕邊跨越此割。以該邊替換 e 會得到更輕的生成樹，矛盾。</p>
@@ -280,17 +308,19 @@ S_B: If G has a cycle with a unique heaviest edge e, then e cannot be part of an
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. Consider the following two statements about Huffman encoding scheme:
+<div class="transcript"><div class="original-text">14. Consider the following two statements about Huffman encoding scheme:
 S_E: If some character occurs with frequency more than 2/5, then there is guaranteed to be a codeword of length 1.
 S_F: If all characters occur with frequency less than 1/3, then there is guaranteed to be no codeword of length 1.
 (A) Both S_E and S_F are false.
 (B) Both S_E and S_F are true.
 (C) S_E is true and S_F is false.
-(D) S_E is false and S_F is true.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(D) S_E is false and S_F is true.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷：(S_E) 有字元頻率超過 2/5 時一定有一位元碼字。(S_F) 所有字元頻率低於 1/3 時一定沒有一位元碼字。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 證明採至少兩個正頻率字元的二元 Huffman 樹。單字元編碼長度需另定慣例。</p>
 <p><strong>答案：</strong> (B)，兩者都真（至少兩個字元）。。</p>
@@ -300,12 +330,14 @@ S_F: If all characters occur with frequency less than 1/3, then there is guarant
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. Suppose a file consists of 4 characters occurring with frequencies 31%, 20%, 9%, 40%, respectively. If Huffman encoding is applied to a file consisting of 1000 characters with the given frequencies, what is the length of the encoded file in bits:
-(A) 1890  (B) 1900  (C) 1910  (D) 1920  (E) 1930</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">15. Suppose a file consists of 4 characters occurring with frequencies 31%, 20%, 9%, 40%, respectively. If Huffman encoding is applied to a file consisting of 1000 characters with the given frequencies, what is the length of the encoded file in bits:
+(A) 1890  (B) 1900  (C) 1910  (D) 1920  (E) 1930</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>四字元頻率為 31%、20%、9%、40%。1000 個字元以 Huffman 編碼後，求資料位元數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (A)，1890 位元。。</p>
 <p>合併 9+20=29，再合併 29+31=60，最後 40+60=100。40%、31%、20%、9% 的碼長分別 1、2、3、3，因此 400·1+310·2+200·3+90·3=1890。這是資料本體的長度。</p>
@@ -314,11 +346,13 @@ S_F: If all characters occur with frequency less than 1/3, then there is guarant
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. What is the basic concept of the dynamic programming algorithms? (8%) The famous 0/1 knapsack problem is described as follows. Given the capacity m of a knapsack and n objects whose weights are w₁,…,wₙ and whose profits are p₁,…,pₙ, find the largest value of Σ₁≤ᵢ≤ₙ pᵢxᵢ by assigning either 0 or 1 to x₁,…,xₙ under the constraint Σ₁≤ᵢ≤ₙ wᵢxᵢ ≤ m, where w₁,…,wₙ and p₁,…,pₙ are positive integers. Write a dynamic programming algorithm to solve the 0/1 knapsack problem with the time complexity O(n×m). You should show that the time complexity of your algorithm is indeed O(n×m). (12%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">16. What is the basic concept of the dynamic programming algorithms? (8%) The famous 0/1 knapsack problem is described as follows. Given the capacity m of a knapsack and n objects whose weights are w₁,…,wₙ and whose profits are p₁,…,pₙ, find the largest value of Σ₁≤ᵢ≤ₙ pᵢxᵢ by assigning either 0 or 1 to x₁,…,xₙ under the constraint Σ₁≤ᵢ≤ₙ wᵢxᵢ ≤ m, where w₁,…,wₙ and p₁,…,pₙ are positive integers. Write a dynamic programming algorithm to solve the 0/1 knapsack problem with the time complexity O(n×m). You should show that the time complexity of your algorithm is indeed O(n×m). (12%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>解釋動態規劃。容量 m、n 個物品，物品 i 重 wᵢ、利潤 pᵢ，各只能取或不取。寫出 O(nm) 的最優演算法並證明時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> DP[i,c] = max(DP[i−1,c], pᵢ+DP[i−1,c−wᵢ])，其中第二項僅在 c≥wᵢ 時可用。答案 DP[n,m]。。</p>
 <p>動態規劃用重疊子問題的儲存結果組成大問題的最優解。令 DP[i,c] 是只看前 i 件且容量 c 的最優值。先令 DP[0,c]=0。依 i=1,…,n，對 c=0,…,m 填表：先複製 DP[i−1,c]；若 wᵢ≤c，用 pᵢ+DP[i−1,c−wᵢ] 取較大者。最優解只可能不取或取第 i 件，取時其餘物品限於 i−1，故遞迴正確。共有 (n+1)(m+1) 格，每格 O(1)，正容量下時間 O(nm)。保留選擇可自右下反推物品；只求值可用一列並讓 c 由 m 遞減。</p>
@@ -327,11 +361,13 @@ S_F: If all characters occur with frequency less than 1/3, then there is guarant
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央104軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_104_%E8%BB%9F%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. One of the fundamental concepts in the NP-completeness theory is the polynomial-time problem reduction. How can we show that a problem X can polynomially reduce to another problem Y? (8%) It is well known that the problem lower bound of the sorting problem is Ω(n log n). Please use the problem reduction concept to prove that the problem lower bound of the Euclidean minimum spanning tree problem is also Ω(n log n). Note that the Euclidean minimum spanning tree problem is concerned with finding the minimum spanning tree for n planar points. (12%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">17. One of the fundamental concepts in the NP-completeness theory is the polynomial-time problem reduction. How can we show that a problem X can polynomially reduce to another problem Y? (8%) It is well known that the problem lower bound of the sorting problem is Ω(n log n). Please use the problem reduction concept to prove that the problem lower bound of the Euclidean minimum spanning tree problem is also Ω(n log n). Note that the Euclidean minimum spanning tree problem is concerned with finding the minimum spanning tree for n planar points. (12%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>定義 X 多項式時間歸約到 Y，並用排序的 Ω(n log n) 下界證明 n 個平面點的 Euclidean MST 也有同階下界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 下界沿用實數比較排序的計算模型，並利用 EMST 輸出含樹的邊而非僅回報總權重。</p>
 <p><strong>答案：</strong> 把 n 個互異實數 xᵢ 映成共線點 (xᵢ,0)。其 EMST 恰為依 x 順序相鄰點相連的路徑。。</p>

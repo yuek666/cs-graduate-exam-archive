@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大115｜硬體逐題詳解</h1>
 <p>本卷共19題，已逐題分析全部題號。 其中19題提供答案與詳解，0題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號QCO1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p03.webp" alt="成大115硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qco1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. PipeIining
+<div class="transcript"><div class="original-text">1. PipeIining
 . L2 Cache
 . Cache BIock (Line)
 4 , 1 S Ⅰ ProtocoI
@@ -39,9 +41,11 @@ increases due tO register overhead
 ( ) Requires &#x27;lnvalidate&#x27; signal before writing t0 Shared data•
 (I) Managed by OS; triggers Context Switch onwrlte•
 ( Used for conditional branches with limited range (e•g•&#x27; ±4K-B)•
-(K) Allows jumping to any address without bit-width limits.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(K) Allows jumping to any address without bit-width limits.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>配對每項機制與最佳特性，B欄含錯誤干擾項且選項多於題目。機制：1管線、2 L2快取、3快取區塊、4 MESI協定、5 PC相對定址。選項：(A)主要增加吞吐，暫存器成本使單指令延遲略增；(B)單指令延遲恰變1/k；(C)硬體保證零資料危障；(D)攔截L1失誤，減少至DRAM的全域失誤率；(E)比L1小而快；(F)區塊傳輸利用空間區域性；(G)最佳化鏈結串列等不連續存取；(H)寫共享資料前須發失效訊號；(I)OS管理且寫入觸發脈絡切換；(J)用於有限範圍的條件分支；(K)無位元寬限制可跳任意位址。參考概念：MESI以修改/獨占/共享/無效四狀態與匯流排窺探維持一致性；管線級間暫存器有成本；L1追求低命中時間、L2減少DRAM失誤；分支位移欄有限；過大stride損害區域性。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：1–A、2–D、3–F、4–H、5–J。</strong>本頁CO1對應原卷「計算機組織問題1」，包含原列項目1到5。</p>
 <div class="tablewrap"><table><thead><tr><th>原項目</th><th>配對</th><th>推導與錯誤選項的原因</th></tr></thead><tbody><tr><td>1 Pipeline</td><td>A</td><td>分段重疊執行提高穩態吞吐量；管線暫存器增加單一指令總延遲，不能把單一指令延遲直接除以段數，也不能自動消除資料相依。</td></tr><tr><td>2 L2 cache</td><td>D</td><td>攔截L1未命中，減少真正到DRAM的全域未命中率；L2通常比L1大且慢。</td></tr><tr><td>3 Cache block</td><td>F</td><td>搬移相鄰的一整塊，讓接下來附近位址命中，利用空間區域性；分散配置的linked list不保證受益。</td></tr><tr><td>4 MESI</td><td>H</td><td>Shared副本寫入前需先使其他副本失效，取得獨占寫入權；這是硬體一致性協定，非每次寫入都由OS做context switch。</td></tr><tr><td>5 PC-relative addressing</td><td>J</td><td>以PC加有號位移表示分支目標，位移欄寬有限；不能藉此一條指令無限制跳任意位址。</td></tr></tbody></table></div>
@@ -51,9 +55,9 @@ increases due tO register overhead
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QCO2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大115硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qco2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2: Scenario Analysis (25 points)
+<div class="transcript"><div class="original-text">2: Scenario Analysis (25 points)
 Column A: Scenario Column B: Behavior &amp; Distractors
 6. Convert Single-cycle to 5-stage Pipeline (A) Total program execution time instantly becomes 1/5th.
 (B) Individual instruction Latency may slightly increase due
@@ -70,9 +74,11 @@ order.
 copy.
 (G) Hardware auto-extends 12-bit offset to 32-bit.
 (H) Compiler uses &#x27;Invert Branch + Unconditional Jump&#x27;
-combination.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+combination.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把情境6至10配對最佳行為：6單週期改5級管線；7以A[j][i]跨列存取二維陣列；8核心A寫共享資料；9分支目標距1GB；10 L1失誤但L2命中。選項：(A)程式時間立即降至1/5；(B)個別指令延遲可能因成本略增；(C)破壞空間區域性、失誤大增；(D)不論順序區域性都佳；(E)共享即可直接寫而無須訊號；(F)取得匯流排獨占權並使B副本失效；(G)硬體自動將12位位移延為32位；(H)編譯器用反向條件分支加無條件跳躍；(I)比DRAM快但比L1慢；(J)L2與L1同速零差異；(K)直接寫穿至HDD。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：6–B、7–C、8–F、9–H、10–I。</strong>CO2是原卷「問題2」，保留其原項目6到10。</p>
 <div class="tablewrap"><table><thead><tr><th>原項目</th><th>配對</th><th>解釋</th></tr></thead><tbody><tr><td>6 五段管線</td><td>B</td><td>單一指令仍需經過所有段，暫存器開銷可使總延遲略增；整段程式不會立刻變成1/5時間。</td></tr><tr><td>7 A[j][i]跨列存取</td><td>C</td><td>依題目row-major、大陣列且stride很大的設定，內迴圈跨過大部分cache line內容，空間區域性差，miss rate提高。</td></tr><tr><td>8 核心A寫Shared</td><td>F</td><td>先透過一致性互連取得寫入所有權並使B的共享副本失效，再進Modified；不能因兩者都Shared就各自寫。</td></tr><tr><td>9 分支距離1MB</td><td>H</td><td>反轉條件分支，短距離跳過一段無條件長跳轉；原條件成立時執行長跳轉，未成立時跳過。</td></tr><tr><td>10 L1 miss、L2 hit</td><td>I</td><td>要付L1查找及L2存取時間，通常慢於L1 hit但快於再訪DRAM；不會直接寫到HDD。</td></tr></tbody></table></div>
@@ -82,9 +88,9 @@ combination.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QOS1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大115硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">(I) Access latency is faster than DRAM but slower than LI.
+<div class="transcript"><div class="original-text">(I) Access latency is faster than DRAM but slower than LI.
 (J) L2 speed is ideniical to LI, zero latency difference.
 (K) Triggers Write-Through to HDD directly.
 : (30 h &#x27; GEM 2 B)
@@ -93,9 +99,11 @@ ECC only if
 (a). the bit corruption is limited to the data portion of the sector/page.
 (b). the bit conuption hasn&#x27;t occulTed in the ECC of the sector/page.
 (c). the bit corruption hasn&#x27;t occurred in the ECC or the header of the sector/page.
-(d). number of bits corrupted is low irrespective of where the corruption occurs in the sector/page.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). number of bits corrupted is low irrespective of where the corruption occurs in the sector/page.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>HDD磁區或NVM頁若少量位元毀損，控制器何時可用ECC還原？(a)錯誤限資料部分；(b)ECC部分沒錯；(c)ECC與標頭都沒錯；(d)錯誤位元數夠少，不論錯誤在磁區/頁的何處。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d。</strong>對一個受ECC保護的codeword，能否修正取決於錯誤數／型態是否在碼的修正能力內，不是「校驗位元本身絕不可錯」。例如最小距離dmin的碼，至多能保證修正floor((dmin−1)/2)個任意位元錯誤，包含資料位與ECC位。</p>
 <p>a到c將可修正性錯誤地限制成只能資料區出錯。題目d要在受保護碼字內解讀；若裝置的某些header根本不納入ECC，不能額外推廣成「未受保護標頭任何錯誤都可修」。也不可把偵測雙位元錯誤與可修正雙位元錯誤混為一談。</p>
@@ -104,15 +112,17 @@ ECC only if
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號QOS2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大115硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (2%) A full bootstrap program
+<div class="transcript"><div class="original-text">2. (2%) A full bootstrap program
 (a). is stored in ROM to ensure to avoid any infection from viruses.
 (b). is part of an operating system
 (c). may be infected by viruses.
-(d). runs after the operating system has been loaded in memory.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). runs after the operating system has been loaded in memory.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>完整啟動程式full bootstrap program：(a)放ROM以避免病毒；(b)是OS的一部分；(c)可能遭病毒感染；(d)在OS載入記憶體之後才執行。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，可能受病毒感染。</strong>典型多階段開機先由韌體中的小型bootstrap啟動，再從可寫的儲存裝置載入較完整的boot loader，最後載入核心。儲存在可改寫開機區域的程式可能被惡意修改，所以不能宣稱完整bootstrap必然永久存在不可感染的ROM。</p>
 <p>b把載入OS之前的引導程式直接等同OS不恰當；d顛倒啟動次序。此答案是依題目「full bootstrap program」的傳統多階段模型；不能由名稱推成所有實際平台都把全部載入器放在同一種媒體。</p>
@@ -123,9 +133,9 @@ ECC only if
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p04.webp" alt="成大115硬體原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號QOS3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大115硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 4 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 4 頁〕
 3. (2%) IBM&#x27;s indexed sequential access method (ISAM)
 (a). uses an index file for sequential access
 
@@ -135,9 +145,11 @@ ECC only if
 index blocks point to the actual file blocks
 (c). use the pointers (kept in memory) of the actual file blocks
 (d). uses the pointers (kept&#x27;in memory) that points to disk blocks of a master index which points to disk blocks of a
-secondary index, while the secondary index blocks point to the actual file blocks</code></pre></details>
-<h3>3. 題目翻譯</h3>
+secondary index, while the secondary index blocks point to the actual file blocks</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>IBM的索引循序存取ISAM：(a)用索引檔作循序存取；(b)記憶體中的小主索引指向磁碟次索引塊，再指實際檔案塊；(c)記憶體保留實際檔案塊指標；(d)記憶體保留指向磁碟主索引塊的指標，再經次索引指實際塊。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b。</strong>主索引較小，常駐記憶體；主索引指向磁碟上的次索引區塊，次索引再指向實際檔案區塊。一次定位可先在記憶體找適當索引範圍，再讀對應次索引及資料頁。</p>
 <p>a沒有描述多層定位結構；c假設所有實際資料區塊指標都常駐記憶體，失去此設計壓縮記憶體需求的目的；d又把小型master index放到磁碟，與本題要辨識的標準兩層模型不同。</p>
@@ -146,15 +158,17 @@ secondary index, while the secondary index blocks point to the actual file block
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QOS4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大115硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (2%) Which of the following is true about dynamic storage allocation?
+<div class="transcript"><div class="original-text">4. (2%) Which of the following is true about dynamic storage allocation?
 (a). Worst fit provides the best storage utilization.
 (b). First fit requires less time for allocation than worst fit on average,
 (c). Best fit is clearly better than first fit in terms of time and storage utilization.
-(d). First fit is clearly better than best fit in terms of time and storage utilization.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). First fit is clearly better than best fit in terms of time and storage utilization.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>動態儲存配置何者正確？(a)worst-fit空間利用最佳；(b)first-fit平均配置時間少於worst-fit；(c)best-fit在時間與空間都明顯優於first-fit；(d)first-fit在兩者都明顯優於best-fit。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b。</strong>對以一般空閒串列搜尋的模型，first fit找到第一個夠大的洞就停；worst fit須找最大洞，通常要掃完整串列，故first fit平均搜尋較省時。</p>
 <p>best fit也通常要檢查全部候選洞，且可能留下很多很小的碎片；worst fit同樣沒有最佳利用率保證。因此不能主張任一策略在時間與空間兩者都明確支配另一策略。本題比較預設未加額外平衡索引的傳統fit搜尋，若換資料結構，搜尋時間也會改變。</p>
@@ -163,17 +177,19 @@ secondary index, while the secondary index blocks point to the actual file block
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QOS5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大115硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. In DMA-based 1/0,
+<div class="transcript"><div class="original-text">5. In DMA-based 1/0,
 (a). cycle stealing can slow down the CPU computation, but off-loading the data-transfer work to a DMA controller
 generally improves the total system performance.
 (b). CPU is relieved from data transfer and is interrupted after every word has been transferred to initiate the next
 word transfer.
 (c). interrupt mechanism is not used.
-(d). data is transferred to/from a single block of memory, but not to/from multiple blocks.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). data is transferred to/from a single block of memory, but not to/from multiple blocks.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>DMA I/O何者正確？(a)週期竊取可能拖慢CPU，但卸下資料搬移通常改善總效能；(b)每傳一字就中斷CPU以啟動下一字；(c)不用中斷；(d)只能傳一個記憶體區塊、不能多塊。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>CPU設定目的位址、來源、長度及方向後，DMA控制器執行區塊搬移；若與CPU競爭記憶體匯流排，cycle stealing會暫緩CPU的記憶體存取，但免去CPU逐字搬移工作通常仍可提高整體效率。</p>
 <p>b所稱每一word都中斷並要求CPU啟動下一個word，抵銷DMA的目的；c說完全不用中斷也太絕對，完成或錯誤可中斷通知；d忽略scatter-gather等多區塊DMA安排。</p>
@@ -182,9 +198,9 @@ word transfer.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號QOS6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大115硬體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (2%) When designing an embedded 1/0 data acquisition path, engineers often choose between an interrupt-driven
+<div class="transcript"><div class="original-text">6. (2%) When designing an embedded 1/0 data acquisition path, engineers often choose between an interrupt-driven
 approach and polling. Which statement is correct?
 (a). Under high event rates, an interrupt-driven design is always more power efficientthan polling because the CPU
 does not repeatedly read a status register, and interrupts do notintroduce meaningful context-switch overhead.
@@ -197,9 +213,11 @@ to level-friggered interrupts for high-frequency events, and no additional debou
 are necessary.
 (d), With polling, increasing the polling frequency simultaneously reduces latency and CPU utilization because the
 system can detect events sooner and return to sleep earlier; therefore high-frequency polling is typically better
-for power,</code></pre></details>
-<h3>3. 題目翻譯</h3>
+for power,</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>嵌入式資料擷取的中斷與輪詢何者正確？(a)高事件率時中斷總較省電且無顯著切換成本；(b)固定週期輪詢若事件均勻到達，平均偵測延遲約半個週期、最壞約一週期，忽略輪詢本身時間；(c)邊緣觸發可消除中斷風暴，總優於準位觸發且不需去彈跳/節流；(d)提高輪詢頻率同時減延遲與CPU利用率，因此通常省電。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b。</strong>輪詢週期為P，若事件在間隔內均勻抵達，距離下一次輪詢的剩餘時間均勻分布於[0,P]，平均E[delay]=P/2，最壞接近P；這裡依題意忽略輪詢本身耗時。</p>
 <p>a忽略高事件率下的中斷進出與處理成本；c把edge-triggered誤說成必能消除storm、bounce；d則把更頻繁輪詢說成一定更省CPU。輪詢越頻繁，查status的工作通常越多；是否值得要看延遲與負載。</p>
@@ -210,9 +228,9 @@ for power,</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p05.webp" alt="成大115硬體原卷第5頁" loading="lazy"></a></p>
 <p>原卷PDF第6頁，請依本節題號QOS7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大115硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 5 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 5 頁〕
 7. (2%) You are implementing a very simple file system without journaling. Creating a new file involves allocating
 one data block, writing the data, initializing the inode, and adding a directory entry that points to that inodes Writes
 can be reordered by caches unless explicitly flushed. wrhich sequence best preserves crash consistency, meaning
@@ -228,9 +246,11 @@ updated later to fix any inconsistency,
 (c). Persist the data block first, then persist the initialized inode that points to it, then persist the directory entry,
 because reachability should be created only after targets are durable.
 (d). Persist the data block and inode in any order, because once the directory entry is durable it guarantees both
-metadata and data consistency.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+metadata and data consistency.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>無日誌的簡單檔案系統建立檔案時需配置資料塊、寫資料、初始化inode、加入指向inode的目錄項；未flush的寫入可能重排。何順序最能避免當機後目錄指未初始化inode或inode指垃圾資料（容許空間洩漏）？(a)目錄→inode→資料；(b)inode→目錄→資料；(c)資料→指向資料的inode→目錄；(d)資料與inode任意次序，只要目錄耐久就保證一致。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c：資料區塊持久化→初始化inode並持久化→目錄項持久化。</strong>建立可達指標之前，先確保其指向的物件已安全落盤。</p>
 <p>若只完成資料寫入就斷電，最多留空間洩漏；若inode完成、目錄未完成，可能留無名稱inode，但不會讓名稱指向未初始化inode；只有在目標完整後才發布目錄項。反過來先落盤目錄或inode，可能暴露垃圾內容。</p>
@@ -240,9 +260,9 @@ metadata and data consistency.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QOS8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大115硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. (2%) A system has two memory tiers. Tier O is small and low latency. Tier I is large and higher latency. The
+<div class="transcript"><div class="original-text">8. (2%) A system has two memory tiers. Tier O is small and low latency. Tier I is large and higher latency. The
 operating system manages pages and can migrate them between tiers. Which policy choice most directly reduces
 migration thrashing (ping pong) while still capturing hot pages?
 (a). Migrate any page to Tier 0 immediately on its first access in Tier 1, because first touch is the earliest indicator
@@ -253,9 +273,11 @@ capture the most performance critical pages.
 promotion threshold and a separate demotion threshold, and enforce a minimum residency time before a page
 is eligible to move again.
 (d). Always keep the most recently allocated pages in Tier O, because temporal locality implies newer pages are
-hotter than older pages.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+hotter than older pages.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>兩層記憶體Tier0小而快、Tier1大而慢，OS可遷移頁。何策略兼顧熱頁並最直接減少來回遷移抖動？(a)Tier1首次存取立即升；(b)只以反覆缺頁判熱；(c)固定epoch抽樣accessed/dirty位元，升降用不同閾值形成遲滯，並設最短駐留時間；(d)新配置頁永遠留Tier0。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c。</strong>固定epoch取樣accessed bit（可加dirty bit）估計熱度，升級與降級使用不同門檻，再加最短駐留時間，能避免熱度略微波動時立即來回搬頁。</p>
 <p>例如須連續多期很熱才升入Tier0，只有明顯降溫才移出，搬動後暫時禁止再次搬動。a的首次存取太容易把一次性掃描當成熱頁；b的page fault無法反映已resident頁面的頻繁存取；d用配置新舊代替實際熱度，不能辨識真正hot pages。</p>
@@ -264,15 +286,17 @@ hotter than older pages.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QOS9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大115硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos9.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. (2%) Assume a demand-paged system with 3 physical frames and an LRUrepIacement policy. The page reference
+<div class="transcript"><div class="original-text">9. (2%) Assume a demand-paged system with 3 physical frames and an LRUrepIacement policy. The page reference
 string is:
 How many page faults occur?
 (c). 10
-(d). 11</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d). 11</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>需求分頁、3實體頁框、LRU，參考串1,2,3,4,1,2,5,1,2,3,4,5，問缺頁次數。數字選項依原文。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c，10次page faults。</strong>以下frame順序由最久未用到最近使用；hit也要更新最近使用順序。</p>
 <div class="tablewrap"><table><thead><tr><th>步驟</th><th>參照</th><th>LRU→MRU</th><th>結果</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td><td>fault</td></tr><tr><td>2</td><td>2</td><td>1,2</td><td>fault</td></tr><tr><td>3</td><td>3</td><td>1,2,3</td><td>fault</td></tr><tr><td>4</td><td>4</td><td>2,3,4</td><td>fault，換出1</td></tr><tr><td>5</td><td>1</td><td>3,4,1</td><td>fault，換出2</td></tr><tr><td>6</td><td>2</td><td>4,1,2</td><td>fault，換出3</td></tr><tr><td>7</td><td>5</td><td>1,2,5</td><td>fault，換出4</td></tr><tr><td>8</td><td>1</td><td>2,5,1</td><td>hit</td></tr><tr><td>9</td><td>2</td><td>5,1,2</td><td>hit</td></tr><tr><td>10</td><td>3</td><td>1,2,3</td><td>fault，換出5</td></tr><tr><td>11</td><td>4</td><td>2,3,4</td><td>fault，換出1</td></tr><tr><td>12</td><td>5</td><td>3,4,5</td><td>fault，換出2</td></tr></tbody></table></div>
@@ -282,9 +306,9 @@ How many page faults occur?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號QOS10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大115硬體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">IO. (2%) Consider enabling huge pages for a workload that scans large arrays With strong spatial locality. Which
+<div class="transcript"><div class="original-text">IO. (2%) Consider enabling huge pages for a workload that scans large arrays With strong spatial locality. Which
 statement is correct?
 (a). Huge pages can reduce TLB misses by increasing TLB reach, but they can increase internal fragmentation and
 can make some operations, such as copy on write and page migration, more expensive because the unit of
@@ -294,9 +318,11 @@ from needing demand paging for that region.
 (c). Huge pages reduce page table walk overhead only if the CPU has a larger TLB, otherwise the miss rate cannot
 change,
 (d). Huge pages always reduce memory usage because fewer page table entries are needed, so fragmentation cannot
-Increase.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Increase.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>掃描具空間區域性的大陣列時，巨大頁何者正確？(a)增加TLB涵蓋範圍、減TLB失誤，但可能增內部碎片及寫時複製/遷移成本；(b)主要靠消除缺頁且不再需求分頁；(c)只有TLB變大才減走訪成本；(d)頁表項變少所以總記憶體必減且碎片不增。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>TLB reach約為TLB entries×page size，entries相同時，大頁能覆蓋較大位址區域，適合循序掃描大陣列並可減少TLB miss。但最後一頁未用滿會增加內部碎片，copy-on-write或遷移也可能以更大單位複製。</p>
 <p>b將TLB miss與page fault混淆，大頁仍可能需要demand paging；c忽略增大page size本身即可改變reach；d只看PTE數減少，未計算碎片，不能保證總記憶體使用一定減少。</p>
@@ -307,9 +333,9 @@ Increase.</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p06.webp" alt="成大115硬體原卷第6頁" loading="lazy"></a></p>
 <p>原卷PDF第7頁，請依本節題號QOS11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="成大115硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 6 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 6 頁〕
 11, (2%) On a traditional HDD (mechanical disk), which statement about common 1/0 schedulers and latency is conect?
 (a). SCAN (elevator) can reduce average seek distance versus FCFS, but it may still cause long waits for some
 requests depending on direction and queueing, so fairness improves compared with SSTF but tail latency is not
@@ -322,9 +348,11 @@ starvation by construction.
 (c). FCFS minimizes variance in response time because it preserves arrival order, which avoids reordering induced
 latency spikes.
 (d). The same scheduler conclusions apply unchanged to NVMe SSDs because both HDDs and SSDs are dominated
-by seek time.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+by seek time.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>傳統機械硬碟排程何者正確？(a)SCAN較FCFS可減平均尋道、較SSTF公平，但部分請求仍久等，未必最低尾延遲；(b)SSTF每步最短所以不會飢餓且尾延遲最佳；(c)FCFS保到達順序所以反應時間變異最小；(d)同樣結論不變適用NVMe SSD，兩者都由尋道主導。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>SCAN沿目前方向服務再折返，可減少來回尋道並改善SSTF對遠端請求可能造成的飢餓，但剛錯過掃描方向的請求仍可能等待很久；平均seek改善不代表tail latency最小。</p>
 <p>SSTF每次選最近者，遠處可被連續新近端請求延後，故b錯；FCFS只保證依到達順序，未保證response time變異最小，故c錯；SSD沒有機械磁頭尋道，不能原封不動套用HDD的主導成本分析，故d錯。</p>
@@ -333,9 +361,9 @@ by seek time.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號QOS12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="成大115硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. (2%) NW01ich situation is most likely to increase write amplification in an SSD using an FTL with garbage collection?
+<div class="transcript"><div class="original-text">12. (2%) NW01ich situation is most likely to increase write amplification in an SSD using an FTL with garbage collection?
 (a). Large sequential writes to mostly empty media, because sequentiality maximizeg valid page copying during
 garbage collection.
 (b). Using overprovisioning, because extra spare area reduces available user space and forces the SSD to copy more
@@ -343,9 +371,11 @@ data on every write.
 (c). Placing hot and cold data together in the same physical blocks, because it reduces metadata overhead and lowers
 the frequency of garbage collection.
 (d). Small random overwrites to a nearly full drive, especially without TRIM, because many blocks contain a mix
-ofvalid and invalid pages, increasing copying during garbage collection.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+ofvalid and invalid pages, increasing copying during garbage collection.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>FTL垃圾回收的SSD，何者最可能增加寫入放大？(a)近空裝置大量循序寫；(b)超額配置的備用空間；(c)冷熱資料同塊可降低回收頻率；(d)近滿且無TRIM的小量隨機覆寫，混合有效/無效頁使回收需搬更多資料。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d。</strong>近滿的SSD接收小量隨機覆寫時，許多erase block混合有效頁與無效頁；回收前必須搬走仍有效資料，再整塊擦除。缺少TRIM時裝置還可能把已由檔案系統刪除的資料視為有效，因此實體寫入量相對host寫入量升高。</p>
 <p>空碟上的大筆循序寫較易形成整齊的新區塊；overprovisioning增加回收餘裕，通常降低壓力。熱冷資料混放也可能增加搬運冷資料的成本，所以c所附的「降低GC」因果錯誤，不能因看到hot/cold混合就選c。</p>
@@ -354,9 +384,9 @@ ofvalid and invalid pages, increasing copying during garbage collection.</code><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號QOS13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="成大115硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. (2%) Three periodic tasks have deadlines equal to periods:
+<div class="transcript"><div class="original-text">13. (2%) Three periodic tasks have deadlines equal to periods:
 n: 1.5 ms, P2=6 ms
 T3: C3 ms, P3 = 12 ms
 Assume the standard theoretical model: independent periodic tasks, preemptive uniprocessor, deadline equals
@@ -367,9 +397,11 @@ and it is also guaranteed schedulable under RM bound for n —3, U 3 25—1 0.77
 (c). The task set is not guaranteed schedulable under RM because RM&#x27;s utilization bound is U In 2 0.693for
 three tasks.
 (d). The task set is guaranteed schedulable under RM only if the periods are harmonic. Since 6 is not a multiple of
-4, no RM guarantee can be made from utilization.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+4, no RM guarantee can be made from utilization.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>三獨立週期任務(C,P)=(1,4),(1.5,6),(2,12)ms，截止=週期，搶先單處理器且忽略成本。用利用率測試何者正確？(a)U=2/3≤1可EDF，也低於3任務RM界3(2^(1/3)−1)≈0.779，保證RM；(b)EDF需U&lt;0.5所以不可；(c)3任務RM界0.693所以不保證；(d)RM只在週期調和時保證，6非4倍數所以不能保證。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a。</strong>U=1/4＋1.5/6＋2/12=1/4＋1/4＋1/6=2/3。</p>
 <p>依題目獨立、可搶占、單CPU、deadline等於period、忽略開銷的模型，EDF的利用率條件U≤1成立。RM在n=3時的充分條件是U≤3(2^(1/3)−1)≈0.779763，2/3也小於此界，故兩者都可保證排程。</p>
@@ -379,9 +411,9 @@ three tasks.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號QOS14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="成大115硬體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qos14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. (2%) Which statement about priority inversion and its mitigation is correct?
+<div class="transcript"><div class="original-text">14. (2%) Which statement about priority inversion and its mitigation is correct?
 Priority inheritance ensures that a high-priority task can never be blocked by a lower-priority task, since the
 lower-priority task is immediately boosted above all others and runs to completion.
 (b). Priority inversion occurs only with non-preemptive kernels; in a fully preemptive RTOS it cannot hgppen
@@ -389,9 +421,11 @@ because the scheduler always runs the highest-priority task,
 (c). Replacing mutexes with spinlocks eliminates priority inversion because spinlocks never block; they only busy-
 wait.
 (d), Priority ceiling protocols can prevent deadlock and bound blocking time by restricting which tasks may lock a
-resource based on a preassigned ceiling, but they may reduce parallelism by being conservative.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+resource based on a preassigned ceiling, but they may reduce parallelism by being conservative.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>優先權反轉何者正確？(a)繼承優先權使高優先任務絕不被低優先阻擋；(b)僅非搶先核心會反轉；(c)換自旋鎖即消除反轉；(d)優先權上限協定以預設上限限制鎖取用，可防死結並限制阻擋，但保守限制可能減平行性。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d。</strong>在標準priority ceiling資源協定及其假設下，預先為鎖設定使用者中的最高優先權，限制可取得資源的條件，可避免deadlock並限制高優先權任務遭受的blocking；保守的准入限制也會減少可同時進行的工作。</p>
 <p>priority inheritance只是讓持鎖的低優先權任務暫時繼承高優先權，縮短不相關中優先權任務造成的額外延誤，不能讓高優先權任務完全不等待。可搶占RTOS仍會有反轉；換成spinlock只改成忙等，尤其單核上可能使低優先權持鎖者更難執行，並非自動解決。</p>
@@ -402,10 +436,10 @@ resource based on a preassigned ceiling, but they may reduce parallelism by bein
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p07.webp" alt="成大115硬體原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號QOS15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" alt="成大115硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">編號 : 138
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html#page-7">PDF 第 7 頁的文字</a></p>
+<div class="original-text">編號 : 138
 第 6 頁 , 共 8 頁
 12 ,
 1
@@ -449,9 +483,9 @@ wait.
 (d). priority ceiling protocols can prevent deadlock and bound blocking time bY restricting which tasks may lock a
 resource based on a preassigned ceiling, but they may reduce parallelism bY being conservative•
 ( 2 % ) rn a system with a non-coherent CPIJ data cache, a device performs DMA writes into a memory buffer that
-the CPU laterreads. Wffch action is correctforthe CPU/drivert0 ensure itreadsthe ne 、 MlYDMA-written data?</code></pre>
+the CPU laterreads. Wffch action is correctforthe CPU/drivert0 ensure itreadsthe ne 、 MlYDMA-written data?</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 : 138
+<div class="original-text">編號 : 138
 第 7 頁 , 共 8 頁
 2 ,
 (a). Before starång the DMA write, the CPU must invalidate the cache lines Of the destinatlon buffer; after DMA
@@ -480,9 +514,11 @@ return ;
 ( 12 % ) Read thefollowing descriptionabouttheLSM tree and answerthe questions•
 A 】 1 LSM-tree is a disk-oriented data structure that improves write efficiency bY buffering updates in memory and
 flushing them tO disk in batches. By dOing $ 0 , it tums many small random wrltes mt0 fewer sequential writes&#x27; which
-is especially beneficial for write-heavy workloads•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+is especially beneficial for write-heavy workloads•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>CPU資料快取不與DMA一致，裝置寫入緩衝後CPU要讀。何者正確？(a)開始前失效即可，完成後不需維護；(b)完成後clean寫回；(c)只要線對齊且長度為線倍數就不需維護；(d)完成後CPU讀前須失效緩衝涵蓋的快取線，避免讀到舊副本。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：d。</strong>裝置DMA已將新資料寫到記憶體，CPU仍可能保有舊cache line。確認DMA完成並完成必要同步後，讀取前必須使相關cache內容失效，或使用能保證失效的DMA同步API，讓讀取取得裝置輸出。</p>
 <p>僅在DMA之前invalidate不保證完成前cache未被預取或重新載入；完成後clean/writeback反而可能把舊CPU資料覆蓋到新DMA內容上。對齊只是避免共享cache line的干擾，不能產生一致性。</p>
@@ -492,10 +528,10 @@ is especially beneficial for write-heavy workloads•</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號QSA1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" alt="成大115硬體原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
-<pre><code data-language="text">編號 : 138
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E6%88%90%E5%A4%A7/115/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94.html#page-8">PDF 第 8 頁的文字</a></p>
+<div class="original-text">編號 : 138
 第 7 頁 , 共 8 頁
 2 ,
 (a). Before starång the DMA write, the CPU must invalidate the cache lines Of the destinatlon buffer; after DMA
@@ -524,9 +560,11 @@ return ;
 ( 12 % ) Read thefollowing descriptionabouttheLSM tree and answerthe questions•
 A 】 1 LSM-tree is a disk-oriented data structure that improves write efficiency bY buffering updates in memory and
 flushing them tO disk in batches. By dOing $ 0 , it tums many small random wrltes mt0 fewer sequential writes&#x27; which
-is especially beneficial for write-heavy workloads•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+is especially beneficial for write-heavy workloads•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>孤兒行程是父行程已退出或未等子行程便終止的行程。填原文fork程式的父/子分支，使之產生孤兒行程；框外原碼保留。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：父行程先結束且不wait；子行程保持存活。</strong>依原題兩個方框可填：</p>
 <pre><code data-language="c">/* parent box */
@@ -560,9 +598,9 @@ int main(void) {
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p08.webp" alt="成大115硬體原卷第8頁" loading="lazy"></a></p>
 <p>原卷PDF第9頁，請依本節題號QSA2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p09.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94_p09.webp" alt="成大115硬體原卷第9頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_115_%E7%A1%AC%E9%AB%94/qsa2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 8 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 8 頁〕
 2 ,
 (a). Before starång the DMA write, the CPU must invalidate the cache lines Of the destinatlon buffer; after DMA
 completion, no cache maintenance is needed because DMA writes update memory directly•
@@ -623,9 +661,11 @@ should connect amplification tO the maintenance workflow described above•
 increase the number Of files a lOOkup must examine?
 (c) ( 4 % ) Under what conditions does compaction become the bottleneck and lead t0 higher talllatency or write
 stalls? Describe the situation using the LSM maintenance workflow (MemTabl%Immutable MemTable&#x27; flush
-tO LO, and compaction across levels).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+tO LO, and compaction across levels).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>LSM樹將記憶體更新批次刷盤以轉隨機小寫為循序寫。LevelDB先追加WAL、再插MemTable；表滿凍結為Immutable MemTable，建立新表並刷出排序SSTable至L0。L0鍵範圍可重疊，超閾值後跨層歸併壓實，L1以下同層不重疊；刪除用tombstone，在壓實移除覆蓋的資料；讀依最新版本先查記憶體再逐層。(a)連結此流程解釋寫入放大來源；(b)解釋讀取放大及L0為何增加要查檔案數；(c)何時壓實成瓶頸而提高尾延遲或令寫入停滯？以記憶體表→不可變表→L0刷盤→跨層壓實說明。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)WAL、flush及跨層compaction造成重複寫；(b)多個記憶體／磁碟run須查找，尤其L0範圍重疊；(c)寫入產生SSTable的速率超過維護速率，形成回壓。</strong></p>
 <p>(a)一筆邏輯更新先記WAL，再進MemTable；flush時寫成SSTable，後續與下一層重疊SSTable合併時，同一批仍有效資料會再次輸出到新檔案。越往下層，資料可能再被多次搬寫。write amplification可表示為實際儲存寫入bytes／使用者更新bytes，因此順序寫較有效率並不等於只寫一次。舊版本與tombstone只有在不破壞快照及較深層資料可見性的安全條件下才能丟棄。</p>

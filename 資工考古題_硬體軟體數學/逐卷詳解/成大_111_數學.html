@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大111｜數學逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中8題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../03_%E6%95%B8%E5%AD%B8/%E6%88%90%E5%A4%A7/111/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,16 +22,18 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大111數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">l. (10p0ints)HowmanYbitsfring0flength20containatmost
+<div class="transcript"><div class="original-text">l. (10p0ints)HowmanYbitsfring0flength20containatmost
 Nineteen1s?Pleaseexprcssedas
 (3pomt)
 ( 3 in
 (c) C
-(4points)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(4points)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>長度20的bit strings中，最多含19個1的有幾串？將答案表示成A^B+C，分別填(a)A、(b)B、(c)C。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：2²⁰−1=1,048,575；(a)A=2、(b)B=20、(c)C=−1。</strong>每位可獨立取0或1，共2²⁰串。最多19個1，只排除20位全部是1的唯一字串，故減1。也可寫Σᵢ₌₀¹⁹C(20,i)，用二項式定理同得2²⁰−1。</p>
 <p>原題要表示成A^B+C，以上為自然的指數表示；若未限制A/B/C取值，代數表示本身不唯一，但計數值唯一，無須另把它當計數不確定。</p>
@@ -38,12 +42,14 @@ Nineteen1s?Pleaseexprcssedas
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大111數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10 points) Let (u,v) be a minimum-weight edge in a connected graph G. Show
-that (u, v) belongs to some minimum spanning tree of G</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. (10 points) Let (u,v) be a minimum-weight edge in a connected graph G. Show
+that (u, v) belongs to some minimum spanning tree of G</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>連通圖G中，(u,v)是一條全圖最小權重邊。證明它屬於G的某一棵minimum spanning tree。原文是some，不是every。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：成立，使用交換論證。</strong>依通常connected undirected graph、u≠v的模型，取任一MST T。若e=(u,v)已在T，證畢；否則將e加入T，會與T中唯一u–v path形成cycle。</p>
 <p>從該path取一邊f，T′=T+e−f仍連通且無cycle，所以是spanning tree。e是全圖minimum-weight edge，w(e)≤w(f)，故w(T′)≤w(T)。T原本最小，不能嚴格降低，於是T′也為MST且含e。</p>
@@ -53,14 +59,16 @@ that (u, v) belongs to some minimum spanning tree of G</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大111數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10 points)
+<div class="transcript"><div class="original-text">3. (10 points)
 consider a = power
 b 1.4 XBI (X is cross product)
-Please calculate 2 c -f- b + a.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Please calculate 2 c -f- b + a.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A={5,6,7,8}、B={u,v}、C=∅。令a為A的power set元素個數、b=|A×B|（Cartesian product）、c為C的power set元素個數，計算2^c+b+a。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：26。</strong>|A|=4，故a=|P(A)|=2⁴=16。|B|=2，所以b=|A×B|=4×2=8。C=∅，但其power set為{∅}，含一個元素，因此c=1，不是0。</p>
 <p>按原式<strong>2^c+b+a</strong>代入，為2¹+8+16=26。小心指數是c，不是a；空集合與只含空集合的集合也不同。</p>
@@ -69,15 +77,17 @@ Please calculate 2 c -f- b + a.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大111數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (a) ( 5 points)}lowmanyquadrilateralaredeterminedbytheverticesofaregular
+<div class="transcript"><div class="original-text">4. (a) ( 5 points)}lowmanyquadrilateralaredeterminedbytheverticesofaregular
 polygonofnsides?()&gt; 4 )
 ( ) ( 5 points) HOW many if no side 0f the polygon is to be a of any
 quadrilateral?(n 8 )
-Note:quadrilateraI( 四邊形 )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Note:quadrilateraI( 四邊形 )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>(a)正n邊形的頂點可決定多少個四邊形，n≥4？(b)若四邊形的任何一邊都不能是原多邊形的一邊，有多少個，n≥8？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)C(n,4)；(b)(n/4)C(n−5,3)=n(n−5)(n−6)(n−7)/24。</strong>正多邊形為convex，任選4個不同頂點，依環上順序連接恰得一個四邊形，故(a)直接選4個。</p>
 <p>(b)不能使用多邊形的邊，等價所選四頂點在環上兩兩不相鄰。先標記其中一個選中頂點作起點，有n種選擇。四個連續所選頂點之間，各至少隔一個未選頂點；若四段未選頂點數為g₁..g₄，則gᵢ≥1且Σgᵢ=n−4。</p>
@@ -87,13 +97,15 @@ Note:quadrilateraI( 四邊形 )</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p02.webp" alt="成大111數學原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. ( 10 in ca | 。 m cn 罒 r 。 f a ) ( 5p 。 in d b ) ( 5
+<div class="transcript"><div class="original-text">5. ( 10 in ca | 。 m cn 罒 r 。 f a ) ( 5p 。 in d b ) ( 5
 points).(notneedtoexplain)
-figure(a)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+figure(a)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>分別求原圖(a)、(b)的chromatic number，原題說不需解釋。圖(a)有環上y₁至y₁₀與原畫chords；圖(b)外圈五點、內圈五點，每內點連兩個相鄰外點，內點另有星形連線。完整邊仍以原圖為準，手寫數字不是題幹條件。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)4、(b)4。</strong>以真正的邊與頂點判斷；原圖手寫數字不是官方答案依據，交線亦未因此新增頂點。</p>
 <p>(a)圖有y₁..y₁₀，環上距離1、2及相對距離5的兩點有邊。只用3色時，每三個連續頂點構成triangle，顏色必沿環以三週期重複；但10不是3倍數，繞回時違反相鄰不同色，因此至少4。可行4色依y₁至y₁₀為<strong>1,2,3,1,2,3,1,2,3,4</strong>，所有距離1/2/5邊均異色，故恰4。</p>
@@ -104,9 +116,9 @@ figure(a)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" alt="成大111數學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. Let A be a Hermitian matrix with eigenvalues 2 2 2 and orthonormal
+<div class="transcript"><div class="original-text">6. Let A be a Hermitian matrix with eigenvalues 2 2 2 and orthonormal
 eigenvectors ur, , un. For any nonzero vector x in nn, the Rayleigh quotient p(x) is
 defined by
 (Ax, x) xHAx
@@ -116,10 +128,12 @@ defined by
 p(x) =
 (10%)
 (b) Show that Xn p(x) (5%)
-(c) Show that maxp(x) and minp(x) = Xn. (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(c) Show that maxp(x) and minp(x) = Xn. (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Hermitian矩陣A有λ₁≥λ₂≥…≥λₙ及正交單位eigenvectors u₁..uₙ。原文對非零x∈Rⁿ定義Rayleigh quotient ρ(x)=xᴴAx/(xᴴx)。</p>
 <p>(a)若x=Σcᵢuᵢ，證ρ=Σ|cᵢ|²λᵢ/||c||²。(b)證λₙ≤ρ≤λ₁。(c)證在非零x上maxρ=λ₁、minρ=λₙ。原文的Rⁿ與Hermitian均保留，沒有自行改成Cⁿ。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：(a)(b)成立；(c)若A為一般複Hermitian，原題限制x∈Rⁿ時未必成立。改用x∈Cⁿ，或另限定A為實對稱，才有原列最大λ₁、最小λₙ。</strong>原題的Rⁿ仍保留於原文與翻譯。</p>
 <p>(a)令U=[u₁,…,uₙ]，UᴴU=I，A=UΛUᴴ，x=Uc，且c≠0。因此xᴴAx=cᴴΛc=Σ|cᵢ|²λᵢ，xᴴx=cᴴc=||c||²，得<strong>ρ(x)=Σ|cᵢ|²λᵢ/Σ|cᵢ|²</strong>。即使x為實數，也能在複正交基下展開，係數c可能複數。</p>
@@ -131,16 +145,18 @@ p(x) =
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" alt="成大111數學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. Let
+<div class="transcript"><div class="original-text">7. Let
 for A
 The trace Of an n x n matrix C, denoted tr(C), is the Sum Of its diagonal entries; that is,
 = CII + + • • •
 If A and B are m x n matrices, show that
-(b) = IIAlB+2tr(ATB) + (5%)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) = IIAlB+2tr(ATB) + (5%)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>實m×n矩陣A的Frobenius norm為||A||F=(ΣᵢΣⱼaᵢⱼ²)^(1/2)，square矩陣C的trace為所有diagonal entries之和。對同尺寸實A、B證明：(a)||A||F²=tr(AᵀA)；(b)||A+B||F²=||A||F²+2tr(AᵀB)+||B||F²。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：兩式均成立，A/B依題設為實m×n矩陣。</strong></p>
 <p>(a) AᵀA第j個diagonal entry為Σᵢ₌₁ᵐaᵢⱼ²。因此tr(AᵀA)=Σⱼ₌₁ⁿΣᵢ₌₁ᵐaᵢⱼ²=||A||²_F，無須A為square。</p>
@@ -150,12 +166,14 @@ If A and B are m x n matrices, show that
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" alt="成大111數學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8 , Let A be a symmetrié &quot; × matrix. Show that eA 罒 , net 0 and positive d
-( 10 % )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8 , Let A be a symmetrié &quot; × matrix. Show that eA 罒 , net 0 and positive d
+( 10 % )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A是symmetric n×n矩陣，證matrix exponential eᴬ也是symmetric且positive definite。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：eᴬ為實對稱且正定。</strong>在本題實矩陣語境，spectral theorem給A=QΛQᵀ，Q orthogonal、Λ=diag(λᵢ)為實數。</p>
 <p>從eᴬ=Σₖ₌₀∞Aᵏ/k!，代Aᵏ=QΛᵏQᵀ，得<strong>eᴬ=Q diag(e^λᵢ)Qᵀ</strong>，顯然轉置不變。對任意非零x，y=Qᵀx亦非零，xᵀeᴬx=Σe^λᵢ yᵢ²&gt;0，因所有e^λᵢ&gt;0。</p>
@@ -165,12 +183,14 @@ If A and B are m x n matrices, show that
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8_p03.webp" alt="成大111數學原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_111_%E6%95%B8%E5%AD%B8/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. Let A be a singular n x n matrix. Show that ATA is positive semidefinite, but not
-positi 、 ℃ defiuite- ( % )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">9. Let A be a singular n x n matrix. Show that ATA is positive semidefinite, but not
+positi 、 ℃ defiuite- ( % )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>A是singular n×n矩陣，證AᵀA為positive semidefinite，但不是positive definite。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：AᵀA為symmetric positive semidefinite，但不是positive definite。</strong>對實A，有(AᵀA)ᵀ=AᵀA；任意x滿足xᵀAᵀAx=(Ax)ᵀ(Ax)=||Ax||²≥0，故半正定。</p>
 <p>A singular，存在非零v使Av=0，於是vᵀAᵀAv=0。Positive definite要求所有非零向量都嚴格大於0，此v已反例，所以不正定。也可由N(AᵀA)=N(A)看出它同樣singular；不只以「diagonal entries非負」作不足的證明。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

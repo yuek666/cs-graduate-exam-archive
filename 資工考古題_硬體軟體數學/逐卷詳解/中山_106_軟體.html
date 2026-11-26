@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山106｜軟體逐題詳解</h1>
 <p>本卷共10題，已逐題分析全部題號。 其中6題提供答案與詳解，4題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%B1%B1/106/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,9 +22,9 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p01.webp" alt="中山106軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10%)What would be theoutputofthe followingCprogLü111 thatu.ses the PtlueadsAPk? (A
+<div class="transcript"><div class="original-text">1. (10%)What would be theoutputofthe followingCprogLü111 thatu.ses the PtlueadsAPk? (A
 #include &lt;stdio .h&gt;
 #include t , h&gt;
 #include &lt;unistd. h&gt;
@@ -58,9 +60,11 @@ else (
 retu.rn 1 ;
 e1se
 return 1 &#x27;
-return 0 ;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+return 0 ;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>追蹤原題中三層 fork、兩個 pthread runner 以及前置或後置加減的輸出。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 按所有 fork、pthread_create、pthread_join 與 waitpid 成功的常規執行。</p>
 <p><strong>答案：</strong> 依序 D = 100、C = 101、B = 101、A = 100，各一行。</p>
@@ -70,15 +74,17 @@ return 0 ;</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2 , (l()%; 5 % each) Assume a page relérence string 「 a process with framcs• (initially all empty). The
+<div class="transcript"><div class="original-text">2 , (l()%; 5 % each) Assume a page relérence string 「 a process with framcs• (initially all empty). The
 page reference string has length n with p distinct page numbers occurnng in it. For any page-replacement
 algorllhms.
 (a) What is upperboundon the numberorpage faults?
-(b) What is a lower bound on the numberol&#x27; page faults?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) What is a lower bound on the numberol&#x27; page faults?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>初始 m 個頁框均空，參考串有 n 次存取、p 種頁號。對任意置換算法給缺頁次數的上下界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 至多 n；(b) 至少 p。</p>
 <p>一次參考至多引起一次缺頁，故不超過 n。未預先載入且所有頁框空，每個相異頁第一次出現必缺頁，故至少 p。若 m≥p 且只在必要時逐出，全部載入後無需替換，故恰 p。n、p 為通用界，固定參考串或特定 m 可能有更緊的界。</p>
@@ -87,14 +93,16 @@ algorllhms.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. ( 】 0 ℅ ) A computer whose p 「 oc s have 2048 pages in 山 r address spaces keeps its page tables memory.
+<div class="transcript"><div class="original-text">3. ( 】 0 ℅ ) A computer whose p 「 oc s have 2048 pages in 山 r address spaces keeps its page tables memory.
 The overhead requilCd for leading u wortl om the page b is 600 | 1 c , TO æduce this overhead.the
 computer has a TLB, which holds 64 (page.rrame) pairs and can do alookup in | 00 n What hitrate is
-needed | 0 reduce the mean 0 、 【 0 200 0 「 leSs !</code></pre></details>
-<h3>3. 題目翻譯</h3>
+needed | 0 reduce the mean 0 、 【 0 200 0 「 leSs !</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>頁表讀取 600 ns，TLB 查找 100 ns，求平均轉譯開銷 ≤200 ns 的命中率。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 至少 5/6，約 83.33%。</p>
 <p>採串行查找，命中只用 100 ns，未命中仍先查 TLB 再讀頁表，共 700 ns。命中率 h 時，平均 100+600(1−h)≤200，得 h≥5/6。題目問轉譯開銷，不另外加入真正資料的存取時間。</p>
@@ -103,15 +111,17 @@ needed | 0 reduce the mean 0 、 【 0 200 0 「 leSs !</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4 , ( j0 ℅ , 5 eåcii)Giveti a UNIX 7-nodewiih 1 dircc•t biocksand three lcveisofindireci block•s(l.c..ii 、 Ⅲ g ,
+<div class="transcript"><div class="original-text">4 , ( j0 ℅ , 5 eåcii)Giveti a UNIX 7-nodewiih 1 dircc•t biocksand three lcveisofindireci block•s(l.c..ii 、 Ⅲ g ,
 a double.and atriple) and assuming lhat the sizes ofa po Ⅲ 「 山 | d ; 丨 block are. respeclively. 8 bytes and 8
 Kbytes. answerlhe following questions.
 (a) What would be the 、 i of the 、 Ⅲ : Ⅲ e 、 | lile allowed in bytes.
-(h) What 、 Ⅵ Ⅲ be the 0 「 山 largest file allo 、 ved in hytes?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(h) What 、 Ⅵ Ⅲ be the 0 「 山 largest file allo 、 ved in hytes?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有 10 個直接指標及一級、二級、三級各一個，指標 8 B、資料塊 8 KiB，求最小和最大檔案長度。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (a) 0 bytes；(b) 8,804,691,427,328 bytes。</p>
 <p>空檔可僅有 inode，無資料塊，邏輯長度 0。每間接塊能放 8192/8=1024 個指標。可索引資料塊共 10+1024+1024²+1024³，乘 8192 得所列數值。間接索引塊自身是 metadata。此為指標結構容量，假設檔案長度欄位及磁碟空間足夠。</p>
@@ -120,18 +130,20 @@ Kbytes. answerlhe following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. (10%: 5% each) A disk has 24()()() cylinders. each wilh 16 tracks of 512 blocks. A seek takes I Ins per
+<div class="transcript"><div class="original-text">5. (10%: 5% each) A disk has 24()()() cylinders. each wilh 16 tracks of 512 blocks. A seek takes I Ins per
 cylinder moved. no attempt is made to put lhe blocks of a tile close to each other. two blocks that are
 logically consecutive (i.e.. follow one another in the file) will require an average seek. which takes 6 Ins. If.
 however. the operating system makes un attempt to cluster related blocks. the meun interblock distance can be
 reduced Io 2 cylinders and lhe seek time reduced to 200 PS. Assuming that the rotational latency is 3 Jus and
 the transfer tune is IO per block, answer the following questions.
 (a) How long does it take to read a 3()() block randomly placed file?
-(b) How long does it take to read a 3()0 block clustered file?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(b) How long does it take to read a 3()0 block clustered file?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>讀 300 塊，每塊平均旋轉 3 ms、傳輸 10 μs，隨機 seek 6 ms、聚集 seek 200 μs，各求時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 採題面明列的聚集 seek=200 μs；另列使用每柱 1 ms 的結果。</p>
 <p><strong>答案：</strong> (a) 2703 ms；(b) 963 ms，採每塊同樣平均延遲。</p>
@@ -141,12 +153,14 @@ the transfer tune is IO per block, answer the following questions.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. Declare in a single statement in C a pointer • •p&quot; to the array &quot;int a [256] ; &quot; so (hat p is an alias of
-a p [2] is an alias Of a and so on. all the way up so that p[2S6] is an alias or a [255)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">6. Declare in a single statement in C a pointer • •p&quot; to the array &quot;int a [256] ; &quot; so (hat p is an alias of
+a p [2] is an alias Of a and so on. all the way up so that p[2S6] is an alias or a [255)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用一個 C 宣告使既有 int a[256] 的 a[0] 至 a[255] 分別可由 p[1] 至 p[256] 存取。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 考試直覺 a−1 會在 ISO C 產生陣列前方指標，詳解另列合法配置。</p>
 <p><strong>答案：</strong> 題目預期 int *p = a - 1，但對既有 a[256] 沒有可攜的這種 C 指標。</p>
@@ -156,16 +170,18 @@ a p [2] is an alias Of a and so on. all the way up so that p[2S6] is an alias or
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. ( ) Thc Ackermann Ilinclion .-l(nl. n ) is defined recursively ror non-negative integers and n as rollows:
+<div class="transcript"><div class="original-text">7. ( ) Thc Ackermann Ilinclion .-l(nl. n ) is defined recursively ror non-negative integers and n as rollows:
 if — (l.
 .10n.n) A(rn — 1.1) if tn and n = (i.
 &gt; and n
 Its value grows very quickly, even for small values of and n. For instance. l. l) = (i 353.3. What would
-be the value of A(2. 3)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+be the value of A(2. 3)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依原卷給定的 Ackermann 三段遞迴，求 A(2,3)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 9。</p>
 <p>A(1,0)=A(0,1)=2，A(1,n)=A(0,A(1,n−1))=A(1,n−1)+1，所以 A(1,n)=n+2。A(2,0)=A(1,1)=3，每增一個 n 就套用 A(1,·) 加 2。故 A(2,1)=5、A(2,2)=7、A(2,3)=9，以分段定義為準。</p>
@@ -174,13 +190,15 @@ be the value of A(2. 3)?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p02.webp" alt="中山106軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 10%) Assunling n = write out the closed solution thc recurrence lelation
+<div class="transcript"><div class="original-text">8. ( 10%) Assunling n = write out the closed solution thc recurrence lelation
 for — 2.
-•Xl&#x27;(n/2) + •2 for n 2.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+•Xl&#x27;(n/2) + •2 for n 2.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>n 為 2 的冪，T(2)=1，n&gt;2 時 T(n)=2T(n/2)+2。求閉式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原卷只定義 n=2 及更大的 2 的冪。</p>
 <p><strong>答案：</strong> T(n)=3n/2−2，n=2ᵐ、m≥1。</p>
@@ -190,13 +208,15 @@ for — 2.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山106軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. - (10%) Analyze the behavior of QUICKSORT in the case whete a schizophrenic adversary picks the best pos-
+<div class="transcript"><div class="original-text">9. - (10%) Analyze the behavior of QUICKSORT in the case whete a schizophrenic adversary picks the best pos-
 Sible splitter (partitioning element) instead of the worst, every other time (i.e., he alternates between best and
-worst). Whal running time is induced by this &quot;adversary?&quot;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+worst). Whal running time is induced by this &quot;adversary?&quot;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>樞紐選擇在最平衡和最不平衡間交替，求執行時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> Θ(n log n)。</p>
 <p>兩個層級成一組看：最差把一個 m 的問題變成 m−1 與空，緊接的最佳再分成兩個約 m/2 的子問題，這組的分割工作為 Θ(m)。若先最佳再最差，兩個半區各丟掉一個極端樞紐，也得到同階結果。標準深度優先、按每次實際分割全域交替時，最差節點只有一個非空子問題，若其尚需分割，下一次就是該子問題的最佳分割。收縮這種最差節點與其最佳孩子後，每個內部節點仍把規模近半分，工作 Θ(m)。每層 O(n)、深度 O(log n)，且比較排序可由分割子問題的工作或平衡樹上前 Θ(log n) 層各 Θ(n) 得下界。</p>
@@ -205,11 +225,13 @@ worst). Whal running time is induced by this &quot;adversary?&quot;</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94_p03.webp" alt="中山106軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_106_%E8%BB%9F%E9%AB%94/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">IO. (10%) Transform the following expression to prefix and postfix.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">IO. (10%) Transform the following expression to prefix and postfix.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將 (A+B)*(C+D−E)*F 轉成前綴和後綴。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 前綴 * * + A B − + C D E F；後綴 A B + C D + E − * F *。</p>
 <p>乘法左結合，整體是 ((A+B)*((C+D)−E))*F。算式樹先序為前綴，後序為後綴。括號內 C+D−E 亦按加減左結合先做 C+D。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

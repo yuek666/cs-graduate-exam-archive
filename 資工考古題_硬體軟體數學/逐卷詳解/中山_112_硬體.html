@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山112｜硬體逐題詳解</h1>
 <p>本卷共18題，已逐題分析全部題號。 其中15題提供答案與詳解，3題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,18 +22,20 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 l. ( 20 % total) Performance CaIcuIations
 題號 : 434001
 共 3 頁第 1 頁
 
 〔PDF 第 2 頁〕
 1. I ( 5 % ) The miss latency is 10 cycles. If the direct-mapped cache has a two-cycle hit latency, what is the
-average memory latency with a 15 % miss rate?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+average memory latency with a 15 % miss rate?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Miss latency為10cycles。若direct-mapped cache的hit latency為2cycles，miss rate為15%，平均memory latency是多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：miss latency是總延遲還是額外penalty未明定，兩種常見模型分別為3.2或3.5cycles。</strong></p>
 <p>Hit rate為1−0.15=0.85。若原文「miss latency 10cycles」指一筆miss從開始到完成的總時間，平均為0.85×2+0.15×10=<strong>3.2cycles</strong>。若10指hit lookup後另付的miss penalty，則AMAT=2+0.15×10=<strong>3.5cycles</strong>。</p>
@@ -41,9 +45,9 @@ average memory latency with a 15 % miss rate?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 l. ( 20 % total) Performance CaIcuIations
 題號 : 434001
 共 3 頁第 1 頁
@@ -51,9 +55,11 @@ l. ( 20 % total) Performance CaIcuIations
 〔PDF 第 2 頁〕
 1.2 ( 5 % ) The m1SS latency is 10 cycles.lf the set-associative cache has a three-cycle hit latency, what the
 m1SS rate must the set-associative cache Obtain tO have a lower average latency than the direct-mapped
-cache with 15 % miss rate?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+cache with 15 % miss rate?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Miss latency同為10cycles。若set-associative cache的hit latency為3cycles，其miss rate必須滿足什麼條件，才能比hit latency 2cycles、miss rate 15%的direct-mapped cache有更低的平均延遲？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：承接1.1的延遲定義，嚴格更快的條件為r&lt;1/35或r&lt;5%。</strong></p>
 <p>令新cache miss rate為r，hit latency由2增加至3cycles。若miss的總延遲維持10，新平均3(1−r)+10r=3+7r，要小於舊3.2，得<strong>r&lt;0.2/7=1/35≈2.857%</strong>。r恰1/35只有一樣快。</p>
@@ -63,9 +69,9 @@ cache with 15 % miss rate?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q1-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 l. ( 20 % total) Performance CaIcuIations
 題號 : 434001
 共 3 頁第 1 頁
@@ -74,9 +80,11 @@ l. ( 20 % total) Performance CaIcuIations
 1.3 ( 5 % ) Consider a workload with 30 % branches and a 66.66 % branch prediction accuracy ( 33.33 %
 misprediction rate). YOLI may ignore memory operations. For a simple five-stage pipeline, what is the
 CPI of this workload assuming a three-cycle misprediction penalty and a single-cycle latency for all
-other instructions?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+other instructions?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>某工作負載30%是branches，branch prediction accuracy為66.66%（原題括號另寫33.33% misprediction rate）。可忽略memory operations。Simple five-stage pipeline的misprediction penalty為3cycles，其他instructions為1cycle，求此工作負載CPI。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：約1.3。</strong>以題目的66.66% prediction accuracy視為約2/3，失誤率約1/3。每一條instruction發生錯誤預測的機率q=0.3×1/3=0.1，所以</p>
 <p>CPI=base CPI+branch fraction×mispredict rate×penalty=1+0.3×(1/3)×3=<strong>1.3</strong>。</p>
@@ -86,9 +94,9 @@ other instructions?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q1-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 l. ( 20 % total) Performance CaIcuIations
 題號 : 434001
 共 3 頁第 1 頁
@@ -96,9 +104,11 @@ l. ( 20 % total) Performance CaIcuIations
 〔PDF 第 2 頁〕
 1.4 ( 5 % ) Consider a workload with 30 % branches and a 66 , 66 % branch prediction accuracy ( 33 , 33 %
 misprediction rate). You may ignore memory operations. Calculate under what condition a much
-deeper pipeline with double the core clock frequency will outperform the shallower pipeline?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+deeper pipeline with double the core clock frequency will outperform the shallower pipeline?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>延續30% branches、66.66% accuracy（括號33.33% misprediction rate）、忽略memory operations的負載。若較深pipeline的clock frequency加倍，計算在什麼條件下會勝過較淺pipeline。淺pipeline的錯誤預測penalty依前小題為3cycles。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：按失誤率1/3的名目模型，d&lt;16cycles；整數penalty最多15cycles。</strong>令原時脈f，平均每指令時間為1.3/f。新設計時脈2f、penalty d，則時間為(1+0.1d)/(2f)。更快要求</p>
 <p>(1+0.1d)/(2f)&lt;1.3/f ⇔1+0.1d&lt;2.6 ⇔<strong>d&lt;16</strong>。</p>
@@ -108,9 +118,9 @@ deeper pipeline with double the core clock frequency will outperform the shallow
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (15% total) A memory system has four channels, and each channel has two ranks of DRAM chips.
 Each memory channel is controlled by a separate memory controller. Each rank of DRAM contains
 eight banks. A bank contains 32K rows. Each row in one bank is 8KB. The minimum retention time
@@ -124,9 +134,11 @@ simplified form in terms of powers of 2 and powers of 10.)
 
 〔PDF 第 2 頁〕
 2.1 (5%) How many refreshes are performed by the memory controllers during the 1.024 second period in
-total across all four memory channels?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+total across all four memory channels?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>DRAM系統4channels，各有獨立controller；每channel 2ranks、每rank 8banks、每bank 32K rows、每row 8KB。最短retention time 64ms，故每row每64ms refresh一次。每次refresh占該channel的command bus 5ns、該bank 40ns。觀察1.024秒，四個channels合計執行多少次refresh？可用2與10的冪表示。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：33,554,432次=2²⁵次。</strong>系統4channels，每channel 2ranks，每rank 8banks，每bank 32K=2¹⁵rows，共4×2×8×2¹⁵=2²¹rows。1.024s/64ms=16個retention periods，因此每row refresh16次，總次數2²¹×16=<strong>2²⁵</strong>。</p>
 <p>採每個64ms窗口每row恰refresh一次的週期性穩態計數；不在窗口兩端重複計入同一次refresh。Row大小8KiB不影響refresh命令數，因本題一個命令的工作單位為一row。</p>
@@ -135,9 +147,9 @@ total across all four memory channels?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (15% total) A memory system has four channels, and each channel has two ranks of DRAM chips.
 Each memory channel is controlled by a separate memory controller. Each rank of DRAM contains
 eight banks. A bank contains 32K rows. Each row in one bank is 8KB. The minimum retention time
@@ -151,9 +163,11 @@ simplified form in terms of powers of 2 and powers of 10.)
 
 〔PDF 第 2 頁〕
 2.2 (5%) What command bus utilization, across all memory channels, is directly caused by DRAM
-refreshes?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+refreshes?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用4channels×2ranks×8banks×32K rows、64ms refresh週期、每命令占bus 5ns與bank 40ns，觀察1.024秒。Across all memory channels，DRAM refresh直接造成的command bus utilization是多少？Utilization定義為resource被refresh占用的時間比例。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：各channel bus平均4.096%。</strong>每個channel有2×8×2¹⁵rows，1.024s內refresh 2²³次。每次用command bus 5ns，因此單一bus忙碌時間2²³×5ns=0.04194304s，比例0.04194304/1.024=<strong>0.04096=4.096%</strong>。</p>
 <p>四個channel是四條獨立bus，整體平均占用率亦4.096%。若先把四條bus忙碌時間相加，分母也應為4×1.024 bus-seconds；只除1.024得到16.384%是四個utilizations的總和，不能稱為四條bus合計資源的百分比。</p>
@@ -162,10 +176,10 @@ refreshes?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 l. ( 20 % total) Performance CaIcuIations
@@ -221,9 +235,11 @@ end:
 We run this benchmark on a single-issue in-order processor. The processor can fetch and issue
 (dispatch) one instruction per cycle. If an instruction cannot be issued due tO a data dependency, the
 rocessor StallS. lnte er instructions take one C Cle tO execute and the result can be used in the next
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用前述DRAM系統，DRAM refresh直接造成的bank utilization是多少？對所有banks取平均，resource utilization為被refresh占用的時間比例。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：每bank平均2.048%。</strong>一個bank有2¹⁵rows，在1.024s內每row refresh16次，共2¹⁹次。每次bank無法正常工作40ns，占用2¹⁹×40ns=0.02097152s，除1.024s得<strong>0.02048=2.048%</strong>。</p>
 <p>所有bank配置相同，對64個banks取平均仍是2.048%。題目把bus占用5ns與bank占用40ns分別給定，此處用bank的40ns；除非另明說40ns不包含前置階段，不自行加成45ns。</p>
@@ -234,10 +250,10 @@ rocessor StallS. lnte er instructions take one C Cle tO execute and the result c
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q3.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山112硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 l. ( 20 % total) Performance CaIcuIations
@@ -293,9 +309,9 @@ end:
 We run this benchmark on a single-issue in-order processor. The processor can fetch and issue
 (dispatch) one instruction per cycle. If an instruction cannot be issued due tO a data dependency, the
 rocessor StallS. lnte er instructions take one C Cle tO execute and the result can be used in the next
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -343,9 +359,11 @@ for k in [O, K)
 formin[0,M)
 fornin[0,N)
 What are the reuse intervals for the three matrices? Provide your answers in Of M, N, and K•
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Linked-list node含int key、node *next、data *ptr。RISC-V搜尋核心依序：loop: LW x3,0(x1); LW x4,4(x1); SEQ x3,x3,x2; BNEZ x3,end; ADD x1,x0,x4; BNEZ x4,loop; end:。Single-issue、in-order，每cycle可fetch/issue一條，資料相依時停頓；integer instruction執行1cycle、下一cycle可用，branch predictor完美，taken/not-taken均無penalty。無cache，memory operation各50CPU cycles，load/store unit fully pipelined且non-blocking，可繼續執行直到遇到等待memory結果的instruction。穩態一輪loop需幾cycles？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：未找到key、且next非空的完整穩態iteration為54cycles。</strong>採load在issue後50cycles可用、integer instruction在下一cycle可被consumer使用、每cycle最多issue一條。完美branch prediction只排除控制失誤，不能排除RAW data dependence。</p>
 <div class="tablewrap"><table><thead><tr><th>本輪instruction</th><th>從0起算issue cycle</th><th>原因</th></tr></thead><tbody><tr><td>LW x3,0(x1)</td><td>0</td><td>讀key</td></tr><tr><td>LW x4,4(x1)</td><td>1</td><td>讀next；memory unit可流水並行</td></tr><tr><td>SEQ x3,x3,x2</td><td>50</td><td>等待第一個load結果</td></tr><tr><td>BNEZ x3,end</td><td>51</td><td>等待SEQ結果；本輪不跳end</td></tr><tr><td>ADD x1,x0,x4</td><td>52</td><td>next已在51可用</td></tr><tr><td>BNEZ x4,loop</td><td>53</td><td>next非空，轉下一輪</td></tr><tr><td>下一輪第一個LW</td><td>54</td><td>iteration起點間距54</td></tr></tbody></table></div>
@@ -357,10 +375,10 @@ What are the reuse intervals for the three matrices? Provide your answers in Of 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q3.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山112硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 l. ( 20 % total) Performance CaIcuIations
@@ -416,9 +434,9 @@ end:
 We run this benchmark on a single-issue in-order processor. The processor can fetch and issue
 (dispatch) one instruction per cycle. If an instruction cannot be issued due tO a data dependency, the
 rocessor StallS. lnte er instructions take one C Cle tO execute and the result can be used in the next
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -466,9 +484,11 @@ for k in [O, K)
 formin[0,M)
 fornin[0,N)
 What are the reuse intervals for the three matrices? Provide your answers in Of M, N, and K•
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用第3.1的linked-list搜尋程式、50cycle memory與single-issue/in-order處理器，加入zero-overhead multithreading，各thread執行獨立搜尋。採fixed round robin，每cycle換thread，N個threads各每Ncycles執行一instruction。最少幾個threads才能完全使用處理器、每cycle執行一instruction？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：最少25threads可在穩態隱藏此load latency。</strong>固定round robin中同thread相鄰instruction隔Ncycles，第一個LW到依賴它的SEQ跨兩個issue間距，需要2N≥50，故N≥25。</p>
 <p>第二個LW到ADD跨三個間距，只需3N≥50；SEQ到branch的1cycle integer latency也可滿足。N=25時load→SEQ恰50cycles，因此可行。N=24時間距48仍不足；若硬性每次照輪值thread而不能跳過blocked thread，就出現停頓。</p>
@@ -480,10 +500,10 @@ What are the reuse intervals for the three matrices? Provide your answers in Of 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山112硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q3.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山112硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 l. ( 20 % total) Performance CaIcuIations
@@ -539,9 +559,9 @@ end:
 We run this benchmark on a single-issue in-order processor. The processor can fetch and issue
 (dispatch) one instruction per cycle. If an instruction cannot be issued due tO a data dependency, the
 rocessor StallS. lnte er instructions take one C Cle tO execute and the result can be used in the next
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -589,9 +609,11 @@ for k in [O, K)
 formin[0,M)
 fornin[0,N)
 What are the reuse intervals for the three matrices? Provide your answers in Of M, N, and K•
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>改為只有下一條instruction因data dependency無法執行時才切到不同thread（data-dependent switching）。每thread內仍in order，其他linked-list搜尋及50cycle memory條件同前。最少幾個threads可完全使用處理器？提示：考慮穩態每個thread可執行多少instructions。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：最少9threads，指暖機後持續無issue bubble。</strong>Thread只在下一條instruction資料未備妥時切走；資料就緒後，穩態可把六條instruction排成以下burst：</p>
 <pre><code data-language="asm">SEQ x3,x3,x2
@@ -607,9 +629,9 @@ LW x4,4(x1)</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山112硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. (15% total) For a given compute kernel, we define a tensor&#x27;s reuse interval (RI) as the number o
 different elements of that tensor that have been referenced between each re-reference of the same
 element. For example, consider the following:
@@ -633,9 +655,11 @@ for m in [0, M)
 for n in [O, N)
 fork in [0, K)
 Z[m, n] += A[m, k] * B[k, n]
-What are the reuse intervals for the three matrices? Provide your answers in terms of M, N, and K.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+What are the reuse intervals for the three matrices? Provide your answers in terms of M, N, and K.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Reuse interval（RI）定義為同一tensor element再次使用之間所參考的該tensor不同elements數；依題目例子，連續重用同一A的RI為1、循環N個B值為N、Z未重用則infinite。矩陣A為M×K、B為K×N、Z為M×N；loop順序m∈[0,M)、n∈[0,N)、k∈[0,K)，執行Z[m,n]+=A[m,k]*B[k,n]。以M,N,K表示A/B/Z的RI。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A為K、B為KN、Z為1。</strong>RI按同一element再次使用前所循環參考的該tensor不同elements數計，依題目例子包含目前重用的element，連續重用的RI為1。</p>
 <p>在m外、n中、k內時，A[m][k]在下一個n才再次使用，同k間隔K次MAC；B[k][n]在下一個m重用，間隔KN；同一Z[m][n]在內層k連續累加，所以RI=1。</p>
@@ -645,10 +669,10 @@ What are the reuse intervals for the three matrices? Provide your answers in ter
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山112硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -696,9 +720,11 @@ for k in [O, K)
 formin[0,M)
 fornin[0,N)
 What are the reuse intervals for the three matrices? Provide your answers in Of M, N, and K•
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>將上述矩陣乘法重排為k∈[0,K)、m∈[0,M)、n∈[0,N)，仍執行Z[m,n]+=A[m,k]*B[k,n]。以M,N,K表示A/B/Z的reuse intervals，定義與前小題相同。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：A為1、B為N、Z為MN。</strong>n為最內層時，固定(k,m)的A[m][k]連續供N次MAC；B[k][n]在下一個m再次使用相同n，間隔N；Z[m][n]直到下一個k才再累加，跨MN次MAC。</p>
 <p>將兩題比較：m–n–k最容易用output register保住Z的partial sum；k–m–n雖A連用，但要保住跨k的全部Z需要MN個elements，遠大於後題32-element SRAM。</p>
@@ -709,10 +735,10 @@ What are the reuse intervals for the three matrices? Provide your answers in Of 
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山112硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q4.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山112硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -760,9 +786,9 @@ for k in [O, K)
 formin[0,M)
 fornin[0,N)
 What are the reuse intervals for the three matrices? Provide your answers in Of M, N, and K•
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/112/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 112 學年度碩士班暨碩士在職專班招生考試試題
 科目名 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 43 ( 5 % ) Now consider the following scenario :
@@ -826,9 +852,11 @@ the following characteristics Of the cache? Explain tO get points!
 6.2 ( 5 % ) Cache associatlvity ( 1- , 2 一 , 4- , or 8-way)?
 63 ( 5 % ) Cache size ( 4 or 8 KB)?
 6.4 ( 5 % ) Cache replacement policy (LRU or FIFO)?
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>M=500,N=1000,K=30，A/B/Z均為dense matrices，kernel開始時皆在DRAM。設計矩陣乘法accelerator，目標最大化compute intensity，即每次DRAM access平均可做的計算數。硬體預算：一個MAC unit，其每個input與output各有flip-flop；可容32elements的SRAM。要選哪個loop order，並如何在不同elements間分配SRAM以提高compute intensity？可重排第4.1/4.2的loops，但不得新增loops，例如tiling。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：可明確給出m–n–k的低流量方案，但「最大」的精確值仍取決於input flip-flop能否參與跨iteration交換及SRAM存取方式。</strong></p>
 <p>M=500、N=1000、K=30，共MNK=15,000,000 MAC。採一般由SRAM供給input registers的dataflow，選<strong>m外、n中、k內</strong>：每個m把A的一整列30elements留在SRAM，對1000個n重用；一個Z partial sum始終留於MAC的output flip-flop，完成30次累加才寫回。B由DRAM串流送input flip-flop。</p>
@@ -842,9 +870,9 @@ the following characteristics Of the cache? Explain tO get points!
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山112硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 ,
+<div class="transcript"><div class="original-text">5 ,
 The matrices are resident in DRAM at the beginning of the computation kernel.
 Your wish tO design a matrix-matrix multiply accelerator given the above assumptions. Your goal is tO
 max11ü1ze compute intensity, defined as the average number Of computations you perform per DRAM
@@ -895,9 +923,11 @@ Assume that the cache is initially empty at the beginning Of the first sequence,
 Of the second and third sequences. The sequences are executed back-to-back, i.e 。 110 Other accesses
 take place between the three sequences. Thus, at the beglnning Of the second (third) sequence, the
 contents are the same as at the end Of the first (second) sequence. Based on what you observe, what are
-the following characteristics Of the cache? Explain tO get points!</code></pre></details>
-<h3>3. 題目翻譯</h3>
+the following characteristics Of the cache? Explain tO get points!</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>SC系統的三個process分在不同processors：P1.1 ST(A),1，P1.2 LD RC,(C)；P2.1 ST(B),1，P2.2 LD RA,(A)；P3.1 ST(C),1，P3.2 LD RB,(B)。起始值皆為0。題幹舉{RA,RB,RC}={1,1,1}與{1,1,0}為可能結果。請為{0,0,0}、{0,1,0}、{1,0,0}、{0,0,1}各列出能產生該state的instruction execution sequence；若SC下不可能，填X。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：{0,0,0}不可能；其餘三組均可，執行序如下。</strong>同一process的.1必須先於.2，SC還要求所有instructions能排進同一個total order，每個load讀最近先行store，或初值0。</p>
 <div class="tablewrap"><table><thead><tr><th>RA,RB,RC</th><th>合法執行序，或X</th></tr></thead><tbody><tr><td>0,0,0</td><td>X</td></tr><tr><td>0,1,0</td><td>P2.1→P2.2→P1.1→P1.2→P3.1→P3.2</td></tr><tr><td>1,0,0</td><td>P1.1→P1.2→P3.1→P3.2→P2.1→P2.2</td></tr><tr><td>0,0,1</td><td>P3.1→P3.2→P2.1→P2.2→P1.1→P1.2</td></tr></tbody></table></div>
@@ -908,11 +938,13 @@ the following characteristics Of the cache? Explain tO get points!</code></pre><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山112硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q6-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 , 1 ( 5 % ) Cache block size ( 8 , 16 , 32 , 64 , or 128 B)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">6 , 1 ( 5 % ) Cache block size ( 8 , 16 , 32 , 64 , or 128 B)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依三串byte-address accesses及各串hit rate推定cache。串1：0,4,8,16,64,128，hit rate 1/2；串2：31,8192,63,16384,4096,8192,64,16384，5/8；串3：32768,0,129,1024,3072,8192，1/3。只有串1前cache為空，三串back-to-back，沒有其他access且保留前串結束內容。Block size為8/16/32/64/128B哪一個？請解釋。另三個未知量的候選為1/2/4/8-way、4/8KB與LRU/FIFO。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：64B。</strong>三串trace連續執行，只有第一串開始前cache為空。第一串0,4,8,16,64,128必須3hits/6；測試候選8/16/32/64/128B，只有32與64B能得到3hits。</p>
 <p>第二串開始時已保留第一串最後內容。若32B，31雖可hit，63屬於新block而miss；考慮8192、16384、4096等第一次出現的blocks及後面的重用，整串最多4hits，達不到5/8。因此剩<strong>64B</strong>。正確設定的三串hit/miss如下，H為hit、M為miss：</p>
@@ -923,9 +955,9 @@ the following characteristics Of the cache? Explain tO get points!</code></pre><
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山112硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q6-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. (20% total) Assuming that you want to design a more efficient, machine-specific implementation of an
 algorithm by observing an existing cache system. The patterns that access various bytes in the system
 can be used to determine the cache characteristics. However, the only statistic that you can collect on
@@ -941,9 +973,11 @@ contents are the same as at the end of the first (second) sequence. Based on wha
 the following characteristics of the cache? Explain to get points!
 
 〔PDF 第 4 頁〕
-6.2 (5%) Cache associativity (1-, 2-, 4-, or 8-way)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6.2 (5%) Cache associativity (1-, 2-, 4-, or 8-way)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用三串完整access traces與1/2、5/8、1/3 hit rates，只有串1前清空cache、串間保留全部state。Cache associativity為1/2/4/8-way哪一個？請解釋。其他候選為block8/16/32/64/128B、capacity4/8KB、LRU/FIFO。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：4-way。</strong>承接64B block，第二串中0、8192、16384、4096對應blocks 0、128、256、64。在給定4/8KiB容量與候選ways下，這些block的相應conflict使1/2-way留不住後續需要的項目，無法達5/8；因此先留下4或8-way。</p>
 <p>不能只憑第二串便斷言恰4-way，8-way也符合前兩串。把第三串接在原cache state上：8-way在4KiB/8KiB、LRU/FIFO四種情況皆有3/6hits，不符觀測1/3；<strong>4-way配8KiB、LRU才得到2/6</strong>。</p>
@@ -953,9 +987,9 @@ the following characteristics of the cache? Explain to get points!
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山112硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q6-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. (20% total) Assuming that you want to design a more efficient, machine-specific implementation of an
 algorithm by observing an existing cache system. The patterns that access various bytes in the system
 can be used to determine the cache characteristics. However, the only statistic that you can collect on
@@ -971,9 +1005,11 @@ contents are the same as at the end of the first (second) sequence. Based on wha
 the following characteristics of the cache? Explain to get points!
 
 〔PDF 第 4 頁〕
-6.3 (5%) Cache size (4 or 8 KB)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6.3 (5%) Cache size (4 or 8 KB)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用第6題三串連續cache traces、各串hit rate與只在串1前為空的條件。Cache size為4KB或8KB？請解釋。其他候選為block8/16/32/64/128B、1/2/4/8-way、LRU/FIFO。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：8KiB=8192B。</strong>固定已推得block64B，剩下可通過前兩串的配置，其第三串hit rate為：</p>
 <div class="tablewrap"><table><thead><tr><th>Ways</th><th>Capacity</th><th>LRU</th><th>FIFO</th></tr></thead><tbody><tr><td>4</td><td>4KiB</td><td>1/6</td><td>1/6</td></tr><tr><td>4</td><td>8KiB</td><td>2/6</td><td>1/6</td></tr><tr><td>8</td><td>4KiB</td><td>3/6</td><td>3/6</td></tr><tr><td>8</td><td>8KiB</td><td>3/6</td><td>3/6</td></tr></tbody></table></div>
@@ -984,12 +1020,14 @@ the following characteristics of the cache? Explain to get points!
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q6.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山112硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_112_%E7%A1%AC%E9%AB%94/q6-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6.4 ( 5 % ) Cache replacement policy (LRU or FIFO)?
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">6.4 ( 5 % ) Cache replacement policy (LRU or FIFO)?
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用第6題三串連續cache traces及hit rate，cache在串間不清空。Replacement policy為LRU或FIFO？請解釋。其他候選為block8/16/32/64/128B、1/2/4/8-way、size4/8KB。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：LRU。</strong>在64B、4-way、8KiB模型下，hit會把該block改為most recently used；FIFO的hit只讀值、不改插入順序。前兩串雖有相同hit數，留下的replacement order不同。</p>
 <p>第三串32768,0,129,1024,3072,8192，LRU結果<strong>M M H M M H</strong>：129重用block2，8192重用block128，共2hits。FIFO同配置只有1hit，不能符合1/3。</p>

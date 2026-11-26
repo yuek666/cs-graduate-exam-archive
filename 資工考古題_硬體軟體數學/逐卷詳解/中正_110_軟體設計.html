@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中正110｜軟體設計逐題詳解</h1>
 <p>本卷共21題，已逐題分析全部題號。 其中16題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,17 +22,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正110軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.1 ( 4 % ) Will the following lines of C++ code compile?
+<div class="transcript"><div class="original-text">1.1 ( 4 % ) Will the following lines of C++ code compile?
 a. ( 2 % ) int &amp; al;
 Yes/No
 b. ( 2 % ) lnt * &amp; a2;
 Yes/No
 本科目共 6 頁
-第 1 頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+第 1 頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判斷兩個C++完整宣告能否編譯：(a)int &amp;* a1; (b)int *&amp; a2; 各圈Yes或No。原文沒有initializer，也沒有extern或函式參數等其他context。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：依題目兩行各自作為完整變數宣告，(a)No；(b)No。</strong>兩個失敗原因不同。</p>
 <p>(a)<code>int &amp;* a1;</code>從a1向外讀，是「指向int reference的pointer」。C++禁止pointer to reference，因此即使加initializer仍不能建立這種型別。</p>
@@ -41,17 +45,19 @@ Yes/No
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q1.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正110軟體設計原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.2 ( 6 % ) Circle the outcome ofthe following lines ofcode with const int* cip.
+<div class="transcript"><div class="original-text">1.2 ( 6 % ) Circle the outcome ofthe following lines ofcode with const int* cip.
 a. ( 2 % ) const int** bl &amp;cip;
 b. ( 2 % ) int* const * b2 = &amp;cip;
 c. ( 2 % ) int * * const b3 = &amp;cip;
 Compi es/ lnvalid syntax/ Violates const-ness
 Compiles/ lnvalid syntax/ VioIates const-ness
-compi es / lnvatid syntax/ ViOlate const-ness</code></pre></details>
-<h3>3. 題目翻譯</h3>
+compi es / lnvatid syntax/ ViOlate const-ness</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>已給const int* cip，判斷(a)const int<strong> b1=&amp;cip; (b)int* const* b2=&amp;cip; (c)int</strong> const b3=&amp;cip; 各圈Compiles／Invalid syntax／Violates const-ness。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)Compiles；(b)Violates const-ness；(c)Violates const-ness。</strong><code>cip</code>型別為<code>const int*</code>，所以<code>&amp;cip</code>為<code>const int**</code>。</p>
 <div class="tablewrap"><table><thead><tr><th>原宣告</th><th>判定理由</th></tr></thead><tbody><tr><td><code>const int** b1=&amp;cip;</code></td><td>來源與目的型別一致，可編譯。取cip的位址並未讀取cip所指向的int。</td></tr><tr><td><code>int* const* b2=&amp;cip;</code></td><td>目的指向「const的int pointer」，其最底層int卻可修改；不能移除來源最底層int的const。</td></tr><tr><td><code>int** const b3=&amp;cip;</code></td><td>最外層b3本身不可改指向，無法補回最底層遺失的const，仍不相容。</td></tr></tbody></table></div>
@@ -63,9 +69,9 @@ compi es / lnvatid syntax/ ViOlate const-ness</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p03.webp" alt="中正110軟體設計原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正110軟體設計原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 2. (15%) Consider the following C++ classes. The code below causes no compiler errors.
 #include &lt;iostream&gt;
 using namespace std;
@@ -104,9 +110,11 @@ bpl
 bp2 -&gt;f2 0; (18)
 bp2 -&gt;f3 0 ;
 apl
-apl (E)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+apl (E)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給A/B/C公開繼承類別。A有非virtual f1（先f2再印A::f1）及virtual f2；B有非virtual f1與virtual f3；C有virtual f1與override f2（先f3再印C::f2）。(a)A*ap=new B; delete ap; 依序列全Class::Function名稱，含建構／解構。(b)給B b、C c、A*ap1=&amp;c、B*bp1=&amp;b、B*bp2=&amp;c，逐列判輸出或compiler/runtime error：甲bp1-&gt;f1()、乙bp1-&gt;f2()、丙bp2-&gt;f2()、丁bp2-&gt;f3()、戊ap1-&gt;f1()、己ap1-&gt;f3()。完整類別碼與跨頁table見原圖。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：待確認原題(a)的非Virtual Destructor前提；(b)各列已實際編譯核對。</strong></p>
 <p><strong>(a)原碼具有undefined behavior，沒有標準保證的完整解構呼叫序列。</strong>單看<code>new B</code>的正常建構階段，是先A::A再B::B；但<code>delete ap</code>的static type為A*、dynamic type為B，而A沒有virtual destructor。這種delete不符合C++規則，不能把「只呼叫A::~A」當成有保證的標準答案；整個含UB的程式亦無完整可保證輸出。若明確修正A為<code>virtual ~A()=default;</code>，才可列建構A::A→B::B、解構B::~B→A::~A。此為修改後答案，非原碼。<a href="https://eel.is/c++draft/expr.delete">C++ delete規則</a></p>
@@ -120,10 +128,10 @@ apl (E)</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正110軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q3.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正110軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
 output, acompiler error , or runtime e 仃 or
@@ -160,9 +168,9 @@ vertex must be set to vertex A, and select the smallest vertex in alphabetical o
 performing the depth-first search.
 D
 E
-) What are the edges ofthe depth-first spanning tree?</code></pre>
+) What are the edges ofthe depth-first spanning tree?</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 (c) (A)
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
@@ -205,9 +213,11 @@ tree?
 D, E, G, F, H 卩 )
 H, G, E, D,I, F,J)
 (A,C, F, t,J,G, H, D, B)
-None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>無向圖vertices A..G，edges AB/AD/AC/BD/BE/DE/CF/CG/FG。DFS固定從A出發，鄰居按字母由小到大選。選出DFS spanning tree的edges；原選項(a)–(e)以圖表示，(f)None跨下一頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(e)，tree edges為AB、BD、DE、AC、CF、FG。</strong>原無向邊為AB、AD、AC、BD、BE、DE、CF、CG、FG。</p>
 <p>從A開始，每次選字母最小的未訪鄰居：A→B→D→E，E沒有新鄰居而回溯到A，再A→C→F→G。已訪問節點不再產生tree edge，所以AD、BE、CG是非tree edges。7vertices的connected graph恰取6tree edges；不是只依圖面由左到右連線。選項(f)跨到次頁，已一併附回。</p>
@@ -218,10 +228,10 @@ None ofthe above</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正110軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q3.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正110軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
 output, acompiler error , or runtime e 仃 or
@@ -258,9 +268,9 @@ vertex must be set to vertex A, and select the smallest vertex in alphabetical o
 performing the depth-first search.
 D
 E
-) What are the edges ofthe depth-first spanning tree?</code></pre>
+) What are the edges ofthe depth-first spanning tree?</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 (c) (A)
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
@@ -303,9 +313,11 @@ tree?
 D, E, G, F, H 卩 )
 H, G, E, D,I, F,J)
 (A,C, F, t,J,G, H, D, B)
-None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承3.1相同原圖與DFS規則，依A..G順序列dfn：(a)(1,2,3,4,5,6,7)；(b)(1,5,2,6,7,3,4)；(c)(1,2,5,3,4,6,7)；(d)(1,4,5,2,3,7,6)；(e)(1,3,2,7,6,5,4)；(f)以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(c)，依A,B,C,D,E,F,G為(1,2,5,3,4,6,7)。</strong>這裡dfn從1起，是第一次進入vertex的時間，不是完成時間。</p>
 <p>實際進入次序A,B,D,E,C,F,G，逐一編號1..7，再排回題目指定A..G。C雖字母早於D，仍要等A的B分支全部處理完成；不可把DFS誤當BFS。已以排序adjacency lists實作核對。</p>
@@ -316,10 +328,10 @@ None ofthe above</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正110軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q3.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正110軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
 output, acompiler error , or runtime e 仃 or
@@ -356,9 +368,9 @@ vertex must be set to vertex A, and select the smallest vertex in alphabetical o
 performing the depth-first search.
 D
 E
-) What are the edges ofthe depth-first spanning tree?</code></pre>
+) What are the edges ofthe depth-first spanning tree?</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 (c) (A)
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
@@ -401,9 +413,11 @@ tree?
 D, E, G, F, H 卩 )
 H, G, E, D,I, F,J)
 (A,C, F, t,J,G, H, D, B)
-None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承3.1/3.2，依A..G順序求low：(a)(1,2,1,2,2,5,5)；(b)(1,1,5,1,2,5,5)；(c)(1,1,5,1,1,5,5)；(d)(1,1,5,1,4,6,7)；(e)(1,2,5,2,2,5,5)；(f)以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(b)，依A..G為(1,1,5,1,2,5,5)。</strong>對非根u，low(u)是u子樹經tree edges再最多一條指向祖先的back edge可達的最小dfn；parent edge不當back edge。</p>
 <div class="tablewrap"><table><thead><tr><th>vertex</th><th>dfn</th><th>low</th><th>關鍵原因</th></tr></thead><tbody><tr><td>A</td><td>1</td><td>1</td><td>本身最小</td></tr><tr><td>B</td><td>2</td><td>1</td><td>子D有DA回A</td></tr><tr><td>C</td><td>5</td><td>5</td><td>此分支只能回到C</td></tr><tr><td>D</td><td>3</td><td>1</td><td>back edge DA</td></tr><tr><td>E</td><td>4</td><td>2</td><td>back edge EB；ED是parent edge</td></tr><tr><td>F</td><td>6</td><td>5</td><td>子G經GC回C</td></tr><tr><td>G</td><td>7</td><td>5</td><td>back edge GC</td></tr></tbody></table></div>
@@ -415,10 +429,10 @@ None ofthe above</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p04.webp" alt="中正110軟體設計原卷第4頁" loading="lazy"></a></p>
 <p>原卷PDF第5頁，請依本節題號Q3.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正110軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
 output, acompiler error , or runtime e 仃 or
@@ -455,9 +469,9 @@ vertex must be set to vertex A, and select the smallest vertex in alphabetical o
 performing the depth-first search.
 D
 E
-) What are the edges ofthe depth-first spanning tree?</code></pre>
+) What are the edges ofthe depth-first spanning tree?</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-5">PDF 第 5 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 (c) (A)
 科目名稱 : 軟體設計
 系所組別 : 資訊工程學系一甲組
@@ -500,9 +514,11 @@ tree?
 D, E, G, F, H 卩 )
 H, G, E, D,I, F,J)
 (A,C, F, t,J,G, H, D, B)
-None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承原圖與DFS找割點：(a)A/C；(b)B/C；(c)A；(d)A/B/C；(e)A/E/G；(f)以上皆非。Shared graph附回。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)，A與C。</strong>DFS根A有兩個tree children B、C，所以刪A會把兩個分支分開。非根C有child F且low(F)=5≥dfn(C)=5，刪C會隔開F/G與其餘vertices。</p>
 <p>B的child D有low(D)=1&lt;dfn(B)=2，D的child E有low(E)=2&lt;dfn(D)=3，F的child G有low(G)=5&lt;dfn(F)=6，皆可繞回較高祖先，所以不是割點。E/G是leaf。已另外逐一刪除每個vertex計算component數，與low判定一致。</p>
@@ -511,17 +527,19 @@ None ofthe above</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p05.webp" alt="中正110軟體設計原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. ) Given the in-order traversal (A, B, G, E, D, I, J, F, H, C) and the post-order traversal
+<div class="transcript"><div class="original-text">4. ) Given the in-order traversal (A, B, G, E, D, I, J, F, H, C) and the post-order traversal
 H, F, D, C, B, A), find the binary tree. What is the pre-order traversal sequence of this binary
 tree?
 (c)
 (d)
 (e)
-(f) None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(f) None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給inorder (A,B,G,E,D,I,J,F,H,C)，postorder (G,E,J,I,H,F,D,C,B,A)，重建binary tree並選出preorder traversal。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(c)，preorder為A,B,C,D,E,G,F,I,J,H。</strong>Postorder最後A為root，inorder中A之前空集合，所以A只有right subtree。依同樣規則，B只有right C，C只有left D。</p>
 <div class="tablewrap"><table><thead><tr><th>node</th><th>left child</th><th>right child</th></tr></thead><tbody><tr><td>A</td><td>空</td><td>B</td></tr><tr><td>B</td><td>空</td><td>C</td></tr><tr><td>C</td><td>D</td><td>空</td></tr><tr><td>D</td><td>E</td><td>F</td></tr><tr><td>E</td><td>G</td><td>空</td></tr><tr><td>F</td><td>I</td><td>H</td></tr><tr><td>I</td><td>空</td><td>J</td></tr><tr><td>G/J/H</td><td>空</td><td>空</td></tr></tbody></table></div>
@@ -531,9 +549,9 @@ tree?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正110軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 5. ( 8 % ) Given a weighted directed graph with negative edges, please answerthe following questions.
 2
 A
@@ -553,9 +571,11 @@ D
 5 , 1 ( 3 % ) (
 ) Please perform D 刂 kstra&#x27;s algorithm running on the graph above from vertex A. What are the
 vertices in the orderthey are selected by D 刂 kstra&#x27;s algorithm?
-(f) None ofthe above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(f) None ofthe above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>給含負權邊的directed graph：AB2、AC7、AE12、CB3、CD−5、CE2、BD2、DF2、FG4、EG−7。從A跑Dijkstra，問取點順序：(a)A B D F C G E；(b)A B D F C E G；(c)A B C E D F G；(d)A B D F G C E；(e)A B C E G D F；(f)以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：採每vertex只定案一次的Dijkstra，(b)：A,B,D,F,C,E,G。</strong>取點順序與正確最短距離是不同問題；圖有負邊，所以不能套用Dijkstra正確性保證。</p>
 <div class="tablewrap"><table><thead><tr><th>剛取出的vertex</th><th>新產生或改善的候選</th></tr></thead><tbody><tr><td>A(0)</td><td>B2、C7、E12</td></tr><tr><td>B(2)</td><td>D4</td></tr><tr><td>D(4)</td><td>F6</td></tr><tr><td>F(6)</td><td>G10</td></tr><tr><td>C(7)</td><td>E9；另有C→D−5，D已定案</td></tr><tr><td>E(9)</td><td>G2</td></tr><tr><td>G(2)</td><td>完成</td></tr></tbody></table></div>
@@ -565,9 +585,9 @@ vertices in the orderthey are selected by D 刂 kstra&#x27;s algorithm?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正110軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 5. (8%) Given a weighted directed graph with negative edges, please answer the following questions.
 2
 2
@@ -587,9 +607,11 @@ after performing Dijkstra&#x27;s algorithm?
 (c)
 (d) (0, 2, 7, 2, 12, 6, 10)
 (e)
-(f) None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(f) None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承5.1，跑Dijkstra後A到各vertex（A..G順序）的距離為何？(a)(0,2,7,2,9,6,2)；(b)(0,2,7,2,9,4,2)；(c)(0,2,7,2,9,4,8)；(d)(0,2,7,2,12,6,10)；(e)(0,2,7,4,9,6,2)；(f)以上皆非。原圖確有負邊，未附演算法pseudocode。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：待確認原題Dijkstra對已定案Vertex的更新規則；負權邊使兩常見寫法不同。</strong></p>
 <p>依題目A..G順序，有三種應分清楚的結果：</p>
@@ -600,9 +622,9 @@ after performing Dijkstra&#x27;s algorithm?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q5.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p06.webp" alt="中正110軟體設計原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q5-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 5. (8%) Given a weighted directed graph with negative edges, please answer the following questions.
 2
 2
@@ -617,9 +639,11 @@ c D
 〔PDF 第 6 頁〕
 5.3 (2%) ( ) What is the resulting shortest path from vertex A to vertex D after performing Dijkstra&#x27;s
 algorithm?
-(e) None of the above</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) None of the above</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承5.1，Dijkstra所得A到D的path為何？(a)A→B→D；(b)A→C→D；(c)A→E→G→D；(d)A→C→E→G→D；(e)以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：承Q5.2，路徑取決於已定案D的標籤與Predecessor是否仍更新。</strong></p>
 <p>若已定案D不再更新，parent(D)=B，回溯得<strong>(a)A→B→D，cost4</strong>。若仍對已定案D做relax及更新parent，取C時把parent(D)改C，回溯得<strong>(b)A→C→D，cost2</strong>。後者也是真正的最短A–D path，但同一實作仍可能留下錯誤的F distance，不能因此說負邊Dijkstra已全面正確。</p>
@@ -629,10 +653,10 @@ algorithm?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-7">PDF 第 7 頁的文字</a></p>
-<pre><code data-language="text">國立中正大學 110 學年度碩士班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E6%AD%A3/110/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88.html#page-7">PDF 第 7 頁的文字</a></p>
+<div class="original-text">國立中正大學 110 學年度碩士班招生考試試題
 科目名稱 : 軟體設計
 系所組別 • 資訊工程學系一甲組
 本科目共 6 頁第 5 頁
@@ -663,9 +687,11 @@ the optimal solution for such problem, determine ifthe two types of knapsack, (a
 and (b) 0 一 1 knapsack, have the following properties: ( 1 》 optimal substructure; ( 2 ) greedy choice; ( 3 )
 overlapping subproblems
 13 , ( 10 % ) Please correct errors in the followingprogram. You need to explain your corrections.
-#include &lt;stdio.h&gt;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+#include &lt;stdio.h&gt;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>字串acacabacacabacacac共18字元，index從0。f(j)是使p₀…pₖ=pⱼ₋ₖ…pⱼ的最大k&lt;j，k≥0；若不存在則−1。問f(0),f(3),f(5),f(10),f(13),f(17)。(a)(−1,1,−1,4,7,3)；(b)(−1,−1,0,1,2,3)；(c)(−1,1,3,5,8,−1)；(d)(−1,−1,−1,4,7,−1)；(e)(−1,2,4,0,3,7)；(f)以上皆非。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(a)：(−1,1,−1,4,7,3)。</strong>本題f(j)回傳border的<strong>末端index</strong>，不是border長度；兩者差1。</p>
 <p>pattern長18，按0-based index列為：</p>
@@ -678,11 +704,13 @@ f     -1 -1 0 1 2 -1 0 1 2 3  4  5  6  7  8  9 10  3</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (4%) Use substitution method to find a tight asymptotic upper bound for this recurrence:</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">7. (4%) Use substitution method to find a tight asymptotic upper bound for this recurrence:</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>使用substitution method（代入歸納法）求T(n)=T(n/4)+T(n/5)+6n的緊漸近上界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：T(n)=Θ(n)，所以tight upper bound為O(n)。</strong>假設較小引數T(m)≤cm，代入：</p>
 <p>T(n)≤c(n/4)+c(n/5)+6n=(9c/20+6)n≤cn，只要c≥120/11。再增大c涵蓋有限個base cases，即歸納成立。對整數引數採floor時上界仍成立；若採ceil，固定加項可用T(n)≤cn−d及適當base範圍吸收，不影響漸近結論。</p>
@@ -692,12 +720,14 @@ f     -1 -1 0 1 2 -1 0 1 2 3  4  5  6  7  8  9 10  3</code></pre>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">8. ( 4 % ) Use substitution method to find a tight asymptotic lower bound forthis recurrence.
-T(n)=4T(n/2)+n2</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">8. ( 4 % ) Use substitution method to find a tight asymptotic lower bound forthis recurrence.
+T(n)=4T(n/2)+n2</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>使用substitution method求T(n)=4T(n/2)+n²的緊漸近下界。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：Ω(n²log n)，且實際Θ(n²log n)。</strong>先取n=2^k，base成本非負，歸納假設T(n/2)≥c(n/2)²log₂(n/2)：</p>
 <p>T(n)≥cn²(log₂n−1)+n²=cn²log₂n+(1−c)n²。</p>
@@ -707,12 +737,14 @@ T(n)=4T(n/2)+n2</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9. ( 3 % ) Prove or disprove with a counter example that every comparjson based sorting algorithm has time
-complexity Q(nIgn).</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">9. ( 3 % ) Prove or disprove with a counter example that every comparjson based sorting algorithm has time
+complexity Q(nIgn).</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>證明或舉反例否定：每個comparison-based sorting algorithm的time complexity皆為Ω(n lg n)。原文未明寫best/worst case，詳解須交代解讀。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：在標準「對任意排列都正確的Comparison Sort，其Worst Case」解讀下成立。</strong>先限制為n個互異keys，輸入有n!種排列；comparison decision tree至少n!個leaf，二元樹高度h滿足2^h≥n!。</p>
 <p>故某輸入至少需log₂(n!)次比較。對n≥2，只取最大約n/2個因子便有n!≥(n/2)^(floor(n/2))，所以log₂(n!)=Ω(nlog n)，每次比較至少常數成本，worst-case time同有此下界。</p>
@@ -722,12 +754,14 @@ complexity Q(nIgn).</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">10. (3%)lf a dynamic programming problem satisfies the property of optimal substructure, justify if a locall
-optimalsolution is a | 50 globally optimal. Asimple yes/no answerwill not get any point.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">10. (3%)lf a dynamic programming problem satisfies the property of optimal substructure, justify if a locall
+optimalsolution is a | 50 globally optimal. Asimple yes/no answerwill not get any point.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>若dynamic programming問題符合optimal substructure，局部最佳解是否也必為全域最佳？必須解釋，單答yes/no不給分。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：不能由Optimal Substructure推出局部最優必為全域最優。</strong>Optimal substructure指一個全域最佳解內含適當子問題的最佳解；它並未保證任意貪婪的第一步可延伸成全域最佳解。還需要證明所用greedy choice是安全選擇。</p>
 <p>反例為一般0–1 knapsack，容量50，(weight,value)為(10,60)、(20,100)、(30,120)。它有標準include/exclude optimal substructure；若按value/weight由高到低選，先取10/60再20/100，剩20放不下30，總值160。改取20與30則容量恰50、值220，優於局部density選擇。</p>
@@ -737,13 +771,15 @@ optimalsolution is a | 50 globally optimal. Asimple yes/no answerwill not get an
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q11.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">11. ( 5 % ) Let G = ( Ⅵ E) be an acyclic directed graph with negative-weight edges, argue ifJohnson&#x27;s
+<div class="transcript"><div class="original-text">11. ( 5 % ) Let G = ( Ⅵ E) be an acyclic directed graph with negative-weight edges, argue ifJohnson&#x27;s
 reweighting approach can solve a single source shortest path problem in G faster than the Bellman-Ford
-algorithm. A simple yes/no answer will not get any point.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+algorithm. A simple yes/no answer will not get any point.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>G=(V,E)為有negative-weight edges的DAG。說明Johnson reweighting能否比Bellman–Ford更快解single-source shortest paths；單答yes/no不給分。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：原題未說明Potential的求法，標準Johnson與利用DAG的版本需分開。</strong></p>
 <p><strong>標準Johnson前處理不會改善單源的Worst-Case漸近界。</strong>它加super-source q，用Bellman–Ford求h(v)=δ(q,v)，已需O(VE+V²)（對增廣圖直接計的界；常見在E≥V時寫O(VE)），接著Dijkstra又增加非負成本；只求一個source時，無法因這步前處理比原本一次Bellman–Ford更快。可避免顯式新增q而全設h=0，做原E上的relax，回到O(VE+V)的標準表示，仍無漸近改善。</p>
@@ -754,15 +790,17 @@ algorithm. A simple yes/no answer will not get any point.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12 6 % Ⅱ n the knapsack problem, given k items whose weight Wi and the corresponding value Ⅵ has the
+<div class="transcript"><div class="original-text">12 6 % Ⅱ n the knapsack problem, given k items whose weight Wi and the corresponding value Ⅵ has the
 relationship• W1&gt;W2&gt;W3&gt;...&gt;Wk and V1&lt;V2&lt;V3&lt;...&lt;Vk.lfwe wantto develop an efficient algorithm to find
 the optimal solution for such problem, determine ifthe two types of knapsack, (a) fractional knapsack,
 and (b) 0 一 1 knapsack, have the following properties: ( 1 》 optimal substructure; ( 2 ) greedy choice; ( 3 )
-overlapping subproblems</code></pre></details>
-<h3>3. 題目翻譯</h3>
+overlapping subproblems</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>k items滿足w₁&gt;w₂&gt;…&gt;wₖ且v₁&lt;v₂&lt;…&lt;vₖ。分別對(a)fractional knapsack、(b)0–1 knapsack，判斷是否有(1)optimal substructure、(2)greedy choice、(3)overlapping subproblems，以發展efficient algorithm。必須保留這個特殊weight/value順序。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：Optimal Substructure與Greedy Choice可確定；Overlapping Subproblems需指定遞迴。</strong>採標準正weight、正value與非負capacity；原條件w₁&gt;…&gt;wₖ且v₁&lt;…&lt;vₖ不能省略。</p>
 <div class="tablewrap"><table><thead><tr><th>性質</th><th>Fractional</th><th>本題的0–1</th></tr></thead><tbody><tr><td>Optimal substructure</td><td>有</td><td>有</td></tr><tr><td>Greedy choice</td><td>有，按k,k−1,…取density最高者</td><td>有，按k,k−1,…取完整item，放不下即停</td></tr><tr><td>是否需重複子問題以求最佳解</td><td>Greedy只剩單一路徑，無需</td><td>此特殊條件下Greedy也無需；若硬採include/exclude DP則可出現重複</td></tr></tbody></table></div>
@@ -776,9 +814,9 @@ overlapping subproblems</code></pre></details>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p07.webp" alt="中正110軟體設計原卷第7頁" loading="lazy"></a></p>
 <p>原卷PDF第8頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正110軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 7 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 7 頁〕
 13 , ( 10 % ) Please correct errors in the followingprogram. You need to explain your corrections.
 #include &lt;stdio.h&gt;
 
@@ -792,9 +830,11 @@ printf(&quot;%d is an even number\n&quot;, X);
 else (
 printf(&quot;%d is anodd number\n&quot;, X);
 本科目共 6 頁
-第 6 頁</code></pre></details>
-<h3>3. 題目翻譯</h3>
+第 6 頁</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>修正程式並解釋。原碼含#include&lt;stdio.h&gt;，void main(){int X; scanf(&quot;%d&quot;,X); if(X&amp;2==0) printf(&quot;%d is an even number\n&quot;,X); else printf(&quot;%d is an odd number\n&quot;,X);}，題目跨兩頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：修正main型別、scanf位址與回傳檢查，以及奇偶判斷式。</strong>以下假設輸入數值可由int表示：</p>
 <pre><code data-language="c">#include &lt;stdio.h&gt;
@@ -816,14 +856,16 @@ int main(void) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正110軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14. ( 10 % ) Please write a function to find a key in a BST (Binary search Tree). Return the
+<div class="transcript"><div class="original-text">14. ( 10 % ) Please write a function to find a key in a BST (Binary search Tree). Return the
 address ofthe matched node ifthere is a match. Otherwise, return NULL;
 The data structure for a tree node contains a key and two pointers. The key is a string.
-You need tO declare the data structure Ofthe tree node before the function code.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+You need tO declare the data structure Ofthe tree node before the function code.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用C寫BST中尋找string key的function，匹配則回該node位址，否則NULL。先宣告tree node data structure，包含string key及left/right兩個pointers，再寫function。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：先宣告Node，再用strcmp決定左右方向，找到回傳該Node位址，否則NULL。</strong>假設BST建立時也採同一strcmp次序，且各key為有效的NUL結尾字串。</p>
 <pre><code data-language="c">#include &lt;stddef.h&gt;
@@ -851,14 +893,16 @@ Node *find(Node *root, const char *key) {
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第8頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88_p08.webp" alt="中正110軟體設計原卷第8頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E6%AD%A3_110_%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15 · ( 5 % ) Please describethe followingtwo string functions: You need to describe its
+<div class="transcript"><div class="original-text">15 · ( 5 % ) Please describethe followingtwo string functions: You need to describe its
 functionality as well as the data type ofthe parameters and the return value.
 a) ( 2 % ) strcmp()
-b) ( 3 % ) strdup()</code></pre></details>
-<h3>3. 題目翻譯</h3>
+b) ( 3 % ) strdup()</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>說明(a)strcmp、(b)strdup的功能、各參數data type及return value的data type與意義。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>(a)strcmp：<code>int strcmp(const char *s1, const char *s2);</code></strong>兩參數是指向唯讀NUL結尾字串的pointer，依字典序比較。回傳int負數／0／正數表示s1小於／等於／大於s2；只保證符號，不保證恰−1/0/1。第一個不同字元以unsigned char值判定；若一個是另一個的prefix，較短者較小。函式不配置新字串，也不更動輸入。<a href="https://www.man7.org/linux/man-pages/man3/strcmp.3.html">strcmp介面</a></p>
 <p><strong>(b)strdup：<code>char *strdup(const char *s);</code></strong>輸入為唯讀NUL結尾字串，配置足夠空間複製全部內容及結尾NUL；成功回傳新配置字串的char*，失敗回傳NULL。新buffer與原字串不同，呼叫者使用完須free；不能只回傳原s，也不能在函式內free後再回傳。<a href="https://www.man7.org/linux/man-pages/man3/strdup.3.html">strdup介面與配置規則</a></p>

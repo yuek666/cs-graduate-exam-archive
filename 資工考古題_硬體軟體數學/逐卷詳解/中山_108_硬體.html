@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山108｜硬體逐題詳解</h1>
 <p>本卷共31題，已逐題分析全部題號。 其中26題提供答案與詳解，5題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,12 +22,14 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · 1 ( 2 % ) What is the binary representation Of zero in the single-precision format? Express your answer
-usingbinaryformatsimilartox xxxxxxxx_xxxxxxxxxx-xxxxxxxxxuxxwherexiseither()or 1•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1 · 1 ( 2 % ) What is the binary representation Of zero in the single-precision format? Express your answer
+usingbinaryformatsimilartox xxxxxxxx_xxxxxxxxxx-xxxxxxxxxuxxwherexiseither()or 1•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>寫出單精度零的位元，格式為 sign_8 位 exponent_23 位 fraction。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 正零 0_00000000_00000000000000000000000；負零 1_00000000_00000000000000000000000。</p>
 <p>exponent=0 且 fraction=0 時編碼為零，sign 可為 0 或 1，分別為 +0、−0。兩者數值比較相等，但符號位不同。</p>
@@ -34,11 +38,13 @@ usingbinaryformatsimilartox xxxxxxxx_xxxxxxxxxx-xxxxxxxxxuxxwherexiseither()or 1
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.2 ( 2 % ) What is thebinary representation Ofthe decimal value ~ 0.5 in single precision format?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1.2 ( 2 % ) What is thebinary representation Ofthe decimal value ~ 0.5 in single precision format?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求 −0.5 的 binary32 位元格式。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 1_01111110_00000000000000000000000（0xBF000000）。</p>
 <p>−0.5=−1.0₂×2⁻¹，sign=1，儲存 exponent=127−1=126，即 01111110，fraction 全零。</p>
@@ -47,13 +53,15 @@ usingbinaryformatsimilartox xxxxxxxx_xxxxxxxxxx-xxxxxxxxxuxxwherexiseither()or 1
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · 3 ( 2 % ) What is the maxnnum magnitude 0f ordinary numbers (i•e•&#x27; excluding infinitY&#x27; NaN&#x27; and
+<div class="transcript"><div class="original-text">1 · 3 ( 2 % ) What is the maxnnum magnitude 0f ordinary numbers (i•e•&#x27; excluding infinitY&#x27; NaN&#x27; and
 subnormal numbers) in single preclsion floating-point representation? Express your answer in format
-of x.xx … xxx 2 where x {0,l}and e is the decimal value ofthe exponent•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+of x.xx … xxx 2 where x {0,l}and e is the decimal value ofthe exponent•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以二進位 significand 乘 2 的冪，寫最大一般單精度數的絕對值，不含無窮、NaN 與次正規。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> (1.11111111111111111111111)₂×2¹²⁷。</p>
 <p>最高普通 exponent 欄 254，真指數 127。fraction 的 23 bits 全 1，含前導 1 是 2−2⁻²³，故上界 M=(2−2⁻²³)2¹²⁷。再大的 exponent 欄 255 用於無窮與 NaN。</p>
@@ -62,13 +70,15 @@ of x.xx … xxx 2 where x {0,l}and e is the decimal value ofthe exponent•</cod
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.4 ( 2 % ) What is the minimum magtlltude ofordinary numbers (i•e•&#x27; Other than zero) in single precision
+<div class="transcript"><div class="original-text">1.4 ( 2 % ) What is the minimum magtlltude ofordinary numbers (i•e•&#x27; Other than zero) in single precision
 floating-point representation? Express YO answer in Of x. … × 2 「 where x e {0&#x27;1}and e
-is the decimal value ofthe exponent.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+is the decimal value ofthe exponent.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以二進位 significand 乘 2 的冪，寫非零 ordinary 單精度數的最小絕對值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 1.00000000000000000000000₂×2⁻¹²⁶。</p>
 <p>ordinary 的最低 exponent 欄為 1，偏移 127，所以真指數 −126。取 fraction 全零即得最小正規幅值。</p>
@@ -77,13 +87,15 @@ is the decimal value ofthe exponent.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · 5 ( 2 % ) What is the minimum magmtude Of subnormal numbers in single precision floating-point
+<div class="transcript"><div class="original-text">1 · 5 ( 2 % ) What is the minimum magmtude Of subnormal numbers in single precision floating-point
 representation? Express your answer in format Of x. … × 2 &#x27; where xe {0&#x27;1}and e is the decimal
-value Of the exponent.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+value Of the exponent.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>寫出 subnormal 單精度數的最小非零幅值。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 0.00000000000000000000001₂×2⁻¹²⁶=2⁻¹⁴⁹。</p>
 <p>次正規使用 exponent 欄 0、無隱含 1，乘的 2 的冪仍取 −126。最低 fraction 位是 2⁻²³，兩者相乘得 2⁻¹⁴⁹。</p>
@@ -92,11 +104,13 @@ value Of the exponent.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.6 ( 2 % ) What is the representable range Ofthe single-precision floating-point numbers?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1.6 ( 2 % ) What is the representable range Ofthe single-precision floating-point numbers?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>單精度浮點數的可表示範圍為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 有限端點為 ±(2−2⁻²³)2¹²⁷；最小非零幅值 2⁻¹⁴⁹。</p>
 <p>所有有限值落在 [−M,M]，M=(2−2⁻²³)2¹²⁷，這個區間只包含離散可表點，零附近最小幅值是 2⁻¹⁴⁹。正負無窮有專用編碼，不是有限端點；NaN 不屬於數值區間。</p>
@@ -105,12 +119,14 @@ value Of the exponent.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · 7 ( 2 % ) ls the distance between tWO neighboring smgle-precision floating-point numbers the same?
-Why?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1 · 7 ( 2 % ) ls the distance between tWO neighboring smgle-precision floating-point numbers the same?
+Why?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>相鄰兩個單精度浮點數距離是否相同？為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 整體不固定；固定真指數 e 的 binade 內間距為 2^(e−23)。</p>
 <p>fraction 加 1 LSB 即 significand 增加 2⁻²³，乘以 2ᵉ 後間距依 e 放大。1 往上一步是 2⁻²³，而 2 往上一步是 2⁻²²。次正規區域步距固定 2⁻¹⁴⁹。</p>
@@ -119,12 +135,14 @@ Why?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · 8 ( 2 % ) For a 32-bit two&#x27;s complement signed fixed-point representation WIth 16 integer bits and 16
-fractional bits, is the distancebetween tWO neighb01ing numbers the same? WhY?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1 · 8 ( 2 % ) For a 32-bit two&#x27;s complement signed fixed-point representation WIth 16 integer bits and 16
+fractional bits, is the distancebetween tWO neighb01ing numbers the same? WhY?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32 位二補數有 16 整數位及 16 小數位。相鄰兩數的間距是否相同，為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 相同，2⁻¹⁶。</p>
 <p>每個 bit pattern 解成二補數整數 z 後，實值為 z/2¹⁶。z 的相鄰數值差 1，所以步距不隨幅值變動。</p>
@@ -133,12 +151,14 @@ fractional bits, is the distancebetween tWO neighb01ing numbers the same? WhY?</
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-9.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1 · 9 ( 2 % ) Continued with the previous 32-bit signed fixed-point representati011&#x27; what is the representable
-range Ofthe 32-bit signed fixed-point format?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">1 · 9 ( 2 % ) Continued with the previous 32-bit signed fixed-point representati011&#x27; what is the representable
+range Ofthe 32-bit signed fixed-point format?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承前題，求 32 位 signed fixed-point 的可表示範圍。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> [−32768, 32768−2⁻¹⁶]。</p>
 <p>16 個整數位包含 sign。32 位 z 的範圍 [−2³¹,2³¹−1] 乘 2⁻¹⁶，得到端點 −2¹⁵ 與 2¹⁵−2⁻¹⁶。</p>
@@ -147,14 +167,16 @@ range Ofthe 32-bit signed fixed-point format?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山108硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q1-10.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1.10 ( 2 % ) 玩 general, addition Of tWO 32-bit fixed-point numbers can be finished in one clock cycle•
+<div class="transcript"><div class="original-text">1.10 ( 2 % ) 玩 general, addition Of tWO 32-bit fixed-point numbers can be finished in one clock cycle•
 However, addition OftWO single-precision floating-point numbers usually takes more than one clock
 cle. Wh · Hint: ex lainusin the 0 erations involved in floatin - Oint addition/subfraction•
-試題請隨卷繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>為何同格式定點數通常一拍可加，單精度浮點加法通常多拍？用浮點加減的操作解釋。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 浮點要分類、對齊、加減、正規化和捨入；定點共享同一二進位小數點。</p>
 <p>同格式定點可直接把 scaled integers 送加法器，再按需要處理溢位。浮點先查特殊值，比較 exponent、右移較小尾數並追蹤捨入位，再依符號加或減；接著找前導位正規化、捨入，有時還要再調 exponent、編碼結果。這些相依步驟會拉長單指令延遲，分級流水線仍可讓獨立加法重疊。</p>
@@ -163,9 +185,9 @@ cle. Wh · Hint: ex lainusin the 0 erations involved in floatin - Oint addition/
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2 · ( 20 % )
 題號 · 434001
 共 3 頁第 2 頁
@@ -174,9 +196,11 @@ cle. Wh · Hint: ex lainusin the 0 erations involved in floatin - Oint addition/
 2 · 1 ( 5 % ) Aprocessor is busy with computation 40 % ofthe execution time, and is waltlng for 0 access
 60 % ofthe execution time. lfwe replace the processor with a new one which is 10 times faster than
 the 01d processor, what is the overall speedup gained using the new processor assuming that the
-percentage Of I/O access remains the same in bOth processors?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+percentage Of I/O access remains the same in bOth processors?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原 CPU 有 40% 計算、60% 等 I/O；換成計算快 10 倍的 CPU。原文假設 I/O 比例維持相同，求整體加速。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原句的 I/O percentage remains the same 可被讀成固定原工作分量或兩次執行的比例都固定，答案不同。</p>
 <p><strong>答案：</strong> 通常按固定原 I/O 工時為 25/16≈1.5625 倍；若兩次實際比例皆 60%，則為 10 倍。</p>
@@ -186,18 +210,20 @@ percentage Of I/O access remains the same in bOth processors?</code></pre></deta
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2 · ( 20 % )
 題號 · 434001
 共 3 頁第 2 頁
 
 〔PDF 第 3 頁〕
 2 · 2 ( 5 % ) lfyou want to achieve a speedup of 80 for a computation task using 100 processors running
-conéunently, what fraction 0fthe computation task canbe sequential accordingtoAmdah1&#x27;s law?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+conéunently, what fraction 0fthe computation task canbe sequential accordingtoAmdah1&#x27;s law?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依 Amdahl，100 個處理器要達到 80 倍，序列部分最多占多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 1/396≈0.2525%。</p>
 <p>設序列比例 s，1/80=s+(1−s)/100。解得 s=(1/80−1/100)/(1−1/100)=1/396。比例再大便達不到 80 倍，因序列部分不會被 100 分。</p>
@@ -206,9 +232,9 @@ conéunently, what fraction 0fthe computation task canbe sequential accordingtoA
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q2-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2 · ( 20 % )
 題號 · 434001
 共 3 頁第 2 頁
@@ -220,9 +246,11 @@ in the local memory except for remote memory access involving communication. Pro
 stalled on aremote request, and theprocessor clock is 3.3 GHz. Assume thatthe base CPI (cycles per
 instruction) is 0 , 5 and a11 references hit in cache. Howmuch fasteris themulti-processorifthere is no
 communication versus if 0.2 % Of instrucåons involve remote communication references? Hint:
-compute thenew CPI first. The speedup is the ratio ofthe two CPIvalues.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+compute thenew CPI first. The speedup is the ratio ofthe two CPIvalues.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32 個處理器，遠端存取耗 200 ns 且停等，時脈 3.3 GHz。基準 CPI 0.5。若 0.2% 指令要遠端通訊，和零通訊比較，後者快多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 遠端版本 CPI=1.82；零通訊快 3.64 倍。</p>
 <p>每拍 1/3.3 ns，所以遠端等候 200×3.3=660 拍。平均每指令增加 0.002×660=1.32 拍，CPI=0.5+1.32=1.82。同頻率和指令數時，零通訊速度比為 1.82/0.5=3.64；處理器數量在比較兩版本時相同。</p>
@@ -231,9 +259,9 @@ compute thenew CPI first. The speedup is the ratio ofthe two CPIvalues.</code></
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q2.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q2-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2 · ( 20 % )
 題號 · 434001
 共 3 頁第 2 頁
@@ -245,9 +273,11 @@ respectively. Suppose that 2 % Ofthe floating-poin! operations in the task are f
 which has CPI = 20. Assume that the tWO design altematives are tO decrease the CPI ofthe floating-
 point division tO 2 or the decrease the average CPI Of all floating-point operations tO 2 · 5. Compare
 these tWO design altematives usmg processor performance equation. Which design choice is better?
-Why? Hint: compute the CPI values ofdifferent designs.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Why? Hint: compute the CPI values ofdifferent designs.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>指令有 25% 是浮點，浮點平均 CPI 4.0，其他 1.33。浮點內有 2% 是除法，其 CPI 20。A 將除法 CPI 降為 2；B 將全部浮點平均 CPI 降為 2.5。比較何者較好。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 基準 1.9975；A 1.9075；B 1.6225；B 較快。</p>
 <p>原 CPI=0.25×4+0.75×1.33=1.9975。除法占全部 0.25×0.02=0.005，A 減 0.005×(20−2)=0.09。B 使新 CPI=0.25×2.5+0.75×1.33=1.6225。同 IC 與頻率時，CPI 較小的 B 最快，對原機約 1.231 倍，A 約 1.047 倍。</p>
@@ -256,9 +286,9 @@ Why? Hint: compute the CPI values ofdifferent designs.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q3-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3 · ( 20 % )
 A standard pipelined CPU contains five pipellne stages: mstfllction fetch (IF), instruction decode (ID),
 ALU execution (EX), memory access (MA), and result wnte-back (WB). Assume that the cfitical path
@@ -266,9 +296,11 @@ delays Ofthe five types ofinstruction operations IF, ID, EX, MA WB are 20ns, 20n
 respectively.
 
 〔PDF 第 3 頁〕
-3.1 (2%)Whatis the maximum working frequencyofthe above CPU?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3.1 (2%)Whatis the maximum working frequencyofthe above CPU?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>IF、ID、EX、MA、WB 的關鍵延遲 20、20、50、40、30 ns。求最高時脈。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 20 MHz（忽略級間暫存器開銷）。</p>
 <p>所有級共用同一週期，必須至少為最慢級 EX 的 50 ns。頻率上限 1/(50 ns)=20 MHz；若加入暫存器的 setup/clock-to-Q 等，週期再加相應開銷。</p>
@@ -277,9 +309,9 @@ respectively.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q3-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3 · ( 20 % )
 A standard pipelined CPU contains five pipellne stages: mstfllction fetch (IF), instruction decode (ID),
 ALU execution (EX), memory access (MA), and result wnte-back (WB). Assume that the cfitical path
@@ -289,9 +321,11 @@ respectively.
 〔PDF 第 3 頁〕
 3 · 2 ( 6 % ) Assume that a computation task contains 0 y 100 instructions and there is no hazard for these
 instructions, what is the throughput Ofthis task? What is the tOtal latency offinishing executing this
-task? What is the average cycleperinstmcåon (CPI) inthis task?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+task? What is the average cycleperinstmcåon (CPI) inthis task?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>以上五級流水線執行 100 條無冒險指令，求吞吐、完成總時間、平均 CPI。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 區分這批 100 條指令的平均吞吐與填滿後的穩態峰值。</p>
 <p><strong>答案：</strong> 總 104 cycles=5.2 μs，CPI=1.04，平均約 19.23 MIPS，穩態 20 MIPS。</p>
@@ -301,9 +335,9 @@ task? What is the average cycleperinstmcåon (CPI) inthis task?</code></pre></de
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q3-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3 · ( 20 % )
 A standard pipelined CPU contains five pipellne stages: mstfllction fetch (IF), instruction decode (ID),
 ALU execution (EX), memory access (MA), and result wnte-back (WB). Assume that the cfitical path
@@ -313,9 +347,11 @@ respectively.
 〔PDF 第 3 頁〕
 3.3 ( 4 % ) If we want to reduce the pipelined stages om 5 to 4 by merging some of the five types 0
 pipelined operaåons mentioned above, what is the best design ifthe speed performance is the first
-choice?Andwhatis themaximumworkmg frequencyofthe newdesignwith fourpipelined stages?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+choice?Andwhatis themaximumworkmg frequencyofthe newdesignwith fourpipelined stages?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把五級合併成四級，以速度為先，該合併哪些級？最高時脈？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 合併 IF+ID；20 MHz。</p>
 <p>保持順序時相鄰合併的延遲分別 40、70、90、70 ns。選 IF+ID=40，剩下 EX=50、MA=40、WB=30，最慢仍是 50 ns。理想四級跑 100 條只用 103 拍，比原五級少一拍。</p>
@@ -324,9 +360,9 @@ choice?Andwhatis themaximumworkmg frequencyofthe newdesignwith fourpipelined sta
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q3-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3 · ( 20 % )
 A standard pipelined CPU contains five pipellne stages: mstfllction fetch (IF), instruction decode (ID),
 ALU execution (EX), memory access (MA), and result wnte-back (WB). Assume that the cfitical path
@@ -334,9 +370,11 @@ delays Ofthe five types ofinstruction operations IF, ID, EX, MA WB are 20ns, 20n
 respectively.
 
 〔PDF 第 3 頁〕
-3 · 4 ( 4 % ) What is datahazard? Give an assemblylanguage example to show onetype ofdatahazard.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3 · 4 ( 4 % ) What is datahazard? Give an assemblylanguage example to show onetype ofdatahazard.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>什麼是 data hazard？給一個組語例。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 後續指令使用尚未可用的前指令結果時可有 RAW。</p>
 <p>例如 MIPS <code>lw $t0,0($s0)</code> 接 <code>add $t1,$t0,$t2</code>。後一條 EX 需要 $t0，而 load 的值到 MEM 結束才有。在典型五級流水線即使有 forwarding，緊接 load-use 仍需插入一拍，讓值在下一拍供 EX 使用。</p>
@@ -345,9 +383,9 @@ respectively.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q3.5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q3-5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3 · ( 20 % )
 A standard pipelined CPU contains five pipellne stages: mstfllction fetch (IF), instruction decode (ID),
 ALU execution (EX), memory access (MA), and result wnte-back (WB). Assume that the cfitical path
@@ -355,9 +393,11 @@ delays Ofthe five types ofinstruction operations IF, ID, EX, MA WB are 20ns, 20n
 respectively.
 
 〔PDF 第 3 頁〕
-3.5 ( 4 % ) What is super-pipeline? What are the advantages and disadvantages ofsuper-pipelinedesign?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3.5 ( 4 % ) What is super-pipeline? What are the advantages and disadvantages ofsuper-pipelinedesign?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>什麼是 super-pipeline？列優點與缺點。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 將原流水級切成更多較短子級，提高時脈，但增加級間開銷及冒險代價。</p>
 <p>每個新級組合邏輯較短，可縮短 clock period 並提高穩態指令吞吐。更深也需要更多流水暫存器、控制、功耗與 forwarding，錯誤分支可能清更多級，同一條指令所需拍數更大。實際時間還要看暫存開銷和工作負載。</p>
@@ -366,17 +406,19 @@ respectively.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q4-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 20 % ) Cache
 
 〔PDF 第 3 頁〕
 4.1 ( 2 % ) How many bits in total (including the tag bits and valid bits) are required for a direct-map
 cache with 16K bytes Of data and 16- b ) 忄 e blocks, assuming a 32-bit address and one valid bit for
-each cacheblock?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+each cacheblock?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>直接映射快取有 16 KiB 資料容量、16-byte blocks、32 位址、每塊一 valid，求總 bits。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 150,528 bits。</p>
 <p>16 KiB/16 B=1024 塊。offset 4 位、index 10 位、tag 32−4−10=18 位。每塊 16×8+18+1=147 位，共 147×1024=150528。</p>
@@ -385,10 +427,10 @@ each cacheblock?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q4.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 2 · ( 20 % )
@@ -434,9 +476,11 @@ cache with 16K bytes Of data and 16- b ) 忄 e blocks, assuming a 32-bit address
 each cacheblock?
 4.2 2 % ) Repeatthe aboveproblem for atwo-wa set-associative cache.
 背面題
-試題請隨卷繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承前題，改為兩路組相聯，求總 bits。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 主答案依題意只算 data、tag、valid；若硬體設計另計 LRU 位，需指定替換政策。</p>
 <p><strong>答案：</strong> 151,552 bits（data、tag、valid）。</p>
@@ -448,10 +492,10 @@ each cacheblock?
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q4.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 2 · ( 20 % )
@@ -497,9 +541,9 @@ cache with 16K bytes Of data and 16- b ) 忄 e blocks, assuming a 32-bit address
 each cacheblock?
 4.2 2 % ) Repeatthe aboveproblem for atwo-wa set-associative cache.
 背面題
-試題請隨卷繳回</code></pre>
+試題請隨卷繳回</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
+<div class="original-text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 4 · 3 ( 2 % ) Repeat the above problem for a fully associaüve cache•
@@ -538,9 +582,11 @@ co 01 hazard.
 5 · 3 ( 5 % ) What are the differences of spatial locality and temporal locality during execution 0
 computation tasks in CPU? Give tWO programming techniques tO explam the differences•
 5 · 4 ( 5 % ) What is static multiple issue? What is dymamic multiple issue? Comparethe differences•
-試題請隨卷繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承前題，改為全相聯，求總 bits。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 160,768 bits（data、tag、valid）。</p>
 <p>只有一組，index 0 位，offset 4 位，tag 28 位。每塊 128+28+1=157 位，共 157×1024=160768。替換資訊若要納入，大小依策略而變。</p>
@@ -551,10 +597,10 @@ computation tasks in CPU? Give tWO programming techniques tO explam the differen
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山108硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q4.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 2 · ( 20 % )
@@ -600,9 +646,9 @@ cache with 16K bytes Of data and 16- b ) 忄 e blocks, assuming a 32-bit address
 each cacheblock?
 4.2 2 % ) Repeatthe aboveproblem for atwo-wa set-associative cache.
 背面題
-試題請隨卷繳回</code></pre>
+試題請隨卷繳回</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/108/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
+<div class="original-text">國立中山大學 108 學年度碩士暨碩士專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 4 · 3 ( 2 % ) Repeat the above problem for a fully associaüve cache•
@@ -641,9 +687,11 @@ co 01 hazard.
 5 · 3 ( 5 % ) What are the differences of spatial locality and temporal locality during execution 0
 computation tasks in CPU? Give tWO programming techniques tO explam the differences•
 5 · 4 ( 5 % ) What is static multiple issue? What is dymamic multiple issue? Comparethe differences•
-試題請隨卷繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較 direct-mapped、set-associative、fully associative 的優缺點。TLB 常選哪個，為什麼？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 小型 TLB 的典型教材答案是全相聯。實際容量與階層不同時也可用組相聯。</p>
 <p><strong>答案：</strong> 教材小型 TLB 常用全相聯，避免轉譯因固定槽位衝突。</p>
@@ -653,9 +701,9 @@ computation tasks in CPU? Give tWO programming techniques tO explam the differen
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4.5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q4-5.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 20 % ) Cache
 
 〔PDF 第 4 頁〕
@@ -663,9 +711,11 @@ computation tasks in CPU? Give tWO programming techniques tO explam the differen
 AMAT = time for a hit 十 miss rate * miss penalty
 Find the AMAT for a processorwith a lns clock cycle time, amiss penalty 0f20 clock cycles, am1SS
 rate 0f0.05 misses per instructlon, and a cache access time (including hit detection) Of 1 clock cycle.
-Assume thatthe read and wHtemiss penalties are the same and ignore otherwrite stalls•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Assume thatthe read and wHtemiss penalties are the same and ignore otherwrite stalls•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>週期 1 ns，miss penalty 20 cycles，0.05 misses/指令，快取 hit 1 cycle。依題給公式求 AMAT。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：</strong> 原文把 miss rate 寫成每指令 0.05，而 AMAT 通常按每次記憶體參考計算；主答案依題示公式。</p>
 <p><strong>答案：</strong> 按題給的每指令口徑為 2 cycles=2 ns。</p>
@@ -675,18 +725,20 @@ Assume thatthe read and wHtemiss penalties are the same and ignore otherwrite st
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4.6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q4-6.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 20 % ) Cache
 
 〔PDF 第 4 頁〕
 4.6 ( 4 % ) Assume themiss rate Ofan insffuction cache is 2 % and the miss rate ofthe data cacheis 4 %. Ⅰ
 a processor has a CPI (cycle per inmction) 0f2 without any memory stalls and the penalty is
 100 cycles for a11 misses, detemine hOW much faster a processor would run with a perfect cache that
-nevermissed. Assume the frequencyofall loads and stores is 36 % ,</code></pre></details>
-<h3>3. 題目翻譯</h3>
+nevermissed. Assume the frequencyofall loads and stores is 36 % ,</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>I-cache miss 2%、D-cache miss 4%，base CPI 2，任何 miss 100 拍，loads/stores 占 36%。完美快取使處理器快多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 2.72 倍。</p>
 <p>每條指令取指一次，I-stall 0.02×100=2。平均資料參考 0.36 次，D-stall 0.36×0.04×100=1.44。原 CPI=5.44，完美 cache CPI=2，時間比例 5.44/2=2.72。</p>
@@ -695,9 +747,9 @@ nevermissed. Assume the frequencyofall loads and stores is 36 % ,</code></pre></
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4.7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q4-7.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 20 % ) Cache
 
 〔PDF 第 4 頁〕
@@ -708,9 +760,11 @@ is the average memory access time? l-lint: average memory access time = LI hit t
 * ( L2 hlt time + L2 local miss rate * L2_miss_penaity ) where the
 L 1 miss rate
 L2 local miss rate is the number Of misses in L2 cache divided by the tOtal number Of memory
-accesses tO L2 cache.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+accesses tO L2 cache.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>1000 次記憶體參考有 L1 misses 40、L2 misses 20，L1/L2 hit 分別 1/10 拍，L2 miss penalty 200 拍，求 AMAT。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 5.4 cycles。</p>
 <p>L1 miss rate=40/1000=0.04，L2 局部 miss rate=20/40=0.5，全域 L2 miss rate=0.02。AMAT=1+0.04×(10+0.5×200)=5.4；也可分開算 1+0.04×10+0.02×200。</p>
@@ -719,9 +773,9 @@ accesses tO L2 cache.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q4.8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q4-8.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 4. ( 20 % ) Cache
 
 〔PDF 第 4 頁〕
@@ -730,9 +784,11 @@ instruction, what are the average stall cycles per instmctions? Hint: average me
 * L2 hit time 十 L2 misses_per lnstruction
 Ll misses_per instruction
 instruction
-L2 miss_penalty</code></pre></details>
-<h3>3. 題目翻譯</h3>
+L2 miss_penalty</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承前題，平均 1.5 次記憶體參考/指令，求每指令 memory stall cycles。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 6.6 cycles/指令。</p>
 <p>L1 misses/指令=1.5×0.04=0.06，L2 misses/指令=1.5×0.02=0.03。只加額外停頓，0.06×10+0.03×200=6.6，也等於 1.5×(5.4−1)。</p>
@@ -741,13 +797,15 @@ L2 miss_penalty</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 · 1 ( 5 % ) What is the advantage of smgle instruction multiple data (SIMD)? Compare the differences
+<div class="transcript"><div class="original-text">5 · 1 ( 5 % ) What is the advantage of smgle instruction multiple data (SIMD)? Compare the differences
 between SIMD in conventional CPU (Central Processing Units) and SIMD in GPU (Graphics
-Processing Units)</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Processing Units)</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>SIMD 有何優點？比較傳統 CPU 的 SIMD 與 GPU 的類 SIMD 執行。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 同一操作平行處理多筆資料；CPU 多為向量指令，GPU 多為大批執行緒的 SIMT。</p>
 <p>一條向量加法就能操作多個 lane，攤薄取指、解碼與控制成本。CPU ISA 通常明示向量暫存器及 lane 寬，程式或編譯器向量化。GPU 可將獨立 scalar threads 排成 warp，共享指令發射；各 thread 有自己的資料與控制語意，warp 內分歧時部分 lanes 被遮蔽，吞吐下降。GPU 可用多 warp 交替隱藏等待。<a href="https://docs.nvidia.com/cuda/archive/11.8.0/cuda-c-programming-guide/index.html">NVIDIA SIMT 執行模型</a></p>
@@ -756,12 +814,14 @@ Processing Units)</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 · 2 ( 5 % ) What is control hazard? propose a method t0 improve the performance degradation due t0
-co 01 hazard.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5 · 2 ( 5 % ) What is control hazard? propose a method t0 improve the performance degradation due t0
+co 01 hazard.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>定義 control hazard，提出一種降低其效能損失的方法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 分支方向或目標未定使下一 PC 未知；可做分支預測。</p>
 <p>例如遇 beq 時，硬體用歷史表預測取或不取，並可從 BTB 取預測目標，使前端繼續取指。解析後若猜對，避免等待；若猜錯，丟棄錯路徑中較年輕的指令，恢復到正確 PC。</p>
@@ -770,12 +830,14 @@ co 01 hazard.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q5-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 · 3 ( 5 % ) What are the differences of spatial locality and temporal locality during execution 0
-computation tasks in CPU? Give tWO programming techniques tO explam the differences•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5 · 3 ( 5 % ) What are the differences of spatial locality and temporal locality during execution 0
+computation tasks in CPU? Give tWO programming techniques tO explam the differences•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>比較執行中的 spatial locality 與 temporal locality，給兩種程式技巧說明。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 空間是近期用鄰近地址；時間是近期再用同一資料。</p>
 <p>空間例：C 的 row-major 二維陣列把 column 作內迴圈，連續地址可共享快取 line。時間例：矩陣乘法採 tiling，把同一小塊保留在快取內反覆做多次乘加，再換到下一塊。兩種局部性都可降低 miss。</p>
@@ -784,12 +846,14 @@ computation tasks in CPU? Give tWO programming techniques tO explam the differen
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q5.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山108硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_108_%E7%A1%AC%E9%AB%94/q5-4.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5 · 4 ( 5 % ) What is static multiple issue? What is dymamic multiple issue? Comparethe differences•
-試題請隨卷繳回</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">5 · 4 ( 5 % ) What is static multiple issue? What is dymamic multiple issue? Comparethe differences•
+試題請隨卷繳回</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>何謂 static multiple issue、dynamic multiple issue？比較差異。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong> 靜態由編譯器排可並發的指令包；動態由處理器執行期選可發射指令。</p>
 <p>靜態常見 VLIW，編譯器處理資料依賴與資源槽位，硬體排程較省，但碰到動態 cache miss 或未知分支較難重排，空槽也可能浪費。動態 superscalar 用解碼、相依檢查、重命名或動態排程找可同時執行的指令，可因應執行期情況，硬體成本、功耗和驗證難度較高。多發射也可以是 in-order；是否亂序是另一個設計維度。</p></main><footer>資工考古題與教學 · 更新2026-11-10 · PDF頁碼含封面與空白頁 · 原題詳解為自行推導</footer></body></html>

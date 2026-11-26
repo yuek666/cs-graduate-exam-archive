@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>成大110｜軟體逐題詳解</h1>
 <p>本卷共9題，已逐題分析全部題號。 其中7題提供答案與詳解，2題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E6%88%90%E5%A4%A7/110/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,14 +22,16 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. (10 Please show the level ofthe binary search tree which constructed from given preorder traversal.
+<div class="transcript"><div class="original-text">1. (10 Please show the level ofthe binary search tree which constructed from given preorder traversal.
 The preorder trgversel: SO, 15, 11, 3, 2, 22, 84, 80, 77, 90, 95.
 Note: In a tree, each step from top to bottom is called as level of a tree. The level count starts with 1
-and increments by I at each level or step.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+and increments by I at each level or step.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>由前序50,15,11,3,2,22,84,80,77,90,95建立BST，求其level數。原註解明定根從level1開始，每往下一層加1。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：共5層；各層如下。</strong>以原題root level=1計算。</p>
 <div class="tablewrap"><table><thead><tr><th>Level</th><th>由左至右的keys</th></tr></thead><tbody><tr><td>1</td><td>50</td></tr><tr><td>2</td><td>15,84</td></tr><tr><td>3</td><td>11,22,80,90</td></tr><tr><td>4</td><td>3,77,95</td></tr><tr><td>5</td><td>2</td></tr></tbody></table></div>
@@ -37,12 +41,14 @@ and increments by I at each level or step.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. (10%) Let input is an array of unique characters along with their frequency of occurrences, shovm as
-following table. Please show the total bits ofthe constructed Huffinan code.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+<div class="transcript"><div class="original-text">2. (10%) Let input is an array of unique characters along with their frequency of occurrences, shovm as
+following table. Please show the total bits ofthe constructed Huffinan code.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>輸入字元A,L,G,O,R,I,T,H,M，其出現頻率依序12,3,13,23,1,5,16,21,6。建構Huffman code，求總位元數；解析區分編碼整份輸入與把不同碼字各列一次。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：依給定出現次數編碼整份輸入需284bits；若只把九個不同碼字各寫一次，其長度和為34bits，兩者不同。</strong>頻率共100。</p>
 <p>Huffman依序合併1+3=4、4+5=9、6+9=15、12+13=25、15+16=31、21+23=44、25+31=56、44+56=100。每次合併使其下所有字元碼長增加1，所以weighted cost為這八個合併權重的和<strong>284</strong>。</p>
@@ -53,18 +59,20 @@ following table. Please show the total bits ofthe constructed Huffinan code.</co
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. (10%) Assume that you have to store the four strings: &quot;abcdef&#x27;, &quot;bcdefa&quot;, &quot;edefab&quot;; and &quot;defabc&quot;, in the
+<div class="transcript"><div class="original-text">3. (10%) Assume that you have to store the four strings: &quot;abcdef&#x27;, &quot;bcdefa&quot;, &quot;edefab&quot;; and &quot;defabc&quot;, in the
 hash table by using the hashing technique.
 (1) (5%) Consider the hash function: the index for a specific string will be equal to the sum of the ASCII
 values of the characters modulo 11. Please determine how many collisions if we use this hash function.
 (2) (5%) Consider the hash function: the index for a specific string will be equal to sum of ASCII values of
 characters multiplied by their respective order in the string aner which it is modulo with 11. Please
 determine how many collisions if we use this hash function.
-Note: The ASCII values of a, b, c, d, e, and fare 97, 98, 99, 100, 101, and 102 respectively.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+Note: The ASCII values of a, b, c, d, e, and fare 97, 98, 99, 100, 101, and 102 respectively.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>把abcdef、bcdefa、cdefab、defabc四字串存入hash table。(1)以字元ASCII總和mod11為home slot，求碰撞數。(2)改用ASCII乘在字串中的位置、全部相加再mod11，求碰撞數。a..f的ASCII為97..102。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(1)3次後續插入碰撞；(2)0次。若把collision定義為碰撞的key pairs，(1)則是6對。</strong></p>
 <p>四個字串皆為a..f排列，其ASCII和97+98+99+100+101+102=597，mod11均為3。第一個落slot3，另外三個插入時都碰到同一home slot，所以通常記3次；成對定義則C(4,2)=6，兩種數量不要混用。</p>
@@ -74,18 +82,20 @@ Note: The ASCII values of a, b, c, d, e, and fare 97, 98, 99, 100, 101, and 102 
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. (10%) Consider the following algorithm:
+<div class="transcript"><div class="original-text">4. (10%) Consider the following algorithm:
 for (i = l; i 2n; i-H-)
 sum = sum + i;
 for (i = n; i i; i—)
 sum = sum + i;
 cout &lt;&lt; sum;
 (1) (5%) What is the output when n = 4?
-(2) (5%) What is the time cornplexity T(n)?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(2) (5%) What is the time cornplexity T(n)?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>程式第一圈i=1到2n，每次sum+=i；第二圈i=n遞減到1，每次sum+=i；最後cout&lt;&lt;sum。(1)n=4輸出？(2)時間複雜度T(n)？原片段沒有sum的初始化，解析明列此條件。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：原片段沒有sum初值；若sum先設0，n=4輸出46；時間Θ(n)。</strong>若sum有已定初值s₀，輸出為s₀+46；不能僅因名稱叫sum就認定自動是0。若它是未初始化的區域int，讀取其值沒有可保證的正確輸出。</p>
 <p>在sum=0且算術未overflow的條件下，第一圈i=1..2n，和為n(2n+1)；第二圈i=n..1，和為n(n+1)/2。合計<strong>n(5n+3)/2</strong>，代n=4為46。兩圈是先後相接，總執行2n+n=3n次加法，故Θ(n)，不是相乘為Θ(n²)。已將sum=0的版本實際C++編譯執行核對46。</p>
@@ -96,9 +106,9 @@ cout &lt;&lt; sum;
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p02.webp" alt="成大110軟體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 2 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 2 頁〕
 5. (10%)Pleaseshowthecostoftheminimumcostspanningtreeforthef0110winggraph.
 
 〔PDF 第 3 頁〕
@@ -117,9 +127,11 @@ cout &lt;&lt; sum;
 4
 2
 6
-PartII. 演算法 ( 50 % )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+PartII. 演算法 ( 50 % )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>求下一頁無向加權圖的minimum-cost spanning tree總成本。邊為1–5:5、5–6:4、1–6:2、1–2:7、6–2:6、6–3:8、2–3:5、2–4:2、3–4:3。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：17。</strong>圖在下一頁，連同本頁題幹附回原文。</p>
 <p>Kruskal選(1,6):2、(2,4):2、(3,4):3、(5,6):4，再選(2,6):6連起兩個剩餘元件，共5條邊涵蓋6點，權重<strong>2+2+3+4+6=17</strong>。</p>
@@ -129,15 +141,17 @@ PartII. 演算法 ( 50 % )</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6. (15%)tJsethemastermethodtogivetightasympt0ticboundsforthef0110wingrecurrences.Ifthemaster
+<div class="transcript"><div class="original-text">6. (15%)tJsethemastermethodtogivetightasympt0ticboundsforthef0110wingrecurrences.Ifthemaster
 me 山 oddoesnot p | y , you ouldpo t0 嘁 a 0 ,
 ( 3 ) ( 3 % ) 八 n ) = 盯 ( n / 4 ) + g
 ( 4 ) ( 3 % ) 八 ) = 4 八 n / 2 ) + gn
-( 5 ) ( 3 % ) ) = 7 八 n / 2 ) + ( 2 )</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( 5 ) ( 3 % ) ) = 7 八 n / 2 ) + ( 2 )</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>用Master Method給以下遞迴式的緊確漸近界；不適用時指出並解釋。(1)2T(n/4)+√n。(2)T(n−1)+n lg n。(3)3T(n/4)+n lg n。(4)4T(n/2)+n²lg n。(5)7T(n/2)+Θ(n²)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案依序：Θ(√n log n)、Θ(n²log n)、Θ(n log n)、Θ(n²log²n)、Θ(n^log₂7)。</strong>採固定小規模常數基底。</p>
 <div class="tablewrap"><table><thead><tr><th>小題</th><th>方法與理由</th></tr></thead><tbody><tr><td>(1)2T(n/4)+√n</td><td>a=2,b=4，n^log₄2=√n與f同階；每層Θ(√n)，共Θ(log n)層。</td></tr><tr><td>(2)T(n−1)+n lg n</td><td>不是Master的T(n/b)縮放式。展開Σₖ₌₂ⁿk lg k，上界n項各≤n lg n；後半n/2項各Ω(n lg n)，故Θ(n²log n)。</td></tr><tr><td>(3)3T(n/4)+n lg n</td><td>log₄3&lt;1，f以多項式差距較大，且3f(n/4)/f(n)趨3/4&lt;1，Case3得Θ(n log n)。</td></tr><tr><td>(4)4T(n/2)+n²lg n</td><td>臨界指數2；擴充Case2中k=1得Θ(n²log²n)。若只准最基本f=Θ(n^d)版Master，需說該版不能直接套，再用每層n²(log n−j)的和推導。</td></tr><tr><td>(5)7T(n/2)+Θ(n²)</td><td>log₂7≈2.807&gt;2，Case1由葉成本主導，Θ(n^log₂7)。</td></tr></tbody></table></div>
@@ -147,17 +161,19 @@ me 山 oddoesnot p | y , you ouldpo t0 嘁 a 0 ,
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q07.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">7. (15%)AnswerTrueorFalseforthef0110wingstatementsandals0justiÜyourreasons.
+<div class="transcript"><div class="original-text">7. (15%)AnswerTrueorFalseforthef0110wingstatementsandals0justiÜyourreasons.
 (1)(3%) IfanNP-completeproblem can reduced to a problem L inpolynomialtime, then L isNP-
 complete
 (2)(3%)Ifaproblem canbereducedtoaproblem and AEP,then B eP.
 (3)(3%)Ifaproblem AEP,then A e NP.
 (4)(3%)IfP*NP,thereexistsa2-approximationalgorithmforthegeneraltraveling-salesmanproblem.
-(5)(3%)1hemaximumnumbersofelementsinaheapofheight is 2h 一 1.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(5)(3%)1hemaximumnumbersofelementsinaheapofheight is 2h 一 1.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>判T/F並說明：(1)一個NP-complete問題可在多項式時間歸約到L，則L為NP-complete。(2)A可歸約到B且A∈P，則B∈P。(3)A∈P則A∈NP。(4)若P≠NP，一般TSP仍有2-approximation演算法。(5)高度h的heap最多有2ʰ−1個元素。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：前四項F、F、T、F；第(5)依height慣例，root edge-height=0時F，若以層數作height則T。</strong></p>
 <p>(1)F：NP-complete問題≤ₚL只保證L為NP-hard，還需L∈NP才可稱NP-complete。例如把SAT轉成「這個程式會否停機」的實例可歸約到更廣且不可判定的問題，並不會因此證其在NP。</p>
@@ -172,9 +188,9 @@ complete
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p03.webp" alt="成大110軟體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大110軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q08.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔PDF 第 3 頁〕
+<div class="transcript"><div class="original-text">〔PDF 第 3 頁〕
 8. (10%)Giventhreestrings 40 , … , - 11 , 0 , … , 一 11 and z[O, … ,r—1].Wesaythat , isashume
 Ofx ~ y ifitcontainsallcharactersof and Y andthelefi-to-rightorderingofthecharactersfrom
 x mdthecharactersfrom y ispreserved.Forexample,&#x27;NcCKsiUe ” isashufileof&quot;NCKV&#x27;md&quot;csie&quot;.
@@ -200,9 +216,11 @@ return S Ⅱ 司
 3 4 % )
 考試日期 : 0202 , 節次 : 2
 2
-3</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>x長n、y長m、z長r。z為x與y的shuffle是指包含兩者全部字元且各自左右順序保留，例如NcCKsiUe交錯自NCKU及csie。S[i][j]表示z前i+j字元可由x前i與y前j字元交錯。原程式先令S00=true、長度不等回false，再填S[i][0]、S[0][j]及S[i][j]三空，最後回S[n][m]。請以C-style expression填三空。完整程式跨第2至3內容頁。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：</strong>三個C-style右式如下；x,y,z採原題0-based字元index。</p>
 <pre><code data-language="c">/* (1) */ S[i-1][0] &amp;&amp; (x[i-1] == z[i-1])
@@ -216,9 +234,9 @@ return S Ⅱ 司
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94_p04.webp" alt="成大110軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E6%88%90%E5%A4%A7_110_%E8%BB%9F%E9%AB%94/q09.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">9 , (10%)Considerthegivendirectedgraph.
+<div class="transcript"><div class="original-text">9 , (10%)Considerthegivendirectedgraph.
 一 4
 2
 4
@@ -238,9 +256,11 @@ vettices are 山 es ( 1 , 2 , … , k ) and D(k) = d(k) bea × matrix. F10yd-war
 computes D(k) om D(k-1) asthefollowingformula.
 Pleasecompletetheaboveformula.
 ( 3 ) ( 5 % ) L d t 刀 oftheshortestpathfromnode to node What is dist(1,5)+
-d ( 2 , 5 ) + d ( 3 , 5 ) + d ( 4 , 5 ) + d ( 6 , 5 ) ?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+d ( 2 , 5 ) + d ( 3 , 5 ) + d ( 4 , 5 ) + d ( 6 , 5 ) ?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依給定有向加權圖回答：(1)Floyd–Warshall時間複雜度。(2)dᵏᵢⱼ只允許{1,…,k}作中繼，補出由Dᵏ⁻¹計算Dᵏ的公式。(3)求dist(1,5)+dist(2,5)+dist(3,5)+dist(4,5)+dist(6,5)。原弧為2→1:1、3→2:2、4→1:−4、1→5:−1、2→4:2、4→5:3、5→2:7、6→2:5、6→3:10、3→6:−8。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：(1)Θ(|V|³)；(2)min遞推如下；(3)−13。</strong></p>
 <p>dᵏᵢⱼ=min(dᵏ⁻¹ᵢⱼ, dᵏ⁻¹ᵢₖ+dᵏ⁻¹ₖⱼ)。最短路徑若不以k為中繼，沿用前者；若經過k，則由i→k及k→j兩段構成。D⁰對角0、弧取原權，無弧∞。外圈k、內圈i/j各走n次，故Θ(n³)，距離矩陣空間Θ(n²)。</p>

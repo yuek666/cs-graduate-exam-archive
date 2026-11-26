@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中央114｜軟體逐題詳解</h1>
 <p>本卷共20題，已逐題分析全部題號。 其中14題提供答案與詳解，6題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../02_%E8%BB%9F%E9%AB%94/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -19,19 +21,21 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央114軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q01.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">1. An empty ll-bucket hash table has hash function h(k)=kO/011 and adopts quadratic
+<div class="transcript"><div class="original-text">1. An empty ll-bucket hash table has hash function h(k)=kO/011 and adopts quadratic
 probing (i.e., (h(k)+i2)%ll, (h(k)-i2)%ll for i=l&#x27; 2 , … ). BelOW is the resulting hash 0
 after insening 8 items.
 Which of the following is/are the possible input sequence Of these 8 items?
 ( a ) 2737161759152538
 ( b ) 2737165915253817
 ( c ) 3727165925 1738
-( d ) 2716373859151725</code></pre></details>
-<h3>3. 題目翻譯</h3>
+( d ) 2716373859151725</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>空的11-bucket hash table採h(k)=k mod11與對稱quadratic probing：先試h(k)，碰撞後依i=1,2,…先試(h(k)+i²) mod11，再試(h(k)−i²) mod11。插入8個items後，index2至9依序為25、59、37、27、16、17、15、38，其餘空。哪些輸入順序可能得到此表？</p>
 <p>(a)27,37,16,17,59,15,25,38；(b)27,37,16,59,15,25,38,17；(c)37,27,16,59,25,15,17,38；(d)27,16,37,38,59,15,17,25。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、c、d，全都可以。</strong>原題的碰撞次序是+h²、−h²交替，不能只用單側+i²。</p>
 <p>27、16、38的home均5；37、59、15的home均4；17的home6；25的home3。四序列都先讓27占5、37占4。16碰5後到6，59從4依序試5、3而落3；15從4依序試5、3、8而落8；25的home3被59占，試4也占，接著到2。38從5試6、4、9而落9。</p>
@@ -41,19 +45,21 @@ Which of the following is/are the possible input sequence Of these 8 items?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央114軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q02.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">2. Which ofthe following statements are correct?
+<div class="transcript"><div class="original-text">2. Which ofthe following statements are correct?
 (a) The postfix of (a+b)/(c-d)+e is ab+cd-/+e•
 (b) The postfix Of infix expression b+a/c*d is bac+d/*•
 (c) The infix 0f the postfix expression ab+c*d/ef-/ is (((a+b)*c)/d)/(e-f)•
-(d) The prefix Of the postfix expression abc+d/* is *a/+bcd.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The prefix Of the postfix expression abc+d/* is *a/+bcd.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些敘述正確？</p>
 <p>(a)(a+b)/(c−d)+e的postfix為ab+cd−/+e。</p>
 <p>(b)b+a/c*d的postfix為bac+d/*。</p>
 <p>(c)postfix ab+c*d/ef−/的infix為(((a+b)*c)/d)/(e−f)。</p>
 <p>(d)postfix abc+d/*的prefix為*a/+bcd。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c、d。</strong>a的正確postfix是<strong>ab+cd−/e+</strong>：先算(a+b)、(c−d)，相除後再與e相加。原選項把最後的+放在e前，不能構成相同合法運算式。</p>
 <p>b依乘除同優先、由左至右，b+a/c*d的正確postfix為<strong>bac/d*+</strong>，原bac+d/*不符。</p>
@@ -63,9 +69,9 @@ Which of the following is/are the possible input sequence Of these 8 items?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第1頁，請依本節題號Q3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p01.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p01.webp" alt="中央114軟體原卷第1頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q03.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">3. Given the input list is L = 8 , 203 6 , 37 , 127 , 52L 63 , 528 , 210 , 216 , 941 , 45
+<div class="transcript"><div class="original-text">3. Given the input list is L = 8 , 203 6 , 37 , 127 , 52L 63 , 528 , 210 , 216 , 941 , 45
 Which ofthe following statements is (are) correct?
 (a) At the end Of second pass Of LSD Radix SO the 6-th element Of the resulting
 chain is 45.
@@ -75,10 +81,12 @@ chain is 528.
 chain is 27.
 (d) At the end Of first pass Of LSD Radix sort&#x27; the 8-th element Of the resulting chain
 is216.
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>L=[28,203,16,37,127,521,63,528,210,216,941,45]，哪些LSD radix sort敘述正確？</p>
 <p>(a)第二pass後第6個為45；(b)第二pass後第8個為528；(c)第二pass後第6個為127；(d)第一pass後第8個為216。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、c、d。</strong>每一pass必須stable，同一digit的元素保持上一輪相對次序。</p>
 <pre><code data-language="text">原列：28,203,16,37,127,521,63,528,210,216,941,45
@@ -90,17 +98,19 @@ is216.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央114軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q04.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">4. A binary tree has inorder traversal, ILOVENCU, and postorder traversal&#x27;
+<div class="transcript"><div class="original-text">4. A binary tree has inorder traversal, ILOVENCU, and postorder traversal&#x27;
 ILVNCUEO. Which ofthe following statements is (are) true?
 (a) The fifth letter in the level-order traversal is V
 (b) The height ofthe binary tree is 4
 (c) C is a leaf node
-(d) The sixth letter in the level-ordertraversal is U</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(d) The sixth letter in the level-ordertraversal is U</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>二元樹的inorder為ILOVENCU、postorder為ILVNCUEO。哪些敘述正確？</p>
 <p>(a)level-order第5個為V；(b)樹高4；(c)C是leaf；(d)level-order第6個為U。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、d；b採height為最長root-to-leaf的邊數。</strong>以postorder最後O為root，中序在O左邊IL、右邊VENCU，遞迴分割得：</p>
 <pre><code data-language="text">        O
@@ -118,9 +128,9 @@ ILVNCUEO. Which ofthe following statements is (are) true?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q5及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央114軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q05.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">5. Consider the code fragment below.
+<div class="transcript"><div class="original-text">5. Consider the code fragment below.
 container.push(&#x27;l&#x27;);
 container.push(&#x27;L&#x27;);
 container.push(&#x27;O&#x27;);
@@ -140,10 +150,12 @@ the &quot;container ” from its front its rear is VENCU
 (c) lfthe &quot;container ” is an empty min heap, the level ordertraversal Ofthe heap is
 CNOVU
 (d) If the &quot;container&quot; is an empty max heap, thé level order traversal of the heap is
-ULEIC</code></pre></details>
-<h3>3. 題目翻譯</h3>
+ULEIC</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>從空container依序push I、L、O、V，pop一次，push E、pop，push N、pop，再push C、U。判斷：</p>
 <p>(a)若為stack，從top至bottom為ILOCU。(b)若為queue，從front至rear為VENCU。(c)若為min heap，level-order為CNOVU。(d)若為max heap，level-order為ULEIC。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、c。</strong>以下採通常binary heap的append/sift-up與末元素補root/sift-down。</p>
 <div class="tablewrap"><table><thead><tr><th>容器／讀取方向</th><th>最後結果</th><th>選項判斷</th></tr></thead><tbody><tr><td>stack：top至bottom</td><td>UCOLI</td><td>a的ILOCU錯</td></tr><tr><td>queue：front至rear</td><td>VENCU</td><td>b對</td></tr><tr><td>min heap：level-order</td><td>CNOVU</td><td>c對</td></tr><tr><td>max heap：level-order</td><td>ULECI</td><td>d的ULEIC錯</td></tr></tbody></table></div>
@@ -154,19 +166,21 @@ ULEIC</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q6及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p02.webp" alt="中央114軟體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q06.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">6 · Consider a red-black tree with level order 50 , 30 , 80 , 9 Which of the following
+<div class="transcript"><div class="original-text">6 · Consider a red-black tree with level order 50 , 30 , 80 , 9 Which of the following
 statements is (are) true?
 (a) node 30 is red.
 (b) After insetting 70 and 75 , the level ordertraversal of the resulting red-black tree is
 50 , 30 , 80 , 70 , 90 , 75
 (c) After insefling 70 and 75 , node 90 in the resulting red-black tree is black.
 (d) After inserting 70 , 60 , and 65 , node 65 in the resulting red-black tree is black.
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>red-black tree的level-order為50、30、80、90。判斷：</p>
 <p>(a)30為紅。(b)插入70、75後，level-order為50、30、80、70、90、75。(c)插入70、75後，90為黑。(d)由原樹插入70、60、65後，65為黑。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、c、d。</strong>原BST形狀必為50的左30、右80，80的右90。為維持相同black-height，顏色是50B、30B、80B、90R，故a錯。</p>
 <p>插70先成80的紅左孩子，合法；再插75使parent70及uncle90同紅，將70、90塗黑、80塗紅。root仍50，level-order為50,30,80,70,90,75，因此b、c正確。</p>
@@ -176,10 +190,10 @@ statements is (are) true?
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q7及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央114軟體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中央大學 114 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中央大學 114 學年度碩士班考試入學試題
 系所 : 資工類
 科目 : 資料結構與算法
 * 本科考試禁用計算器
@@ -213,10 +227,12 @@ int fuel,
 ) stop info;
 int RefueI(inttarget, int F, int stop—info s[]) (
 intN R= 0 ; //numberofrefuel
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>有向加權圖的W(i,j)在有邊時等於w(i,j)，無邊為∞。原程式令D⁽⁰⁾=W，依k、i、j進行Floyd形式更新：若D⁽ᵏ⁻¹⁾[i,j]&gt;D⁽ᵏ⁻¹⁾[i,k]+D⁽ᵏ⁻¹⁾[k,j]，則改取右側和，否則沿用舊值。原外圈條件印為for(k=1; i&lt;=n; k=k+1)，此處保留。</p>
 <p>(a)若D⁽ᵏ⁾[i,j]等於經k的兩段和，則k在最短路上。(b)若k在最短路上，則D⁽ᵏ⁾[i,j]等於經k的兩段和。(c)若k在最短路上，則舊值必嚴格大於經k的兩段和。(d)若舊值嚴格大於經k的兩段和，則k在最短路上。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：原碼外圈條件誤植，且選項須限定有效的階段最短路。</strong>把外圈i&lt;=n改為k&lt;=n、令D⁽⁰⁾[i,i]=0，排除負環且只談有限、可串接的路徑後，通常意圖答案為<strong>a、b、d</strong>。</p>
 <p>在第k階段，D⁽ᵏ⁾[i,j]=min(舊值,經k兩段和)。a的相等表示可以選用一條經k、成本等於本階段最小值的路，不保證所有最佳路都經k。b若有合法的本階段最短路經k，最優子結構使兩段和等於最佳值。d嚴格改善時，這次取得的較短路必由經k組成。</p>
@@ -229,10 +245,10 @@ intN R= 0 ; //numberofrefuel
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央114軟體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q8及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央114軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中央大學 114 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中央大學 114 學年度碩士班考試入學試題
 系所 : 資工類
 科目 : 資料結構與算法
 * 本科考試禁用計算器
@@ -266,9 +282,9 @@ int fuel,
 ) stop info;
 int RefueI(inttarget, int F, int stop—info s[]) (
 intN R= 0 ; //numberofrefuel
-注意 : 背面有試</code></pre>
+注意 : 背面有試</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">系所 :
+<div class="original-text">系所 :
 科旧 :
 國立中央大學 114 學年度碩士班考試入學試題
 資工類
@@ -306,10 +322,12 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 (d) If open addressing is used for resolving collisions, the probe sequence
 •,h(k,m 一 1 ) should be a permutation Of ( 1 , 2 , … , ).
 (e) TheoreticaIIy speaking, there is no perfect hashing.
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Q8–10共用加油問題：UAV起始有F單位燃料，每公里耗1單位，目標距離target。n個站s[i]各有position與fuel，停靠後取得該站全部燃料，求最少停靠數。原程式每輪while(F&lt;target)都令for(i=0; L1; ++i)，將s[i].fuel放Q；若Q空則回−1，否則X=Q.pop()，令F+=X.fuel、N_R++，最後回N_R。X宣告為stop_info，Q卻push fuel整數，此處照原文描述。</p>
 <p>L1應填何者？(a)i&lt;n且s[i].position&lt;=F；(b)i&lt;n且s[i].fuel&lt;=F；(c)i&lt;n且s[i].position&lt;=target；(d)i&lt;n。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：L1意圖為a，但只填a仍不能修好原碼。</strong>可加入候選的station必須position≤目前可達距離F，且i&lt;n，所以a正確描述可達性。b把該站fuel量當作距離，c、d都可能加入尚到不了的站。</p>
 <p>原文每輪while重新for(i=0;...)，會反覆將舊站加入Q，等於同一站可無限補給。還有Q.push(s[i].fuel)放整數，卻宣告X為stop_info再取X.fuel的型別不一致。演算法亦需要stations按position排序，才可在第一個不可達者處停止掃描。</p>
@@ -333,10 +351,10 @@ return stops</code></pre>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央114軟體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q9及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央114軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中央大學 114 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中央大學 114 學年度碩士班考試入學試題
 系所 : 資工類
 科目 : 資料結構與算法
 * 本科考試禁用計算器
@@ -370,9 +388,9 @@ int fuel,
 ) stop info;
 int RefueI(inttarget, int F, int stop—info s[]) (
 intN R= 0 ; //numberofrefuel
-注意 : 背面有試</code></pre>
+注意 : 背面有試</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">系所 :
+<div class="original-text">系所 :
 科旧 :
 國立中央大學 114 學年度碩士班考試入學試題
 資工類
@@ -410,10 +428,12 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 (d) If open addressing is used for resolving collisions, the probe sequence
 •,h(k,m 一 1 ) should be a permutation Of ( 1 , 2 , … , ).
 (e) TheoreticaIIy speaking, there is no perfect hashing.
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用Q8的UAV與Refuel原碼，Q可採哪些資料結構？</p>
 <p>(a)stack；(b)priority queue；(c)max heap；(d)min heap。原碼及共同題幹保留於本題原文影像。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、c；適用前題修正後的演算法。</strong>b的priority queue須讓fuel最大的候選先出，c的max heap直接實現此操作。</p>
 <p>當現有reach不夠時，已到達站中選最大補給，會用同樣一次停靠得到最大的下一個reach；其他選擇可由交換論證換成此站而不減少可達距離，故能保持最少停靠數的最佳解。每輪延伸候選集合，再重複此論證。</p>
@@ -425,10 +445,10 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p03.webp" alt="中央114軟體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q10及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央114軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中央大學 114 學年度碩士班考試入學試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
+<div class="original-text">國立中央大學 114 學年度碩士班考試入學試題
 系所 : 資工類
 科目 : 資料結構與算法
 * 本科考試禁用計算器
@@ -462,9 +482,9 @@ int fuel,
 ) stop info;
 int RefueI(inttarget, int F, int stop—info s[]) (
 intN R= 0 ; //numberofrefuel
-注意 : 背面有試</code></pre>
+注意 : 背面有試</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">系所 :
+<div class="original-text">系所 :
 科旧 :
 國立中央大學 114 學年度碩士班考試入學試題
 資工類
@@ -502,10 +522,12 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 (d) If open addressing is used for resolving collisions, the probe sequence
 •,h(k,m 一 1 ) should be a permutation Of ( 1 , 2 , … , ).
 (e) TheoreticaIIy speaking, there is no perfect hashing.
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>沿用Q8的UAV與Refuel原碼，哪些時間複雜度敘述正確？注意原卷此處使用緊確界Θ。</p>
 <p>(a)所給Refuel演算法為Θ(n² log n)。(b)最少加油次數問題為Θ(n² log n)。(c)所給Refuel演算法為Θ(n log n)。(d)最少加油次數問題為Θ(n log n)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：原碼無法以題列只依n的Θ界正確概括。</strong>它可重用同一站，補給次數不受n限制；Q8修正後的常見greedy實作才有最壞Θ(n log n)時間，因此修正版可對應c，d可描述此常見解法，並非已證明問題本身的下界。</p>
 <p>反例n=1、F=1、target=M&gt;2，唯一station=(1,1)。原碼每輪又把它push並pop，做M−1次，宣稱可到達；實際加完唯一一次只能到2，答案應−1。n固定1而M可任意大，故a、c都不是原碼的一般n-only緊界。若允許0燃料候選，甚至可能無進展迴圈。</p>
@@ -515,10 +537,10 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q11及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p04.webp" alt="中央114軟體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
-<pre><code data-language="text">系所 :
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%A4%AE/114/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94.html#page-4">PDF 第 4 頁的文字</a></p>
+<div class="original-text">系所 :
 科旧 :
 國立中央大學 114 學年度碩士班考試入學試題
 資工類
@@ -556,10 +578,12 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 (d) If open addressing is used for resolving collisions, the probe sequence
 •,h(k,m 一 1 ) should be a permutation Of ( 1 , 2 , … , ).
 (e) TheoreticaIIy speaking, there is no perfect hashing.
-注意 : 背面有試</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些hashing敘述不正確？</p>
 <p>(a)良好hash function應讓keys均勻分散到slots。(b)load factor是每slot平均key數。(c)h(k)=k mod m且d整除m時，若很多keys對d同餘，會有利於均勻分布。(d)open addressing的probe sequence h(k,0),…,h(k,m−1)應是{1,2,…,m}的一個permutation。(e)理論上不存在perfect hashing。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：c、e確定錯；d取決於slot編號慣例。</strong>若採0至m−1的modulo table，d也錯，應選<strong>c、d、e</strong>；若把d獨立視為1至m編號的抽象table，覆蓋所有slots的意思則正確，選<strong>c、e</strong>。原卷未在d明定編號，前題與同題c都採modulo慣例，需保留這個差異。</p>
 <p>a良好hash function應避免key偏集中特定slots，正確。b的load factor α=n/m就是每slot平均key數，對chaining可超過1，對open addressing受空格限制。</p>
@@ -570,9 +594,9 @@ preponderance ofkeysthatare congruent modulo dcan favorablyaffectuniformity.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q12及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央114軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q12.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">12. The Longest Common Subsequence (LCS) problem finds a longest subsequence
+<div class="transcript"><div class="original-text">12. The Longest Common Subsequence (LCS) problem finds a longest subsequence
 common t0 tWO given sequences x 1 “ 亅 and y[l•• , Which of the following
 statements are incorrect?
 (a) lfwe simply check subsequence 0f x 卩 “ tO see if it is also a subsequence
@@ -584,10 +608,12 @@ the string, then c , = 丨 LCS()&#x27; Y)
 = c i 一 1 , 刀 + , 丿一 1 亅 •
 ( d ) The recursive formulation Of LCS indicates that the complexlty Of its dynamic
 algorithm is potentially exponential•
-(e) If z = LCS(x,y), then any prefix Ofz is an LCS Ofa prefix Ofx and a prefix of 必</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) If z = LCS(x,y), then any prefix Ofz is an LCS Ofa prefix Ofx and a prefix of 必</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>對x[1..m]、y[1..n]求LCS，哪些敘述不正確？</p>
 <p>(a)枚舉x每個subsequence再檢查是否也是y的subsequence，最壞時間O(n2ᵐ)。(b)若c[i,j]=|LCS(x[1..i],y[1..j])|，則c[m,n]=|LCS(x,y)|。(c)若x[i]=y[j]，c[i,j]=c[i−1,j−1]+1；否則c[i,j]=c[i−1,j]+c[i,j−1]。(d)由遞迴形式可知其dynamic algorithm可能為指數時間。(e)若z是x、y的LCS，z任一prefix是x某prefix、y某prefix的LCS。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：c、d是不正確敘述。</strong>c在字元不同時應取max(c[i−1,j],c[i,j−1])，不能把兩個重疊問題的答案相加。例如x=ab、y=ac，正確LCS長1，但相加會得2。</p>
 <p>d將單純遞迴與DP混淆；memoized或bottom-up只有(m+1)(n+1)個狀態、每格O(1)，時間O(mn)，不是指數。a是常見暴力枚舉x的2ᵐ個subsequences並掃y檢查的O(n2ᵐ)界；b是c的定義在完整長度的直接代入。</p>
@@ -597,9 +623,9 @@ algorithm is potentially exponential•
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q13及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央114軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q13.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">13. Which ofthe following statements about Minimum Spanning Tree are incorrect?
+<div class="transcript"><div class="original-text">13. Which ofthe following statements about Minimum Spanning Tree are incorrect?
 (a) The spanning tree Of a graph exists uniquely which connects all vertices with the
 minimum tOtaI edge weight.
 (b) Both prim&#x27;s and Kruskal&#x27;s algorithms are greedy algorithms•
@@ -608,10 +634,12 @@ time complexity.
 (d) Disjoint-set data structure can be used tO improve the time complexityofthe
 Prim&#x27;s algorithm.
 (e) Fibonacci heap can be used tO improve thetimecomplexity Ofthe Kruskal&#x27;s
-algorithm</code></pre></details>
-<h3>3. 題目翻譯</h3>
+algorithm</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些MST敘述不正確？</p>
 <p>(a)連接全部頂點且總邊權最小的spanning tree唯一存在。(b)Prim與Kruskal皆為greedy。(c)最佳化後兩者的最壞時間相同。(d)disjoint-set可改善Prim的時間。(e)Fibonacci heap可改善Kruskal的時間。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、c、d、e，依通常比較模型及最佳化實作。</strong>a一般MST不唯一：三角形三條邊同權1，任取兩條都是MST；若圖不連通甚至沒有涵蓋全部頂點的spanning tree。</p>
 <p>b兩者每步都依安全的cut／最小邊選擇，皆greedy，正確。c若都用一般binary heap／comparison sort，簡單圖上可寫同樣O(E log V)界；但題說最佳化後仍必相同不成立，Fibonacci-heap Prim為O(E+V log V)，標準sort加disjoint-set Kruskal為O(E log E)，稠密圖有漸近差異。</p>
@@ -621,9 +649,9 @@ algorithm</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q14及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央114軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q14.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">14 · Wh1Ch ofthe followmg statements about the Maximum FIOW problem are mconect?
+<div class="transcript"><div class="original-text">14 · Wh1Ch ofthe followmg statements about the Maximum FIOW problem are mconect?
 (a) ln a flOW network, source node has no mcoming flow and terminal (sink) node has
 no outgoing flOW•
 (b) Each edge hasforward flowand backflOW&#x27; andthetwoflowsmustalways be inverses
@@ -634,10 +662,12 @@ maximum flow ofthefinal graph
 (d) lfwe | 00k at all the possible cuts in the graph&#x27; and find the largest capacity ofthose
 cuts, then that value isthe value Ofthe maximum flowfor that network•
 (e) If a network has antiparallel edges (i•e•&#x27; the edges connecting two nodes back and
-forth), we can convert it tO an equivalent one with no antiparallel edges•</code></pre></details>
-<h3>3. 題目翻譯</h3>
+forth), we can convert it tO an equivalent one with no antiparallel edges•</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些maximum-flow敘述不正確？</p>
 <p>(a)source無incoming flow、sink無outgoing flow。(b)每邊都有forward flow與backflow，兩者永遠互為反向值。(c)Ford–Fulkerson時間O(Ef)，E為邊數、f為最大flow值。(d)所有cuts中最大的capacity等於最大flow值。(e)含antiparallel edges的network可轉成無antiparallel edges的等價network。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：d確定錯；a、b、c需配合flow表示法與容量假設。</strong>通常教材先排除source incoming、sink outgoing，採反對稱signed flow並假設整數容量時，意圖可為只選d；若b所謂兩個flow指實際非負有向流或residual capacities，b也錯，不能混用定義。</p>
 <p>d的max-flow/min-cut theorem取的是<strong>最小cut capacity</strong>，不是最大。例如s→a容量1、a→t容量100，max-flow1，兩個s–t cuts容量分別1、100，最大cut明顯不是答案。</p>
@@ -649,9 +679,9 @@ forth), we can convert it tO an equivalent one with no antiparallel edges•</co
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第5頁，請依本節題號Q15及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p05.webp" alt="中央114軟體原卷第5頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q15.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">15. Which of the following statements about Single-source Shortest Paths problem are
+<div class="transcript"><div class="original-text">15. Which of the following statements about Single-source Shortest Paths problem are
 incorrect?
 (a) lfa graph G contains a negative-weight cycle&#x27; then all shonest paths do not exist•
 (b) A subpath 0fa shonest path is a shonestpath•
@@ -661,10 +691,12 @@ weight cycle.
 O (E 十 gV ) , where represents the number ofedges and Vthe number ofvertices•
 (e) If the weight Of all edges is the same&#x27; there is a faster algorithm than Dijkstra&#x27;s
 algorithm tO compute single-source ShOltest paths•
-注意 : 背面有試 、</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試 、</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>哪些single-source shortest paths敘述不正確？</p>
 <p>(a)G只要含負權cycle，所有最短路都不存在。(b)最短路的subpath仍是最短路。(c)Dijkstra可處理具有nonnegative-weight cycle的圖。(d)採binary heap時Dijkstra最壞時間O(E+V log V)。(e)若全部邊同權，有比Dijkstra更快的最短路演算法。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、c、d；e按等權非負的通常語境。</strong>a負環只影響「source可達該環、且該環再可達」的目標；不連通的另一component有負環，不影響source至自己的距離0或其他無關最短路。</p>
 <p>c把「每條邊非負」錯寫為「cycle總權非負」。即使沒有負環，負邊仍可令settled-vertex Dijkstra出錯：s→a權2、s→b權3、b→a權−2，a先以2被固定，卻有真正較短路s→b→a為1。</p>
@@ -675,9 +707,9 @@ algorithm tO compute single-source ShOltest paths•
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q16及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p06.webp" alt="中央114軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q16.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">16. Choose necessa Ⅳ step(s) tO prove that a decision problem 0 is P-complete :
+<div class="transcript"><div class="original-text">16. Choose necessa Ⅳ step(s) tO prove that a decision problem 0 is P-complete :
 (a) ShOW that the problem D can polynomially reduce tO an NP-complete problem.
 (b) Design a non-deterministic algorithm tO solve the problem D in exponential time
 complexity.
@@ -685,10 +717,12 @@ complexity.
 complexity.
 (d) Design a deterministic algorithm tO solve the problem D polynomial time
 com plexity.
-(e) Showthat an NP-hard problem can polynomially reduce tO the problem D.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) Showthat an NP-hard problem can polynomially reduce tO the problem D.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>要證明decision problem D是NP-complete，哪些是必要步驟？</p>
 <p>(a)證明D可polynomially reduce至某NP-complete問題。(b)設計指數時間的nondeterministic演算法解D。(c)設計多項式時間的nondeterministic演算法解D。(d)設計多項式時間的deterministic演算法解D。(e)證明某NP-hard問題可polynomially reduce至D。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：c、e為標準組合；a也是有效的NP-membership替代證法。</strong>若題目把所有「可用於證明的步驟」列入，應接受<strong>a、c、e</strong>，但a與c擇一搭配e就足夠，並非三者每次都必要。原文necessary未說是否只准列一套標準模板。</p>
 <p>需證D∈NP及D為NP-hard。c用nondeterministic polynomial-time algorithm直接證前者；e從已知NP-hard H作H≤ₚD，配合NP中任意語言L≤ₚH，以傳遞性得L≤ₚD，證後者。</p>
@@ -699,19 +733,21 @@ com plexity.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q17及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p06.webp" alt="中央114軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q17.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">17. Choose correct statement(s):
+<div class="transcript"><div class="original-text">17. Choose correct statement(s):
 (a) If a problem × can polynomially reduce tO an NP-hard problem, then × is NP-
 hard.
 (b) lfwe can prove that an existing NP-compIete problem can polynomially reduce
 tO a problem × , then × is NP-hard.
 (c) An NP-hard problem can polynomially reduce tO any NP-hard problem.
 (d) AII NP problems can polynomially reduce to any NP-compIete problem.
-(e) AII NP problems can polynomially reduce to any NP-hard problem.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+(e) AII NP problems can polynomially reduce to any NP-hard problem.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選正確敘述。</p>
 <p>(a)X可多項式歸約至NP-hard問題，則X為NP-hard。(b)某已知NP-complete問題可多項式歸約至X，則X為NP-hard。(c)任一NP-hard問題可多項式歸約至任一其他NP-hard問題。(d)所有NP問題可多項式歸約至任一NP-complete問題。(e)所有NP問題可多項式歸約至任一NP-hard問題。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、d、e。</strong>b已知NP-complete C≤ₚX，任意L∈NP都有L≤ₚC≤ₚX，故X為NP-hard。d、e即NP-complete／NP-hard的定義中「所有NP語言均可歸約至它」。</p>
 <p>a方向不足：容易的非平凡語言也可歸約至SAT，例如依輸入是否符合簡單規則輸出固定可滿足／不可滿足公式，不能據此說該容易語言NP-hard。</p>
@@ -721,9 +757,9 @@ tO a problem × , then × is NP-hard.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第6頁，請依本節題號Q18及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p06.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p06.webp" alt="中央114軟體原卷第6頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q18.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">18. Choose correct statement(s):
+<div class="transcript"><div class="original-text">18. Choose correct statement(s):
 (a)
 (b)
 (c)
@@ -738,10 +774,12 @@ f n ) = 3n4 十 8n 一 1666 , then we can sayf(n)=
 0 ( 2 &quot; )
 0 ( 4 )
 Q(n4)
-注意 : 背面有試 &quot;</code></pre></details>
-<h3>3. 題目翻譯</h3>
+注意 : 背面有試 &quot;</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>f(n)=3n⁴+8n−1666。哪些漸近敘述正確？</p>
 <p>(a)f(n)=O(n⁵)；(b)f(n)=Ω(n³)；(c)f(n)=O(2ⁿ)；(d)f(n)=O(n⁴)；(e)f(n)=Ω(n⁴)。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、b、c、d、e，全對。</strong>f(n)=3n⁴+8n−1666=Θ(n⁴)，因f(n)/n⁴→3，當n充分大時為正並夾在正倍數n⁴之間。</p>
 <p>d、e直接由Θ(n⁴)得上、下界。a的n⁵比n⁴增長快，是合法但較鬆上界；b的n³較慢，是合法但較鬆下界；c的2ⁿ最終超越任何固定次方多項式，因此也是合法上界。</p>
@@ -751,9 +789,9 @@ Q(n4)
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q19及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p07.webp" alt="中央114軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q19.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">19. Choose correct statement(s) :
+<div class="transcript"><div class="original-text">19. Choose correct statement(s) :
 第 Q 頁 / 頁
 (a) Dynamic programming is used tO solve problems that can be broken down into
 overlapping subproblems•
@@ -764,10 +802,12 @@ Ofthe tWO sequences•
 (d) dynamic programming, memoization stores solutions to subproblems tO avoid
 redundant computations•
 (e) Dynamic programming can onlY be applied tO problems with a greedy choice
-property.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+property.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選正確敘述。</p>
 <p>(a)DP可用於可拆成overlapping subproblems的問題。(b)兩序列LCS可用O(m+n)時間DP求得。(c)DP永遠使用二維表。(d)memoization保存子題答案以避免重算。(e)DP只適用有greedy-choice property的問題。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：a、d。</strong>a的overlapping subproblems使保存結果可避免重複求解；對最佳化問題通常也需適當的optimal substructure。d正是memoization的功能，可用top-down遞迴配cache實現。</p>
 <p>b一般LCS的標準DP時間O(mn)，不是O(m+n)。c DP可用一維、三維、bitmask、樹、DAG或dictionary保存狀態，並非永遠二維。e greedy-choice property是能否逐次作局部選擇的額外條件，並非DP必要條件；0/1 knapsack就是常見需DP卻不能直接以單純ratio greedy解的例子。</p>
@@ -776,9 +816,9 @@ property.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第7頁，請依本節題號Q20及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p07.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94_p07.webp" alt="中央114軟體原卷第7頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%A4%AE_114_%E8%BB%9F%E9%AB%94/q20.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">20 · Choose correct statement(s)•
+<div class="transcript"><div class="original-text">20 · Choose correct statement(s)•
 (a) Breadth-First search (BFS) and Depth-First search (DFS) are non-uninformed
 sea rch strategies.
 (b) A* algorithm combines the actual cost from the start node ( ( ) ) and the
@@ -789,10 +829,12 @@ always guarantees finding the optimal solution•
 (d) Branch and Bound uses bOth upper and lower bounds to prune the search space
 for saving computation.
 (e) Dijkstra&#x27;s algorithm guaranteesthe shortest path even ifthe graph contains
-cycles.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+cycles.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>選正確敘述。</p>
 <p>(a)BFS與DFS是non-uninformed search strategies（雙重否定依原文保留）。(b)A*使用g(n)+h(n)，h若admissible且consistent，則保證找出最佳解。(c)Hill climbing可因其greedy性質而逃離local optimum。(d)Branch and Bound同時用upper、lower bounds剪枝以節省計算。(e)即使圖有cycles，Dijkstra仍保證最短路。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：b、d、e，按有限圖與Dijkstra非負邊權的標準模型。</strong>a原文non-uninformed是雙重否定；BFS、DFS通常列為uninformed search，不使用目標距離heuristic，所以照字面a錯。若只是誤植多一個non，則修正後才會成立。</p>
 <p>b A*以f=g+h選擇，admissible不高估剩餘最短成本；consistent使沿路f不下降，配正確的graph-search／終止條件，可在取出goal時保證最佳解。應在goal從priority queue取出時完成，不能在第一次生成goal時就停止。</p>

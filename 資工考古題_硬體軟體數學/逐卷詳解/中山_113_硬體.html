@@ -7,6 +7,8 @@ main{overflow-wrap:anywhere}h4{font-size:18px;margin:26px 0 12px}details.source,
 details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){main{padding:0 20px;margin-top:28px}h1{font-size:27px}h2{font-size:22px}nav a{margin-right:14px}body{font-size:16px}}
 @media print{nav,footer{display:none}body{font-size:11pt;background:white}main{max-width:none;margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{min-width:0;font-size:9pt}}
+.transcript{margin:18px 0}.transcript .original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.question-panel{margin:24px 0;padding:20px 24px;border:1px solid;border-left-width:4px;border-radius:6px}.question-original{background:#edf5ff;border-color:#aac4df;border-left-color:#527da9}.question-translation{background:#fff5e3;border-color:#dfc894;border-left-color:#a67b2d}.question-panel>h3{margin:0 0 14px;font-size:20px}.question-original>h3{color:#244d76}.question-translation>h3{color:#725116}.question-panel>p:last-child,.question-panel>.transcript:last-child{margin-bottom:0}.question-panel .transcript{margin-top:12px}@media(max-width:650px){.question-panel{padding:16px;margin:20px 0}.question-panel>h3{font-size:19px}}
 </style></head><body><nav><a href="../00_總覽與使用說明.html">總覽</a><a href="../16_考古題文字索引.html">全部267份題目文字</a><a href="../14_全部考古題詳解.html">全部267份詳解</a><a href="../12_純考古題索引.html">純考古題</a><a href="../13_純考古題詳解索引.html">純考古題詳解</a><a href="../08_實際教學.html">實際教學</a><a href="../09_考古題詳解.html">講義對應詳解</a><a href="../01_硬體/00_範圍與重點.html">硬體</a><a href="../02_軟體/00_範圍與重點.html">軟體</a><a href="../03_數學/00_範圍與重點.html">數學</a><a href="../04_讀書與教學順序.html">教學順序</a><a href="../05_跨類試卷索引.html">跨類索引</a></nav><main><h1>中山113｜硬體逐題詳解</h1>
 <p>本卷共17題，已逐題分析全部題號。 其中16題提供答案與詳解，1題列疑義分析。答案為自行推導，尚未與官方解答核對。</p>
 <p><a href="../01_%E7%A1%AC%E9%AB%94/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.pdf">開啟完整原卷PDF</a> · <a href="../14_全部考古題詳解.html">全部267份總表</a> · <a href="../13_純考古題詳解索引.html">逐卷查找</a></p>
@@ -20,17 +22,19 @@ details.transcript pre code{white-space:pre-wrap;overflow-wrap:anywhere}
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q1-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 1. ( 8 % total) Whenparallelizing an application, the ldeal speedup is speeding up by the number 0f
 processors. This is hnuted bytwo things: percentage ofthe applicationthat canbeparallelized andthe
 cost Of communication. If 80 % Of the applicaåon is parallelizabl% answer the followmg questions•
 
 〔PDF 第 2 頁〕
-1.1 ( 4 % ) What isthe speedup W1th 8 processors, ignoring the cost ofcommunication?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+1.1 ( 4 % ) What isthe speedup W1th 8 processors, ignoring the cost ofcommunication?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>原卷允許未明條件先作清楚假設。Application80%可平行，忽略通信成本，8個processors的speedup多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：10/3≈3.333倍。</strong>以原執行時間T=1正規化，20%序列部分不變，80%平均分給8個processors，T₈=0.2+0.8/8=0.3，所以speedup=1/0.3=10/3。即使無限多processors，上限仍為1/0.2=5。</p>
 <h2 id="q1-2">Q1.2 每次倍增的通信成本</h2>
@@ -38,18 +42,20 @@ cost Of communication. If 80 % Of the applicaåon is parallelizabl% answer the f
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q1.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q1-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 1. ( 8 % total) Whenparallelizing an application, the ldeal speedup is speeding up by the number 0f
 processors. This is hnuted bytwo things: percentage ofthe applicationthat canbeparallelized andthe
 cost Of communication. If 80 % Of the applicaåon is parallelizabl% answer the followmg questions•
 
 〔PDF 第 2 頁〕
 1.2 ( 4 % ) What isthe speedupwlth 8 processors if, for every time the number ofprocessors is doubled&#x27;
-the communicatlon overhead is increased by 0.50/0 Ofthe original executiontime?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+the communicatlon overhead is increased by 0.50/0 Ofthe original executiontime?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第1.1，processors每倍增一次，通信overhead增加原始執行時間的0.5%。使用8個processors的speedup多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：200/63≈3.175倍。</strong>從1倍增至8經1→2→4→8三次，每次新增原時間的0.5%=0.005。T₈=0.2+0.8/8+3·0.005=0.315，S=1/0.315=200/63。成本的基準是原始執行時間，不是每次再乘目前時間1.005。</p>
 <h2 id="q2-1">Q2.1 GPU浮點峰值的操作數假設</h2>
@@ -57,9 +63,9 @@ the communicatlon overhead is increased by 0.50/0 Ofthe original executiontime?<
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q2-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (8% total) Assume a hypothetical GPU with the following characteristics •
 • Clock rate 2.0 GHz
 • Contains 16 SIMD processors, each containing 16 single-precision floating-point units
@@ -67,9 +73,11 @@ the communicatlon overhead is increased by 0.50/0 Ofthe original executiontime?<
 
 〔PDF 第 2 頁〕
 2. I (4%) Without considering memory bandwidth, what is the peak single-precision floating-point
-throughput for this GPU in GFLOPS/sec, assuming that all memory latencies can be hidden?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+throughput for this GPU in GFLOPS/sec, assuming that all memory latencies can be hidden?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>假想GPU：2.0GHz、16個SIMD processors，每個16個single-precision floating-point units，off-chip bandwidth600GB/s。不計頻寬限制且memory latency可全隱藏，單精度peak throughput多少GFLOP/s？原題未指定每unit每cycle的FLOP數。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：每unit每cycle完成1個單精度FLOP時為512GFLOP/s；若原意是每cycle一個FMA，則1024GFLOP/s。</strong>GPU共有16·16=256個floating-point units，clock2·10⁹cycles/s，故256·2·10⁹=512·10⁹FLOP/s。題幹沒指定FMA，主答案採1FLOP/unit/cycle並明列假設，不能未說明就多乘2。原卷允許自訂未明條件後清楚陳述。</p>
 <h2 id="q2-2">Q2.2 記憶體頻寬與Arithmetic intensity</h2>
@@ -77,9 +85,9 @@ throughput for this GPU in GFLOPS/sec, assuming that all memory latencies can be
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q2.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q2-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 2. (8% total) Assume a hypothetical GPU with the following characteristics •
 • Clock rate 2.0 GHz
 • Contains 16 SIMD processors, each containing 16 single-precision floating-point units
@@ -87,9 +95,11 @@ throughput for this GPU in GFLOPS/sec, assuming that all memory latencies can be
 
 〔PDF 第 2 頁〕
 2.2 (4%) Is this throughput sustainable given the memory bandwidth limitation? Please explain your
-reasons clearly.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+reasons clearly.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第2.1，考慮600GB/s bandwidth，該peak throughput能持續達到嗎？清楚解釋理由。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：取決於資料重用；600GB/s本身無法保證512GFLOP/s，但高算術密度可達，低重用串流不可。</strong>令I為每個off-chip byte可完成的FLOP數，roofline上界P≤min(512,600I)GFLOP/s。維持512需I≥512/600=64/75≈0.8533FLOP/byte。</p>
 <p>例如每次加法需從off-chip讀兩個4byte浮點數、寫一個4byte結果，且完全不重用，I=1/12，頻寬上界600/12=50GFLOP/s，遠低於峰值。反之資料在register／on-chip memory充分重用，使I高於門檻，頻寬不會成為此模型下的限制。若第2.1採FMA1024，門檻相應為128/75≈1.7067FLOP/byte；仍不能只用latency可隱藏推論bandwidth無限制。</p>
@@ -98,9 +108,9 @@ reasons clearly.</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q3-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3 , ( 18 % total) Assumethat individual stages Ofthe datapath have the f0110wi g latencies&#x27; and
 insüuctions executed bythe processor are broken down asthe followmgpercentages•
 IF
@@ -121,9 +131,11 @@ be
 45 %
 
 〔PDF 第 2 頁〕
-3.1 ( 4 % ) What is the clock cycle time in a non-pipelined and pipelined processor&#x27; respectively?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+3.1 ( 4 % ) What is the clock cycle time in a non-pipelined and pipelined processor&#x27; respectively?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Datapath stage latencies為IF250ps、ID150ps、EX350ps、MEM300ps、WB200ps。指令比例ALU45%、beq10%、lw25%、sw20%。Non-pipelined與pipelined processor各需多少clock cycle time？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：single-cycle非管線1250ps，五階管線350ps。</strong>假設不計pipeline-register overhead，非管線最長lw通過IF250+ID150+EX350+MEM300+WB200=1250ps，所以固定clock須至少1250ps；管線各stage平行工作，clock取最長stage EX的350ps。若加入register setup/clk-to-Q，管線週期另加該成本，原題未提供故不計。</p>
 <h2 id="q3-2">Q3.2 指令的路徑延遲與完成時點</h2>
@@ -131,17 +143,19 @@ be
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q3-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3. (18% total) Assume that individual stages of the datapath have the following latencies, and
 instructions executed by the processor are broken down as the following percentages:
 
 〔PDF 第 2 頁〕
 3.2 (4%) is the individual total latency of the following two instructions: Iw, beq in a non-pipelined
-and pipelined processor?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+and pipelined processor?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第3.1，lw與beq這兩種指令，在non-pipelined與pipelined processor的個別總latency為何？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：在固定single-cycle／五槽完成模型，lw與beq皆各為1250ps／1750ps；若只算beq結果確定時點，則其組合路徑750ps、管線1050ps。</strong>此題須先明列「latency」的量測終點。</p>
 <p>lw使用五stage，非管線為1250ps，pipeline五cycles為5·350=1750ps。beq實際做IF、ID、EX，branch outcome在EX末確定：組合邏輯路徑250+150+350=750ps；pipeline自取指至EX末為3·350=1050ps。若按架構上每指令占一個single cycle、每筆pipeline entry仍流經五槽並在WB槽結束計完成，beq各為1250／1750ps。</p>
@@ -151,17 +165,19 @@ and pipelined processor?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q3-3.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 3. (18% total) Assume that individual stages of the datapath have the following latencies, and
 instructions executed by the processor are broken down as the following percentages:
 
 〔PDF 第 2 頁〕
 3.3 (6%) Assuming there are no stalls or hazards, what is the total execution time of the following four
-instructions: Iw, sw, add, beq in a non-pipelined and pipelined processor, respectively?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+instructions: Iw, sw, add, beq in a non-pipelined and pipelined processor, respectively?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第3.1，無stalls或hazards時，依序執行lw、sw、add、beq這4個指令，non-pipelined與pipelined總時間各多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：固定single-cycle模型5000ps；五階pipeline含填充與排空2800ps。</strong>指令為lw、sw、add、beq，無hazards、stalls。非管線每指令一個1250ps clock，共4·1250=5000ps；pipeline從第一筆IF到第四筆WB共5+4−1=8cycles，8·350=2800ps。</p>
 <p>若另外假設非管線每種指令可立即依自身路徑完成、下一筆接著啟動，不用共同固定clock，則lw1250、sw1050、add950、beq750，總4000ps；這是另一種variable-latency機器，不是第3.1所用的single-cycle固定clock。若pipeline只計最後beq在EX確定，可在第6cycle即2100ps看到branch結果；它與題目四個指令全槽完成的2800ps量測終點不同。</p>
@@ -170,10 +186,10 @@ instructions: Iw, sw, add, beq in a non-pipelined and pipelined processor, respe
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第2頁，請依本節題號Q3.4及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -240,9 +256,11 @@ Alwa s-Not-Taken
 60 %
 2-Bit
 80 %
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第3.1，無stalls或hazards，data memory與Register unit的write-register部分，其utilization各多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：按使用的cycles比例，data memory45%、register write port70%。</strong>原指令分布ALU45%、beq10%、lw25%、sw20%。Data memory只有lw、sw使用，25%+20%=45%；寫暫存器只有ALU、lw，45%+25%=70%。無stall且穩態每cycle一筆，因此這就是資源占用的cycle比例。</p>
 <p>若問題另把利用率定義為clock內實際組合邏輯工作的時間比例，可再乘stage latency/350：memory為0.45·300/350≈38.57%，write-register為0.70·200/350=40%。通常此題的functional-unit utilization指前者45%、70%，不是把未寫暫存器的beq也算進去。</p>
@@ -253,10 +271,10 @@ Alwa s-Not-Taken
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q4.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -323,9 +341,9 @@ Alwa s-Not-Taken
 60 %
 2-Bit
 80 %
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲姐 、 乙組 】
 題號 : 434001
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
@@ -381,9 +399,11 @@ Ph sical DRAM lnstal!ed
 42
 16 GiB
 4 KiB
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>指令分布R-type40%、BEQ20%、JMP5%、LW25%、SW10%；predictor accuracies：always-taken40%、always-not-taken60%、2-bit80%。Basic五階pipeline於EX決定branch outcome，無data hazards、無delay slots，預測正確不需stall。Always-taken誤判的額外CPI多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：額外CPI=0.24，含理想CPI1後為1.24。</strong>Conditional BEQ占20%，always-taken accuracy40%，misprediction60%。Branch到EX末才確定，當下另兩筆在ID、IF，無delay slots故清掉兩筆，penalty2cycles。ΔCPI=0.20·0.60·2=0.24。JMP的5%不套conditional predictor的錯誤率；若另有jump-target penalty需另加，原題此處未指定。</p>
 <h2 id="q4-2">Q4.2 Two-bit造成的額外CPI</h2>
@@ -393,10 +413,10 @@ Ph sical DRAM lnstal!ed
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q4.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -463,9 +483,9 @@ Alwa s-Not-Taken
 60 %
 2-Bit
 80 %
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲姐 、 乙組 】
 題號 : 434001
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
@@ -521,9 +541,11 @@ Ph sical DRAM lnstal!ed
 42
 16 GiB
 4 KiB
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依第4.1條件，改用2-bit predictor，誤判的額外CPI多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：額外CPI=0.08，總CPI1.08。</strong>同第4.1的2cycle penalty，2-bit accuracy80%，故ΔCPI=0.20·0.20·2=0.08。不能把正確率80%誤乘成錯誤率。</p>
 <h2 id="q4-3">Q4.3 替換一半分支的加速</h2>
@@ -533,10 +555,10 @@ Ph sical DRAM lnstal!ed
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p02.webp" alt="中山113硬體原卷第2頁" loading="lazy"></a></p>
 <p>原卷PDF第3頁，請依本節題號Q4.3及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p>以下顯示對應原卷頁面的文字轉寫，同頁可能包含其他題目。請用題號定位，並對照題目圖片核對公式與圖表。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="transcript"><p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-2">PDF 第 2 頁的文字</a></p>
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名 : 計算機結構 【 資工系碩士班甲組 、 乙組 】
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 題號 : 434001
@@ -603,9 +625,9 @@ Alwa s-Not-Taken
 60 %
 2-Bit
 80 %
-試題請隨卷繳回 , 請留意背面是否有題</code></pre>
+試題請隨卷繳回 , 請留意背面是否有題</div>
 <p><a href="../%E9%80%90%E5%8D%B7%E9%A1%8C%E7%9B%AE%E6%96%87%E5%AD%97/%E4%B8%AD%E5%B1%B1/113/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94.html#page-3">PDF 第 3 頁的文字</a></p>
-<pre><code data-language="text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
+<div class="original-text">國立中山大學 113 學年度碩士班暨碩士在職專班招生考試試題
 科目名稱 : 計算機結構 【 資工系碩士班甲姐 、 乙組 】
 題號 : 434001
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
@@ -661,9 +683,11 @@ Ph sical DRAM lnstal!ed
 42
 16 GiB
 4 KiB
-試題請隨卷繳回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷繳回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>依第4.1的always-taken，若把一半branch各用一個ALU instruction替代，正確／錯誤branch被取代機率相同，speedup多少？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：31/28≈1.107倍。</strong>每個被移除的branch由一個ALU instruction取代，因此總instruction count不變，BEQ比例從20%降為10%。正確與錯誤branch等機率被替換，剩餘accuracy仍40%，新CPI=1+0.10·0.60·2=1.12；舊CPI1.24，speedup=1.24/1.12=31/28。不能因branch數減半而把整個執行時間減半。</p>
 <h2 id="q5-1">Q5.1 Two-word cache的完整逐筆追蹤</h2>
@@ -671,9 +695,9 @@ Ph sical DRAM lnstal!ed
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q5-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 5. ( 15 % total) Caches are important toprouding ahigh-performance memoryhierarchy to processors.
 BelOW is alist of32-bitmemory address references, as word addresses.
 3 80 , 43 , 2 , 191 , 88 , 190 , 14 , 181 , 44 , 186 , 253
@@ -696,9 +720,11 @@ Miss
 1 8 1
 44
 186
-253</code></pre></details>
-<h3>3. 題目翻譯</h3>
+253</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>32bit memory word addresses依序3,180,43,2,191,88,190,14,181,44,186,253。Direct-mapped cache共8blocks、每block2words、初始空，逐筆填binary address、tag、index、hit/miss。原表第一筆3已印binary00000011、tag0、index3、miss，index數值照錄。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>狀態：題幹指定two-word blocks，但原表第一筆word address3的index填3，應為1；以下依題幹解，並附依範例的另一模型。</strong>總8blocks，word offset1bit、index3bits，tag其餘28bits。對word addressA，index=⌊A/2⌋mod8、tag=⌊A/16⌋。以下binary只顯最低8bits，高24bits皆0。</p>
 <div class="tablewrap"><table><thead><tr><th>Word address</th><th>Binary低8bits</th><th>Tag十進位</th><th>Index</th><th>H/M</th></tr></thead><tbody><tr><td>3</td><td>00000011</td><td>0</td><td>1</td><td>M</td></tr><tr><td>180</td><td>10110100</td><td>11</td><td>2</td><td>M</td></tr><tr><td>43</td><td>00101011</td><td>2</td><td>5</td><td>M</td></tr><tr><td>2</td><td>00000010</td><td>0</td><td>1</td><td>H</td></tr><tr><td>191</td><td>10111111</td><td>11</td><td>7</td><td>M</td></tr><tr><td>88</td><td>01011000</td><td>5</td><td>4</td><td>M</td></tr><tr><td>190</td><td>10111110</td><td>11</td><td>7</td><td>H</td></tr><tr><td>14</td><td>00001110</td><td>0</td><td>7</td><td>M</td></tr><tr><td>181</td><td>10110101</td><td>11</td><td>2</td><td>H</td></tr><tr><td>44</td><td>00101100</td><td>2</td><td>6</td><td>M</td></tr><tr><td>186</td><td>10111010</td><td>11</td><td>5</td><td>M</td></tr><tr><td>253</td><td>11111101</td><td>15</td><td>6</td><td>M</td></tr></tbody></table></div>
@@ -709,18 +735,20 @@ Miss
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q5.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q5-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 5. ( 15 % total) Caches are important toprouding ahigh-performance memoryhierarchy to processors.
 BelOW is alist of32-bitmemory address references, as word addresses.
 3 80 , 43 , 2 , 191 , 88 , 190 , 14 , 181 , 44 , 186 , 253
 
 〔PDF 第 3 頁〕
 5.2 ( 6 % ) Howmany total bits are required for a direct-mapped cache with 32 KIB ofdata, 8-word
-bloc , and 32-bit address?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+bloc , and 32-bit address?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Direct-mapped cache含32KiB data、8-word blocks、32bit addresses，總需多少bits？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：280576bits，假設byte-addressed、每word32bits、每line含1valid bit。</strong>資料32KiB=2¹⁵bytes，block8words=32bytes=2⁵，lines=2¹⁵/2⁵=2¹⁰。Address32bits分offset5、index10、tag17。每line有256data+17tag+1valid=274bits，總2¹⁰·274=280576bits。</p>
 <p>若write-back還需每line1dirty bit，另加1024成281600bits；原題未指定write policy，主答案採data/tag/valid。若將32bit地址另解為word-addressed，offset3、index10、tag19，則含valid為282624bits；本小題未標word addresses，採常見byte-addressed主模型，與上一小題明說word-addressed分開陳述。</p>
@@ -729,9 +757,9 @@ bloc , and 32-bit address?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q6-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. ( 16 % total) Assume that the CPI W1th aperfect cache is 2.0 , the clock cycle time is I.O ns, there are 1.5
 memory references perinstmction, the size 0fb0th caches is 64 K-B, and bothhave ablock size 0f64
 bytes. One cache is directmapped andthe Other is two-way set associative. Sincethe speedofthe
@@ -742,9 +770,11 @@ clock cycle,the rate ofadirect-mapped 64 KB cache is 1.5%, and the nussrate for 
 set-associative cache ofthe same S1ze is 1.1%.
 
 〔PDF 第 3 頁〕
-6 , 1 ( 8 % ) Calculate the average memory access time for these 「 0 different cache organizations.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6 , 1 ( 8 % ) Calculate the average memory access time for these 「 0 different cache organizations.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Perfect-cache CPI2.0、原clock1.0ns，每instruction1.5次memory references。兩cache皆64KiB、64byte block：DM miss1.5%，2-way miss1.1%；2-way因multiplexor需clock拉長1.3倍；hit皆1cycle、miss penalty皆80ns。算兩者AMAT。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：Direct-mapped2.20ns；2-way2.18ns。</strong>AMAT=hit time+miss rate·額外miss penalty。DM hit1ns，AMAT=1+0.015·80=2.2ns。2-way需較慢clock，hit1.3ns，AMAT=1.3+0.011·80=2.18ns。Penalty原題給80ns，不能在較慢clock的機器上仍當80cycles。</p>
 <h2 id="q6-2">Q6.2 時脈變慢使CPU整體較慢</h2>
@@ -752,9 +782,9 @@ set-associative cache ofthe same S1ze is 1.1%.
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第3頁，請依本節題號Q6.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q6-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 6. ( 16 % total) Assume that the CPI W1th aperfect cache is 2.0 , the clock cycle time is I.O ns, there are 1.5
 memory references perinstmction, the size 0fb0th caches is 64 K-B, and bothhave ablock size 0f64
 bytes. One cache is directmapped andthe Other is two-way set associative. Sincethe speedofthe
@@ -765,9 +795,11 @@ clock cycle,the rate ofadirect-mapped 64 KB cache is 1.5%, and the nussrate for 
 set-associative cache ofthe same S1ze is 1.1%.
 
 〔PDF 第 3 頁〕
-6 , 2 ( 8 % ) CaIcuIate the CPUperfonnance intenns ofCPU tlme.</code></pre></details>
-<h3>3. 題目翻譯</h3>
+6 , 2 ( 8 % ) CaIcuIate the CPUperfonnance intenns ofCPU tlme.</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>承第6.1，以CPU time計算兩種cache的CPU performance。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：每N個instructions，DM需3.80N ns，2-way需3.92N ns，因此DM約快1.0316倍。</strong>Perfect-cache CPI2，且每指令1.5次memory references。</p>
 <p>DM CPU time/N=2·1+1.5·0.015·80=3.80ns。2-way CPU time/N=2·1.3+1.5·0.011·80=3.92ns。也可先算CPI_DM=3.8，CPI_2way=2+(1.5·0.011·80/1.3)=196/65，再乘對應clock。Speed_DM/Speed_2way=3.92/3.80=98/95≈1.03158。</p>
@@ -779,9 +811,9 @@ set-associative cache ofthe same S1ze is 1.1%.
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p03.webp" alt="中山113硬體原卷第3頁" loading="lazy"></a></p>
 <p>原卷PDF第4頁，請依本節題號Q7.1及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山113硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q7-1.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 7. ( 20 % total) Considerthe V11tual memorysystem.
 
 〔PDF 第 3 頁〕
@@ -802,9 +834,11 @@ Ph sical DRAM lnstal!ed
 ※ 本科目依簡章規定 「 不可以 」 使用計算機 ( 問答申論題 )
 共 3 頁第 3 頁
 For a single-level page table, how many page table entnes (PTEs) are needed? How much physical
-memory is neededfor storing thepage table?</code></pre></details>
-<h3>3. 題目翻譯</h3>
+memory is neededfor storing thepage table?</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Virtual address42bits、physical DRAM16GiB、page4KiB、每PTE4bytes。Single-level page table要幾個PTE？存表要多少physical memory？</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：2³⁰=1073741824個PTE，需2³²bytes=4GiB。</strong>Virtual address42bits，page4KiB=2¹²bytes，VPN30bits，所以完整single-level page table每個virtual page一entry，共2³⁰。每entry4bytes，總4·2³⁰=4GiB，占16GiB實體RAM的1/4。</p>
 <p>實體memory16GiB可容2³⁴/2¹²=2²²frames，但那是PFN的範圍，不能拿實體frame數取代每個process完整virtual page table的entry數。</p>
@@ -813,9 +847,9 @@ memory is neededfor storing thepage table?</code></pre></details>
 <h3>1. 題目圖片</h3>
 <details class="source"><summary>展開題目圖片（點選影像可放大）</summary><p>原卷PDF第4頁，請依本節題號Q7.2及共用題幹閱讀。</p>
 <p><a class="original-page" href="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p04.webp" target="_blank" rel="noopener"><img src="../%E5%8E%9F%E9%A1%8C%E5%BD%B1%E5%83%8F/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94_p04.webp" alt="中山113硬體原卷第4頁" loading="lazy"></a></p></details>
-<h3>2. 題目原文</h3>
+<div class="question-panel question-original" role="region" aria-label="題目原文"><h3>2. 題目原文</h3>
 <p><a href="../%E9%80%90%E9%A1%8C%E5%8E%9F%E6%96%87/%E4%B8%AD%E5%B1%B1_113_%E7%A1%AC%E9%AB%94/q7-2.txt">開啟本題原文文字檔</a>。原文為文字轉寫，請對照題目圖片校對。</p>
-<details class="transcript"><summary>展開題目原文（文字轉寫）</summary><pre><code data-language="text">〔共用題幹〕
+<div class="transcript"><div class="original-text">〔共用題幹〕
 7. ( 20 % total) Considerthe V11tual memorysystem.
 
 〔PDF 第 4 頁〕
@@ -852,9 +886,11 @@ VaIid
 Ph lcal Pa e Number
 4669
 139 6
-試題請隨卷回 , 請留意背面是否有題</code></pre></details>
-<h3>3. 題目翻譯</h3>
+試題請隨卷回 , 請留意背面是否有題</div></div>
+</div>
+<div class="question-panel question-translation" role="region" aria-label="題目翻譯"><h3>3. 題目翻譯</h3>
 <p>Page4KiB，4-entry fully associative TLB、true LRU。初始TLB(valid,tag,PFN)為(1,11,12)、(1,7,4)、(1,3,6)、(0,4,9)。PT按VPN0..11依序為5、Disk、Disk、6、9、11、Disk、4、Disk、Disk、3、12，在Disk者valid0、其餘valid1。要從disk載page時配置下一個最大physical page number。地址stream原印4669,13916,…，下表僅列這兩地址；逐筆判TLB hit、PT hit或page fault，填最終狀態。</p>
+</div>
 <h3>4. 詳解</h3>
 <p><strong>答案：4669先TLB miss、再page fault，配置PFN13；13916為TLB hit，PFN6。</strong>依原卷下方只有兩列地址表，處理明列的兩個reference；題幹後面的「…」未給其他數值，不能自行增加references。4KiB page故VPN=address div4096、offset=address mod4096。</p>
 <div class="tablewrap"><table><thead><tr><th>Address</th><th>VPN</th><th>Offset</th><th>TLB</th><th>Page table結果</th><th>PFN</th><th>Physical address</th></tr></thead><tbody><tr><td>4669</td><td>1</td><td>573</td><td>Miss</td><td>Invalid，page fault</td><td>13</td><td>13·4096+573=53821</td></tr><tr><td>13916</td><td>3</td><td>1628</td><td>Hit</td><td>不必再查；原PT亦valid</td><td>6</td><td>6·4096+1628=26204</td></tr></tbody></table></div>
